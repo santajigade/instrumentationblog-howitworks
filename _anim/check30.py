@@ -6,10 +6,7 @@ def call(p):
     req = urllib.request.Request(B + p, headers={'Authorization': AUTH, 'User-Agent': 'ib-anim/1.0'})
     with urllib.request.urlopen(req, timeout=120) as r: return json.loads(r.read())
 T = {'diode-rectifier-circuits': [r'1\.4 = 206'],
-     'motor-efficiency-classes-iec-60034': [r'0\.79 kW'],
-     'transistor-common-emitter-amplifier': [r'lower value sets'],
-     'plc-compare-instructions': [r'Fill complete'],
-     'orifice-plate-thickness-performance': [r'1/50']}
+     'motor-efficiency-classes-iec-60034': [r'0\.79 kW']}
 for slug, pats in T.items():
     try:
         pid = call('/wp/v2/posts?slug=' + slug + '&_fields=id')[0]['id']
@@ -23,6 +20,8 @@ for slug, pats in T.items():
                 c = str(x.get('content', ''))
                 for m in re.finditer(p, c): print('WID', slug, x.get('path'), repr(c[max(0, m.start()-250):m.end()+120]))
     except Exception as e: print('ERR', slug, e)
+exec(open('_anim/move.py').read())
+import re, json
 for slug in ['faradays-law-electromagnetic-induction','power-inverter-working-principle','silica-analyzer-power-plant-water','switch-debouncing-hardware-software','working-principle-membrane-level-switch']:
     pid = call('/wp/v2/posts?slug=' + slug + '&_fields=id')[0]['id']; w = call(f'/ib/v1/widgets/{pid}')
     allc = ' '.join(str(x.get('content','')) for x in w.get('widgets', []))
@@ -30,3 +29,4 @@ for slug in ['faradays-law-electromagnetic-induction','power-inverter-working-pr
     prev = [re.sub('<[^>]+>','',h) for h in re.findall(r'<h[23][^>]*>([\s\S]*?)</h[23]>', allc[:i])]
     nxt = [re.sub('<[^>]+>','',h) for h in re.findall(r'<h[23][^>]*>([\s\S]*?)</h[23]>', allc[i:])]
     print('PLACE', slug, 'found' if i >= 0 else 'MISSING', allc.count('ib-anim'), '| after:', prev[-1:], '| before:', nxt[:1])
+
