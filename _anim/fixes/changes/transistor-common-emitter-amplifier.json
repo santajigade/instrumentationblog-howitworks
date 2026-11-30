@@ -1,0 +1,10 @@
+{
+ "slug": "transistor-common-emitter-amplifier",
+ "reason": "R2 description said a lower value sets a higher base voltage; the article's own formula VB = VCC x R2 / (R1 + R2) shows a higher R2 gives a higher VB",
+ "pairs": [
+  [
+   "Forms voltage divider with R1; lower value sets higher base voltage",
+   "Forms voltage divider with R1; higher value sets higher base voltage"
+  ]
+ ]
+}
