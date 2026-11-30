@@ -22,7 +22,7 @@ jobs:
           P: ${{ secrets.FTP_PASSWORD }}
           D: ${{ secrets.FTP_SERVER_DIR }}
         run: |
-          S="set ftp:ssl-force true; set ftp:ssl-protect-data true; set ssl:verify-certificate no"
-          for p in ${{ inputs.paths }}; do mkdir -p "_static/$(dirname $p)"; lftp -u "$U","$P" "$H" -e "$S; get ${D%/}/$p -o _static/$p; bye"; done
+          S="set xfer:clobber on; set ftp:ssl-force true; set ftp:ssl-protect-data true; set ssl:verify-certificate no"
+          for p in ${{ inputs.paths }}; do mkdir -p "_static/$(dirname $p)"; lftp -u "$U","$P" "$H" -e "$S; get ${D%/}/$p -o _static/$p; bye" || echo "MISS $p"; done
           git config user.name "ib-bot"; git config user.email "ib-bot@users.noreply.github.com"
           git add _static && git commit -qm "Static fetch" && git pull --rebase -q && git push -q
