@@ -2,6 +2,10 @@
    Loaded by /assets/ib-footer.js. Desktop (1100px and wider): content + 300px sidebar. Smaller screens: eBook and tools cards after the content, no extra ads. */
 (function(){
 if(window.__ibsx)return;window.__ibsx=1;
+/* AdSense ad blocking recovery tag (static pages) */
+try{if(!document.querySelector('script[src*="fundingchoicesmessages.google.com/i/pub-3931314195561246"]')){var fc=document.createElement('script');fc.async=true;fc.src='https://fundingchoicesmessages.google.com/i/pub-3931314195561246?ers=1';document.head.appendChild(fc);
+(function sg(){if(!window.frames['googlefcPresent']){if(document.body){var f=document.createElement('iframe');f.style.cssText='width:0;height:0;border:none;z-index:-1000;left:-1000px;top:-1000px;display:none';f.name='googlefcPresent';document.body.appendChild(f)}else{setTimeout(sg,0)}}})()}}catch(e){}
+
 /* Tools menu: add new sections and show the dropdown in two columns on desktop */
 try{(function(){var a=document.querySelector('.ibhd-nav a[href$="/tools/"]');if(!a)return;var ul=a.parentNode.querySelector('ul');if(!ul)return;
 var N=[['digital-logic','Digital Logic Tools'],['electrical-selection','Electrical Selection Tools'],['mechanical-charts','Mechanical Charts'],['process-tools','Process Engineering Tools']];
