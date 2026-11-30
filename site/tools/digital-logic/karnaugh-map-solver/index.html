@@ -198,7 +198,7 @@ html{-webkit-text-size-adjust:100%}body{margin:0;background:#f1f3f7;font-family:
 <h3>Grouping rules</h3>
 <ol><li>Group only 1s (and X cells when they help). Never include a 0.</li><li>Make every group as large as possible: 8 beats 4, 4 beats 2.</li><li>Groups must be rectangles whose size is a power of 2. Wrap around edges and corners is allowed.</li><li>Use the fewest groups that cover every 1. Overlapping is fine.</li><li>Don't care cells (X) can be used as 1 or left out, whichever gives a simpler answer.</li></ol>
 <h3>Worked example</h3>
-<p>F(A, B, C, D) = Σm(0, 1, 2, 5, 6, 7, 8, 9, 10, 14). The four corners (0, 2, 8, 10) plus 1 and 9 group into B'C' and B'D'. Cells 5 and 7 group with A'B into A'BD, and 6, 14 with 2, 10 give CD'. Result: F = B'C' + CD' + A'BD, three terms instead of ten.</p>
+<p>F(A, B, C, D) = Σm(0, 1, 2, 5, 6, 7, 8, 9, 10, 14). Cells 0, 1, 8 and 9 (the top and bottom rows wrap around) form the group B'C'. The whole CD = 10 column (2, 6, 14, 10) forms CD'. Cells 5 and 7 pair up as A'BD. Result: F = B'C' + CD' + A'BD, three terms instead of ten.</p>
 <p>For the POS form the solver groups the 0 cells the same way and writes each group as a sum term, so you can check both answers and pick the cheaper circuit.</p>
 <div class="ibuc-key"><b>Key insight:</b> the solver uses the Quine McCluskey method behind the map, so the answer is guaranteed minimal for 2, 3 and 4 variables, including the corner and edge groups that are easy to miss by hand.</div>
 </section>
