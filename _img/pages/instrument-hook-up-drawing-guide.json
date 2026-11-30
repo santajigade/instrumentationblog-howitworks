@@ -1,0 +1,81 @@
+{
+ "id": 18969,
+ "slug": "instrument-hook-up-drawing-guide",
+ "mode": "elementor",
+ "title": "Hook Up Drawing: 6 Essential Typicals for Safe Installation",
+ "focus": "hook up drawing",
+ "queries": [
+  "hook up drawing",
+  "instrument hook up drawing"
+ ],
+ "h2s": [
+  {
+   "text": "What Is a Hook Up Drawing?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "What the Drawing Shows",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Bill of Materials on a Hook Up Drawing",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Impulse Line Slope and Routing",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "6 Essential Typical Hook Ups",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Slope and Tubing Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Hook Up Drawing Slope Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Reading and Using the Drawing at Site",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Installation Guide PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Hookup Drawing Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Hook Up Drawing FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Design\n Hook Up Drawing: 6 Essential Typicals for Safe Installation\n A P&ID tells you that a transmitter exists, but not how to connect it to the pipe. The installation sketch fills that gap, showing every valve, fitting and metre of tubing the site team needs to mount the instrument correctly.\n Bill of Materials \r\n Impulse Lines \r\n Manifolds \r\n Typical Hook Ups \r\n Correct installation decides whether a good transmitter gives good readings. This guide explains what installation typicals contain, how they differ for gas, liquid and steam and how to calculate slope and tubing length.\n Hello everyone, today we are going to learn what an instrument hook up drawing is, what it shows, how typical hook ups differ for each service and how to plan slopes and tubing.\r\n Quick Answer\n What Is an Instrument Hook Up Drawing?\n Instrument hook up drawings are installation details that show how an instrument connects to the process or to its air and signal supply. They show the root valve, impulse tubing route, fittings, manifold, mounting support and a bill of materials, turning a P&ID symbol into a buildable arrangement.\n Impulse lines need a continuous slope, commonly at least 1 in 12: Drop = Horizontal run \u00f7 N . Example: a 3 m run at 1 in 12 needs 3000 \u00f7 12 = 250 mm of fall.\n What Is a Hook Up Drawing?\n A hook up drawing is an installation detail that shows how an instrument connects to the process or to its air and signal supply, including the root valve, impulse or tubing route, fittings, manifold, mounting support and a bill of materials. It turns the symbol on a piping and instrumentation diagram into a buildable arrangement.\n Automation Forum describes these drawings as the ones that represent installation standards. They show how each instrument sits in the plant and which materials are needed.\n Image credit: Electrical and Control . Diagram courtesy of Electrical and Control, shown here for educational reference. \r\n Advertisement\n What the Drawing Shows\n Process Connection\n Tapping, size and root valve.\n Impulse Route\n Tubing size, slope direction and length.\n Valves and Manifold\n Isolation, vent and drain valves.\n Instrument Position\n Above or below the tapping point.\n Support\n Pipe stand, bracket or wall mounting.\n Bill of Materials\n Every item with size, material and quantity.\n Automation Forum separates process hook ups, connected to the process line, from pneumatic hook ups for air and signal tubing. Both types list items such as valve manifolds , fittings and supports.\n Bill of Materials on a Hook Up Drawing\n Item\n Typical Specification\n Supplied By\n Root valve\n Gate or globe, per piping class\n Piping\n Tubing\n Seamless SS 316, 12 mm or 1/2 inch\n Instrument\n Compression fittings\n Twin ferrule, SS 316\n Instrument\n Manifold\n 3 valve or 5 valve, SS 316\n Instrument\n Support\n 2 inch pipe stand with U bolts\n Instrument\n The split of supply between piping and instrument contractors must be clear on the hook up drawing. Ambiguous boundaries are a common cause of missing parts at site.\n Impulse Line Slope and Routing\n Impulse lines slope continuously so that gas vents back to the process in liquid service and liquid drains back in gas service. A common rule is at least 1 in 12, as explained in impulse line installation slope .\n Electrical and Control warns that piping must never form traps where gas bubbles or liquid sumps can collect. Basics are covered in what are pressure sensing lines .\n Advertisement\n 6 Essential Typical Hook Ups\n Pressure, Liquid\n Tap from the side, transmitter below the tapping.\n Best for: pump discharge, water lines\n Liquid \n Pressure, Gas\n Tap from the top, transmitter above the tapping.\n Best for: fuel gas, air headers\n Gas \n DP Flow, Liquid\n Taps on the horizontal side, lines fall to the transmitter.\n Best for: orifice on water or oil\n Flow Liquid \n DP Flow, Gas\n Taps on the top half, lines rise to the transmitter.\n Best for: natural gas metering\n Flow Gas \n DP Flow, Steam\n Condensate pots, lines filled with water, transmitter below.\n Best for: boiler steam flow\n Steam \n DP Level\n Wet or dry leg, or remote seals on a vessel.\n Best for: drums and tanks\n Level \n Electrical and Control explains that liquid lines should come from the lower half of the pipe and fall to the transmitter, while gas lines come from the top and rise. For steam, unlagged lines below the pipe fill with water and protect the diaphragm.\n Steam typicals often include condensate pots , and level typicals follow DP transmitter level measurement . Remote seals with capillary tubing appear where fluids are hot, viscous or corrosive.\n Slope and Tubing Formula\n Vertical drop (mm) = Line length (m) \u00d7 1000 \u00f7 N, for a 1 in N slope \n Tubing length = Length \u00d7 Number of lines \u00d7 (1 + Allowance \u00f7 100) \nExample:\nHorizontal run 3 m, slope 1 in 12\nDrop = 3 \u00d7 1000 \u00f7 12 = 250 mm\nTwo impulse lines, 10% allowance for bends\nTubing = 3 \u00d7 2 \u00d7 1.1 = 6.6 m\n Plan 250 mm fall and 6.6 m of tubing \r\n The allowance covers bends, offsets and cutting waste.\n Hook Up Drawing Slope Calculator\n Impulse Line Drop and Tubing\n Horizontal run length, m \n Slope, 1 in N, enter N \n Number of impulse lines \n Allowance for bends, % \n Calculate \r\n Result\n Vertical drop 250 mm, tubing needed 6.6 m\n Advertisement\n Reading and Using the Drawing at Site\n 1\n Match the Tag\n Check the tag list and service against the P&ID.\n 2\n Confirm Orientation\n Mount above or below the tapping as shown.\n 3\n Route the Lines\n Keep the slope and avoid high or low pockets.\n 4\n Fit the Manifold\n Install valves in the drawn order and direction.\n 5\n Leak Test\n Pressure test tubing before commissioning.\n 6\n Loop Check\n Verify signal and range end to end.\n The finished installation is proven during the instrument loop checking procedure . Good practice for mounting is summarised in pressure transmitter installation best practices .\n Where lines may freeze or the fluid may solidify, the drawing adds tracing details, see heat tracing in piping systems . The VorCone installation guide also warns never to use dissimilar metals in impulse lines, because this can cause corrosion.\n Advantages of Standard Typicals\n Consistent installation across the plant.\n Accurate material take off.\n Faster site work and inspection.\n Fewer measurement errors from trapped fluid.\n Limitations\n Site routing may differ from the sketch.\n Generic typicals miss special cases.\n Needs updates after field changes.\n BOM errors multiply across many tags.\n A hook up drawing works together with the loop diagram, which shows wiring, and the location plan, which shows where each instrument sits. Keep all three documents at the same revision.\n Installation Guide PDF\n PDF\n VorCone Installation Guide, Liquid, Gas and Steam Hook Ups\n Vortek Instruments manual\n Hookup Drawing Video\n Advertisement\n Hook Up Drawing FAQ\n What is a hook up drawing?\n It is an installation detail that shows how an instrument connects to the process or to its supplies. It includes root valves, tubing, fittings, supports and a bill of materials.\n One sheet often serves many tags that share the same arrangement. The tag list printed on the sheet shows exactly where it applies across the plant.\n How is it different from a P&ID?\n A P&ID shows which instruments exist and how they relate to the process lines. It does not show fittings, slopes, supports or the exact mounting position of each device.\n The installation sketch adds all of those physical details for the site team. Fitters and supervisors build the arrangement directly from it, together with the bill of materials.\n Why do impulse lines need a slope?\n A slope lets gas vent back to the pipe in liquid service and liquid drain back in gas service. Trapped bubbles or liquid sumps cause false and drifting readings.\n A common minimum slope is 1 in 12 along the whole route. Avoid any high or low pockets between the tapping point and the transmitter body.\n Where should the transmitter sit for gas?\n For gas service the transmitter usually sits above the tapping point on the pipe. Any condensed liquid then drains back into the pipe instead of the sensing lines.\n Taps are taken from the top half of the horizontal line, usually within 45 degrees of the top. This arrangement keeps liquid out of the impulse lines during normal operation and after shutdowns.\n How is steam flow hooked up?\n The transmitter sits below the taps with both impulse lines filled with water. Condensate pots at the tapping level help keep equal liquid legs on both sides.\n The water protects the diaphragm from direct contact with live steam. Fill both legs fully before putting the meter into service after any maintenance work or a long plant shutdown.\n What is in the bill of materials?\n It lists root valves, tubing, fittings, manifolds and supports with their sizes and materials. Quantities are normally given per tag so project totals can be multiplied easily.\n The list is used for purchase and for issuing material to fitters at site. Any error repeats across every tag that uses the same typical, so check it carefully.\n Who prepares these installation drawings?\n The instrument design team prepares them during the detailed engineering phase. Piping and process teams review the tapping details and ratings before issue for construction.\n Site teams mark any field changes in red on their working copies. The final updated set is then issued to the client as built for plant records and future maintenance.\n Related Articles\n Piping and Instrumentation Diagram \n Impulse Line Installation Slope \n What Is a Valve Manifold \n Pressure Transmitter Installation Best Practices \n Condensate Pot in Steam Applications \n External References\n VorCone Installation Guide, Vortek Instruments \n How to Connect a DP Flow Sensor to a DP Transmitter, Electrical and Control \n Piping and Instrumentation Diagram, Wikipedia \n What We Learn Today\n A hook up drawing shows how an instrument connects to the process, with root valves, impulse routing, manifolds, supports and a complete bill of materials.\n Liquid lines fall to a transmitter below the tap, gas lines rise to one above, and steam uses water filled legs with condensate pots.\n Keep impulse lines at a slope of at least 1 in 12, avoid pockets, and plan tubing with an allowance for bends and offsets.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

@@ -1,0 +1,98 @@
+{
+ "id": 19344,
+ "slug": "motor-winding-resistance-test",
+ "mode": "elementor",
+ "title": "Winding Resistance Test: 7 Proven Steps for Accurate Results",
+ "focus": "winding resistance test",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is a Winding Resistance Test?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "What the Test Can Reveal",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why the 4 Wire Kelvin Method Is Used",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Instruments for the Measurement",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "7 Steps to Perform a Winding Resistance Test",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Unbalance Limits and How to Judge Them",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Star and Delta Connection Readings",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Temperature Correction Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Winding Resistance Test Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Transformer HV Winding",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Standards and Good Practice",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Engineers Use It",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Megger Guide to Low Resistance Testing",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Motor Winding Test Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Winding Resistance Test FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Motors & Drives\n Winding Resistance Test: 7 Proven Steps for Accurate Results\n A loose lug, a cracked strand or a few shorted turns can hide inside a motor that still passes its insulation test. Measuring the DC resistance of each winding accurately, and comparing the phases, exposes these faults before they burn the machine.\n 4 Wire Kelvin \r\n Micro Ohmmeter \r\n Unbalance Percent \r\n Temperature Correction \r\n A winding resistance test measures the small DC resistance of motor and transformer windings to find loose connections, open strands and shorted turns. Done with the right instrument and a temperature correction, it gives a reliable health check in minutes.\n Hello everyone, today we are going to learn how a winding resistance test is done on motors and transformers, why the 4 wire method matters, how to calculate unbalance and how to correct readings for temperature.\r\n Quick Answer\n How to Do a Winding Resistance Test on a Motor?\n Winding resistance testing measures the DC resistance of each motor or transformer winding to find loose connections, open strands and shorted turns.\n Isolate, lock out and prove the motor dead.\n Disconnect supply cables and links.\n Record the winding temperature.\n Connect 4 wire Kelvin leads, sense clips inside.\n Inject DC current, wait for a stable reading and measure every phase.\n Then calculate Unbalance % = (Rmax \u2212 Rmin) \u00f7 Raverage \u00d7 100 . Example: 1.02, 1.00 and 0.98 \u03a9 give 0.04 \u00f7 1.00 \u00d7 100 = 4%.\n What Is a Winding Resistance Test?\n A winding resistance test is the measurement of the DC resistance of each winding of a motor, generator or transformer, followed by a comparison between phases and with earlier or factory values. It checks the copper path itself, unlike an insulation resistance test , which checks the insulation around it.\n The values are small, often below 1 \u03a9 for large machines, so a normal multimeter is not accurate enough. The test follows Ohm law , with a known DC current passed through the winding and the voltage drop measured across it.\n Image credit: DV Power . Diagram courtesy of DV Power, shown here for educational reference. \r\n Advertisement \n What the Test Can Reveal\n Electrom Instruments explains that resistance measurements can find resistive connections inside or outside the machine, partial breaks in multi strand coils, open or shorted coils and wrong wire gauges. Some of these faults are not always visible to a surge test alone.\n High Resistance Joint\n One phase reads higher because of a loose lug, corroded terminal or poor brazed joint.\n Best for: terminal box and lead connections\n Hot Spot Risk \n Open or Broken Strand\n Resistance rises when some parallel strands or a parallel path break.\n Best for: old or vibrating motors\n Hidden Fault \n Shorted Turns\n One phase reads lower because turns are bypassed through damaged insulation.\n Best for: after overheating or a surge\n Burnout Risk \n The relative balance between phases matters more than the absolute value. In a healthy induction motor , all three phases are wound identically, so their resistances should be almost equal.\n Do You Know?\n Copper has a temperature coefficient of about 0.0039 per \u00b0C, according to Electrom Instruments. A 10 \u00b0C change in winding temperature therefore changes the reading by roughly 4 percent.\n Why the 4 Wire Kelvin Method Is Used\n In a 2 wire winding resistance test, the leads and clamp contacts add their own resistance, which can be as large as the winding itself. The 4 wire or Kelvin method uses one pair of leads to inject current and a separate pair to sense voltage right at the terminals.\n Almost no current flows in the sense leads, so their resistance causes no error. The same idea is used in 2 wire, 3 wire and 4 wire RTD circuits, where lead resistance would spoil a temperature reading.\n The Megger guide to low resistance testing states that the four wire method eliminates errors due to lead and contact resistances. It calls it the most accurate method for circuits below 10 \u03a9.\n 10 % Maximum test current as a share of rated current, DV Power \n 0.0039 Copper temperature coefficient per \u00b0C \n 2 to 5 % Typical phase balance limit range \n 234.5 Copper constant in the correction formula \n Quick Tip\n Place the voltage sense clips inside the current clips, closest to the winding. That way the contact resistance of the current clamps stays outside the measured section.\n Instruments for the Measurement\n For a winding resistance test, a micro ohmmeter or a dedicated meter is used, since both can supply a steady DC current and resolve microohms. Older workshops used a Kelvin double bridge, a relative of the Wheatstone bridge , and some still keep one for reference.\n DV Power recommends that the test current should not exceed 10 percent of the nominal winding current, to avoid heating the winding during the test. Its RMO50M model supplies 5 mA to 50 A DC and measures from 0.1 \u00b5\u03a9 to 1000 \u03a9.\n Electrom Instruments states that its iTIG tester uses 4 wire Kelvin clamps and measures from a few microohms to 2 k\u03a9. Choose a range where the reading has at least four significant digits.\n 7 Steps to Perform a Winding Resistance Test\n 1\n Isolate and Lock\n Switch off, lock out and prove the motor dead at the terminals.\n 2\n Disconnect Cables\n Remove supply cables and links so only the winding is measured.\n 3\n Record Temperature\n Note winding or ambient temperature after the motor has cooled.\n 4\n Connect 4 Wire Leads\n Current and sense clips on clean terminals, sense clips inside.\n 5\n Inject and Wait\n Apply DC current and wait until the reading is stable.\n 6\n Measure All Phases\n Record each phase or line pair with the same current.\n 7\n Discharge and Calculate\n Let the meter discharge, then correct and compare readings.\n Always apply lockout tagout before touching the terminals, and remember that a large motor can also generate voltage if its shaft is turned by the load. Clean the terminal studs, because paint or oxide adds contact resistance.\n Take the reading only after it settles, since the winding inductance delays the current rise. On a large motor this takes a few seconds, while a big transformer may need minutes.\n Advertisement \n Unbalance Limits and How to Judge Them\n Phase unbalance is the difference between the highest and lowest reading divided by the average reading. Electrom Instruments notes that industry standards specify phase balance tolerances from 2 to 5 percent.\n Many repair shops use the tighter figure of about 2 percent for low voltage motors. Always compare with the factory report or the last winding resistance test on the same machine, and also check the motor insulation class when judging overheating history.\n Observation\n Likely Cause\n Action\n One phase high\n Loose or corroded connection, broken strand\n Clean and retorque, then retest\n One phase low\n Shorted turns in that phase\n Surge test and inspect windings\n All phases high\n Hot winding or wrong reference temperature\n Correct for temperature, recheck\n Reading drifts\n Clamp contact poor or inductance not settled\n Clean contacts, wait longer\n Open circuit\n Broken lead or burnt winding\n Trace circuit, rewind if needed\n Myth: A good insulation reading means the winding is healthy.\n Fact: Insulation tests cannot see loose joints or open strands, which a resistance test finds.\n Myth: Any multimeter can measure winding resistance.\n Fact: Lead and contact resistance can swamp readings below 1 \u03a9 without a 4 wire meter.\n Myth: Absolute value matters more than balance.\n Fact: Comparison between phases and with history is the key indicator.\n Myth: Temperature does not matter for small changes.\n Fact: A 10 \u00b0C difference shifts copper resistance by about 4 percent.\n Star and Delta Connection Readings\n If all six winding ends are available, measure each phase separately between U1 and U2, V1 and V2, and W1 and W2. If only three terminals are available, the line readings depend on the star or delta connection .\n Star: Line reading = 2 \u00d7 Phase resistance, so Phase = Line \u00f7 2 \n Delta: Line reading = 2 \u00f7 3 \u00d7 Phase resistance, so Phase = 1.5 \u00d7 Line \nExample:\nDelta motor, three line readings of 0.80 \u03a9\nPhase resistance = 1.5 \u00d7 0.80 = 1.20 \u03a9 \nThe same windings in star would read 2 \u00d7 1.20 = 2.40 \u03a9 between lines\r\n In delta, the line reading is lower because the measured phase is in parallel with the other two phases in series. Unbalance on line readings is still useful, but one faulty phase affects two of the three readings.\n Temperature Correction Formula\n Resistance rises with temperature, so winding resistance test readings taken at different temperatures cannot be compared directly. The Megger guide gives the copper relation R2 \u00f7 R1 = (234.5 + T2) \u00f7 (234.5 + T1).\n R ref = R measured \u00d7 (K + T ref) \u00f7 (K + T measured) \n Unbalance % = (R max minus R min) \u00f7 R average \u00d7 100 \nK = 234.5 for copper, 225 for aluminium\nExample:\nR1 = 1.250 \u03a9, R2 = 1.262 \u03a9, R3 = 1.247 \u03a9 at 30 \u00b0C\nR average = 1.253 \u03a9\nUnbalance = (1.262 minus 1.247) \u00f7 1.253 \u00d7 100 = 1.20 %\nFactor to 75 \u00b0C = 309.5 \u00f7 264.5 = 1.1701\n R average at 75 \u00b0C = 1.253 \u00d7 1.1701 = 1.4662 \u03a9 \r\n A reference of 75 \u00b0C is common in transformer test reports and many motor test sheets, while some users prefer 25 \u00b0C. Use the same reference every time so that the trend stays meaningful.\n Winding Resistance Test Calculator\n Unbalance and Corrected Average Resistance\n Phase 1 reading, \u03a9 \n Phase 2 reading, \u03a9 \n Phase 3 reading, \u03a9 \n Winding temperature at test, \u00b0C \n Reference temperature, \u00b0C \n Material constant, 234.5 Cu or 225 Al \n Calculate \r\n Result\n Unbalance 1.20 %, average 1.2530 \u03a9, corrected 1.4662 \u03a9\n Do You Know?\n The constant 234.5 is the temperature in \u00b0C below zero at which the resistance of annealed copper would extrapolate to zero. Aluminium uses a value of about 225 for the same reason.\n Second Worked Example: Transformer HV Winding\n A distribution transformer HV winding reads 2.10 \u03a9 at an oil temperature of 32 \u00b0C. Corrected to 75 \u00b0C, it becomes 2.10 \u00d7 309.5 \u00f7 266.5 = 2.44 \u03a9, which is then compared with the factory value in the transformer routine test report.\n On transformers, measure every tap position, because a worn tap changer contact shows up as a jump on one tap only. Also check the turns ratio , since shorted turns change both resistance and ratio.\n Quick Tip\n On a large transformer, never remove the test leads while current is flowing. The stored magnetic energy can produce a dangerous voltage, so always wait for the instrument to complete its discharge.\n Standards and Good Practice\n IEEE 118 is the general test code for resistance measurements, while IEEE 112 and IEC 60034 cover motor testing that includes a winding resistance test. For transformers, IEC 60076 part 1 lists winding resistance among the routine tests.\n Motor isolated, locked out and proven dead.\n Cables and neutral links removed from the terminals.\n Winding temperature recorded with a calibrated thermometer.\n Terminals cleaned, sense clips inside current clips.\n Test current below 10 percent of rated current.\n Reading stable before recording.\n Values corrected to a fixed reference temperature.\n Results compared with history and between phases.\n Advantages of the Winding Resistance Test\n Finds loose joints and open strands quickly.\n Simple, low voltage and non destructive.\n Works on motors, generators and transformers.\n Gives numbers that trend well over years.\n Limitations\n Cannot detect insulation weakness to earth.\n Very small shorts may change resistance too little.\n Needs accurate temperature data.\n Large inductive windings take time to settle.\n Advertisement \n Where Engineers Use It\n Motor Rewinding\n Check coil balance before and after rewind.\n Preventive Maintenance\n Trend readings during annual shutdowns.\n Commissioning\n Compare site values with factory test reports.\n Fault Investigation\n After trips from motor protection relays.\n Transformers\n Check windings and every tap changer position.\n When a thermal overload relay or motor protection relay trips on unbalance, a winding resistance test quickly shows whether the cause is inside the motor or in the supply. Combine it with insulation and surge tests for a full picture.\n Megger Guide to Low Resistance Testing\n PDF\n A Guide to Low Resistance Testing\n Megger guide covering 4 wire methods and temperature correction\n Motor Winding Test Video\n Winding Resistance Test FAQ\n What is a winding resistance test?\n It is the measurement of the DC resistance of each winding in a motor, generator or transformer. The readings are compared between phases and with earlier or factory values.\n A healthy three phase machine shows almost equal values on all phases when tested at the same temperature. A clear difference points to loose joints, broken strands or shorted turns.\n Why use a 4 wire micro ohmmeter?\n Winding resistance is often below 1 \u03a9, so lead and contact resistance can cause large errors. The 4 wire method separates the current leads from the voltage sense leads.\n The sense leads carry almost no current, so their resistance does not affect the reading. Megger describes it as the most accurate method for circuits below 10 ohms.\n What unbalance is acceptable?\n Electrom Instruments notes that industry standards specify balance tolerances from about 2 to 5 percent. Many repair shops apply about 2 percent to low voltage motors.\n Unbalance is the difference between the highest and lowest reading divided by the average. Always compare with the machine history as well as with the fixed limit used by the standard or repair shop.\n How is temperature correction done?\n Multiply the measured value by the ratio of 234.5 plus the reference temperature to 234.5 plus the test temperature. Use 225 in place of 234.5 for aluminium windings.\n For example, an average of 1.253 \u03a9 measured at 30 \u00b0C becomes about 1.466 \u03a9 at a 75 \u00b0C reference. Always record the winding temperature with each set of readings in the test record.\n How much test current should be used?\n DV Power recommends that the test current should not exceed 10 percent of the rated winding current. Higher current heats the winding and raises the reading during the test.\n Too little current gives a small voltage drop and a noisy reading. Pick a current that gives a stable reading with at least four significant digits.\n How do star and delta readings differ?\n In star, the line reading equals twice the phase resistance. In delta, it equals two thirds of the phase resistance, because the other two phases form a parallel path.\n When all six ends are available, measure each phase directly between its two terminals. This removes any doubt about the connection and gives the cleanest comparison.\n Can the test be used on transformers?\n Yes, the winding resistance test is a routine test for power and distribution transformers and is listed in IEC 60076 part 1. Every tap position should be measured to check the tap changer contacts.\n Large transformer windings need time for the current to stabilise because of high inductance. Never disconnect leads before the instrument finishes discharging the stored energy.\n Advertisement \n Related Articles\n Insulation Resistance Test With a Megger \n Star vs Delta Connection \n Transformer Routine and Type Tests \n Motor Protection Relay Types \n How an AC Induction Motor Works \n External References\n A Guide to Low Resistance Testing, Megger \n Winding Resistance Measurement Method, Electrom Instruments \n Four Terminal Sensing, Wikipedia \n What We Learn Today\n A winding resistance test measures the DC resistance of each phase winding to find loose joints, broken strands and shorted turns in motors and transformers.\n The 4 wire Kelvin method removes lead and contact resistance errors, and test current should stay below 10 percent of the rated winding current.\n Correct readings with (234.5 + T ref) \u00f7 (234.5 + T test) for copper and judge phase unbalance against about 2 to 5 percent.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. T"
+}
