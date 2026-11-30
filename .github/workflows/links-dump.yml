@@ -12,7 +12,7 @@ jobs:
           import re,sys
           s=open('$p.html').read()
           seen=set()
-          for h,t in re.findall(r'<a[^>]+href=\"(/$p/[^\"#]+)\"[^>]*>(.*?)</a>',s,re.S):
+          for h,t in re.findall(r'<a[^>]+href=\"([^\"#]*$p/[^\"#]+)\"[^>]*>(.*?)</a>',s,re.S):
               t=re.sub(r'<[^>]+>',' ',t); t=' '.join(t.split())[:60]
               if h not in seen: seen.add(h); print(h,'|',t)
           print('TOTAL',len(seen))"
