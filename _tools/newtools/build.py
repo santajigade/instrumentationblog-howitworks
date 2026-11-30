@@ -3,17 +3,25 @@ warnings.filterwarnings('ignore')
 from page import *
 from tools_logic import LOGIC
 from tools_elec import ELEC
+from tools_more import MECH, PROC, ANSI
+ELEC=ELEC+[ANSI]
 OUT='../../site/tools'
-ALL={'digital-logic':LOGIC,'electrical-selection':ELEC}
+ALL={'digital-logic':LOGIC,'electrical-selection':ELEC,'mechanical-charts':MECH,'process-tools':PROC}
 counts={k:len(v) for k,v in ALL.items()}
 def w(path,txt):
     os.makedirs(os.path.dirname(path),exist_ok=True); open(path,'w').write(txt)
 SECTXT={
+ 'mechanical-charts':dict(title='Mechanical Charts: Galvanic Corrosion Chart and Bolt Torque Chart',
+   desc='Free mechanical reference tools: galvanic corrosion chart with a metal pair checker and a bolt torque calculator for SAE and metric bolts.',
+   body='<h2>About These Tools</h2><p>Instrument installations live or die by their mechanical details: the bolts on a flange or bracket and the metals that touch outdoors. These tools give the numbers behind those choices with every step shown.</p><div class="ibuc-key"><b>Tip:</b> check metal compatibility before choosing stainless fasteners for aluminium enclosures and supports.</div>'),
+ 'process-tools':dict(title='Process Tools: Psychrometric Calculator and Flow Rate Calculator',
+   desc='Free process engineering tools: psychrometric calculator with a live chart and a pipe flow rate calculator for volumetric and mass flow.',
+   body='<h2>About These Tools</h2><p>Quick process calculations come up on every project: the dew point of instrument air or a panel, or the flow rate in a line before choosing a flowmeter. These tools use standard ASHRAE and fluid mechanics equations and show each step.</p><div class="ibuc-key"><b>Tip:</b> use the flow rate result to check the meter range against the flowmeter calculators in the Calculators section.</div>'),
  'digital-logic':dict(title='Digital Logic Tools: K Map Solver, Boolean Algebra, Truth Tables',
    desc='Free digital logic tools: Karnaugh map solver, Boolean algebra simplifier and truth table generator with minimal SOP and POS and worked steps.',
    body='<h2>About These Tools</h2><p>Digital logic sits under every PLC interlock, alarm and safety trip. These tools take a Boolean expression, a truth table or a K map and return the simplest equivalent logic, so you can wire fewer contacts and check your own working step by step.</p><div class="ibuc-key"><b>Tip:</b> start with the truth table generator to see every case, then use the K map solver or the Boolean calculator to reduce it.</div>'),
- 'electrical-selection':dict(title='Electrical Selection Tools: Conduit Fill and Wire Gauge Sizing',
-   desc='Free electrical selection tools: NEC conduit fill calculator for EMT, PVC and RMC and a wire gauge calculator with ampacity and voltage drop checks.',
+ 'electrical-selection':dict(title='Electrical Selection Tools: Conduit Fill, Wire Gauge, ANSI Codes',
+   desc='Free electrical selection tools: NEC conduit fill calculator, wire gauge calculator with voltage drop and an ANSI device numbers decoder.',
    body='<h2>About These Tools</h2><p>Selecting wire and raceway is the first step of every panel, motor feeder and field instrument run. These calculators follow the NEC tables directly (Chapter 9 Tables 1, 4, 5 and 8, and Table 310.16) and show each step so the result can go straight into a design note.</p><div class="ibuc-key"><b>Tip:</b> size the wire first, then use the conduit fill calculator with the final wire sizes, including the grounding conductor.</div>'),
 }
 def sec_page(k):
@@ -21,7 +29,7 @@ def sec_page(k):
     cards=''.join(f'<a class="ibx-card" style="--l:{l};--d:{d};--b:{b}" href="{url}{t["slug"]}/"><span class="ibx-h">{t["h1"]}</span><span class="ibx-s">{t["short"]}</span></a>' for t in ALL[k])
     extra=''.join(sec_card(x,counts[x]) for x in SECINFO if x!=k)
     faq=[(f'Are these {s["name"].lower()} free?','Yes. Every tool on instrumentationblog.in is free, runs in your browser and needs no sign up.'),
-         ('Which standards are the tools based on?','Each tool names its source, such as NEC Chapter 9, NEC Table 310.16 or the Quine McCluskey method. Always confirm critical work against the current edition of the standard.')]
+         ('Which standards are the tools based on?','Each tool names its source, such as NEC Chapter 9, IEEE C37.2, ASHRAE Fundamentals or ISO 898 1. Always confirm critical work against the current edition of the standard.')]
     ld={"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":BASE+"/"},{"@type":"ListItem","position":2,"name":"Tools","item":BASE+"/tools/"},{"@type":"ListItem","position":3,"name":s['name'],"item":url}]},
         {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in faq]}]}
     main=f'''<main class="ibs-main">{CSS_BASE}
@@ -60,7 +68,7 @@ if 'data-t="Digital Logic Tools"' not in hub:
     # insert groups at start of list
     a=hub.find('<div id="ibx-list">')+len('<div id="ibx-list">'); hub=hub[:a]+grps+hub[a:]
     hub=re.sub(r'(<div><b>)(\d+)(</b><span>live tools</span>)',bump,hub,1)
-    hub=re.sub(r'(<div><b>)(\d+)(</b><span>sections</span>)',lambda m:m.group(1)+str(int(m.group(2))+2)+m.group(3),hub,1)
+    hub=re.sub(r'(<div><b>)(\d+)(</b><span>sections</span>)',lambda m:m.group(1)+str(int(m.group(2))+len(ALL))+m.group(3),hub,1)
     hub=re.sub(r'(<span class="ibx-n" id="ibx-n">)(\d+)( tools</span>)',bump,hub,1)
     hub=re.sub(r'(data-t="">All<b>)(\d+)(</b>)',bump,hub,1)
 w(f'{OUT}/index.html',hub)

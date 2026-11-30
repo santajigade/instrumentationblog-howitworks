@@ -2,7 +2,7 @@ import re, json, html as H
 BASE='https://www.instrumentationblog.in'
 SHELL=open('../../_static/tools/communication-protocols/hex-binary-ascii-converter/index.html').read()
 SECSHELL=open('../../_static/tools/pid-tuning/index.html').read()
-NEWSECS=[('digital-logic','Digital Logic Tools'),('electrical-selection','Electrical Selection Tools')]
+NEWSECS=[('digital-logic','Digital Logic Tools'),('electrical-selection','Electrical Selection Tools'),('mechanical-charts','Mechanical Charts'),('process-tools','Process Engineering Tools')]
 def nav_add(s):
     # add new sections to Tools dropdown
     i=s.find('<a href="https://www.instrumentationblog.in/tools/">Tools</a>'); j=s.find('</ul>',i)

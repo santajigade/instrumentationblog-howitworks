@@ -4,7 +4,11 @@ SECINFO={
  'digital-logic':dict(name='Digital Logic Tools',grad='linear-gradient(135deg,#2a5bd7 0%,#13275e 100%)',col=('#eaf2fe','#1e63b8','#c9dcf8'),
    blurb='K map solver, Boolean algebra simplifier and truth table generator for digital electronics and PLC logic.'),
  'electrical-selection':dict(name='Electrical Selection Tools',grad='linear-gradient(135deg,#c2621b 0%,#4a2306 100%)',col=('#fff4e0','#a8620a','#f5ddb0'),
-   blurb='Conduit fill and wire gauge calculators based on NEC Chapter 9 tables and NEC 310.16 ampacity.'),
+   blurb='Conduit fill and wire gauge calculators to the NEC, plus an ANSI device numbers decoder for protection relays.'),
+ 'mechanical-charts':dict(name='Mechanical Charts',grad='linear-gradient(135deg,#0f7b80 0%,#063b3e 100%)',col=('#e4f6f7','#0f7b80','#bfe6e8'),
+   blurb='Galvanic corrosion chart with a metal pair checker and a bolt torque calculator for SAE and metric bolts.'),
+ 'process-tools':dict(name='Process Engineering Tools',grad='linear-gradient(135deg,#6b3fa0 0%,#2e1550 100%)',col=('#f3edfc','#6b3fb0','#ddd0f3'),
+   blurb='Psychrometric calculator with a live chart and a flow rate calculator for pipes.'),
 }
 def sec_card(k,n):
     s=SECINFO[k];l,d,b=s['col']
