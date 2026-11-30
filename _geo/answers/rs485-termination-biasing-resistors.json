@@ -1,0 +1,5 @@
+{
+ "slug": "rs485-termination-biasing-resistors",
+ "question": "What Are RS485 Bias Resistors and Termination?",
+ "body_html": "<p style=\"margin:0 0 8px;\">RS485 termination is a resistor equal to the cable impedance, usually 120 Ω, across A and B at both ends of the bus to stop reflections. RS485 bias resistors pull A high and B low, at one node only, so the idle bus shows at least 200 mV.</p><p style=\"margin:0;\">Sizing: <strong>Rbias max = (Vcc × Rt ÷ 0.2 − Rt) ÷ 2</strong>. Example: 5 V and Rt = 60 Ω give 720 Ω, so use 680 Ω for about 211 mV idle voltage.</p>"
+}

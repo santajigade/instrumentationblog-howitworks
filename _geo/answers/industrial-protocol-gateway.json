@@ -1,0 +1,5 @@
+{
+ "slug": "industrial-protocol-gateway",
+ "question": "What Is an Industrial Protocol Gateway?",
+ "body_html": "<p style=\"margin:0 0 8px;\"><strong>An industrial protocol gateway</strong> is a device with two communication interfaces that reads data using one protocol and publishes it using another, so devices and controllers can work together.</p><p style=\"margin:0 0 8px;\">On one side it polls field devices as a client or master; on the other it acts as a server or IO device for the PLC, copying values through mapped internal memory.</p><p style=\"margin:0;\">A common example is polling a meter over Modbus RTU and presenting it to a PLC as a PROFINET IO device.</p>"
+}

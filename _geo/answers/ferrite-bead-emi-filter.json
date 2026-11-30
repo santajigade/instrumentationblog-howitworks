@@ -1,0 +1,5 @@
+{
+ "slug": "ferrite-bead-emi-filter",
+ "question": "How Does a Ferrite Bead Filter EMI Noise?",
+ "body_html": "<p style=\"margin:0 0 8px;\"><strong>A ferrite bead</strong> is lossy ferrite around a conductor that acts as a frequency dependent resistor, turning high frequency noise into heat while DC passes almost untouched. Beads are rated by impedance at 100 MHz, such as 600 Ω.</p><p style=\"margin:0 0 8px;\">Watch for DC bias saturation and LC resonance: <strong>f = 1 ÷ (2π × √(L × C))</strong>.</p><p style=\"margin:0;\">Example: a 1 µH bead with a 10 µF capacitor resonates near 50 kHz, close to many switching regulators.</p>"
+}

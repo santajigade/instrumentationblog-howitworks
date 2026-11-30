@@ -1,0 +1,5 @@
+{
+ "slug": "active-filter-sallen-and-key",
+ "question": "How Do You Design a Sallen and Key Active Filter?",
+ "body_html": "<p style=\"margin:0 0 8px;\"><strong>A Sallen and Key active filter</strong> uses an op amp buffer, two resistors and two capacitors to make a second order stage rolling off at 40 dB per decade.</p><p style=\"margin:0 0 8px;\"><strong>fc = 1 ÷ (2π × √(R1 × R2 × C1 × C2))</strong>, and with R1 = R2, Q = √(C1 ÷ C2) ÷ 2.</p><p style=\"margin:0;\">Example: C1 = 20 nF, C2 = 10 nF and R1 = R2 = 1.1 kΩ give a Butterworth Q of 0.707 and fc of about 10.2 kHz.</p>"
+}
