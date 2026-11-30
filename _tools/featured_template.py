@@ -102,11 +102,11 @@ HUB_OF = {
 }
 
 POSTS = [
-    ('pcb-thermal-relief-pad-design', 'PCB Thermal Relief', 'Spoke Current Calculator & Table', 'PCB Design & Signal Integrity', ['Spoke width', 'Air gap', 'Current'], 'pcb', None),
-    ('scr-triggering-methods-gate-triggering', 'SCR Triggering Methods', 'Gate Resistor Calculator & Diagram', 'Power Electronics & Protection', ['Gate pulse', 'RC firing', 'UJT'], 'power', None),
-    ('logic-gates-in-plc-ladder-logic', 'Logic Gates in PLC Ladder Logic', 'Truth Table & Diagram', 'PLC', ['AND / OR', 'NAND / NOR', 'XOR'], 'ladder', None),
-    ('opc-quality-codes-scada', 'OPC Quality Codes', 'Decoder Calculator & Table', 'SCADA', ['192 Good', '0 Bad', '64 Uncertain'], 'scada', None),
-    ('dcs-controller-loading-calculation', 'DCS Controller Loading', 'Formula & Calculator', 'DCS', ['CPU load', 'Memory', 'Spare capacity'], 'dcs', None),
+    ('iec-62443-security-levels', 'IEC 62443 Security Levels', 'SL 1 to SL 4 & Gap Calculator', 'Cybersecurity', ['SL T', 'SL A', 'FR gap'], 'shield', None),
+    ('profibus-communication-working', 'Profibus Communication', 'Working, Diagram & Cycle Calculator', 'Communication', ['Token ring', 'RS 485', 'GSD file'], 'topology', None),
+    ('bently-nevada-3500-machinery-protection', 'Bently Nevada 3500', 'Rack, Probe Loop & Gap Calculator', 'Safety Systems', ['API 670', 'Gap Voltage', '3500/42M'], 'vibration', None),
+    ('model-drift-industrial-ai', 'Model Drift in Industrial AI', 'PSI Calculator & Solved Example', 'Industrial AI', ['data drift', 'PSI', 'retraining'], 'ai', None),
+    ('coefficient-of-discharge-orifice-venturi', 'Coefficient of Discharge', 'Formula, Values & Calculator', 'Flow Measurement', ['Orifice Cd', 'Venturi Cd', 'ISO 5167'], 'orifice', None),
 ]
 
 if __name__ == '__main__':
