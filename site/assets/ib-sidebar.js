@@ -50,10 +50,19 @@ lst('Practice tests',[['/tools/practice-tests/flow-measurement-quiz/','Flow Meas
 ad('6904203044',0)+
 '<div class="ibsx-box"><div class="ibsx-h">How It Works animations</div>'+[['/how-it-works/orifice-plate/','How an Orifice Plate Works'],['/how-it-works/magnetic-flow-meter/','How a Magnetic Flow Meter Works'],['/how-it-works/vortex-flow-meter/','How a Vortex Flow Meter Works']].map(function(x){return '<a class="ibsx-hw" href="'+SITE+x[0]+'"><span class="ibsx-play">&#9654;</span>'+x[1]+'</a>';}).join('')+'<a class="ibsx-more" href="'+SITE+'/how-it-works/">See all animations &#8594;</a></div>'+
 ad('6904203044',0)):'';
+var STATX=shop?'':(
+lst('Free Excel tools and cheat sheets',[['/downloads/excel-calculators/','Excel calculation tools','Ready to use engineering workbooks'],['/downloads/cheat-sheets/','Cheat sheets','One page references for the field'],['/downloads/templates/','Templates and downloads','Datasheets, checklists and forms'],['/downloads/fault-finding-guides/','Fault finding guides','Step by step troubleshooting']])+
+ad('6904203044',0)+
+lst('Practice tests',[['/tools/practice-tests/flow-measurement-quiz/','Flow Measurement Quiz','15 questions, instant score'],['/tools/practice-tests/pressure-measurement-quiz/','Pressure Measurement Quiz','15 questions, instant score'],['/tools/practice-tests/level-measurement-quiz/','Level Measurement Quiz','15 questions, instant score'],['/tools/practice-tests/plc-and-signals-quiz/','PLC, 4 to 20 mA and Modbus Quiz','15 questions, instant score']])+
+ad('6904203044',0)+
+'<div class="ibsx-box"><div class="ibsx-h">How It Works animations</div>'+[['/how-it-works/orifice-plate/','How an Orifice Plate Works'],['/how-it-works/magnetic-flow-meter/','How a Magnetic Flow Meter Works'],['/how-it-works/vortex-flow-meter/','How a Vortex Flow Meter Works'],['/how-it-works/coriolis-flow-meter/','How a Coriolis Flow Meter Works']].map(function(x){return '<a class="ibsx-hw" href="'+SITE+x[0]+'"><span class="ibsx-play">&#9654;</span>'+x[1]+'</a>';}).join('')+'<a class="ibsx-more" href="'+SITE+'/how-it-works/">See all animations &#8594;</a></div>'+
+ad('6904203044',0)+
+lst('Engineering glossary',[['/glossary/vena-contracta/','Vena Contracta','Flow measurement'],['/glossary/specific-gravity/','Specific Gravity','Process basics'],['/glossary/absolute-pressure/','Absolute Pressure','Pressure measurement'],['/glossary/adc-resolution/','ADC Resolution','Signals and PLC'],['/glossary/ip-converter/','I/P Converter','Control valves']])+
+ad('6904203044',0));
 var html='<form class="ibsx-search" role="search" method="get" action="'+SITE+'/"><input type="search" name="s" placeholder="Search guides, calculators..." aria-label="Search"><button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#0b2540" stroke-width="2.5"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button></form>'+
 (shop?'':eb(0))+ad('6904203044',0)+tools+
 '<div class="ibsx-box ibsx-latest"><div class="ibsx-h">Latest articles</div><div class="ibsx-ll"></div></div>'+
-ad('6904203044',0)+(shop?SHOPX:'')+
+ad('6904203044',0)+(shop?SHOPX:STATX)+
 '<div class="ibsx-comm"><b>Get new guides first</b><p>New guides and calculators, the day they go live.</p><a class="wa" href="https://whatsapp.com/channel/0029Vare99K3mFY3QVjKF43r" target="_blank" rel="noopener">WhatsApp channel</a><a class="tg" href="https://t.me/Instrumentationblogs" target="_blank" rel="noopener">Telegram channel</a><a class="sp" href="'+SITE+'/donate-us-instrumentationblog/">&#9829; Support free learning</a></div>'+
 (shop?'':eb(1));
 if(shop){try{var hb=shop.querySelector(':scope > .ibe-band');if(hb){var tw=document.createElement('div');tw.className=shop.className+' ibsx-top';tw.appendChild(hb);main.insertBefore(tw,shop);}}catch(e){}}
