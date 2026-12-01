@@ -5,5 +5,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          curl -s -A "Mozilla/5.0 Chrome/130" "https://www.instrumentationblog.in/types-of-flow-meters/?v=$RANDOM" -o a.html
-          grep -o 'ibsx-extra\|class="ibsb-h">[^<]*\|ibsx-wad' a.html | sort | uniq -c
+          for p in / types-of-flow-meters/ thermocouple-troubleshooting/ instrumentation-ebooks/; do
+            echo "$p $(curl -s -A 'Mozilla/5.0 Chrome/130' "https://www.instrumentationblog.in/$p" | grep -c 'fundingchoicesmessages.google.com/i/pub-3931314195561246')"
+          done
