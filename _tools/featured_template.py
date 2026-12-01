@@ -102,11 +102,10 @@ HUB_OF = {
 }
 
 POSTS = [
-    ('iec-62443-security-levels', 'IEC 62443 Security Levels', 'SL 1 to SL 4 & Gap Calculator', 'Cybersecurity', ['SL T', 'SL A', 'FR gap'], 'shield', None),
-    ('profibus-communication-working', 'Profibus Communication', 'Working, Diagram & Cycle Calculator', 'Communication', ['Token ring', 'RS 485', 'GSD file'], 'topology', None),
-    ('bently-nevada-3500-machinery-protection', 'Bently Nevada 3500', 'Rack, Probe Loop & Gap Calculator', 'Safety Systems', ['API 670', 'Gap Voltage', '3500/42M'], 'vibration', None),
-    ('model-drift-industrial-ai', 'Model Drift in Industrial AI', 'PSI Calculator & Solved Example', 'Industrial AI', ['data drift', 'PSI', 'retraining'], 'ai', None),
-    ('coefficient-of-discharge-orifice-venturi', 'Coefficient of Discharge', 'Formula, Values & Calculator', 'Flow Measurement', ['Orifice Cd', 'Venturi Cd', 'ISO 5167'], 'orifice', None),
+    ('c-type-bourdon-tube-spiral-helical', 'C Type Bourdon Tube', 'Spiral, Helical Types & Calculator', 'Pressure Measurement', ['270° arc', 'Tip travel', 'Spiral, helical'], 'gauge', None),
+    ('float-and-tape-level-gauge', 'Float and Tape Level Gauge', 'Diagram, Formula & Calculator', 'Level Measurement', ['Tape error', 'Float immersion', 'vs servo, radar'], 'tank', None),
+    ('thermocouple-troubleshooting', 'Thermocouple Troubleshooting', 'Decision Tree & Solved Example', 'Temperature Measurement', ['mV checks', 'CJC math', 'Type K'], 'rtd', None),
+    ('conductivity-temperature-compensation', 'Conductivity Temp Compensation', 'Alpha Formula & Calculator', 'Analytical Measurements', ['2%/°C', 'Ref 25 °C', 'ATC cell'], 'ph', None),
 ]
 
 if __name__ == '__main__':
