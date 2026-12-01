@@ -65,10 +65,10 @@ Add new topics anywhere; keep slugs unique and blog slugs from _src/blog_slugs.t
 - [x] capacitance-level-probe | Capacitance Level Probe | Level | capacitance-level-measurement
 - [x] solenoid-valve | Solenoid Valve | Control Valve | solenoid-valve-working-principle
 - [x] thermal-mass-flow-meter | Thermal Mass Flow Meter | Flow | thermal-mass-flow-meter-working
-- [ ] namur-sensor | NAMUR Sensor | Signals | namur-output-sensor
-- [ ] magnetic-level-gauge | Magnetic Level Gauge | Level | magnetic-level-gauge-working-principle
-- [ ] ip-converter | I to P Converter | Control Valve | valve-actuator-types-applications
-- [ ] venturi-meter | Venturi Meter | Flow | venturi-tube-flow-meter
+- [x] namur-sensor | NAMUR Sensor | Signals | namur-output-sensor
+- [x] magnetic-level-gauge | Magnetic Level Gauge | Level | magnetic-level-gauge-working-principle
+- [x] ip-converter | I to P Converter | Control Valve | valve-actuator-types-applications
+- [x] venturi-meter | Venturi Meter | Flow | venturi-tube-flow-meter
 - [ ] plc-analog-output | PLC Analog Output to Valve | PLC | plc-analog-input-explained
 - [ ] dp-transmitter | Differential Pressure Transmitter | Pressure | differential-pressure-transmitter-working-principle
 - [ ] ph-sensor | pH Sensor | Analytical | what-is-ph-sensor-how-does-it-work
