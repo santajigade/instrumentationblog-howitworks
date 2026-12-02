@@ -1,0 +1,5 @@
+{
+ "slug": "analog-signal-resolution-in-plc",
+ "question": "How to Calculate Analog Signal Resolution in a PLC?",
+ "body_html": "<p style=\"margin:0 0 8px;\">Analog signal resolution in a PLC is the smallest signal change the input card can detect.</p><p style=\"margin:0;\"><strong>Resolution = Signal span ÷ 2ⁿ</strong>, where n is the number of ADC bits. For 4 to 20 mA the span is 16 mA, so a 12 bit card gives 16 ÷ 4096 = 0.0039 mA per count and a 16 bit card gives 16 ÷ 65536 = 0.000244 mA per count. On 0 to 10 bar that is 0.00244 bar and 0.00015 bar.</p>"
+}

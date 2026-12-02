@@ -1,0 +1,5 @@
+{
+ "slug": "how-decoupling-capacitors-work",
+ "question": "How Do Decoupling Capacitors Work?",
+ "body_html": "<p style=\"margin:0 0 8px;\">Decoupling capacitors work as small local charge reservoirs placed right at a chip's power pins. They store charge while the chip is idle and release it in nanoseconds when switching pulls a current spike, so the local supply voltage does not sag.</p><p style=\"margin:0 0 8px;\">The short path keeps inductance low. Each capacitor filters noise only up to its self resonant frequency: <strong>f = 1 ÷ (2π × √(ESL × C))</strong>.</p><p style=\"margin:0;\">Example: 100 nF with 1 nH ESL resonates at 15.92 MHz.</p>"
+}

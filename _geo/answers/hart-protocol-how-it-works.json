@@ -1,0 +1,5 @@
+{
+ "slug": "hart-protocol-how-it-works",
+ "question": "How Does the HART Protocol Work?",
+ "body_html": "<p style=\"margin:0 0 8px;\">HART protocol (Highway Addressable Remote Transducer) works by superimposing a digital FSK signal on the same two wires that carry the 4 to 20 mA analogue signal, giving two way communication with smart field devices.</p><p style=\"margin:0;\">Binary 1 is 1,200 Hz and binary 0 is 2,200 Hz. The FSK sine wave is symmetrical, so its average is zero and the DC reading is unaffected. HART carries the PV, SV, TV and QV variables, device status, diagnostics and configuration, and needs a 250 ohm loop resistor.</p>"
+}

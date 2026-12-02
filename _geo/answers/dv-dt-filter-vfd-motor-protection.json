@@ -1,0 +1,5 @@
+{
+ "slug": "dv-dt-filter-vfd-motor-protection",
+ "question": "What Is a dv/dt Filter and When Is It Needed on a VFD?",
+ "body_html": "<p style=\"margin:0 0 8px;\">A dv/dt filter is an output filter between a VFD and its motor that slows the rise time of each PWM pulse and limits peak voltage at the motor terminals.</p><p style=\"margin:0;\"><strong>Critical length lc ≈ v × tr ÷ 2</strong>. With v = 150 m per µs and tr = 0.1 µs, lc = 7.5 m. Beyond it, reflections can push a 480 V drive's 650 V bus to over 1300 V; stretching tr to 1.3 µs brings dv/dt near 1000 V per µs.</p>"
+}

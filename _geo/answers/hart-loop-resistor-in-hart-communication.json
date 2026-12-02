@@ -1,0 +1,5 @@
+{
+ "slug": "hart-loop-resistor-in-hart-communication",
+ "question": "Why Is a 250 Ohm Resistor Needed for HART Communication?",
+ "body_html": "<p style=\"margin:0 0 8px;\">A HART loop resistor is needed because the HART digital signal is read as a voltage, and the resistor in series with the 4 to 20 mA loop creates that voltage. The HART standard recommends 230 to 600 ohms.</p><p style=\"margin:0;\"><strong>V = I × R</strong>: with 250 ohms, 4 mA gives 1 V and 20 mA gives 5 V. Place it inside the PLC input card if built in, otherwise in the marshalling cabinet; fitting it at the field instrument is the least preferred option.</p>"
+}

@@ -1,0 +1,5 @@
+{
+ "slug": "industrial-dmz-it-ot-level-3-5",
+ "question": "What Is an Industrial DMZ in the Purdue Model?",
+ "body_html": "<p style=\"margin:0 0 8px;\">An industrial DMZ, also called IDMZ or level 3.5, is a separate network zone between the enterprise IT network (levels 4 to 5) and the OT network (levels 0 to 3). All traffic between the two ends in the DMZ, where dedicated servers broker it, so no session passes straight through.</p><p style=\"margin:0;\">It typically holds a replicated historian, a remote access jump host with MFA, patch and antivirus servers and a file transfer broker, protected by back to back firewalls that deny by default.</p>"
+}

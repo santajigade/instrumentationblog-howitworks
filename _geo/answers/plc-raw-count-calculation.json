@@ -1,0 +1,5 @@
+{
+ "slug": "plc-raw-count-calculation",
+ "question": "How to Calculate PLC Raw Count From a 4 to 20 mA Signal?",
+ "body_html": "<p style=\"margin:0 0 8px;\">PLC raw count calculation uses linear scaling between 4 mA and 20 mA. For a 10 bit analog input, 4 mA gives 0 counts and 20 mA gives 1023 counts.</p><p style=\"margin:0 0 8px;\"><strong>Count = ((mA − 4) / 16) × 1023</strong></p><p style=\"margin:0;\">Example: 6.82 mA gives ((6.82 − 4) / 16) × 1023 ≈ 180 counts. For a 0 to 1023 psi transmitter reading 14.7 mA, pressure = ((14.7 − 4) / 16) × 1023 = 684.13 psi. The CPU then uses LRV, URV and units to show the value on the HMI.</p>"
+}

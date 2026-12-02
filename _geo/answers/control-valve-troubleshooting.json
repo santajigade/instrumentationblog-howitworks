@@ -1,0 +1,5 @@
+{
+ "slug": "control-valve-troubleshooting",
+ "question": "How to Troubleshoot a Control Valve Step by Step?",
+ "body_html": "<p style=\"margin:0 0 8px;\">Control valve troubleshooting starts at the air supply and signal, then moves to the positioner and actuator.</p><ol style=\"margin:0 0 0 20px;\"><li>Check for air leaks and damaged tubing.</li><li>Check instrument air from the AFR and set pressure to the datasheet value.</li><li>Send a command from the PLC or DCS; check fuse and cable.</li><li>Measure the 4 to 20 mA signal to the positioner and compare command with feedback.</li><li>Stroke test and calibrate; replace the positioner if needed.</li><li>Apply external air to the actuator and verify the fail action.</li></ol>"
+}

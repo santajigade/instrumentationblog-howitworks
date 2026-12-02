@@ -1,0 +1,5 @@
+{
+ "slug": "magmeter-empty-pipe-detection",
+ "question": "What Is Empty Pipe Detection in a Magnetic Flow Meter?",
+ "body_html": "<p style=\"margin:0 0 8px;\">Empty pipe detection is a diagnostic function in an electromagnetic flow meter that checks whether the measuring tube is full of liquid. When the tube drains, the electrodes float at high impedance and pick up noise that could look like flow.</p><ol style=\"margin:0 0 0 20px;\"><li>The converter injects a small test signal into the electrodes.</li><li>It reads the electrode impedance or EP value.</li><li>It compares the value with the trigger level.</li><li>Several consecutive readings must exceed the limit.</li><li>Flow output goes to zero and an alarm is raised.</li></ol>"
+}

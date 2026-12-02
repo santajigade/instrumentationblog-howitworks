@@ -1,0 +1,5 @@
+{
+ "slug": "plc-structured-text-programming",
+ "question": "What Is Structured Text PLC Programming?",
+ "body_html": "<p style=\"margin:0 0 8px;\">Structured text PLC programming is a high level, Pascal like textual language defined in IEC 61131 3 and one of its five standard PLC languages. It suits maths, loops, recipes and state machines that are awkward in ladder logic.</p><p style=\"margin:0;\">Each statement ends with a semicolon and assignments use <strong>:=</strong>, for example <strong>Motor := Start AND NOT Stop;</strong>. It offers IF, CASE, FOR and WHILE statements, and the code still runs top to bottom every scan, like ladder rungs. Rockwell, Siemens SCL, Codesys, Beckhoff and Schneider all support it.</p>"
+}

@@ -1,0 +1,5 @@
+{
+ "slug": "bode-plot-gain-phase-margin",
+ "question": "How to Find Gain Margin and Phase Margin From a Bode Plot?",
+ "body_html": "<p style=\"margin:0 0 8px;\">A Bode plot shows gain margin and phase margin by reading the magnitude (dB) and phase (degrees) curves of the loop against log frequency.</p><ol style=\"margin:0 0 0 20px;\"><li>Find the gain crossover frequency, where loop gain is 0 dB.</li><li>Read the phase there: <strong>PM = phase + 180°</strong>, so minus 120° gives 60°.</li><li>Find the phase crossover frequency, where phase is minus 180°.</li><li>Read the gain there: <strong>GM = minus gain in dB</strong>.</li><li>Both margins positive means stable; aim for at least 45° and 6 to 10 dB.</li></ol>"
+}

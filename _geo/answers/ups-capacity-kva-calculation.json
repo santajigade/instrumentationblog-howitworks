@@ -1,0 +1,5 @@
+{
+ "slug": "ups-capacity-kva-calculation",
+ "question": "How to Calculate UPS Capacity in kVA?",
+ "body_html": "<p style=\"margin:0 0 8px;\">UPS capacity in kVA is the total connected load in kW divided by the load power factor, plus a growth and diversity margin, typically 20 to 25%.</p><p style=\"margin:0 0 8px;\"><strong>UPS kVA = (kW ÷ PF) × (1 + Margin)</strong></p><p style=\"margin:0;\">Example: a 40 kW server room at 0.8 power factor needs 40 ÷ 0.8 = 50 kVA. Adding a 25% margin gives 50 × 1.25 = 62.5 kVA, so choose the next standard size, an 80 kVA UPS. Sizing on kW alone under specifies the UPS.</p>"
+}
