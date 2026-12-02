@@ -69,10 +69,10 @@ Add new topics anywhere; keep slugs unique and blog slugs from _src/blog_slugs.t
 - [x] magnetic-level-gauge | Magnetic Level Gauge | Level | magnetic-level-gauge-working-principle
 - [x] ip-converter | I to P Converter | Control Valve | valve-actuator-types-applications
 - [x] venturi-meter | Venturi Meter | Flow | venturi-tube-flow-meter
-- [ ] plc-analog-output | PLC Analog Output to Valve | PLC | plc-analog-input-explained
-- [ ] dp-transmitter | Differential Pressure Transmitter | Pressure | differential-pressure-transmitter-working-principle
-- [ ] ph-sensor | pH Sensor | Analytical | what-is-ph-sensor-how-does-it-work
-- [ ] averaging-pitot-tube | Averaging Pitot Tube | Flow | averaging-pitot-tube-working-principle
+- [x] plc-analog-output | PLC Analog Output to Valve | PLC | plc-analog-input-explained
+- [x] dp-transmitter | Differential Pressure Transmitter | Pressure | differential-pressure-transmitter-working-principle
+- [x] ph-sensor | pH Sensor | Analytical | what-is-ph-sensor-how-does-it-work
+- [x] averaging-pitot-tube | Averaging Pitot Tube | Flow | averaging-pitot-tube-working-principle
 - [ ] bubbler-level | Bubbler Level Measurement | Level | bubbler-level-measurement-purge
 - [ ] diaphragm-actuator | Diaphragm Actuator | Control Valve | diaphragm-actuator-vs-piston-actuator
 - [ ] conductivity-sensor | Conductivity Sensor | Analytical | conductivity-sensor-working
