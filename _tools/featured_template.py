@@ -102,10 +102,10 @@ HUB_OF = {
 }
 
 POSTS = [
-    ('c-type-bourdon-tube-spiral-helical', 'C Type Bourdon Tube', 'Spiral, Helical Types & Calculator', 'Pressure Measurement', ['270° arc', 'Tip travel', 'Spiral, helical'], 'gauge', None),
-    ('float-and-tape-level-gauge', 'Float and Tape Level Gauge', 'Diagram, Formula & Calculator', 'Level Measurement', ['Tape error', 'Float immersion', 'vs servo, radar'], 'tank', None),
-    ('thermocouple-troubleshooting', 'Thermocouple Troubleshooting', 'Decision Tree & Solved Example', 'Temperature Measurement', ['mV checks', 'CJC math', 'Type K'], 'rtd', None),
-    ('conductivity-temperature-compensation', 'Conductivity Temp Compensation', 'Alpha Formula & Calculator', 'Analytical Measurements', ['2%/°C', 'Ref 25 °C', 'ATC cell'], 'ph', None),
+    ('no-and-nc-contacts', 'NO and NC Contacts', 'Symbols, Fail Safe Wiring & Calculator', 'Switches', ['NO contact', 'NC contact', 'Fail safe'], 'ladder', None),
+    ('on-off-valve-types-working', 'On Off Valve Types & Working', 'Diagram & Air Calculator', 'Control Valves', ['Ball valve', 'SOV', 'Actuator'], 'valve', None),
+    ('repeatability-vs-reproducibility', 'Repeatability vs Reproducibility', 'Formula & Calculator', 'Calibration', ['Calibration', 'Gauge R&R', 'Precision'], 'gauge', None),
+    ('block-diagram-of-instrumentation-system', 'Block Diagram of Instrumentation System', 'Elements, Example & Calculator', 'Design', ['Sensing', 'Transmission', 'Sensitivity'], 'dcs', None),
 ]
 
 if __name__ == '__main__':
