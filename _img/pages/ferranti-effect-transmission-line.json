@@ -1,0 +1,75 @@
+{
+ "id": 18450,
+ "slug": "ferranti-effect-transmission-line",
+ "mode": "elementor",
+ "title": "Ferranti Effect: 3 Causes, Formula & Calculator",
+ "focus": "Ferranti effect",
+ "queries": [
+  "ferranti effect"
+ ],
+ "h2s": [
+  {
+   "text": "What Is the Ferranti Effect?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "3 Shocking Reasons the Voltage Rises",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Voltage Rise Formula With Example",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "When the Ferranti Effect Appears",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Methods to Control the Ferranti Effect",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Ferranti Effect on Lines vs Cables",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "No Load Voltage Rise Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Ferranti Effect Explained PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Voltage Rise Video Explanation",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Ferranti Effect FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Power Systems\n Ferranti Effect: 3 Shocking Reasons Voltage Rises at No Load\n On a long line with little load, the far end voltage can climb above the source, the opposite of what most people expect.\n Line Charging Current \r\n Long Transmission Lines \r\n Shunt Reactors \r\n Voltage Rise \r\n The Ferranti effect is the rise of receiving end voltage above sending end voltage on a long, lightly loaded line or cable. It is caused by line capacitance drawing charging current through the series inductance.\n Hello everyone, today we are going to understand the Ferranti effect, why voltage can rise at the far end of a lightly loaded line, how to estimate it, and how utilities control it.\r\n Quick Answer\n What Is Ferranti Effect?\n Ferranti effect is the rise of receiving end voltage above sending end voltage on a long, lightly loaded AC line or cable. Line capacitance draws leading charging current through the series inductance, and that drop adds to the source voltage.\n Approximate rise is \u03c9\u00b2 \u00d7 L \u00d7 C \u00d7 \u2113\u00b2 \u00f7 2 . Example: a 300 km, 50 Hz line with L = 1 mH/km and C = 0.011 \u00b5F/km gives Vr \u2248 1.051 \u00d7 Vs, about 5 percent. Shunt reactors are the usual remedy.\n What Is the Ferranti Effect?\n The Ferranti effect is a condition where the receiving end voltage of a long AC line becomes higher than the sending end voltage under light or no load. It was first observed by Sebastian de Ferranti in the 1880s on underground cables in London, and it follows from basic impedance and reactance behaviour.\n Normally we expect voltage to fall along a line because of load current. At light load, however, the line itself behaves like a capacitor and draws leading current.\n Image credit: EEPower \r\n That leading charging current flows through the inductive reactance of the line. The resulting voltage drop is in phase with the source voltage and actually adds to it.\n EEPower notes the effect is strongest on long lines and especially on cables, whose capacitance is far higher than that of overhead lines.\n Advertisement\n 3 Shocking Reasons the Voltage Rises\n 1\n Line Charging Current\n Shunt capacitance draws leading current even with no load connected.\n 2\n Inductive Drop Adds in Phase\n Leading current through series inductance raises voltage along the line.\n 3\n Length Squared Growth\n The rise grows roughly with the square of line length.\n Reason 1 depends on capacitance between conductors and to earth, which is distributed along every metre of the line.\n Reason 2 is about phase angles, covered in phase angle in AC circuits . A leading current through an inductor produces a voltage that adds to the source rather than subtracting.\n Put together, these three reasons explain why engineers watch voltage closely during light load hours, holidays and night time. Grid operators often see their highest system voltages at these times, not at peak demand.\n Voltage Rise Formula With Example\n Vr \u00f7 Vs = 1 \u00f7 cos(\u03b2 \u00d7 \u2113), with \u03b2 = \u03c9 \u00d7 \u221a(L \u00d7 C) \n Approximate rise \u2248 \u03c9\u00b2 \u00d7 L \u00d7 C \u00d7 \u2113\u00b2 \u00f7 2 \nWorked example, overhead line at 50 Hz:\nL = 1 mH per km, C = 0.011 \u00b5F per km, \u2113 = 300 km\n\u03b2 = 314 \u00d7 \u221a(1 \u00d7 10^(minus 3) \u00d7 1.1 \u00d7 10^(minus 8)) = 0.00104 rad per km\n\u03b2 \u00d7 \u2113 = 0.3125 rad, cos = 0.9516\n Vr \u2248 1.051 \u00d7 Vs, about 5 percent rise at no load \r\n Doubling the length to 600 km raises the no load rise to roughly 22 percent. This is why very long lines always need compensation.\n EEPower notes the theoretical limit is reached near one quarter wavelength, about 1500 km at 50 Hz, where voltage would rise without bound on a lossless line.\n When the Ferranti Effect Appears\n Light Load at Night Load current falls sharply\n Line Energized Open Remote breaker still open\n Long Cables High capacitance per km\n Charging Current Dominates Leading current exceeds load current\n Receiving Voltage Rises Possible overvoltage at far end\n Energizing a long line from one end with the far end open is a classic case. Operators often close the far end breaker quickly or connect reactors first.\n Long underground and submarine cables show the effect even at moderate lengths. Their high capacitance means large charging currents at every voltage level.\n The same phenomenon links to reactive power flow, covered in active, reactive and apparent power . Lines at light load generate more reactive power than they absorb.\n Advertisement\n Methods to Control the Ferranti Effect\n Shunt Reactors\n Absorb charging current at line ends or substations.\n SVC and STATCOM\n Dynamic reactive power control.\n Switching Sequence\n Close both ends quickly when energizing.\n Tap Changers\n Lower transformer taps at light load.\n Generator Excitation\n Run generators in under excitation.\n Limit Line Length\n Add intermediate substations on long routes.\n Shunt reactors are the most common remedy. EEPower suggests limiting uncompensated lines to about 600 to 700 km at 50 Hz, with reactors added beyond that.\n Switching out capacitor banks at light load also helps, since they add to the leading current.\n Ferranti Effect on Lines vs Cables\n Feature\n Overhead Line\n Underground Cable\n Capacitance per km\n Low\n High, often 20 to 50 times higher\n Length before significant rise\n Hundreds of km\n Tens of km\n Typical remedy\n Shunt reactors at ends\n Reactors at both ends or mid route\n Charging current\n Moderate\n Large\n Cable projects therefore study reactive compensation early. Long HVAC cable links often need reactors on both sides.\n The resulting voltage profile is checked in voltage swell and insulation coordination studies.\n Advertisement\n No Load Voltage Rise Calculator\n Receiving End Voltage at No Load\n Inductance, mH per km \n Capacitance, \u00b5F per km \n Line length, km \n Frequency, Hz \n =Math.PI/2){o.innerText='Line length at or beyond quarter wavelength';}else{var r=1/Math.cos(b);o.innerText='Vr = '+r.toFixed(3)+' \u00d7 Vs, rise '+((r-1)*100).toFixed(1)+' percent';}}document.getElementById('fer-res').style.display='block';\">Calculate \r\n Voltage ratio\n Vr = 1.051 \u00d7 Vs, rise 5.1 percent\n This lossless model slightly overestimates the rise on real lines with resistance. It is ideal for quick screening.\n Key Takeaways\n Occurs at light or no load.\n Caused by charging current through inductance.\n Grows with the square of length.\n Controlled with shunt reactors.\n Risks if Ignored\n Overvoltage at remote substations.\n Stress on insulation and arresters.\n Equipment tripping on high voltage.\n Trouble energizing long cables.\n Ferranti Effect Explained PDF\n PDF\n Ferranti Effect Explained\n Short technical note on causes, calculation and mitigation of voltage rise\n Voltage Rise Video Explanation\n Advertisement\n Ferranti Effect FAQ\n What is the Ferranti effect?\n A rise of receiving end voltage above sending end voltage on long lightly loaded lines.\n What causes it?\n Line charging current flowing through the series inductance.\n Does it happen on short lines?\n The effect is negligible on short lines.\n Why are cables more affected?\n They have much higher capacitance per km.\n How is it controlled?\n Mainly with shunt reactors, plus SVCs and switching practices.\n Does it occur at full load?\n No, load current normally masks it.\n At what length does it become severe?\n Hundreds of km for lines and tens of km for cables.\n Related Articles\n Impedance and Reactance in AC Circuits \n Active, Reactive and Apparent Power \n What Is Reactance \n Phase Angle in AC Circuits \n Capacitor Working Principle \n External References\n Understanding Voltage Rise on Lines, EEPower \n Voltage Rise Technical Note, 3PhaseEE \n Power Systems Lecture on Line Voltage Rise, Engineering Devotion \n Transmission Line, Wikipedia \n What We Learn Today\n Light load lets charging current dominate and raise far end voltage.\n The rise grows roughly with the square of line length.\n Shunt reactors and good switching practice keep voltage in limits.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

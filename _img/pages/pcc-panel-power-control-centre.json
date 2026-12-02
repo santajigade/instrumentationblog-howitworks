@@ -1,0 +1,98 @@
+{
+ "id": 19963,
+ "slug": "pcc-panel-power-control-centre",
+ "mode": "elementor",
+ "title": "PCC Panel Guide: 8 Essential Parts of a Reliable LT Board",
+ "focus": "PCC panel",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is a PCC Panel?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "PCC Panel vs MCC: Clear Differences",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "8 Essential Parts of a PCC Panel",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How Power Flows Through a PCC Panel",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Bus Coupler and Interlock Logic",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Forms of Separation in a PCC Panel",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Sizing the Incomer and Fault Level",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "PCC Panel Incomer Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: A 1000 kVA Plant",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Protection and Metering Schemes",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Commissioning Checklist for a New PCC Panel",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "PCC Panel Selection Points for Indian Plants",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "BEAMA Guide to Forms of Separation",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Power Control Centre Explained on Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "PCC Panel FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Industrial Electrical Systems\n PCC Panel Guide: 8 Essential Parts of a Reliable LT Board\n Every factory has one main LT board where transformer and generator power first meets the plant loads. That power control centre decides how safely and reliably every motor, light and computer downstream will run.\n ACB Incomers \r\n Bus Coupler \r\n Forms of Separation \r\n IEC 61439 \r\n A PCC panel is the main low voltage switchboard that receives power from transformers and DG sets and distributes it to MCCs and distribution boards. This guide explains its parts, interlocks, ratings and selection for Indian plants.\n Hello everyone, today we are going to learn what a PCC panel is, how it differs from an MCC, which parts it contains and how to size its incomer and busbar.\r\n Quick Answer\n What Is a PCC Panel (Power Control Centre)?\n PCC panels, or power control centres, are the main low voltage switchboard of a plant, receiving power from transformers or DG sets and distributing it to MCCs, distribution boards and large loads. In India they usually work at 415 V or 433 V, 50 Hz.\n Part\n Typical Device\n Incomer\n ACB with microprocessor release\n Bus coupler\n ACB with interlocks\n Main busbars\n Copper or aluminium bars\n Outgoing feeders\n MCCB or ACB\n Protection\n Numerical relays, ELR with CBCT\n What Is a PCC Panel?\n A PCC panel, or power control centre, is the main low voltage switchboard of a plant that receives power from one or more transformers or generators and distributes it to motor control centres, distribution boards and large single loads. It sits at the top of the LT system, just downstream of the transformer, and carries the full plant current on its main busbars .\n Edvard Csanyi of Electrical Engineering Portal describes main distribution boards, also called power centres, as assemblies placed directly downstream of MV/LV transformers or generators. In Indian practice this same board is called the PCC, and it usually works at 415 V or 433 V, 50 Hz.\n Image credit: Electrical Engineering Portal . Photo courtesy of Electrical Engineering Portal, shown here for educational reference. \r\n A PCC panel is built as a row of floor standing cubicles, with incomer sections, a bus coupler and many outgoing feeder modules. It is the starting point of the power distribution system for the whole site.\n Advertisement \n PCC Panel vs MCC: Clear Differences\n Point\n PCC Panel\n MCC\n Main job\n Receive and distribute bulk power\n Start, stop and protect motors\n Fed from\n Transformer LV or DG set\n PCC outgoing feeder\n Incomer device\n ACB, often 800 A to 4000 A\n MCCB or ACB\n Outgoing feeders\n MCCBs or ACBs to MCCs and DBs\n MPCB or MCCB with contactor and overload relay\n Typical loads\n MCCs, PDBs, APFC, big chillers\n Pumps, fans, compressors, conveyors\n Control logic\n Changeover, interlocks, load shedding\n Local and remote motor control\n In short, the PCC panel handles power while the motor control centre handles motors. Many small plants combine both in one board called a PMCC, with power feeders and motor starters sharing the same busbar.\n Do You Know?\n Electrical Engineering Portal notes that IEC 61439 1 requires switchboards in normal environments to be enclosed, giving at least IPXXB protection against direct contact. Open switchboards with accessible live parts are only allowed inside closed electrical operating areas.\n 8 Essential Parts of a PCC Panel\n Part\n Function\n Typical Device\n Incomer\n Brings power from transformer or DG\n ACB with microprocessor release\n Bus coupler\n Joins or splits two bus sections\n ACB with interlocks\n Main busbars\n Carry the full current along the board\n Copper or aluminium bars on insulators\n Outgoing feeders\n Feed MCCs, DBs and large loads\n MCCB or ACB\n Metering\n Shows V, A, kW, kWh, PF\n Multifunction meter with CTs\n Protection relays\n Earth fault, under voltage, reverse power\n Numerical relays, ELR with CBCT\n Control and interlock wiring\n Changeover logic and permissives\n Relays, PLC, key interlocks\n Enclosure and separation\n Protects people and limits arcs\n Form 2b to Form 4b cubicles\n The incomer ACB has a release with long time, short time, instantaneous and earth fault elements. Choosing between air, vacuum and SF6 breakers is explained in ACB vs VCB vs SF6 circuit breaker , and LT boards almost always use ACBs.\n Metering uses current transformers with 5 A or 1 A secondaries feeding a multifunction meter or a power analyser. The same CT cores can feed protection relays when the accuracy class suits both duties.\n Quick Tip\n Ask the panel builder for a separate metering CT and protection CT on the incomer. A metering class core can saturate during a fault and starve the relay of signal.\n How Power Flows Through a PCC Panel\n Transformer LV 11 kV/433 V transformer feeds the board via bus duct or cables\n Incomer ACB Main switching and protection point\n Bus Section Busbars carry power along the cubicles\n Bus Coupler Links section A and section B when needed\n Outgoing Feeders MCCBs and ACBs feed MCCs and DBs\n Loads Motors, lighting, HVAC and process equipment\n The link from the transformer to the incomer is often a bus duct rather than many parallel cables, because it is compact and easier to terminate at high currents. A DG set connects to a separate incomer or to the same bus through a changeover arrangement.\n Bus Coupler and Interlock Logic\n A typical Indian PCC panel has two transformer incomers I1 and I2 and one bus coupler BC. The common rule is that only two of these three breakers may be closed at any time, so the two transformers never run in parallel on the LT side unless the design allows it.\n Normal Mode\n I1 and I2 closed, BC open, each transformer feeds its own section.\n Best for: routine operation\n Two of Three \n Maintenance Mode\n I1 open, BC and I2 closed, one transformer feeds both sections.\n Best for: transformer outage\n Transfer \n DG Mode\n Mains incomers open, DG incomer closed on essential bus.\n Best for: grid failure\n Backup \n Interlocks are provided both electrically, through auxiliary contacts in the closing circuits, and mechanically, through key or cable interlocks. Automatic changeover between mains and DG works like an automatic transfer switch , built from ACBs and a controller.\n Do You Know?\n Paralleling two transformers on the LT bus roughly doubles the available fault current at the board. That is a main reason why the two out of three interlock is so common in Indian substations.\n Forms of Separation in a PCC Panel\n IEC 61439 2 defines forms of internal separation that decide how busbars, functional units and cable terminals are divided by barriers. The BEAMA guide explains that Form 1 has no internal separation, while Form 4 separates busbars, every functional unit and their terminals from each other.\n Form\n Busbars vs Units\n Units vs Units\n Terminals vs Busbars\n Terminals vs Terminals\n Form 1\n No\n No\n No\n No\n Form 2a\n Yes\n No\n No\n No\n Form 2b\n Yes\n No\n Yes\n No\n Form 3a\n Yes\n Yes\n No\n No\n Form 3b\n Yes\n Yes\n Yes\n No\n Form 4a\n Yes\n Yes\n Yes\n Yes, same compartment as unit\n Form 4b\n Yes\n Yes\n Yes\n Yes, separate compartment\n A critical process plant usually specifies Form 3b or Form 4b for its PCC panel, so that one feeder can be worked on while the rest stay live. Such work still needs a proper isolation and permit to work procedure.\n Quick Tip\n Write the required form and its type number into the specification, for example Form 4b Type 6. A plain Form 4 request lets builders choose the cheapest version.\n Sizing the Incomer and Fault Level\n The incomer rating starts from the transformer full load current, and the busbar short time rating starts from the prospective fault current. A full method for the transformer side is shown in transformer kVA rating calculation .\n Full load current I = kVA \u00d7 1000 \u00f7 (\u221a3 \u00d7 V) \n Prospective fault current Isc \u2248 I \u00d7 100 \u00f7 Z percent \nExample: 1600 kVA, 433 V, Z = 6.25 percent (from nameplate)\nI = 1600 \u00d7 1000 \u00f7 (1.732 \u00d7 433) = 2133.4 A \nNext standard ACB frame = 2500 A \nIsc = 2133.4 \u00d7 100 \u00f7 6.25 = 34.1 kA \r\n This simple fault current assumes an infinite upstream source, so it gives a safe upper value for the board. A detailed method that includes cable and source impedance is given in short circuit fault current calculation .\n PCC Panel Incomer Calculator\n Transformer Incomer Current, ACB Frame and Fault Level\n Transformer rating, kVA \n LV line voltage, V \n Transformer impedance, percent \n =i){a=f[j]+' A';break;}}var sc=i*100/z/1000;o.innerText='Full load current '+i.toFixed(1)+' A, ACB frame '+a+', fault level '+sc.toFixed(1)+' kA';}document.getElementById('pcc-res').style.display='block';\">Calculate \r\n Result\n Full load current 2133.4 A, ACB frame 2500 A, fault level 34.1 kA\n Advertisement \n Second Worked Example: A 1000 kVA Plant\n A smaller plant has a 1000 kVA, 433 V transformer with 5 percent impedance on its nameplate. The full load current is 1000 \u00d7 1000 \u00f7 (1.732 \u00d7 433) = 1333.4 A, so a 1600 A ACB frame fits.\n The prospective fault current is 1333.4 \u00d7 100 \u00f7 5 = 26.7 kA. The busbars and every outgoing breaker in this PCC panel therefore need a short circuit rating of at least that value, with some margin for future growth.\n 2133.4 A 1600 kVA full load at 433 V \n 34.1 kA Fault level at 6.25 percent \n 1333.4 A 1000 kVA full load at 433 V \n 26.7 kA Fault level at 5 percent \n Protection and Metering Schemes\n Incomer Release\n Long time, short time, instantaneous and earth fault settings.\n Earth Leakage\n ELR with CBCT on incomers and large feeders.\n Under Voltage\n Trips or blocks closing on loss of supply.\n Reverse Power\n Protects DG sets running with the grid.\n Power Factor\n APFC feeder with capacitor banks.\n Energy Metering\n Feeder wise kWh for cost allocation.\n Settings on the incomer must grade with the outgoing feeder breakers so that only the faulty feeder trips. The method is explained in breaker coordination and selectivity .\n Most plants also keep a capacitor bank feeder in the PCC panel to hold the power factor near unity, as described in APFC panel working and sizing . Many Indian utilities levy charges for poor power factor, so this feeder often pays for itself.\n Advantages of a Well Designed PCC Panel\n Single point to switch and protect plant power.\n Bus coupler gives flexibility during outages.\n Forms 3b and 4b allow safer feeder maintenance.\n Central metering supports energy audits.\n Clear interlocks prevent wrong paralleling.\n Limitations and Trade Offs\n High fault level demands costly breakers.\n Large footprint and heavy cable entries.\n A busbar fault can stop the whole plant.\n Higher forms of separation raise cost and size.\n Needs trained staff and strict permits.\n Myth: A PCC panel and an MCC are the same thing.\n Fact: A PCC distributes bulk power, while an MCC controls and protects motors.\n Myth: Form 4 always means full segregation in every way.\n Fact: Form 4a and 4b differ, and each has several types with different barriers.\n Myth: A bigger ACB is always safer.\n Fact: An oversized frame can lose selectivity and still lacks the right fault rating.\n Myth: Two incomers can always run in parallel.\n Fact: Paralleling raises fault level and must be designed and interlocked carefully.\n Commissioning Checklist for a New PCC Panel\n Verify the design verification certificates to IEC 61439.\n Torque check all busbar and cable joints.\n Measure insulation resistance of busbars and feeders.\n Test incomer and bus coupler interlocks in every mode.\n Inject secondary current into ACB releases and relays.\n Check CT polarity, ratio and meter readings.\n Confirm earthing of the frame and neutral links.\n Take an infrared scan after one week on load.\n An infrared scan after loading picks up loose joints before they burn, as shown in infrared thermography of electrical panels . Repeat the scan every year as part of preventive maintenance.\n Advertisement \n PCC Panel Selection Points for Indian Plants\n Specify the rated current, rated short time current Icw for 1 second, form of separation, IP rating, busbar material and incomer arrangement. Ask for design verification to IS/IEC 61439, which replaced the older type tested and partially type tested concept.\n Leave enough spare feeders and busbar capacity in the PCC panel for future expansion of the plant. Plan cable entry, ventilation and the room layout early, because a power control centre is hard to modify once installed.\n BEAMA Guide to Forms of Separation\n PDF\n Guide to Forms of Separation, BS EN 61439 2\n BEAMA guide for low voltage switchgear and controlgear assemblies\n Power Control Centre Explained on Video\n PCC Panel FAQ\n What is a PCC panel?\n It is the main low voltage switchboard that receives power from transformers or DG sets. It then distributes that power to MCCs, distribution boards and large single loads across the plant.\n It usually has ACB incomers, a bus coupler and many outgoing feeders on a common busbar. The board sits at the top of the LT system in most Indian factories and buildings.\n How is a PCC different from an MCC?\n A PCC distributes bulk power from the transformer to many downstream boards. An MCC starts, stops and protects individual motors using starters, contactors and overload relays.\n The PCC panel usually feeds each MCC through its own outgoing breaker. Small plants often combine both functions in a single PMCC board that shares one common busbar system.\n Why is a bus coupler used?\n A bus coupler joins or separates two busbar sections that are fed by different incomers. It lets one transformer feed both sections when the other one is under maintenance.\n Interlocks usually allow only two of the three breakers to close together at any time. This prevents unplanned paralleling of transformers and the higher fault level it would cause.\n Which form of separation is best?\n Form 3b or Form 4b suits critical plants where feeders must be worked on while the board stays live. Form 2b is cheaper and often fine for smaller commercial buildings.\n Always state the form and its type number clearly in the specification. Cost, size and heat dissipation all rise as the level of internal separation goes higher.\n How do I size the incomer ACB?\n Calculate the transformer full load current from kVA, voltage and the square root of three. Then select the next standard ACB frame above that current value.\n For example, a 1600 kVA, 433 V transformer gives about 2133 amperes. A 2500 A frame suits it, provided its breaking capacity also exceeds the calculated fault level of the board.\n Which standard applies to a PCC panel?\n IS/IEC 61439 1 and 61439 2 cover low voltage switchgear and controlgear assemblies in India. They define design verification, temperature rise limits and short circuit withstand.\n The forms of separation are defined in part 2 of the standard. Breakers inside follow IEC 60947 2, while the installation itself follows IS 732 and the local rules.\n What maintenance does a PCC panel need?\n Check joint tightness, clean dust and verify insulation resistance during every planned shutdown. Test the interlocks and the ACB releases with secondary injection at regular intervals.\n An annual infrared scan finds hot joints while the board is still on load. Keep the switchroom dry, well ventilated and free of any stored material at all times.\n Advertisement \n Related Articles\n Motor Control Center MCC Explained \n ACB vs VCB vs SF6 Circuit Breaker \n Busbar Sizing Calculation Guide \n Bus Duct and Busway System \n Automatic Transfer Switch ATS Explained \n External References\n Guide to Forms of Separation, BS EN 61439 2, BEAMA \n Forms of Separation in LV Switchboards, Electrical Engineering Portal \n Switchgear, Wikipedia \n What We Learn Today\n A PCC panel is the main LT board that takes power from transformers or DG sets through ACB incomers and feeds MCCs, DBs and large loads.\n Two incomers with a bus coupler usually follow a two out of three interlock, so the transformers never run in parallel unless designed for it.\n Size the incomer from full load current, check the fault level with tra"
+}

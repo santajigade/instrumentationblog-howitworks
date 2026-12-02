@@ -1,0 +1,76 @@
+{
+ "id": 18569,
+ "slug": "apfc-panel-working-sizing",
+ "mode": "elementor",
+ "title": "APFC Panel: 7 Essential Parts and a Smart Sizing Method",
+ "focus": "APFC panel",
+ "queries": [
+  "apfc panel",
+  "apfc panel components"
+ ],
+ "h2s": [
+  {
+   "text": "What Is an APFC Panel?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "7 Essential APFC Panel Parts",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How the Controller Switches Steps",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Contactor vs Thyristor APFC Panel",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "APFC Panel Sizing Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Maintenance and Troubleshooting",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "APFC Panel kVAR Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "ABB Capacitor Bank Guide PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Automatic PF Correction Training Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "APFC Panel FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Industrial Electrical Systems\n APFC Panel: 7 Essential Parts and a Smart Sizing Method\n Loads change all day, and an automatic panel adds or removes capacitor steps so the power factor stays close to unity.\n Power Factor \r\n Capacitor Steps \r\n APFC Relay \r\n Detuned Reactor \r\n Automatic power factor correction switches capacitor banks in and out as the reactive demand of a plant changes. It avoids utility penalties, frees transformer capacity and lowers cable losses.\n Hello everyone, today we are going to learn how an APFC panel works, which parts it contains, how to size its kVAR rating and how to choose between contactor and thyristor switching.\r\n Quick Answer\n What Is an APFC Panel and How Is It Sized?\n An APFC panel is an automatic power factor correction panel that measures plant reactive power and switches capacitor steps to hold the power factor near a target, usually 0.95 to 0.99. Its relay, CT, capacitors, contactors or thyristors, detuned reactors, fuses and discharge resistors work together.\n Size it with kVAR = kW \u00d7 (tan \u03c61 \u2212 tan \u03c62) . Example: 500 kW from 0.75 to 0.95 PF gives 500 \u00d7 0.553 = 276.6 kVAR, so choose about 300 kVAR.\n What Is an APFC Panel?\n An APFC panel is an automatic power factor correction panel that measures the reactive power of a plant and switches capacitor steps to keep the power factor at a target, usually 0.95 to 0.99. It is the automatic version of a fixed capacitor bank .\n Schneider Electric India describes it as a panel that switches capacitor banks automatically as the load changes. Better power factor lowers electricity costs and penalties.\n Image credit: ForumElectrical \r\n Inductive loads such as motors and transformers draw lagging reactive current. Capacitors supply this locally, as explained in power factor correction .\n Reactive, active and apparent power are linked by the power triangle, covered in active, reactive and apparent power . The panel only changes the reactive side.\n Advertisement\n 7 Essential APFC Panel Parts\n 1\n APFC Relay\n Controller that reads PF and decides which steps to switch.\n 2\n Current Transformer\n Measures total plant current on the incomer.\n 3\n Capacitor Units\n Supply reactive power in fixed kVAR steps.\n 4\n Switching Devices\n Capacitor duty contactors or thyristor switches.\n 5\n Detuned Reactors\n Series reactors that block harmonic resonance.\n 6\n Protection\n MCCB or HRC fuses for every step.\n 7\n Discharge Resistors\n Drain capacitor voltage before reconnection.\n The CT must see the load current plus the capacitor current, so it is installed upstream of the capacitor tap off. A wrong CT position is the most common reason a panel hunts or never switches, see CT working principle .\n IEC 60831 requires capacitors to discharge to 50 V or less within about one minute. The relay therefore waits before reconnecting the same step.\n How the Controller Switches Steps\n Measure Relay reads voltage and CT current\n Calculate Finds kVAR needed for target PF\n Choose Step Selects the best capacitor combination\n Switch Contactor or thyristor connects the step\n Rotate Shares duty between equal steps\n Step ratios such as 1:1:2:2 or 1:2:4 give fine resolution with few steps. A 1:2:4 arrangement of 25 kVAR steps can cover 25 to 175 kVAR in 25 kVAR increments.\n The controller also uses a time delay so it does not chase every short load swing. Faster control needs thyristor switching.\n Contactor vs Thyristor APFC Panel\n Feature\n Contactor Switched\n Thyristor Switched\n Response time\n Seconds\n About one cycle\n Inrush on switching\n High, needs damping contactors\n Almost none, zero crossing\n Wear\n Mechanical contacts wear\n No moving parts\n Best for\n Steady process loads\n Welding, cranes, presses\n Cost\n Lower\n Higher\n Schneider lists relay based, contactor based and thyristor based types, with thyristors used for rapidly fluctuating loads. The switching device itself is described in thyristor and TRIAC .\n Where drives create harmonics, capacitors can resonate and fail. A 7 percent detuned reactor tunes the step near 189 Hz, below the 5th harmonic, as explained in power harmonics .\n Advertisement\n APFC Panel Sizing Formula\n kVAR = kW \u00d7 (tan \u03c61 minus tan \u03c62) \nWorked example:\nLoad = 500 kW, PF from 0.75 to 0.95\ntan \u03c61 = tan(arccos 0.75) = 0.882\ntan \u03c62 = tan(arccos 0.95) = 0.329\nkVAR = 500 \u00d7 0.553 = 276.6\n Choose about 300 kVAR, for example 25 + 25 + 50 + 50 + 75 + 75 \r\n A small margin covers capacitor ageing and future load growth. Compare with the capacitor bank kVAR formula and the power factor improvement calculation .\n Detuned capacitors must be rated for the higher voltage caused by the series reactor, often 440 V or 480 V units on a 415 V system.\n Maintenance and Troubleshooting\n PF Not Improving\n Check CT position and polarity.\n Capacitor Bulging\n Overvoltage, heat or harmonics.\n Contactor Welding\n Missing damping resistors.\n Fuse Blowing\n Resonance or failed capacitor.\n Hunting Steps\n Delay too short or steps too large.\n Overheating\n Poor ventilation in the panel.\n Measure capacitor current every quarter and compare with the rated value. Falling current shows lost capacitance, while a high THD reading points to resonance risk.\n Advertisement\n APFC Panel kVAR Calculator\n Required Capacitor Rating\n Active power, kW \n Existing power factor \n Target power factor \n =1||b 1){o.innerText='Enter kW above zero and a target PF higher than the existing PF';}else{var t=function(x){return Math.tan(Math.acos(x));};o.innerText='Required '+(P*(t(a)-t(b))).toFixed(1)+' kVAR';}document.getElementById('apf-res').style.display='block';\">Calculate \r\n Result\n Required 276.6 kVAR\n Round up to standard step sizes and add a margin of about 10 percent. Check the transformer and cable ratings before adding a large bank.\n Benefits\n Avoids low PF penalties.\n Frees transformer kVA.\n Lowers cable losses.\n Improves voltage.\n Risks if Poorly Designed\n Harmonic resonance.\n Overcompensation to leading PF.\n Contactor wear.\n Capacitor overheating.\n ABB Capacitor Bank Guide PDF\n PDF\n Low Voltage Capacitor Banks for Automatic Power Factor Correction\n ABB brochure covering controllers, steps and detuned banks\n Automatic PF Correction Training Video\n Advertisement\n APFC Panel FAQ\n What does an APFC panel do?\n It switches capacitor steps automatically to keep the power factor at its target.\n Where is the CT fitted?\n On the incomer, upstream of the capacitor connection.\n Why use detuned reactors?\n To prevent resonance with harmonics from drives.\n When is thyristor switching needed?\n For fast changing loads such as welders and cranes.\n How is kVAR calculated?\n kW multiplied by tan \u03c61 minus tan \u03c62.\n What target PF is usual?\n 0.95 to 0.99 lagging.\n Why is there a reconnection delay?\n Capacitors must discharge before being switched in again.\n Related Articles\n Power Factor Correction Explained \n Capacitor Bank Sizing \n Capacitor Bank kVAR Formula \n Power Factor, kW, kVA and kVAR \n Power Factor Improvement Calculation \n External References\n Low Voltage Capacitor Banks, ABB \n Working Principle and Calculation, Schneider Electric \n Power Factor, Wikipedia \n What We Learn Today\n The APFC panel switches capacitor steps to track changing reactive demand.\n CT position, step ratios and delays decide stable control.\n Use thyristors for fast loads and detuned reactors where harmonics exist.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}
