@@ -13,3 +13,6 @@ if(target){target.parentNode.insertBefore(box,target);if(old)old.remove();}else{
 
 /* shared sidebar for static sections (added 25 Nov 2026) */
 (function(){if(document.querySelector('script[src*="ib-sidebar"]'))return;var s=document.createElement('script');s.src='/assets/ib-sidebar-loader.js?v=1';s.defer=true;document.head.appendChild(s);})();
+
+/* daily download limit for free files (added 3 Dec 2026) */
+(function(){if(window.__ibDlLimit||document.querySelector('script[src*="ib-dl-limit"]'))return;var s=document.createElement('script');s.src='/assets/ib-dl-limit.js?v=1';s.defer=true;document.head.appendChild(s);})();

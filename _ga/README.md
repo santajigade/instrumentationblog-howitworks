@@ -29,3 +29,9 @@ Singapore servers, so GA4 still counted them. GA4 and Clarity now wait for the f
 (source: `site/assets/ib-ok.js`). Cloudflare blocks that request for those bots, so they never fire analytics.
 Static pages: `_ga/gate_add.py` (workflow "Static sections GA4 gate"). Templates in `_src` already use the gated snippet,
 and `_src/check.py` fails a page without it. WordPress: same pattern in WPCode Header & Footer.
+
+## Daily download limit (3 Dec 2026)
+`site/assets/ib-dl-limit.js` (loaded by `ib-footer.js` on all static pages) allows 10 file downloads per browser per day.
+After that a popup asks for an email, which unlocks 50 a day on that browser. Emails are stored by the WPCode PHP snippet
+"IB download leads (REST endpoint)" (id 21940) in the WP option `ib_dl_leads`; admins can read them at `/wp-json/ib/v1/leads`.
+GA4 events: `download_limit_reached`, `download_unlock`.
