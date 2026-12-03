@@ -102,10 +102,10 @@ HUB_OF = {
 }
 
 POSTS = [
-    ('no-and-nc-contacts', 'NO and NC Contacts', 'Symbols, Fail Safe Wiring & Calculator', 'Switches', ['NO contact', 'NC contact', 'Fail safe'], 'ladder', None),
-    ('on-off-valve-types-working', 'On Off Valve Types & Working', 'Diagram & Air Calculator', 'Control Valves', ['Ball valve', 'SOV', 'Actuator'], 'valve', None),
-    ('repeatability-vs-reproducibility', 'Repeatability vs Reproducibility', 'Formula & Calculator', 'Calibration', ['Calibration', 'Gauge R&R', 'Precision'], 'gauge', None),
-    ('block-diagram-of-instrumentation-system', 'Block Diagram of Instrumentation System', 'Elements, Example & Calculator', 'Design', ['Sensing', 'Transmission', 'Sensitivity'], 'dcs', None),
+    ('crystal-load-capacitance-calculation', 'Crystal Load Capacitance', 'Calculator & Solved Example', 'Electronic Components', ['Pierce', 'Load caps', 'ppm'], 'pcb', None),
+    ('johnson-counter-working-truth-table', 'Johnson Counter', 'Working, Truth Table & Calculator', 'Digital Electronics', ['Twisted ring', '2N states', 'Lock out'], 'binary', None),
+    ('gain-bandwidth-product-op-amp', 'Gain Bandwidth Product', 'Formula, Calculator & Example', 'Analog Electronics', ['GBW', 'Noise Gain', 'Slew Rate'], 'opamp', None),
+    ('thermopile-sensor-working-principle', 'Thermopile Sensor', 'Working Principle, Formula & Calculator', 'Electronic Sensors', ['Seebeck', 'NTC', 'Emissivity'], 'rtd', None),
 ]
 
 if __name__ == '__main__':
