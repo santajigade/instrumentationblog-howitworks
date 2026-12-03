@@ -1,9 +1,9 @@
 n,section,slug,tool,notes,status,date
 0,digital-logic,logic-gates-truth-table,Logic Gates Truth Table and Simulator,"first tool, built 2026-12-03",published,2026-12-03
-1,electrical-selection,mcb-trip-curves-chart,"MCB Trip Curves Chart (B, C, D, K, Z)",IEC 60898 and 60947 trip bands; current multiple to trip time explorer,todo,
-2,mechanical-charts,chemical-compatibility-chart,Chemical Compatibility Chart,"SS316, SS304, PVC, PP, PVDF, PTFE, Viton, EPDM, NBR against common chemicals; A to D ratings with source",todo,
-3,process-tools,steam-table-calculator,Steam Table Calculator,"saturated by T or P and superheated; IAPWS IF97 region 1, 2 and 4 equations, verified against published values",todo,
-4,digital-logic,seven-segment-display-decoder,7 Segment Display Decoder,"BCD to 7 segment truth table, common anode and cathode, live display",todo,
+1,electrical-selection,mcb-trip-curves-chart,"MCB Trip Curves Chart (B, C, D, K, Z)",IEC 60898 and 60947 trip bands; current multiple to trip time explorer,published,2026-12-03
+2,mechanical-charts,chemical-compatibility-chart,Chemical Compatibility Chart,"SS316, SS304, PVC, PP, PVDF, PTFE, Viton, EPDM, NBR against common chemicals; A to D ratings with source",skip 2026-12-03 no single source with clear column ratings could be verified,
+3,process-tools,steam-table-calculator,Steam Table Calculator,"saturated by T or P and superheated; IAPWS IF97 region 1, 2 and 4 equations, verified against published values",published,2026-12-03
+4,digital-logic,seven-segment-display-decoder,7 Segment Display Decoder,"BCD to 7 segment truth table, common anode and cathode, live display",published,2026-12-03
 5,instrument-tags,kks-code-decoder,KKS Code Decoder,power plant identification system breakdown with function key letters,todo,
 6,enclosure-ratings,nema-to-ip-converter,NEMA to IP Converter,NEMA 250 types to nearest IP code with the one way rule explained,todo,
 7,wire-color-codes,m12-connector-pinout,M12 Connector Pinout and Wire Colors,"A coded sensor pinout, IEC 60947 5 2 colours, PNP and NPN wiring",todo,
