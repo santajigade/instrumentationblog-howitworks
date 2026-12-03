@@ -114,6 +114,14 @@ add_action( 'rest_api_init', function () {
 			return array( 'ok' => true );
 		},
 	) );
+	// old popup (cached in some browsers for a few hours) called /lead: ask for a refresh
+	register_rest_route( 'ib/v1', '/lead', array(
+		'methods'             => 'POST',
+		'permission_callback' => '__return_true',
+		'callback'            => function () {
+			return new WP_Error( 'refresh', 'Please refresh the page (Ctrl + F5) and try again.', array( 'status' => 400 ) );
+		},
+	) );
 	register_rest_route( 'ib/v1', '/leads', array(
 		'methods'             => 'GET',
 		'permission_callback' => function () { return current_user_can( 'manage_options' ); },
