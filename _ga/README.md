@@ -32,6 +32,6 @@ and `_src/check.py` fails a page without it. WordPress: same pattern in WPCode H
 
 ## Daily download limit (3 Dec 2026)
 `site/assets/ib-dl-limit.js` (loaded by `ib-footer.js` on all static pages) allows 10 file downloads per browser per day.
-After that a popup asks for an email, which unlocks 50 a day on that browser. Emails are stored by the WPCode PHP snippet
+After that a popup asks for an email, which unlocks 15 a day on that browser. Emails are stored by the WPCode PHP snippet
 "IB download leads (REST endpoint)" (id 21940) in the WP option `ib_dl_leads`; admins can read them at `/wp-json/ib/v1/leads`.
 GA4 events: `download_limit_reached`, `download_unlock`.

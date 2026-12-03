@@ -1,9 +1,9 @@
 /* instrumentationblog.in: daily download limit for free files (Excel, PDF, Word, ZIP).
-   10 free downloads per browser per day. An email unlocks 50 per day on that browser.
+   10 free downloads per browser per day. An email unlocks 15 per day on that browser.
    Emails go to /wp-json/ib/v1/lead (WPCode PHP snippet "IB download leads"). */
 (function () {
   if (window.__ibDlLimit) return; window.__ibDlLimit = 1;
-  var EXT = /\.(xlsx|xlsm|xls|pdf|zip|docx|csv)$/i, FREE = 10, MORE = 50, KEY = 'ib_dl';
+  var EXT = /\.(xlsx|xlsm|xls|pdf|zip|docx|csv)$/i, FREE = 10, MORE = 15, KEY = 'ib_dl';
 
   function today() { var d = new Date(); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); }
   function load() {
