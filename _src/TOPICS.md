@@ -73,10 +73,10 @@ Add new topics anywhere; keep slugs unique and blog slugs from _src/blog_slugs.t
 - [x] dp-transmitter | Differential Pressure Transmitter | Pressure | differential-pressure-transmitter-working-principle
 - [x] ph-sensor | pH Sensor | Analytical | what-is-ph-sensor-how-does-it-work
 - [x] averaging-pitot-tube | Averaging Pitot Tube | Flow | averaging-pitot-tube-working-principle
-- [ ] bubbler-level | Bubbler Level Measurement | Level | bubbler-level-measurement-purge
-- [ ] diaphragm-actuator | Diaphragm Actuator | Control Valve | diaphragm-actuator-vs-piston-actuator
-- [ ] conductivity-sensor | Conductivity Sensor | Analytical | conductivity-sensor-working
-- [ ] capacitive-pressure-sensor | Capacitive Pressure Sensor | Pressure | piezoresistive-vs-capacitive-pressure-sensor
+- [x] bubbler-level | Bubbler Level Measurement | Level | bubbler-level-measurement-purge
+- [x] diaphragm-actuator | Diaphragm Actuator | Control Valve | diaphragm-actuator-vs-piston-actuator
+- [x] conductivity-sensor | Conductivity Sensor | Analytical | conductivity-sensor-working
+- [x] capacitive-pressure-sensor | Capacitive Pressure Sensor | Pressure | piezoresistive-vs-capacitive-pressure-sensor
 - [ ] thermistor | NTC Thermistor | Temperature | ntc-ptc-thermistor-working
 - [ ] v-cone-flow-meter | V Cone Flow Meter | Flow | v-cone-flow-meter-working-principle
 - [ ] magnetostrictive-level | Magnetostrictive Level Transmitter | Level | magnetostrictive-level-transmitter-working
