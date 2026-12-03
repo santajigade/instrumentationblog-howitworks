@@ -37,3 +37,4 @@ def no_hyphen_check(htmltext,where):
     hy=[w for w in re.findall(r'\b\w+-\w+\b',vis) if not re.match(r'^(ca|pub)$',w)]
     if bad: print('DASH',where,bad[:5])
     if hy: print('HYPHEN',where,sorted(set(hy))[:12])
+    return bad+hy

@@ -1,3 +1,6 @@
+# LEGACY one time builder for the first 10 tools (27 Nov 2026). DO NOT RUN AGAIN: it would overwrite
+# pages that daily_build.py has patched since. New tools go through daily_build.py.
+import sys; sys.exit('build.py is legacy, use daily_build.py') if __name__=='__main__' and '--force' not in sys.argv else None
 import os, re, json, html as H, datetime, warnings
 warnings.filterwarnings('ignore')
 from page import *
@@ -27,7 +30,7 @@ SECTXT={
 def sec_page(k):
     s=SECINFO[k];T=SECTXT[k];url=f'{BASE}/tools/{k}/';l,d,b=s['col']
     cards=''.join(f'<a class="ibx-card" style="--l:{l};--d:{d};--b:{b}" href="{url}{t["slug"]}/"><span class="ibx-h">{t["h1"]}</span><span class="ibx-s">{t["short"]}</span></a>' for t in ALL[k])
-    extra=''.join(sec_card(x,counts[x]) for x in SECINFO if x!=k)
+    extra=''.join(sec_card(x,counts[x]) for x in NEWKEYS if x!=k)
     faq=[(f'Are these {s["name"].lower()} free?','Yes. Every tool on instrumentationblog.in is free, runs in your browser and needs no sign up.'),
          ('Which standards are the tools based on?','Each tool names its source, such as NEC Chapter 9, IEEE C37.2, ASHRAE Fundamentals or ISO 898 1. Always confirm critical work against the current edition of the standard.')]
     ld={"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":BASE+"/"},{"@type":"ListItem","position":2,"name":"Tools","item":BASE+"/tools/"},{"@type":"ListItem","position":3,"name":s['name'],"item":url}]},
@@ -54,15 +57,15 @@ for k,tools in ALL.items():
 hub=open('../../_static/tools/index.html').read()
 hub=nav_add(hub)
 i=hub.find('<a class="ibx-card"',hub.find('<h2>Tool Sections</h2>')); j=hub.find('</div></section>',i)
-if '/tools/digital-logic/"' not in hub[i:j]: hub=hub[:j]+''.join(sec_card(k,counts[k]) for k in SECINFO)+hub[j:]
+if '/tools/digital-logic/"' not in hub[i:j]: hub=hub[:j]+''.join(sec_card(k,counts[k]) for k in NEWKEYS)+hub[j:]
 # chips + groups
 add_n=sum(counts.values())
 def bump(m): return m.group(1)+str(int(m.group(2))+add_n)+m.group(3)
 if 'data-t="Digital Logic Tools"' not in hub:
-    chips=''.join(f'<button type="button" class="ibx-chip" style="--l:{SECINFO[k]["col"][0]};--d:{SECINFO[k]["col"][1]};--b:{SECINFO[k]["col"][2]}" data-t="{SECINFO[k]["name"]}">{SECINFO[k]["name"]}<b>{counts[k]}</b></button>' for k in SECINFO)
+    chips=''.join(f'<button type="button" class="ibx-chip" style="--l:{SECINFO[k]["col"][0]};--d:{SECINFO[k]["col"][1]};--b:{SECINFO[k]["col"][2]}" data-t="{SECINFO[k]["name"]}">{SECINFO[k]["name"]}<b>{counts[k]}</b></button>' for k in NEWKEYS)
     a=hub.find('</div><div class="ibx-none" id="ibx-none">'); hub=hub[:a]+chips+hub[a:]
     grps=''
-    for k in SECINFO:
+    for k in NEWKEYS:
         l,d,b=SECINFO[k]['col'];nmx=SECINFO[k]['name']
         grps+=f'<div class="ibx-grp" data-t="{nmx}" style="--l:{l};--d:{d};--b:{b}"><h3 class="ibx-gh">{nmx}<small>{counts[k]}</small></h3><div class="ibx-grid">'+''.join(f'<a class="ibx-card" style="--l:{l};--d:{d};--b:{b}" href="{BASE}/tools/{k}/{t["slug"]}/" data-t="{nmx}" data-s="{H.escape((t["h1"]+" "+t["short"]).lower())}"><span class="ibx-h">{t["h1"]}</span><span class="ibx-s">{t["short"]}</span></a>' for t in ALL[k])+'</div></div>'
     # insert groups at start of list
