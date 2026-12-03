@@ -1,6 +1,7 @@
 /* instrumentationblog.in: daily download limit for free files (Excel, PDF, Word, ZIP).
    10 free downloads per browser per day. An email unlocks 15 per day on that browser.
-   Emails go to /wp-json/ib/v1/lead (WPCode PHP snippet "IB download leads"). */
+   The email is confirmed with a 6 digit code sent by /wp-json/ib/v1/lead/start and checked by /lead/verify
+   (WPCode PHP snippet "IB download leads", id 21940). */
 (function () {
   if (window.__ibDlLimit) return; window.__ibDlLimit = 1;
   var EXT = /\.(xlsx|xlsm|xls|pdf|zip|docx|csv)$/i, FREE = 10, MORE = 15, KEY = 'ib_dl';
@@ -31,42 +32,79 @@
     '.ibdl small{display:block;color:#64748b;font-size:14px;margin-top:10px}.ibdl .err{color:#b91c1c;font-size:15px;min-height:20px}' +
     '.ibdl .hp{position:absolute;left:-9999px}';
 
+  function post(path, data) {
+    return fetch('/wp-json/ib/v1/lead/' + path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) })
+      .then(function (r) { return r.json().then(function (j) { if (!r.ok) throw new Error((j && j.message) || 'Something went wrong. Please try again.'); return j; }); });
+  }
+
   function modal(href, s) {
     if (document.querySelector('.ibdl-bg')) return;
-    var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
+    var st = document.createElement('style'); st.textContent = css + '.ibdl .lnk{background:none;color:#0b5cad;width:auto;padding:0;font-size:15px;font-weight:400;text-decoration:underline;margin-top:10px}.ibdl input.code{letter-spacing:8px;font-size:22px;text-align:center}'; document.head.appendChild(st);
     var bg = document.createElement('div'); bg.className = 'ibdl-bg';
-    var unlocked = !!s.e;
-    bg.innerHTML = unlocked
-      ? '<div class="ibdl" role="dialog" aria-modal="true"><button class="x" aria-label="Close">×</button><h3>Daily download limit reached</h3>' +
-        '<p>You have downloaded ' + MORE + ' files today. Please come back tomorrow for more free templates and sheets.</p><button class="ok">OK</button></div>'
-      : '<div class="ibdl" role="dialog" aria-modal="true"><button class="x" aria-label="Close">×</button><h3>You have used today\'s ' + FREE + ' free downloads</h3>' +
-        '<p>Enter your email to unlock up to ' + MORE + ' downloads a day on this browser. Your download starts right away.</p>' +
-        '<form novalidate><input type="email" name="email" placeholder="you@company.com" required autocomplete="email">' +
-        '<input class="hp" type="text" name="website" tabindex="-1" autocomplete="off"><div class="err"></div>' +
-        '<button type="submit">Unlock and download</button></form>' +
-        '<small>We may email you new free guides and tools now and then. No spam, unsubscribe anytime. See our <a href="/privacy-policy/" target="_blank">privacy policy</a>.</small></div>';
+    var file = href.split('/').pop();
+    if (s.e) {
+      bg.innerHTML = '<div class="ibdl" role="dialog" aria-modal="true"><button class="x" aria-label="Close">×</button><h3>Daily download limit reached</h3>' +
+        '<p>You have downloaded ' + MORE + ' files today. Please come back tomorrow for more free templates and sheets.</p><button class="ok">OK</button></div>';
+    } else {
+      bg.innerHTML = '<div class="ibdl" role="dialog" aria-modal="true"><button class="x" aria-label="Close">×</button><div class="body"></div></div>';
+    }
     document.body.appendChild(bg);
     function close() { bg.remove(); }
     bg.addEventListener('click', function (e) { if (e.target === bg || e.target.className === 'x' || e.target.className === 'ok') close(); });
     document.addEventListener('keydown', function k(e) { if (e.key === 'Escape') { close(); document.removeEventListener('keydown', k); } });
-    var f = bg.querySelector('form'); if (!f) return;
-    var inp = f.querySelector('input[type=email]'), err = f.querySelector('.err'), btn = f.querySelector('button');
-    setTimeout(function () { inp.focus(); }, 50);
-    f.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var email = inp.value.trim();
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { err.textContent = 'Please enter a valid email address.'; return; }
-      btn.disabled = true; btn.textContent = 'Unlocking...'; err.textContent = '';
-      fetch('/wp-json/ib/v1/lead', { method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email: email, website: f.website.value, page: location.pathname, file: href.split('/').pop() }) })
-        .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
-        .then(function (res) {
-          if (!res.ok) throw new Error((res.j && res.j.message) || 'Something went wrong. Please try again.');
-          s.e = 1; s.n = (s.n || 0) + 1; save(s); ga('download_unlock', { file_name: href.split('/').pop() });
-          close(); start(href);
-        })
-        .catch(function (x) { btn.disabled = false; btn.textContent = 'Unlock and download'; err.textContent = x.message || 'Something went wrong. Please try again.'; });
-    });
+    if (s.e) return;
+    var box = bg.querySelector('.body'), email = '';
+
+    function stepEmail() {
+      box.innerHTML = '<h3>You have used today\'s ' + FREE + ' free downloads</h3>' +
+        '<p>Enter your email and we will send you a 6 digit code. The code unlocks up to ' + MORE + ' downloads a day on this browser.</p>' +
+        '<form novalidate><input type="email" name="email" placeholder="you@company.com" required autocomplete="email">' +
+        '<input class="hp" type="text" name="website" tabindex="-1" autocomplete="off"><div class="err"></div>' +
+        '<button type="submit">Send code</button></form>' +
+        '<small>We may email you new free guides and tools now and then. No spam, unsubscribe anytime. See our <a href="/privacy-policy/" target="_blank">privacy policy</a>.</small>';
+      var f = box.querySelector('form'), inp = f.email, err = f.querySelector('.err'), btn = f.querySelector('button');
+      inp.value = email; setTimeout(function () { inp.focus(); }, 50);
+      f.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var v = inp.value.trim().toLowerCase();
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) { err.textContent = 'Please enter a valid email address.'; return; }
+        btn.disabled = true; btn.textContent = 'Sending code...'; err.textContent = '';
+        post('start', { email: v, website: f.website.value, page: location.pathname, file: file })
+          .then(function () { email = v; ga('download_code_sent', { file_name: file }); stepCode(); })
+          .catch(function (x) { btn.disabled = false; btn.textContent = 'Send code'; err.textContent = x.message; });
+      });
+    }
+
+    function stepCode() {
+      box.innerHTML = '<h3>Check your email</h3>' +
+        '<p>We sent a 6 digit code to <strong></strong>. Enter it below to unlock your download. Please also check your spam folder.</p>' +
+        '<form novalidate><input class="code" type="text" name="code" inputmode="numeric" maxlength="6" autocomplete="one-time-code" placeholder="000000">' +
+        '<div class="err"></div><button type="submit">Verify and download</button></form>' +
+        '<button class="lnk resend" type="button">Send a new code</button> &nbsp; <button class="lnk change" type="button">Change email</button>';
+      box.querySelector('p strong').textContent = email;
+      var f = box.querySelector('form'), inp = f.code, err = f.querySelector('.err'), btn = f.querySelector('button');
+      setTimeout(function () { inp.focus(); }, 50);
+      inp.addEventListener('input', function () { inp.value = inp.value.replace(/\D/g, '').slice(0, 6); });
+      box.querySelector('.change').addEventListener('click', stepEmail);
+      box.querySelector('.resend').addEventListener('click', function () {
+        var b = this; b.disabled = true; err.textContent = 'Sending a new code...';
+        post('start', { email: email, website: '', page: location.pathname, file: file })
+          .then(function () { err.textContent = 'A new code has been sent.'; setTimeout(function () { b.disabled = false; }, 30000); })
+          .catch(function (x) { err.textContent = x.message; b.disabled = false; });
+      });
+      f.addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (inp.value.length !== 6) { err.textContent = 'Please enter the 6 digit code from the email.'; return; }
+        btn.disabled = true; btn.textContent = 'Checking...'; err.textContent = '';
+        post('verify', { email: email, code: inp.value })
+          .then(function () {
+            s.e = 1; s.n = (s.n || 0) + 1; save(s); ga('download_unlock', { file_name: file });
+            close(); start(href);
+          })
+          .catch(function (x) { btn.disabled = false; btn.textContent = 'Verify and download'; err.textContent = x.message; });
+      });
+    }
+    stepEmail();
   }
 
   document.addEventListener('click', function (e) {

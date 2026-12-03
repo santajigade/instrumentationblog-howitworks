@@ -35,3 +35,6 @@ and `_src/check.py` fails a page without it. WordPress: same pattern in WPCode H
 After that a popup asks for an email, which unlocks 15 a day on that browser. Emails are stored by the WPCode PHP snippet
 "IB download leads (REST endpoint)" (id 21940) in the WP option `ib_dl_leads`; admins can read them at `/wp-json/ib/v1/leads`.
 GA4 events: `download_limit_reached`, `download_unlock`.
+Update 3 Dec 2026: unlock now needs a 6 digit code emailed to the visitor (endpoints `/ib/v1/lead/start` and `/ib/v1/lead/verify`;
+code valid 15 minutes, 5 tries, max 3 codes per email and 6 per network an hour). Email checks: format, typos, fake and temporary
+domains, MX record. Unlock gives 15 downloads a day. Snippet source: `_wp/ib_leads_snippet.php`.
