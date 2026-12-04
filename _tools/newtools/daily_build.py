@@ -36,7 +36,8 @@ def main(mods):
         rel=f'tools/{k}/index.html'; sp=rd(src(rel))
         a0=sp.find('<h2>All '+name+'</h2>'); region=sp[a0:sp.find('</section>',a0)]
         g,j=grid_bounds(sp,'<h2>All '+name+'</h2>',last=True)
-        sib=[dict(slug=m.group(3),h1=m.group(4),short=m.group(5)) for m in CARD.finditer(region) if m.group(3)!=T['slug']]
+        nh=lambda x: re.sub(r'(?<=\w)-(?=\w)',' ',x)  # older cards may carry standard numbers like 60204-1
+        sib=[dict(slug=m.group(3),h1=nh(m.group(4)),short=nh(m.group(5))) for m in CARD.finditer(region) if m.group(3)!=T['slug']]
         assert sib, 'no sibling tools found for '+k
         if f'/tools/{k}/{T["slug"]}/"' not in region:
             styles=[m.group(1) for m in CARD.finditer(region)]
