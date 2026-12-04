@@ -102,10 +102,9 @@ HUB_OF = {
 }
 
 POSTS = [
-    ('crystal-load-capacitance-calculation', 'Crystal Load Capacitance', 'Calculator & Solved Example', 'Electronic Components', ['Pierce', 'Load caps', 'ppm'], 'pcb', None),
-    ('johnson-counter-working-truth-table', 'Johnson Counter', 'Working, Truth Table & Calculator', 'Digital Electronics', ['Twisted ring', '2N states', 'Lock out'], 'binary', None),
-    ('gain-bandwidth-product-op-amp', 'Gain Bandwidth Product', 'Formula, Calculator & Example', 'Analog Electronics', ['GBW', 'Noise Gain', 'Slew Rate'], 'opamp', None),
-    ('thermopile-sensor-working-principle', 'Thermopile Sensor', 'Working Principle, Formula & Calculator', 'Electronic Sensors', ['Seebeck', 'NTC', 'Emissivity'], 'rtd', None),
+    ('resistor-power-rating-calculation', 'Resistor Power Rating', 'Calculator, Formula & Solved Example', 'Electronics Fundamentals', ['P = I²R', '2x margin', 'Derating'], 'power', None),
+    ('rise-time-and-bandwidth', 'Rise Time and Bandwidth', 'Formula, Calculator & Example', 'PCB Design & Signal Integrity', ['0.35 rule', 'Knee freq', 'Scope BW'], 'pcb', None),
+    ('full-wave-controlled-rectifier-midpoint', 'Full Wave Controlled Rectifier', 'Formula, Working & Calculator', 'Power Electronics & Protection', ['2 SCRs', 'Midpoint', 'PIV 2Vm'], 'diode', None),
 ]
 
 if __name__ == '__main__':
