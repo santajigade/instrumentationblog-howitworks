@@ -1,0 +1,22 @@
+{
+ "slug": "cold-junction-compensation-in-thermocouple",
+ "reason": "Figure 1 used 3.000 mV as the 75 C difference while the example said 3.000 mV = 72.4 C; NIST Type K: E(100)=4.096, so 3.096 mV, and 3.000 mV = 73.6 C, 2.000 mV = 49.4 C",
+ "pairs": [
+  [
+   "3.000 mV on Type K table = 72.4°C (approximately)",
+   "3.000 mV on Type K table = 73.6°C (approximately)"
+  ],
+  [
+   "True process temperature T_hot = 72.4°C",
+   "True process temperature T_hot = 73.6°C"
+  ],
+  [
+   "2.000 mV would have read as 48.9°C. Error = 23.5°C.",
+   "2.000 mV would have read as 49.4°C. Error = 24.2°C."
+  ],
+  [
+   "Lookup(3.000+1.000) = 100°C",
+   "Lookup(3.096+1.000) = 100°C"
+  ]
+ ]
+}

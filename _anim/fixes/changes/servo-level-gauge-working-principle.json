@@ -1,0 +1,26 @@
+{
+ "slug": "servo-level-gauge-working-principle",
+ "reason": "density example gave 1019 kg/m3 from 0.04 N, which computes to 101.9; 0.4 N gives 1019. Null balance directions were reversed: higher buoyancy means the motor raises the displacer (textbook)",
+ "pairs": [
+  [
+   "&Delta;F = 0.04 N",
+   "&Delta;F = 0.4 N"
+  ],
+  [
+   "&rho; = 0.04 / (9.81",
+   "&rho; = 0.4 / (9.81"
+  ],
+  [
+   "id=\"slg-df\" step=\"0.001\" value=\"0.04\"",
+   "id=\"slg-df\" step=\"0.001\" value=\"0.4\""
+  ],
+  [
+   "Error too low: buoyancy increased, motor lowers the displacer",
+   "Error too low: buoyancy increased, motor raises the displacer"
+  ],
+  [
+   "Error too high: buoyancy decreased, motor raises the displacer",
+   "Error too high: buoyancy decreased, motor lowers the displacer"
+  ]
+ ]
+}
