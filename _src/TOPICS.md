@@ -77,9 +77,9 @@ Add new topics anywhere; keep slugs unique and blog slugs from _src/blog_slugs.t
 - [x] diaphragm-actuator | Diaphragm Actuator | Control Valve | diaphragm-actuator-vs-piston-actuator
 - [x] conductivity-sensor | Conductivity Sensor | Analytical | conductivity-sensor-working
 - [x] capacitive-pressure-sensor | Capacitive Pressure Sensor | Pressure | piezoresistive-vs-capacitive-pressure-sensor
-- [ ] thermistor | NTC Thermistor | Temperature | ntc-ptc-thermistor-working
-- [ ] v-cone-flow-meter | V Cone Flow Meter | Flow | v-cone-flow-meter-working-principle
-- [ ] magnetostrictive-level | Magnetostrictive Level Transmitter | Level | magnetostrictive-level-transmitter-working
+- [x] thermistor | NTC Thermistor | Temperature | ntc-ptc-thermistor-working
+- [x] v-cone-flow-meter | V Cone Flow Meter | Flow | v-cone-flow-meter-working-principle
+- [x] magnetostrictive-level | Magnetostrictive Level Transmitter | Level | magnetostrictive-level-transmitter-working
 - [ ] globe-control-valve | Globe Control Valve | Control Valve | control-valve-body-types-globe-angle-rotary-three-way
 - [ ] zirconia-oxygen-analyzer | Zirconia Oxygen Analyzer | Analytical | zirconia-oxygen-analyzer-working-principle
 - [ ] diaphragm-seal | Diaphragm Seal | Pressure | what-is-a-diaphragm-seal
