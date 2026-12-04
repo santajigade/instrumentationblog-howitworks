@@ -1,0 +1,5 @@
+{
+ "slug": "cold-junction-compensation-in-thermocouple",
+ "question": "What Is Cold Junction Compensation in a Thermocouple?",
+ "body_html": "<p style=\"margin:0 0 8px;\">Cold junction compensation in a thermocouple adds back the EMF of the reference junction temperature, because a thermocouple only produces voltage for the difference between its hot and cold junctions.</p><p style=\"margin:0;\">Standard tables assume a 0°C cold junction. A CJC sensor such as an RTD or thermistor measures the terminal temperature, and the instrument applies <strong>E_total = E_meas + E_cold</strong>, then converts E_total back to temperature. Always add millivolts, never degrees, since sensitivity is not constant.</p>"
+}

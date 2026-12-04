@@ -1,0 +1,5 @@
+{
+ "slug": "plc-watchdog-timer-explained",
+ "question": "What Is a PLC Watchdog Timer?",
+ "body_html": "<p style=\"margin:0 0 8px;\">A PLC watchdog timer is a supervisory timer that checks how long each scan cycle takes. It resets at the start of every healthy scan.</p><p style=\"margin:0;\">If a scan runs longer than the configured watchdog timeout, because the program is stuck, looping or blocked, the controller declares a fault, forces outputs to a safe de energized state and stops program execution until someone intervenes. It runs in firmware or hardware, not in the user program.</p>"
+}

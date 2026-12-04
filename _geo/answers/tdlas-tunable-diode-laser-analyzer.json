@@ -1,0 +1,5 @@
+{
+ "slug": "tdlas-tunable-diode-laser-analyzer",
+ "question": "How Does a TDLAS Analyzer Work?",
+ "body_html": "<p style=\"margin:0 0 8px;\">A TDLAS analyzer scans a tunable diode laser across one absorption line of the target gas and calculates concentration from how much light a photodiode sees absorbed.</p><p style=\"margin:0;\"><strong>A = ln(I0 ÷ I) = k × C × L, so C = A ÷ (k × L)</strong>. Example: I0 = 1000 mV, I = 985 mV, k = 0.0025, L = 2 m gives A = 0.01511 and C = 3.02 %. Firmware compensates k for gas temperature and pressure.</p>"
+}

@@ -1,0 +1,5 @@
+{
+ "slug": "how-to-tune-a-pid-controller",
+ "question": "How to Tune a PID Controller?",
+ "body_html": "<p style=\"margin:0 0 8px;\">To tune a PID controller, first prove the loop works in manual, then adjust P for speed of response, I to remove offset and D to reduce overshoot.</p><p style=\"margin:0;\">Before tuning, verify the sensor reading, stroke the valve from 0 to 100 percent, confirm direct or reverse action and note how fast the process responds. Check whether your controller uses gain or proportional band, since <strong>Kp = 100 ÷ PB</strong>, so a PB of 50 percent equals a gain of 2.</p>"
+}

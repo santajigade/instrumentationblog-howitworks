@@ -1,0 +1,5 @@
+{
+ "slug": "hardware-fault-tolerance-sff-iec-61508",
+ "question": "What Is Hardware Fault Tolerance in a Safety Instrumented System?",
+ "body_html": "<p style=\"margin:0 0 8px;\">Hardware fault tolerance (HFT) is the number of dangerous hardware faults a subsystem can suffer while still performing its safety function, so HFT 0 means one dangerous fault can disable it.</p><p style=\"margin:0;\">For MooN voting, <strong>HFT = N − M</strong>, so 1oo1 is HFT 0 and 1oo2 or 2oo3 is HFT 1. HFT and safe failure fraction set the minimum redundancy under IEC 61508 and IEC 61511. Example: λS 300, λDD 450 and λDU 50 FIT give SFF = 750 ÷ 800 = 93.75 percent.</p>"
+}

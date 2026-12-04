@@ -1,0 +1,5 @@
+{
+ "slug": "cable-sizing-motor-feeders",
+ "question": "How Do You Size a Cable for a Motor Feeder?",
+ "body_html": "<p style=\"margin:0 0 8px;\">Cable sizing for motor feeders follows five IEC 60364 steps, and the cable must pass both the derated ampacity check and the voltage drop check.</p><ol style=\"margin:0 0 0 20px;\"><li>Find FLC = P ÷ (√3 × V × pf × η)</li><li>Design current = 1.25 × FLC</li><li>Find derating factors Ca and Cg</li><li>Pick a cable with Iz × Ca × Cg ≥ design current</li><li>Check voltage drop is within 5%</li></ol><p style=\"margin:0;\">Example: a 22 kW, 415 V motor has FLC 39.1 A and design current 48.9 A.</p>"
+}

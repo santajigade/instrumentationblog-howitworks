@@ -1,0 +1,5 @@
+{
+ "slug": "multivariable-transmitter-working",
+ "question": "How Does a Multivariable Transmitter Work?",
+ "body_html": "<p style=\"margin:0 0 8px;\">A multivariable transmitter measures differential pressure and static pressure in one sensor module, reads process temperature from an external RTD, and calculates compensated mass flow in the field.</p><p style=\"margin:0;\"><strong>Qtrue = Qread × √((P ÷ Pd) × (Td ÷ T))</strong>. Example: design 10 bar abs and 300 K, actual 8 bar abs and 320 K, Qread 1000 Nm³/h gives factor √(0.8 × 0.9375) = 0.866, so Qtrue = 866 Nm³/h. One device replaces three transmitters and a flow computer.</p>"
+}

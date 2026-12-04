@@ -1,0 +1,5 @@
+{
+ "slug": "dcs-components-es-os-as",
+ "question": "What Is the Difference Between ES, OS and AS in a DCS?",
+ "body_html": "<p style=\"margin:0;\">DCS components ES, OS and AS are the Engineering Station, Operating Station and Automation Station, each with a separate role in the control system.</p><table style=\"width:100%;border-collapse:collapse;margin:8px 0 4px;font-size:16px;\"><tr style=\"background:#1a2b4a;color:#fff;\"><th style=\"padding:8px;text-align:left;\">Component</th><th style=\"padding:8px;text-align:left;\">Role</th></tr><tr style=\"background:#eef4fb;\"><td style=\"padding:8px;\">Engineering Station (ES)</td><td style=\"padding:8px;\">Configures hardware, programs logic, sets ranges and tunes PID, then downloads to the AS</td></tr><tr style=\"background:#fff;\"><td style=\"padding:8px;\">Operating Station (OS)</td><td style=\"padding:8px;\">Operator HMI for monitoring, alarms, trends and manual actions</td></tr><tr style=\"background:#eef4fb;\"><td style=\"padding:8px;\">Automation Station (AS)</td><td style=\"padding:8px;\">Controller that executes PID, interlocks and sequences in real time</td></tr></table>"
+}

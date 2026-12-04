@@ -1,0 +1,5 @@
+{
+ "slug": "sil-verification",
+ "question": "What Is SIL Verification?",
+ "body_html": "<p style=\"margin:0 0 8px;\">SIL verification is the IEC 61511 design phase that proves, with real failure rate data, that a safety instrumented function meets its assigned SIL target.</p><ol style=\"margin:0 0 0 20px;\"><li>Confirm the target SIL from the risk analysis or LOPA</li><li>Classify devices as Type A or Type B and gather failure rates</li><li>Split failures into safe, dangerous detected and dangerous undetected</li><li>Check hardware fault tolerance, voting and architectural constraints</li><li>Calculate PFDavg per subsystem, sum them and compare with the SIL table</li></ol>"
+}

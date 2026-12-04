@@ -1,0 +1,5 @@
+{
+ "slug": "spurious-trip-rate-sis-mttfs",
+ "question": "What Is Spurious Trip Rate in a Safety Instrumented System?",
+ "body_html": "<p style=\"margin:0 0 8px;\">Spurious trip rate (STR) is the expected frequency at which a safety instrumented function shuts down the process when no real demand exists. It is driven by safe failures.</p><p style=\"margin:0;\"><strong>MTTFS = 1 ÷ (STR × 8760) years</strong>. For 1oo1, STR ≈ λS, so λS = 0.000002 per hour gives MTTFS of about 57.1 years. 1oo2 doubles false trips (2λS), while 2oo3 (6λS² × MTTR) balances safety and availability.</p>"
+}

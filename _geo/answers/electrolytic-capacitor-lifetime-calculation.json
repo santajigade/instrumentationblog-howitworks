@@ -1,0 +1,5 @@
+{
+ "slug": "electrolytic-capacitor-lifetime-calculation",
+ "question": "How Do You Calculate Electrolytic Capacitor Lifetime?",
+ "body_html": "<p style=\"margin:0 0 8px;\">Electrolytic capacitor lifetime is calculated with the 10 °C rule: life doubles for every 10 °C drop in core temperature and halves for every 10 °C rise.</p><p style=\"margin:0;\"><strong>Lx = L0 × 2^((T0 − Tx) ÷ 10)</strong>, where Tx is ambient plus ripple self heating. Example: a 2000 h, 105 °C part at 55 °C ambient with a 5 °C ripple rise runs at 60 °C, so Lx = 2000 × 22.63 = 45255 h, about 5.2 years.</p>"
+}
