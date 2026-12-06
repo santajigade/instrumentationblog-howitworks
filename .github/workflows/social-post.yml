@@ -40,8 +40,11 @@ jobs:
 
       - name: Check the video URL is live
         run: |
+          set -o pipefail
           echo "Checking ${{ steps.data.outputs.video_url }}"
-          curl -sf -I "${{ steps.data.outputs.video_url }}" | head -20
+          curl -sf -I -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" \
+            "${{ steps.data.outputs.video_url }}" | tee /tmp/head.txt | head -20
+          grep -qi '^HTTP/[0-9.]* 200' /tmp/head.txt
 
       - name: Stop here if check_only
         if: ${{ inputs.check_only == true || inputs.check_only == 'true' }}
