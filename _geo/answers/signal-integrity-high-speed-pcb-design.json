@@ -1,0 +1,5 @@
+{
+ "slug": "signal-integrity-high-speed-pcb-design",
+ "question": "What Are the Key Signal Integrity Rules in High Speed PCB Design?",
+ "body_html": "<p style=\"margin:0 0 8px;\">Signal integrity in high speed PCB design is the ability of a signal to reach its receiver without distortion, noise or timing errors. Rise time, not clock frequency, decides when a board is high speed: <strong>F knee = 0.35 ÷ Tr</strong>, so a 1 ns edge has energy up to 350 MHz.</p><p style=\"margin:0;\">Key rules: controlled impedance (50 Ω single ended, 90 or 100 Ω differential), unbroken return path under each trace, 3W spacing against crosstalk, close decoupling and matched differential pairs.</p>"
+}

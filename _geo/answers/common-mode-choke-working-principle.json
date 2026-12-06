@@ -1,0 +1,5 @@
+{
+ "slug": "common-mode-choke-working-principle",
+ "question": "How Does a Common Mode Choke Work?",
+ "body_html": "<p style=\"margin:0 0 8px;\">A common mode choke is a two winding inductor on a shared magnetic core that blocks noise flowing the same direction on both wires while passing the wanted signal almost untouched.</p><p style=\"margin:0;\">The differential signal flows opposite ways in the two windings, so its magnetic fields cancel in the core and see near zero impedance. Common mode noise flows the same way on both wires, so its fields add and meet a high impedance. It is usually paired with Y capacitors, and often an X capacitor, in an EMI filter.</p>"
+}

@@ -1,0 +1,5 @@
+{
+ "slug": "plc-fifo-lifo-instructions",
+ "question": "What Is a FIFO in PLC Programming?",
+ "body_html": "<p style=\"margin:0 0 8px;\">A PLC FIFO is a first in, first out queue built from an array, where the oldest value loaded is always the first one unloaded. It remembers part numbers, recipe codes or reject flags until a later station needs them.</p><p style=\"margin:0;\">In Rockwell controllers, FFL loads a value on each false to true rung transition and FFU unloads the oldest one, using a CONTROL tag, Length and Position. LFL and LFU build the opposite LIFO stack, where the newest value comes back first.</p>"
+}

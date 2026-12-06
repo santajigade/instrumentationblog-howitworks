@@ -1,0 +1,5 @@
+{
+ "slug": "per-unit-system-power-system",
+ "question": "What Is the Per Unit System in Power Systems?",
+ "body_html": "<p style=\"margin:0 0 8px;\">The per unit system in power systems expresses voltages, currents, powers and impedances as the ratio of actual value to a chosen base value, which removes transformer ratios from network and fault calculations.</p><p style=\"margin:0;\">Choose base MVA and base kV, then <strong>Z base = kV² ÷ MVA</strong> and <strong>Z pu new = Z pu old × (MVA new ÷ MVA old) × (kV old ÷ kV new)²</strong>. A 10 MVA transformer with 8 percent impedance becomes 0.08 × 100 ÷ 10 = 0.8 pu on a 100 MVA base.</p>"
+}

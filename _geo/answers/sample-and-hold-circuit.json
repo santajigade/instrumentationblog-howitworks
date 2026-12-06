@@ -1,0 +1,5 @@
+{
+ "slug": "sample-and-hold-circuit",
+ "question": "What Is a Sample and Hold Circuit and How Does It Work?",
+ "body_html": "<p style=\"margin:0 0 8px;\">A sample and hold circuit tracks an input voltage and, on command, freezes it on a capacitor so an ADC can convert a constant value. It uses an analog switch, a hold capacitor and two buffers.</p><p style=\"margin:0 0 8px;\"><strong>Acquisition time t = R × C × ln(2^(N+1))</strong>; <strong>droop ΔV = I leakage × t hold ÷ C</strong></p><p style=\"margin:0;\">Example: R = 200 Ω, C = 1 nF, N = 12 bits gives t = 0.2 µs × 9.01 = 1.80 µs.</p>"
+}

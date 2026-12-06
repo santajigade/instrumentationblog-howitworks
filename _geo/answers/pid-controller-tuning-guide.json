@@ -1,0 +1,5 @@
+{
+ "slug": "pid-controller-tuning-guide",
+ "question": "How to Tune a PID Controller?",
+ "body_html": "<p style=\"margin:0 0 8px;\">PID controller tuning is a systematic procedure that sets Kp, Ki and Kd from the measured process dynamics instead of by guesswork:</p><ol style=\"margin:0 0 0 20px;\"><li>Identify the process, usually as a FOPDT model with gain, time constant and dead time.</li><li>Pick a tuning rule such as Ziegler Nichols, Cohen Coon or IMC.</li><li>Calculate the settings, for example closed loop Ziegler Nichols PID: <strong>Kp = 0.6 Ku, Ti = Pu ÷ 2, Td = Pu ÷ 8</strong>.</li><li>Verify on a step response.</li><li>Fine tune in the field.</li></ol>"
+}

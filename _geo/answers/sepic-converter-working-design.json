@@ -1,0 +1,5 @@
+{
+ "slug": "sepic-converter-working-design",
+ "question": "How Does a SEPIC Converter Work and How to Calculate Duty Cycle?",
+ "body_html": "<p style=\"margin:0 0 8px;\">A SEPIC converter is a DC to DC converter whose positive output can be above, below or equal to its input. It adds a second inductor and a series coupling capacitor to a boost stage.</p><p style=\"margin:0 0 8px;\"><strong>D = (Vout + Vf) ÷ (Vin + Vout + Vf)</strong></p><p style=\"margin:0;\">Example: Vin = 9 V, Vout = 12 V and Vf = 0.5 V give D = 12.5 ÷ 21.5 = 0.581, so 58.1 percent. Ignoring Vf, D = 0.5 gives Vout equal to Vin.</p>"
+}

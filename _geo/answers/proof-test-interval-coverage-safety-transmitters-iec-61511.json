@@ -1,0 +1,5 @@
+{
+ "slug": "proof-test-interval-coverage-safety-transmitters-iec-61511",
+ "question": "How Do Proof Test Interval and Coverage Affect PFD avg?",
+ "body_html": "<p style=\"margin:0 0 8px;\">Proof test interval and coverage set the PFD avg of a safety transmitter, because each proof test finds dangerous undetected failures.</p><p style=\"margin:0;\">For a 1oo1 component with a perfect test, <strong>PFD avg = λDU × Ti ÷ 2</strong>. With coverage below 100 percent, <strong>PFD avg = PTC × (λDU × Ti ÷ 2) + (1 − PTC) × λDU × TL ÷ 2</strong>, where TL is the useful life. Shortening the interval lowers PFD avg.</p>"
+}

@@ -1,0 +1,5 @@
+{
+ "slug": "safety-plc-sil-3-controller",
+ "question": "What Is a Safety PLC and How Does It Reach SIL 3?",
+ "body_html": "<p style=\"margin:0 0 8px;\">A safety PLC is a logic solver certified to IEC 61508, with self diagnostics, redundant processing and a defined safe state on any detected fault.</p><p style=\"margin:0 0 8px;\"><strong>PFDavg 1oo1 ≈ λDU × TI ÷ 2</strong> and <strong>PFDavg 1oo2 ≈ (λDU × TI)² ÷ 3</strong></p><p style=\"margin:0;\">Example: λDU = 0.000002 per hour and TI = 8760 h give 0.00876 for 1oo1 (SIL 2 band) and 0.000102 for 1oo2 (SIL 3 band), ignoring common cause failures.</p>"
+}

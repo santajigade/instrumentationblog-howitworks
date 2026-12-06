@@ -1,0 +1,5 @@
+{
+ "slug": "adc-working-principle-explained",
+ "question": "How Does an ADC Work?",
+ "body_html": "<p style=\"margin:0 0 8px;\">An ADC works by sampling a continuous analog voltage at discrete moments and then quantizing each sample to the nearest of 2^N digital codes, where N is the number of bits.</p><p style=\"margin:0 0 8px;\">By the Nyquist criterion, the sample rate must be at least twice the highest frequency in the input, or higher frequencies fold back as aliasing.</p><p style=\"margin:0;\"><strong>Ideal SNR = 6.02N + 1.76 dB</strong>. Example: a 12 bit ADC gives 6.02 × 12 + 1.76 = 73.98 dB.</p>"
+}

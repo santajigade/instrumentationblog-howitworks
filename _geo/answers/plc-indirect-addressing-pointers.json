@@ -1,0 +1,5 @@
+{
+ "slug": "plc-indirect-addressing-pointers",
+ "question": "What Is Indirect Addressing in a PLC?",
+ "body_html": "<p style=\"margin:0 0 8px;\">Indirect addressing in a PLC is a method where an instruction uses a memory location selected by the value of another register, called a pointer or index, instead of a fixed address.</p><p style=\"margin:0;\">As the index changes, the same rung reads word 0, then 1, then 2, so a few rungs can handle hundreds of recipes or records. Click PLCs use DS pointer registers, Productivity and Logix use Array[Index] tags, and Siemens offers variable array indexes and pointers. Always bounds check the index to avoid out of range faults.</p>"
+}

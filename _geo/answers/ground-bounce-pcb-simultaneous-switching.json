@@ -1,0 +1,5 @@
+{
+ "slug": "ground-bounce-pcb-simultaneous-switching",
+ "question": "What Is Ground Bounce in PCB Design?",
+ "body_html": "<p style=\"margin:0 0 8px;\">Ground bounce is a temporary shift of an IC's internal ground caused when switching current flows through the inductance of its ground pins, bond wires and vias, so quiet low outputs can briefly look high.</p><p style=\"margin:0;\"><strong>V = N × L × ΔI ÷ Δt</strong>: 8 outputs switching 20 mA each in 1 ns through 5 nH give about 0.8 V of bounce. Close decoupling, a solid ground plane and many ground vias reduce it.</p>"
+}

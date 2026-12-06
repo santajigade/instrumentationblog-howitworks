@@ -1,0 +1,5 @@
+{
+ "slug": "plc-diagnostic-status-bits",
+ "question": "What Are PLC Diagnostic and Status Bits?",
+ "body_html": "<p style=\"margin:0 0 8px;\">PLC diagnostic and status bits are internal flags that instructions and the processor set automatically, so ladder logic can detect faults and instruction states without extra hardware.</p><table style=\"width:100%;border-collapse:collapse;margin:8px 0 4px;font-size:16px;\"><tr style=\"background:#1a2b4a;color:#fff;\"><th style=\"padding:8px;text-align:left;\">Group</th><th style=\"padding:8px;text-align:left;\">Examples</th></tr><tr style=\"background:#eef4fb;\"><td style=\"padding:8px;\">Instruction bits</td><td style=\"padding:8px;\">EN, DN, TT, CU, CD, OV, UN</td></tr><tr style=\"background:#fff;\"><td style=\"padding:8px;\">Math bits</td><td style=\"padding:8px;\">Z, S, V, C</td></tr><tr style=\"background:#eef4fb;\"><td style=\"padding:8px;\">I/O module bits</td><td style=\"padding:8px;\">Module fault, missing, blown fuse</td></tr><tr style=\"background:#fff;\"><td style=\"padding:8px;\">System bits</td><td style=\"padding:8px;\">First scan S2:1/15, fault, run mode</td></tr></table>"
+}

@@ -1,0 +1,5 @@
+{
+ "slug": "substation-battery-sizing-ieee-485",
+ "question": "How Do You Size a Substation Battery Using IEEE 485?",
+ "body_html": "<p style=\"margin:0 0 8px;\">Substation battery sizing calculates the ampere hour capacity and cell count needed to carry every DC load in the duty cycle down to an end voltage, at the lowest temperature and at end of life, with a 1.25 aging factor.</p><p style=\"margin:0 0 8px;\"><strong>Cells = Maximum bus voltage ÷ Charging voltage per cell</strong></p><p style=\"margin:0;\">Example, 110 V DC: 121 ÷ 2.25 = 53.8, so use 53 cells. End voltage = 93.5 ÷ 53 = 1.76 V per cell.</p>"
+}

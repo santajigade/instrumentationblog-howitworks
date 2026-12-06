@@ -1,0 +1,5 @@
+{
+ "slug": "mos-gas-sensor-mq-series",
+ "question": "How Does a MOS Gas Sensor Work?",
+ "body_html": "<p style=\"margin:0 0 8px;\">A MOS gas sensor works as a chemiresistor: a heated tin dioxide layer loses resistance when reducing gases such as carbon monoxide, methane or LPG react with oxygen ions trapped on its surface.</p><p style=\"margin:0;\">In clean air the trapped oxygen gives a high resistance, R0. In gas, the sensor resistance Rs falls, and MQ series modules convert the ratio with the datasheet curve <strong>Rs/R0 = A × ppm to the power m</strong>. Calibrate R0 in clean air after warm up, because the result is only an approximate ppm value.</p>"
+}

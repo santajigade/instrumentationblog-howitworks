@@ -1,0 +1,5 @@
+{
+ "slug": "force-vs-override-in-safety-systems",
+ "question": "What Is the Difference Between Force and Override in a Safety System?",
+ "body_html": "<p style=\"margin:0 0 8px;\">Force vs override in safety systems comes down to where the signal change happens. A force changes a value directly in the I/O database, before the application logic sees it, and can apply to any I/O point.</p><p style=\"margin:0;\">An override works through a function block or logic path that was designed and studied in advance, so it only applies to signals the program was built to support. Because the logic is aware of an override, it is generally preferred for routine SIS maintenance.</p>"
+}

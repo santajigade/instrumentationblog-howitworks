@@ -1,0 +1,5 @@
+{
+ "slug": "motor-thermistor-protection-ptc-relay",
+ "question": "How Does Motor Thermistor Protection Work?",
+ "body_html": "<p style=\"margin:0 0 8px;\">Motor thermistor protection uses PTC thermistors embedded in the stator windings, monitored by a relay that trips the motor when the winding reaches its rated temperature limit.</p><p style=\"margin:0;\">A PTC sensor keeps a low, steady resistance until it nears its nominal response temperature (TNF), then its resistance rises very sharply. The sensors of all three phases are wired in series to the relay, so one hot sensor raises the loop resistance and opens the contactor coil circuit. Single sensors follow DIN 44081 and triple sets DIN 44082.</p>"
+}
