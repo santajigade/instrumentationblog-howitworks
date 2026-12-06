@@ -45,7 +45,8 @@ jobs:
 
       - name: Stop here if check_only
         if: ${{ inputs.check_only == true || inputs.check_only == 'true' }}
-        run: echo "check_only set: video URL confirmed live, not posting."
+        run: |
+          echo "check_only set: video URL confirmed live, not posting."
 
       - name: Build LinkedIn little-text escaped body and post to Make
         if: ${{ inputs.check_only != true && inputs.check_only != 'true' }}
