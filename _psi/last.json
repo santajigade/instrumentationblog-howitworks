@@ -1,14 +1,241 @@
 {
  "https://www.instrumentationblog.in/": {
-  "error": "HTTP Error 429: Too Many Requests"
+  "score": 0.67,
+  "lab": {
+   "first-contentful-paint": "1.0\u00a0s",
+   "largest-contentful-paint": "2.5\u00a0s",
+   "total-blocking-time": "4,080\u00a0ms",
+   "cumulative-layout-shift": "0.058",
+   "speed-index": "3.0\u00a0s"
+  },
+  "lcp_el": {
+   "type": "table",
+   "headings": [
+    {
+     "key": "node",
+     "valueType": "node",
+     "label": "Element"
+    }
+   ],
+   "items": [
+    {
+     "node": {
+      "type": "node",
+      "lhId": "page-0-H1",
+      "path": "1,HTML,1,BODY,0,DIV,0,DIV,0,DIV,1,H1",
+      "selector": "div.main-wrapper > div.main-content > div._83531b5bf32abb5b0656d0e6 > h1",
+      "boundingRect": {
+       "top": 128,
+       "bottom": 228,
+       "left": 16,
+       "right": 396,
+       "width": 380,
+       "height": 100
+      },
+      "snippet": "<h1>",
+      "nodeLabel": "www.instrumentationblog.in"
+     }
+    }
+   ]
+  },
+  "opps": [
+   [
+    "Avoid multiple page redirects",
+    "Est savings of 770\u00a0ms",
+    769.572
+   ],
+   [
+    "Reduce unused JavaScript",
+    "Est savings of 47\u00a0KiB",
+    300
+   ]
+  ],
+  "thirdparty": [
+   [
+    "cloudflare.com",
+    8,
+    1814
+   ]
+  ],
+  "bytes": "Total size was 2,209\u00a0KiB",
+  "tbt_main": "5.6\u00a0s"
  },
  "https://www.instrumentationblog.in/resistor-power-rating-calculation/": {
-  "error": "HTTP Error 429: Too Many Requests"
+  "score": 0.75,
+  "lab": {
+   "first-contentful-paint": "1.0\u00a0s",
+   "largest-contentful-paint": "2.3\u00a0s",
+   "total-blocking-time": "1,130\u00a0ms",
+   "cumulative-layout-shift": "0.006",
+   "speed-index": "1.0\u00a0s"
+  },
+  "lcp_el": {
+   "type": "table",
+   "headings": [
+    {
+     "key": "node",
+     "valueType": "node",
+     "label": "Element"
+    }
+   ],
+   "items": [
+    {
+     "node": {
+      "type": "node",
+      "lhId": "page-0-H1",
+      "path": "1,HTML,1,BODY,0,DIV,0,DIV,0,DIV,1,H1",
+      "selector": "div.main-wrapper > div.main-content > div._b64ee6ea547cdda8d2de89b7 > h1",
+      "boundingRect": {
+       "top": 128,
+       "bottom": 228,
+       "left": 16,
+       "right": 396,
+       "width": 380,
+       "height": 100
+      },
+      "snippet": "<h1>",
+      "nodeLabel": "www.instrumentationblog.in"
+     }
+    }
+   ]
+  },
+  "opps": [
+   [
+    "Avoid multiple page redirects",
+    "Est savings of 780\u00a0ms",
+    778.183
+   ],
+   [
+    "Reduce unused JavaScript",
+    "Est savings of 46\u00a0KiB",
+    300
+   ]
+  ],
+  "thirdparty": [
+   [
+    "cloudflare.com",
+    0,
+    1827
+   ]
+  ],
+  "bytes": "Total size was 2,219\u00a0KiB",
+  "tbt_main": "1.9\u00a0s"
  },
  "https://www.instrumentationblog.in/tools/digital-logic/logic-gates-truth-table/": {
-  "error": "HTTP Error 429: Too Many Requests"
+  "score": 0.77,
+  "lab": {
+   "first-contentful-paint": "1.0\u00a0s",
+   "largest-contentful-paint": "2.3\u00a0s",
+   "total-blocking-time": "990\u00a0ms",
+   "cumulative-layout-shift": "0.006",
+   "speed-index": "1.0\u00a0s"
+  },
+  "lcp_el": {
+   "type": "table",
+   "headings": [
+    {
+     "key": "node",
+     "valueType": "node",
+     "label": "Element"
+    }
+   ],
+   "items": [
+    {
+     "node": {
+      "type": "node",
+      "lhId": "page-0-H1",
+      "path": "1,HTML,1,BODY,0,DIV,0,DIV,0,DIV,1,H1",
+      "selector": "div.main-wrapper > div.main-content > div._18deb35d021dd359b4bd94b7 > h1",
+      "boundingRect": {
+       "top": 128,
+       "bottom": 228,
+       "left": 16,
+       "right": 396,
+       "width": 380,
+       "height": 100
+      },
+      "snippet": "<h1>",
+      "nodeLabel": "www.instrumentationblog.in"
+     }
+    }
+   ]
+  },
+  "opps": [
+   [
+    "Avoid multiple page redirects",
+    "Est savings of 780\u00a0ms",
+    778.83
+   ],
+   [
+    "Reduce unused JavaScript",
+    "Est savings of 48\u00a0KiB",
+    300
+   ]
+  ],
+  "thirdparty": [
+   [
+    "cloudflare.com",
+    0,
+    1774
+   ]
+  ],
+  "bytes": "Total size was 2,169\u00a0KiB",
+  "tbt_main": "1.7\u00a0s"
  },
  "https://www.instrumentationblog.in/category/process-instrumentation/flow-measurement/": {
-  "error": "HTTP Error 429: Too Many Requests"
+  "score": 0.77,
+  "lab": {
+   "first-contentful-paint": "1.0\u00a0s",
+   "largest-contentful-paint": "2.3\u00a0s",
+   "total-blocking-time": "920\u00a0ms",
+   "cumulative-layout-shift": "0.006",
+   "speed-index": "1.0\u00a0s"
+  },
+  "lcp_el": {
+   "type": "table",
+   "headings": [
+    {
+     "key": "node",
+     "valueType": "node",
+     "label": "Element"
+    }
+   ],
+   "items": [
+    {
+     "node": {
+      "type": "node",
+      "lhId": "page-0-H1",
+      "path": "1,HTML,1,BODY,0,DIV,0,DIV,0,DIV,1,H1",
+      "selector": "div.main-wrapper > div.main-content > div._70f0bcb6b89d7629c135feb7 > h1",
+      "boundingRect": {
+       "top": 128,
+       "bottom": 228,
+       "left": 16,
+       "right": 396,
+       "width": 380,
+       "height": 100
+      },
+      "snippet": "<h1>",
+      "nodeLabel": "www.instrumentationblog.in"
+     }
+    }
+   ]
+  },
+  "opps": [
+   [
+    "Avoid multiple page redirects",
+    "Est savings of 770\u00a0ms",
+    770.224
+   ]
+  ],
+  "thirdparty": [
+   [
+    "cloudflare.com",
+    0,
+    1814
+   ]
+  ],
+  "bytes": "Total size was 2,215\u00a0KiB",
+  "tbt_main": "1.6\u00a0s"
  }
 }
