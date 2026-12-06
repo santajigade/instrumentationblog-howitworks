@@ -40,11 +40,20 @@ jobs:
 
       - name: Check the video URL is live
         run: |
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          echo "--- diagnostic: homepage GET ---"
+          curl -s -o /dev/null -w "homepage: %{http_code}\n" -A "$UA" "https://www.instrumentationblog.in/"
+          echo "--- diagnostic: video HEAD ---"
+          curl -s -o /dev/null -w "video HEAD: %{http_code}\n" -A "$UA" -I "${{ steps.data.outputs.video_url }}"
+          echo "--- diagnostic: video GET ---"
+          curl -s -o /tmp/vid_head -w "video GET: %{http_code}\n" -A "$UA" -r 0-200 "${{ steps.data.outputs.video_url }}"
+          file /tmp/vid_head || true
           set -o pipefail
           echo "Checking ${{ steps.data.outputs.video_url }}"
-          curl -sf -I -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" \
-            "${{ steps.data.outputs.video_url }}" | tee /tmp/head.txt | head -20
-          grep -qi '^HTTP/[0-9.]* 200' /tmp/head.txt
+          curl -s -o /dev/null -w "%{http_code}" -A "$UA" "${{ steps.data.outputs.video_url }}" > /tmp/code.txt
+          CODE=$(cat /tmp/code.txt)
+          echo "Final status code: $CODE"
+          [ "$CODE" = "200" ] || [ "$CODE" = "206" ]
 
       - name: Stop here if check_only
         if: ${{ inputs.check_only == true || inputs.check_only == 'true' }}
