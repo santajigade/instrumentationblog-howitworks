@@ -1,0 +1,103 @@
+{
+ "id": 19957,
+ "slug": "earth-leakage-relay-elr-cbct",
+ "mode": "elementor",
+ "title": "Earth Leakage Relay: 7 Essential Steps for Safe LT Panels",
+ "focus": "earth leakage relay",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is an Earth Leakage Relay?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How an Earth Leakage Relay Works With a CBCT",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "ELR Settings: Sensitivity and Time Delay",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "ELR vs RCCB and ELCB: Which One Fits?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "7 Essential Steps to Install and Commission an Earth Leakage Relay",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Leakage Margin and Earth Resistance Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Leakage Margin Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: An Office Floor at 30 mA",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Common Types of ELR",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where ELRs Are Used in Indian Plants",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Field Testing of an ELR",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Troubleshooting Nuisance Tripping",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How to Select an ELR",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "RISH ELR Datasheet",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "ELR and CBCT Explained on Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Earth Leakage Relay FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Electrical Safety & Standards\n Earth Leakage Relay: 7 Essential Steps for Safe LT Panels\n A large feeder can leak hundreds of milliamps to earth long before its breaker notices any overcurrent. An earth leakage relay watches that hidden residual current through a core balance CT and trips the breaker before the leak becomes a fire or a shock.\n CBCT Sensing \r\n 30 mA to 30 A \r\n Time Delay \r\n Shunt Trip \r\n An earth leakage relay pairs a core balance current transformer with an adjustable relay to protect big LT feeders against earth leakage. This guide covers settings, wiring, testing and selection for Indian plants.\n Hello everyone, today we are going to learn how an earth leakage relay works with a CBCT, how to set its sensitivity and delay, and how to wire, test and select one.\r\n Quick Answer\n What Is an Earth Leakage Relay and How Does It Work?\n An earth leakage relay (ELR) measures the residual current of a circuit through a core balance CT (CBCT) and trips the breaker via a shunt trip or undervoltage release when leakage exceeds the set value. All phases and neutral pass through the CBCT, so healthy currents cancel, while leakage returning through earth leaves a residual signal.\n Settings typically range from 30 mA to 30 A with adjustable delay. A 30 mA setting must be instantaneous, and the PE conductor must stay outside the CBCT.\n What Is an Earth Leakage Relay?\n An earth leakage relay, usually called an ELR, is a protective relay that measures the residual current of a circuit through a core balance current transformer (CBCT) and operates an output contact when that current exceeds a set value. The contact trips a breaker fitted with a shunt trip or undervoltage release, unlike an RCCB or ELCB that sense and break in one body.\n In a healthy circuit, the current going out on the phases returns on the phases and neutral, so the vector sum is zero. When insulation fails and some current flows to earth, the sum is no longer zero, and the CBCT produces a small secondary signal much like any current transformer does.\n Image credit: Rayleigh Instruments . Product photo courtesy of Rayleigh Instruments, shown here for educational reference. \r\n Advertisement \n How an Earth Leakage Relay Works With a CBCT\n Conductors Pass Through All phases and neutral go through the CBCT window\n Fluxes Cancel Healthy load currents sum to zero\n Leak Appears Current returns through earth, flux remains\n Signal Measured Relay compares residual current with set value\n Delay Runs Selected time delay must expire\n Contact Changes Shunt trip opens the MCCB or ACB\n The CBCT is a toroid with many secondary turns, and the primary is simply the bundle of live conductors passing through it. Because the protective earth conductor must stay outside the window, the leakage current that returns through earth is exactly what the CBCT sees.\n Modern relays measure the true RMS value of this residual signal, compare it with the setting and start a timer. Rayleigh lists a response under 30 ms at five times the set point and under 50 ms at the set point for its RI ELR60.\n Do You Know?\n Rayleigh notes that IEC 60947 2 Annex M expects a failsafe output contact on such relays. The contact is held energised while healthy, so a lost auxiliary supply or broken coil also gives a trip or alarm.\n ELR Settings: Sensitivity and Time Delay\n Two knobs or menu values decide how the relay behaves: the rated residual operating current, often written I\u0394n, and the trip delay. Rishabh Instruments specifies a programmable range from 30 mA to 30 A with tripping at 80 to 100 percent of the set value on its RISH ELR series.\n 30 mA to 30 A Typical sensitivity range \n 0.5 to 30 s Rishabh programmable delay \n Below 25 ms Rishabh trip above 5 \u00d7 I\u0394n \n Below 1 m Rishabh CBCT cable limit \n Setting\n Typical Use\n Delay\n Purpose\n 30 mA\n Final circuits, sockets, portable tools\n Instantaneous\n Protection against electric shock\n 100 mA\n Lighting boards, small sub distribution\n Instantaneous or short\n Additional protection, fire risk\n 300 mA\n Distribution feeders and DBs\n 0.1 to 0.5 s\n Fire protection, grading over 30 mA devices\n 1 A to 3 A\n Large feeders, MCC incomers\n 0.5 to 1 s\n Equipment and fire protection\n 3 A to 30 A\n Transformer LV incomers, PCC\n 1 s and above\n Backup and selectivity at the top level\n A 30 mA setting must always be instantaneous, because that level is chosen to protect people, as explained in electrical shock causes and effects . Higher settings with a delay are used upstream so that a downstream device clears its own fault first.\n Quick Tip\n Before choosing the final setting, measure the standing leakage of the feeder with a leakage clamp meter. Keep it well below the setting, or the relay will trip on rainy days and motor starts.\n ELR vs RCCB and ELCB: Which One Fits?\n Earth Leakage Relay With CBCT\n Protects feeders of any current through the CBCT window.\n Adjustable sensitivity, often 30 mA to 30 A.\n Adjustable delay for selectivity.\n Alarm, pre alarm and display on digital models.\n Trips existing MCCB or ACB, no extra breaker.\n RCCB or ELCB\n Sensing and breaking in one compact device.\n Fixed sensitivity, commonly 30 mA, 100 mA or 300 mA.\n Limited to modest current ratings.\n No adjustable delay in standard types.\n Cheaper for final circuits and homes.\n For a home or office board, an RCCB is the natural choice. For a 400 A feeder in a factory, the practical choice is an earth leakage relay with a CBCT that trips the MCCB already selected for overload and short circuit duty.\n 7 Essential Steps to Install and Commission an Earth Leakage Relay\n 1\n Select the CBCT\n Pick a window that fits all phase and neutral cables with spare room.\n 2\n Route Conductors Correctly\n Pass every phase and the neutral through, keep the PE conductor outside.\n 3\n Wire the Secondary\n Use a short twisted shielded pair from CBCT to relay.\n 4\n Connect the Trip Circuit\n Wire the output contact to the shunt trip or UV release of the breaker.\n 5\n Set I\u0394n and Delay\n Enter values from the discrimination study.\n 6\n Test Before Energising\n Press test, then inject current through a test loop.\n 7\n Record and Label\n Log settings, test results and date on the panel.\n Rishabh limits the CBCT cable to under 1 m with a twisted shielded pair, so mount the relay close to the toroid. Long untwisted leads pick up noise from nearby power cables and cause random trips.\n If a cable armour or screen is earthed at the load end and passes through the CBCT, earth fault current can return on it and cancel the signal. Route the armour back through the window or terminate it on the near side, following good earthing practice in industrial plants .\n Leakage Margin and Earth Resistance Formula\n Every healthy installation leaks a little through cable capacitance, filters and insulation. BS 7671 advises keeping this accumulated protective conductor current below 30 percent of I\u0394n, which is a sensible design target alongside good insulation .\n Total standing leakage = number of loads \u00d7 leakage per load \n Margin percent = total leakage \u00f7 I\u0394n \u00d7 100, target 30 percent or less \n TT system check: RA \u00d7 I\u0394n \u2264 50 V, so RA max = 50 \u00f7 I\u0394n \nExample:\n12 loads \u00d7 3.5 mA = 42 mA\nSetting I\u0394n = 300 mA\nMargin = 42 \u00f7 300 \u00d7 100 = 14.0 percent \nRA max = 50 \u00f7 0.3 = 166.7 \u03a9 \r\n The second line applies in a TT system, where IEC 60364 asks that the product of electrode resistance and I\u0394n stays at or below 50 V. The earthing resistance calculation guide shows how to estimate RA for a pipe or plate electrode.\n Leakage Margin Calculator\n Standing Leakage and Earth Resistance Check\n Number of connected loads \n Leakage per load, mA \n Relay setting I\u0394n, mA \n Calculate \r\n Result\n Standing leakage 42.0 mA, 14.0 percent of setting, OK. Max RA for 50 V: 166.7 \u03a9\n Advertisement \n Second Worked Example: An Office Floor at 30 mA\n Suppose ten desktop computers at about 1.5 mA each sit on one 30 mA circuit. The standing leakage is 15 mA, which is 50 percent of the setting and well above the 30 percent target.\n Since the relay may trip anywhere from 80 to 100 percent of the setting, a small extra leak from a damp socket can push it over. The cure is to split the load over two or three circuits rather than raise the 30 mA protection.\n Common Types of ELR\n Fixed Setting Relay\n One factory set sensitivity and delay, simple and low cost.\n Best for: small panels and OEM machines\n Basic \n Adjustable Analog Relay\n Dial selected sensitivity and delay with a test button and LED bar.\n Best for: general LT distribution\n Popular \n Digital Relay With Display\n Shows live leakage, pre alarm, event log and often RS485.\n Best for: PCC, MCC and critical feeders\n Smart \n Type A Sensing Relay\n Detects AC and pulsating DC residual current.\n Best for: loads with rectifiers and drives\n Wider Detection \n Detection type matters more than many buyers realise. Rayleigh specifies Type A detection for its RI ELR60, while drives and rectifiers that feed smooth DC leakage may need special relays, so review the VFD manual before choosing.\n Quick Tip\n On a digital earth leakage relay, set the pre alarm near 50 percent of I\u0394n. The alarm warns maintenance about slowly falling insulation weeks before an actual trip.\n Where ELRs Are Used in Indian Plants\n LT Panel Incomers\n Transformer secondary incomers in PCC panels.\n Motor Feeders\n Large pump and compressor feeders in an MCC.\n Distribution Boards\n Floor and building DBs above RCCB ratings.\n DG Sets\n Generator outgoing feeders and neutral circuits.\n Construction Power\n Temporary site boards exposed to rain and damage.\n Mining and Tunnels\n Wet locations with trailing cables.\n In a motor control centre , a relay with a CBCT on each large motor feeder catches winding insulation failure early. The same approach suits a pump house where water and cable joints share the same trench.\n Earthing system type also matters. In a TN system the fault current is high and the breaker may already trip, while in TT and IT layouts described in TN, TT and IT earthing systems the ELR is often the main defence against earth faults.\n Advertisement \n Field Testing of an ELR\n Press the front test button and confirm the breaker trips.\n Pass a test wire through the CBCT and inject a known current.\n Check trip at or below the set I\u0394n value.\n Measure trip time against the set delay.\n Confirm the CBCT open or short alarm works.\n Verify reset works only after the fault clears.\n Measure feeder insulation resistance after any trip.\n Record readings in the maintenance register.\n Secondary injection with a single test wire through the toroid is quick and safe, because no live conductor is touched. After any genuine trip, perform an insulation resistance test on the outgoing cable and load before switching back on.\n Myth: An ELR can break fault current on its own.\n Fact: The relay only gives a contact, so a breaker with shunt trip must open the circuit.\n Myth: The earth wire should pass through the CBCT.\n Fact: The PE conductor must stay outside, or fault current cancels itself.\n Myth: A higher setting is always safer for uptime.\n Fact: Too high a setting leaves fires and shocks undetected.\n Myth: Only 3 phase feeders need ELRs.\n Fact: Single phase circuits with large loads also benefit from CBCT protection.\n Troubleshooting Nuisance Tripping\n Most nuisance trips come from high standing leakage, wrong conductor routing or induced noise. Start by measuring leakage with a clamp meter around all live conductors, then check that the neutral is not earthed again downstream.\n Inrush of large motors or transformers can unbalance the CBCT if the conductors are not centred in the window. Centre the cable bundle, use a larger CBCT if needed and add a short delay, as with any protective relay coordination.\n Do You Know?\n Harmonic filters and drive EMC filters often contain capacitors connected to earth. Their leakage adds up quickly when several drives share one feeder.\n How to Select an ELR\n Select by system voltage, auxiliary supply, sensitivity range, delay range, detection type, contact rating and CBCT window. Check that the CBCT and relay come from the same maker, because sensitivity and accuracy are tested as a pair.\n Prefer relays tested to IEC 60947 2 Annex M, with failsafe output, CBCT supervision and a remote test input. Digital models with RS485 let SCADA log leakage trends.\n RISH ELR Datasheet\n PDF\n RISH ELR Digital Earth Leakage Relay Datasheet\n Rishabh Instruments datasheet with settings, CBCT sizes and wiring\n ELR and CBCT Explained on Video\n Earth Leakage Relay FAQ\n What is an earth leakage relay?\n It is a protective relay that measures residual current through a core balance current transformer. When the leakage exceeds the setting for the chosen delay, its output contact trips a breaker.\n The relay does not carry any load current itself. This allows one small DIN rail unit to protect a feeder of almost any current rating in an LT panel.\n How is an ELR different from an RCCB?\n An RCCB senses leakage and breaks the circuit inside one compact device with a fixed sensitivity. An ELR only senses and signals, so it always needs a breaker fitted with a shunt trip.\n The ELR also offers adjustable sensitivity and adjustable delay settings. That makes it the usual choice for large LT feeders where selectivity between levels really matters.\n Which conductors pass through the CBCT?\n All phase conductors and the neutral must pass together through the same CBCT window. The protective earth conductor must always stay outside that window.\n If the earth wire also goes through, fault current returns through the toroid and cancels itself. The relay then fails to see a real fault and the feeder remains unprotected without anyone noticing.\n What setting should I use for an earth leakage relay?\n Use 30 mA with no delay for shock protection on final circuits and sockets. Use 100 mA to 300 mA for fire protection on distribution feeders and boards.\n Large incomers often use settings of a few amperes with a time delay. These settings should grade with downstream devices so that the device nearest the fault trips first.\n Why does my ELR trip without a real fault?\n Common causes are high standing leakage, a neutral earthed again downstream and noise on long CBCT leads. Cables that sit off centre in the window during motor inrush can also give a false signal.\n Measure leakage with a clamp meter and correct the conductor routing first. Keep the CBCT cable short and use a twisted shielded pair as the maker advises.\n How do I test an ELR in the field?\n Press the test button to check the output contact and the breaker trip coil together. Then pass a separate test wire through the CBCT and inject a known current.\n Compare the measured trip current and trip time with the relay settings. Record the results along with the date in the maintenance register kept for each panel.\n Which standard covers ELRs?\n IEC 60947 2 Annex M covers residual current protection devices used together with circuit breakers. Leading makers such as Rishabh state testing to this annex in their published datasheets.\n The annex also expects a failsafe output, so a supply failure is noticed quickly. Installation rules come from IEC 60364 and from the Indian wiring code, IS 732.\n Advertisement \n Related Articles\n MCB vs MCCB vs ELCB vs RCCB \n Current Transformer Working Principle \n TN, TT and IT Earthing Systems \n Earth Fault Loop Impedance Zs Testing \n Protective Relays Explained \n External References\n RISH ELR Earth Leakage Relay Datasheet, Rishabh Instruments \n RI ELR60 Earth Leakage Relay With Adjustable Trip, Rayleigh Instruments \n Residual Current Device, Wikipedia \n What We Learn Today\n An earth leakage relay measures residual current through a CBCT and trips an MCCB or ACB through its shunt trip when leakage crosses the set value.\n Typical settings run from 30 mA instantaneous for shock protection up to several amperes with delay for large LT incomers and selectivity.\n Keep standing leakage under about 30 percent of th"
+}

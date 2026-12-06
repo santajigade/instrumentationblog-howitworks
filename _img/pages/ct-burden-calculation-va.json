@@ -1,0 +1,93 @@
+{
+ "id": 19314,
+ "slug": "ct-burden-calculation-va",
+ "mode": "elementor",
+ "title": "CT Burden Calculation: 6 Proven Steps for Safe Accurate CTs",
+ "focus": "CT burden",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is CT Burden?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why the VA Rating Matters in Real Panels",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Components of Total CT Burden",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "CT Burden Calculation Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "CT Burden Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example With a 1 A Secondary",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "6 Proven Steps to Size CT Burden",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Accuracy Class and CT Burden Together",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Actual ALF and Knee Point Check",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Choosing Between 1 A and 5 A Secondary",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Common Mistakes in CT Burden Sizing",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Accuracy Limit Factor Application Note",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Video on CT Burden and Cables",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "CT Burden FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Electrical Design & Calculations\n CT Burden Calculation: 6 Proven Steps for Safe Accurate CTs\n A current transformer only tells the truth when the load on its secondary stays within the VA it was designed for. Add up the relay, the meter and the long copper leads correctly and your protection trips and energy bills stay trustworthy.\n VA Burden \r\n Lead Loop I\u00b2R \r\n 1 A vs 5 A \r\n 5P20 and ALF \r\n Knee Point \r\n Every relay, meter and metre of cable on a current transformer secondary adds load that the core must drive. A careful CT burden calculation keeps accuracy within class and stops the core from saturating during a fault.\n Hello everyone, today we are going to learn how to add up relay, meter and cable loads, compare them with the rated CT burden and choose the right VA, class and secondary current for a panel.\r\n Quick Answer\n How to Calculate CT Burden in VA?\n CT burden calculation adds every VA load on the CT secondary, including relay, meter and lead loop, then compares the total with the rated output.\n R loop = 2 \u00d7 L / (57 \u00d7 A) and VA lead = In\u00b2 \u00d7 R loop \n Example: In = 5 A with 50 m of 2.5 mm\u00b2 cable gives R loop = 0.702 \u03a9 and VA lead = 17.54 VA. Adding a 1 VA relay gives 18.54 VA, so choose a 20 VA CT.\n What Is CT Burden?\n CT burden is the total load connected across the secondary terminals of a current transformer, expressed in volt amperes at rated secondary current or in ohms. It includes the relay or meter input, the lead wires going to the panel and back, and every terminal and test block in the loop, as explained in our guide on the current transformer working principle .\n A current transformer behaves like a current source, so a larger secondary impedance forces it to develop a higher voltage to push the same current. By Ohm law , that voltage is simply secondary current times loop impedance, and the core flux has to rise to produce it.\n Image credit: Electrical Volt . Diagram courtesy of Electrical Volt, shown here for educational reference. \r\n Accuenergy defines CT burden as the maximum load that can be applied to the secondary of a current transformer. It notes that the value is stated either as total impedance in ohms or as total VA and power factor at a specified current and frequency.\n Advertisement \n Why the VA Rating Matters in Real Panels\n If the connected load is higher than the rated value, the core works at higher flux and the ratio and phase errors grow. For a metering core this means wrong kWh bills, and for a protection core it means early saturation during a fault.\n If the secondary is ever opened while primary current flows, the burden becomes practically infinite and the voltage can reach dangerous levels. That hazard is covered in detail in CT secondary open circuit risks , and it is the extreme case of the same physics.\n 2.5 to 30 VA Common IEC rated outputs \n I\u00b2 \u00d7 R Lead loss per phase \n 25 \u00d7 Lead VA ratio, 5 A vs 1 A \n 5P20 Popular protection class \n Do You Know?\n For the same cable, a 5 A secondary produces 25 times more lead loss than a 1 A secondary, because loss rises with the square of current. This single fact is why long outdoor runs in Indian substations almost always use 1 A CTs.\n Components of Total CT Burden\n Relay or Meter Burden\n The VA or ohm value of each device input, taken from its datasheet at rated current.\n Best for: protection relays, energy meters, transducers\n Device \n Lead Loop Burden\n The copper wire from the CT terminals to the panel and back, calculated as I\u00b2 times loop resistance.\n Best for: long yard cables, outdoor switchyards\n Often largest \n Contact and Terminal Burden\n Test terminal blocks, shorting links and lugs, usually a small allowance of a few milliohms each.\n Best for: marshalling and relay panels\n Small \n Modern numerical relays usually present a small input burden, while older electromechanical units need several VA. When you compare relay families in protective relays explained , always note the input burden per phase alongside the setting range.\n The lead loop is a plain resistance problem, so the resistance formula R = \u03c1 \u00d7 L \u00f7 A applies directly. Copper resistivity rises with temperature, so a hot cable trench or a summer rooftop in Rajasthan adds real error.\n Quick Tip\n Always read the relay burden at the rated secondary current of your CT, not at the relay setting. If a datasheet gives the input in ohms, convert it to VA with the square of your rated secondary current.\n CT Burden Calculation Formula\n The standard approach adds every VA in the secondary loop and compares the total CT burden with the rated output of the core. For the leads, the loop resistance uses conductivity of copper, commonly taken as 57 m per \u03a9 mm\u00b2 at room temperature.\n Lead loop resistance: R loop = 2 \u00d7 L \u00f7 (57 \u00d7 A) \n Lead burden: VA lead = In\u00b2 \u00d7 R loop \n Total CT burden = VA relay + VA meter + VA lead \nL = one way length in m, A = cable size in mm\u00b2, In = rated secondary current\nExample:\nIn = 5 A, relay = 1 VA, L = 50 m, A = 2.5 mm\u00b2\nR loop = 2 \u00d7 50 \u00f7 (57 \u00d7 2.5) = 100 \u00f7 142.5 = 0.702 \u03a9\nVA lead = 5\u00b2 \u00d7 0.702 = 17.54 VA\n Total = 1 + 17.54 = 18.54 VA, choose 20 VA \r\n The factor of 2 covers the go and return conductors, which is the conservative case for single phase to earth faults. In this example the leads consume almost 95 percent of the total, so a 15 VA core would be overloaded even though the relay itself needs only 1 VA.\n CT Burden Calculator\n Total VA Load on a Current Transformer Secondary\n Rated secondary current In, A \n Relay and meter burden, VA \n One way lead length, m \n Lead cross section, mm\u00b2 \n =t){n=s[k]+' VA';break;}}o.innerText='Lead loop '+r.toFixed(3)+' \u03a9, lead burden '+v.toFixed(2)+' VA, total '+t.toFixed(2)+' VA, next standard rating '+n;}document.getElementById('ctb-res').style.display='block';\">Calculate \r\n Result\n Lead loop 0.702 \u03a9, lead burden 17.54 VA, total 18.54 VA, next standard rating 20 VA\n Advertisement \n Second Worked Example With a 1 A Secondary\n Keep the same 50 m route and 2.5 mm\u00b2 cable, but change the secondary to 1 A and use a relay input of 0.5 VA. The loop resistance stays 0.702 \u03a9, but the lead burden falls to 1\u00b2 \u00d7 0.702 = 0.70 VA.\n The total CT burden becomes only 1.20 VA, so a 2.5 VA or 5 VA core is enough with a healthy margin. This is why utilities and large plants in India specify 1 A secondaries for outdoor switchyards where the control building is far away. To save time, try this calculator with your plant data.\n Advantages of a 1 A Secondary\n Lead burden 25 times lower for the same cable.\n Smaller CT core and lower cost for the same accuracy.\n Long cable runs possible with 2.5 mm\u00b2 wire.\n Lower open circuit voltage stress on leads.\n Limitations of a 1 A Secondary\n Some older meters and relays accept only 5 A.\n Higher turns count on the secondary winding.\n Spare parts must match the panel standard.\n Testing kits must be set for the lower current.\n 6 Proven Steps to Size CT Burden\n 1\n List Every Device\n Write down each relay, meter and transducer on that core with its input VA.\n 2\n Measure the Route\n Take the true one way cable length from CT terminals to panel, including risers.\n 3\n Calculate Lead Loop\n Use 2 \u00d7 L \u00f7 (57 \u00d7 A) and correct for the hottest expected conductor temperature.\n 4\n Add All Loads\n Total CT burden is device VA plus lead VA plus a small terminal allowance.\n 5\n Select Rated VA\n Pick the next standard rating, keeping actual load between 25 and 100 percent of it.\n 6\n Verify ALF or Knee Point\n Check the protection core against the fault current using actual, not rated, burden.\n Step six links the secondary load to the fault level, so you need the maximum through fault from your short circuit fault current calculation . Without that number, the accuracy limit check is only a guess.\n Quick Tip\n Keep the connected load for a metering core at or above 25 percent of rated VA. IEC 61869 part 2 defines ratio error limits across that range, and a very lightly loaded core can drift outside its declared class.\n Accuracy Class and CT Burden Together\n Class\n Used For\n Error Limit\n Typical Rated VA\n 0.2S and 0.5S\n Revenue and tariff metering\n Tight limits down to 1 percent current\n 5 to 10 VA\n 0.5 and 1\n Panel meters and energy monitoring\n 0.5 or 1 percent ratio error at rated current\n 5 to 15 VA\n 5P10 and 5P20\n Overcurrent and earth fault relays\n 5 percent composite error up to ALF\n 10 to 30 VA\n 10P10 and 10P20\n General feeder protection\n 10 percent composite error up to ALF\n 10 to 30 VA\n PX or PXR\n Differential and distance protection\n Defined by knee point voltage and Rct\n Not stated in VA\n In 5P20, the 5 means a composite error of 5 percent and the 20 is the accuracy limit factor, so the core stays accurate up to 20 times rated current at rated burden. In India these classes follow IS 16227 part 2, which is aligned with IEC 61869 part 2.\n Metering cores carry an instrument security factor such as FS5, so they saturate early and protect the meter during faults. For tariff work, even a small ratio error distorts every energy consumption calculation over a year.\n Do You Know?\n A protection core loaded well below its rated VA actually reaches a higher real accuracy limit factor. The same effect on a metering core is unwelcome, because it lets fault current pass into the meter before saturation.\n Actual ALF and Knee Point Check\n ABB, in its application note on the accuracy limit factor, gives the relation Fa = Fn \u00d7 (Sin + Sn) \u00f7 (Sin + Sa). Here Sin is internal burden, Sn is rated burden and Sa is actual connected burden, all in VA.\n Actual ALF: Fa = Fn \u00d7 (Sin + Sn) \u00f7 (Sin + Sa) \nExample: 5P20, 15 VA, Rct = 0.2 \u03a9, In = 5 A\nSin = 5\u00b2 \u00d7 0.2 = 5 VA\nSa = 18.54 VA from the first example\n Fa = 20 \u00d7 (5 + 15) \u00f7 (5 + 18.54) = 16.99 \r\n So the 15 VA core, overloaded by excess CT burden, accurately reproduces only about 17 times rated current instead of 20 times. ABB also shows an internal resistance of 0.07 \u03a9 giving an internal burden of 1.75 VA at 5 A, which you add in exactly the same way.\n For PX class cores used in transformer differential protection , the rule is expressed as a voltage. The knee point must exceed K \u00d7 If \u00d7 (Rct + R loop + R relay), where the factor K comes from the relay maker.\n Myth: A higher VA rating is always safer.\n Fact: An oversized metering core runs lightly loaded and may lose accuracy, and it costs more.\n Myth: Relay burden is the main load.\n Fact: On long 5 A runs, the copper leads usually dominate the total CT burden.\n Myth: ALF is fixed by the nameplate.\n Fact: Actual ALF changes with connected load and rises when the core is lightly loaded.\n Advertisement \n Choosing Between 1 A and 5 A Secondary\n Choose 5 A where the relay and meters sit in the same panel as the CT, such as an LT switchboard with short internal wiring. Choose 1 A when the cable run exceeds a few tens of metres or goes to a remote control room.\n Motor feeders in large plants often use 1 A cores for the numerical relays described in motor protection relay types . Overcurrent settings still follow the plug setting and time multiplier logic in IDMT relay characteristics .\n HT Switchgear\n Incomer and feeder protection in VCB panels.\n Transformer Protection\n Differential, restricted earth fault and backup overcurrent.\n Tariff Metering\n ABT and energy meters at utility interfaces.\n Motor Control Centres\n Thermal and earth fault protection of large motors.\n In a VCB or SF6 panel , the CT chamber often holds separate metering and protection cores on one primary. Each core has its own CT burden limit, so calculate each loop separately.\n Common Mistakes in CT Burden Sizing\n Using one way length instead of the go and return loop.\n Forgetting test terminal blocks, links and auxiliary CTs.\n Taking relay VA at 1 A and applying it to a 5 A core.\n Specifying 30 VA for a metering core with only 3 VA connected.\n Checking ALF against rated instead of actual CT burden.\n Mixing metering and protection cores during site changes.\n Accuracy Limit Factor Application Note\n PDF\n Calculation of the Current Transformer Accuracy Limit Factor\n ABB application note on internal burden, rated burden and actual ALF\n Video on CT Burden and Cables\n CT Burden FAQ\n What is CT burden in simple words?\n It is the total load connected to the secondary of a current transformer, including relays, meters and cables. It is stated in volt amperes at rated secondary current or in ohms.\n A higher load forces the core to work at higher flux. Accuracy then falls, and a protection core may saturate before the fault current reaches its limit.\n How do I convert ohms to VA?\n Multiply the loop impedance by the square of the rated secondary current. Accuenergy shows a 600/5 A example where 4.16 ohms gives 25 times 4.16, or 104 volt amperes.\n The same impedance on a 1 A secondary gives only 4.16 volt amperes. That is why the rated current must always be stated along with any CT burden value.\n Why does lead length matter so much?\n Lead loss rises with the square of current and in direct proportion to cable length. On a 5 A circuit, a 50 m run of 2.5 square millimetre copper adds about 17.5 volt amperes.\n On a 1 A circuit the same cable adds only about 0.7 volt amperes. Short runs, thicker cable or a 1 A secondary keep the lead share of the load within limits.\n What does 5P20 mean on a nameplate?\n The 5 is the composite error limit of 5 percent, and the letter P stands for protection. The 20 is the accuracy limit factor when rated load is connected.\n So the core keeps its accuracy up to 20 times rated current at rated CT burden. With more connected load than rated, the real limit falls below 20 and the relay may see a distorted current.\n Can I choose a much higher VA to be safe?\n For protection cores, extra VA gives margin but increases core size, weight and cost. For metering cores, a very lightly loaded core may drift away from its declared accuracy class.\n A practical target keeps the actual connected load between 25 and 100 percent of the rating. Size the core to the real calculation, not to a large round number picked for comfort.\n How is CT burden checked on site?\n Disconnect the CT, inject rated secondary current into the loop from the terminals, and measure the voltage across it. Voltage multiplied by current gives the real volt amperes of the loop.\n Compare the result with the design sheet and the nameplate rating before commissioning. Also confirm a single earthing point and tight terminals, since loose links raise the loop resistance.\n Which secondary current is better, 1 A or 5 A?\n Use 1 A when cables are long, such as outdoor switchyards and remote control rooms. It cuts lead loss by 25 times for the same cable and keeps the core small.\n Use 5 A when all devices sit close to the CT inside one switchboard. Many older meters also accept only 5 A inputs, so check device compatibility before you finalise the rating.\n Advertisement \n Related Articles\n Current Transformer Working Principle \n CT Secondary Open Circuit Risks \n Protective Relays Explained \n Transformer Differential Protection 87T \n IDMT Relay Characteristics TMS and PSM \n External References\n Calculation of the Current Transformer Accuracy Limit Factor, ABB \n CT Burden Reference, Accuenergy \n Current Transformer, Wikipedia \n What We Learn Today\n CT burden is the total VA of relays, meters, terminals and the lead loop, where lead burden equals the square of secondary current times loop resistance.\n A 5 A secondary makes 25 times more lead loss than a 1 A secondary, so long outdoor cable runs in Indian substations usually use 1 A cores.\n Actual accuracy limit factor falls when connected load exceeds rated load, so always verify 5P20 or PX cores using the real calculated loop value.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

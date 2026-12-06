@@ -1,0 +1,88 @@
+{
+ "id": 19389,
+ "slug": "lc-resonant-circuit-frequency",
+ "mode": "elementor",
+ "title": "LC Resonant Circuit Frequency: 5 Essential Formulas for Easy Tuned Circuits",
+ "focus": "LC Resonant",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is LC Resonance?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How Energy Swings During LC Resonance",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "5 Essential LC Resonance Formulas",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Resonant Frequency and Q Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Series vs Parallel LC Resonance",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Q Factor and Bandwidth in Practice",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Tuning a Radio Stage",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Step by Step Tank Circuit Design",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where LC Resonance Is Used",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Troubleshooting a Tuned Circuit",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Series and Parallel Tank Lecture Notes",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "LC Resonant Circuit Tutorial Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "LC Resonance FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Electronics Fundamentals\n LC Resonance: 5 Essential Formulas for Easy Tuned Circuits\n An inductor and a capacitor can swap energy back and forth so smoothly that the pair rings at one natural frequency. Learn how that frequency is set, how sharp the peak is and where tuned circuits earn their place in real products.\n Resonant Frequency \r\n Series and Parallel \r\n Q Factor \r\n Bandwidth \r\n Tank Circuits \r\n Put an inductor and a capacitor together and they favour one frequency above all others. LC resonance is the reason radios tune, oscillators ring and filters pick one signal out of many.\n Hello everyone, today we are going to learn what LC resonance is, how to calculate the resonant frequency, Q factor and bandwidth, and how series and parallel tank circuits behave in practice.\r\n Quick Answer\n What Is the Resonant Frequency of an LC Circuit?\n LC resonant frequency is the frequency at which inductive reactance equals capacitive reactance, so the two cancel and energy swings between L and C.\n f0 = 1 / (2\u03c0\u221a(LC)) \n Example: L = 100 \u00b5H and C = 100 pF give \u221a(LC) = 0.1 \u00b5s, so f0 = 1591.55 kHz, about 1.6 MHz. With 10 \u03a9 series resistance, Q = (1 / R) \u00d7 \u221a(L / C) = 100 and bandwidth = f0 / Q = 15.92 kHz.\n What Is LC Resonance?\n LC resonance is the condition in a circuit containing an inductor L and a capacitor C where the inductive reactance exactly equals the capacitive reactance, so the two cancel and energy swings between them at one natural frequency. It builds directly on the ideas of reactance and impedance , so revise those first if the terms feel new.\n An inductor stores energy in its magnetic field, while a capacitor stores it in its electric field. When one empties, the other fills, and the exchange repeats like a pendulum swinging between two heights.\n The graph above shows how the impedance of a parallel tank peaks sharply at one frequency and falls away on either side. The width of that peak, measured at 70.7 percent of the maximum, is the bandwidth we calculate later.\n Advertisement \n How Energy Swings During LC Resonance\n Capacitor Charged All energy sits in the electric field between the plates.\n Current Builds The capacitor discharges and current grows through the coil.\n Field Peaks Capacitor voltage is zero and all energy is magnetic.\n Reverse Charge The collapsing field keeps current flowing and charges C the other way.\n Cycle Repeats Losses in resistance slowly shrink each swing.\n In an ideal loop with no resistance the swinging would continue for ever at the frequency of LC resonance. Real coils have copper resistance, real capacitors have dielectric loss, and every cycle loses a little energy, so the oscillation decays unless something tops it up.\n An amplifier that feeds back just enough energy each cycle turns this ringing into a steady sine wave. That is the heart of the Colpitts and Hartley circuits described in types of transistor oscillators .\n Do You Know?\n At LC resonance the current circulating inside a parallel tank can be Q times larger than the current drawn from the source. A tank with a Q of 100 fed with 1 mA can carry about 100 mA between its own L and C.\n 5 Essential LC Resonance Formulas\n Formula\n Expression\n What It Tells You\n Reactance balance\n XL = XC, so 2\u03c0fL = 1 \u00f7 (2\u03c0fC)\n Condition that defines resonance\n Resonant frequency\n f0 = 1 \u00f7 (2\u03c0\u221a(LC))\n The natural frequency of the pair\n Quality factor\n Q = (1 \u00f7 R) \u00d7 \u221a(L \u00f7 C)\n Sharpness of the peak for series R\n Bandwidth\n BW = f0 \u00f7 Q\n Width between the 70.7 percent points\n Dynamic resistance\n RD = L \u00f7 (C \u00d7 R)\n Peak impedance of a parallel tank\n The LC resonance frequency formula comes straight from setting XL equal to XC and solving for f. Notice that f0 depends on the product LC, so doubling L and halving C leaves the frequency unchanged but changes the impedance level and Q.\n f0 = 1 \u00f7 (2\u03c0 \u00d7 \u221a(L \u00d7 C)) \n Q = (1 \u00f7 R) \u00d7 \u221a(L \u00f7 C) \n BW = f0 \u00f7 Q \nExample:\nL = 100 \u00b5H, C = 100 pF, series R = 10 \u03a9\n\u221a(L \u00d7 C) = \u221a(100 \u00b5H \u00d7 100 pF) = 0.1 \u00b5s\nf0 = 1 \u00f7 (2\u03c0 \u00d7 0.1 \u00b5s) = 1591.55 kHz\n\u221a(L \u00f7 C) = \u221a(1,000,000) = 1000 \u03a9\nQ = 1000 \u00f7 10 = 100.0\n BW = 1591.55 \u00f7 100 = 15.92 kHz \r\n Here the term \u221a(L \u00f7 C) is called the characteristic impedance of the tank, and it equals the reactance of L or C at resonance. The worked example gives 1000 \u03a9, and dividing it by the 10 \u03a9 of loss resistance gives the Q directly.\n Quick Tip\n Always convert \u00b5H and pF into henry and farad before using the formula, since most wrong answers come from mixed units. A quick sanity check is that 100 \u00b5H with 100 pF sits near 1.6 MHz, in the medium wave radio band.\n Resonant Frequency and Q Calculator\n Resonant Frequency, Q Factor and Bandwidth\n Inductance L, \u00b5H \n Capacitance C, pF \n Series loss resistance R, \u03a9 \n Calculate \r\n Result\n f0 = 1591.55 kHz, Q = 100.0, bandwidth = 15.92 kHz\n Advertisement \n Series vs Parallel LC Resonance\n Series LC\n L and C in series with the source; impedance falls to just R at resonance.\n Best for: acceptor filters, traps and band pass paths\n Minimum Z \n Parallel LC Tank\n L and C across each other; impedance rises to a high peak at resonance.\n Best for: oscillator tanks, IF stages, rejector filters\n Maximum Z \n Coupled Tanks\n Two tuned circuits linked by mutual inductance or a small capacitor.\n Best for: flat topped IF band pass responses\n Wide Band \n ROHM TechWeb explains that in a series RLC circuit the impedance is at its minimum, equal to R, at resonance, so the current is at its maximum. In a parallel RLC circuit the reverse happens, with impedance at its maximum and line current at its minimum.\n This is why a series circuit is called an acceptor, since it passes its resonant frequency easily, and a parallel tank is called a rejector, since it blocks that frequency in a series path. Both types rely on the same LC resonance condition, only the way they are connected changes the result.\n Q Factor and Bandwidth in Practice\n All About Circuits defines Q as X \u00f7 R, where X is the reactance of L or C at resonance and R is the series resistance, and gives the bandwidth as fc \u00f7 Q. Their worked series example resonates at 323 Hz with a Q of 5 and a bandwidth of 64 Hz between 291 Hz and 355 Hz.\n 0.707 Amplitude at band edges \n f0 \u00f7 Q Bandwidth rule \n 50 to 200 Typical coil Q at RF \n Q \u00d7 Vin Voltage on L or C in series \n The band edges are the half power points, where the response has fallen to 0.707 of its peak, which is 3 dB down as explained in decibels in electronics . A high Q means a narrow, selective LC resonance peak, while a low Q gives a broad, gentle response.\n In a series circuit at resonance, the voltage across L or across C is Q times the source voltage. A 1 V signal driving a series circuit with Q of 100 can therefore put about 100 V across a small capacitor, so voltage rating matters even in low power designs.\n Coil Q usually limits the whole circuit, because copper loss rises with frequency due to the skin effect in conductors . Capacitor loss matters too, and the equivalent series resistance of a capacitor adds straight into R in the Q formula.\n Do You Know?\n The name Q simply stands for quality factor, a figure of merit for coils introduced by K S Johnson of Western Electric in 1914. It is also equal to 2\u03c0 times the energy stored divided by the energy lost per cycle.\n Second Worked Example: Tuning a Radio Stage\n Suppose a medium wave receiver must tune to 1000 kHz and the coil has an inductance of 250 \u00b5H. Rearranging the formula gives C = 1 \u00f7 ((2\u03c0f)\u00b2 \u00d7 L) with f = 1 MHz and L = 250 \u00b5H, which is about 101.3 pF.\n If the same tank has 20 \u03a9 of loss, \u221a(L \u00f7 C) is about 1571 \u03a9 and Q is about 79, so the bandwidth is roughly 12.7 kHz. That is close to the 9 kHz channel spacing used for AM broadcast in India, and a varactor diode can replace the variable capacitor for electronic tuning.\n Step by Step Tank Circuit Design\n 1\n Fix the Frequency\n Decide f0 and the bandwidth the application needs.\n 2\n Choose L\n Pick a practical coil value with good Q at f0.\n 3\n Calculate C\n Use C = 1 \u00f7 ((2\u03c0f0)\u00b2 \u00d7 L) and pick a standard part.\n 4\n Check Q\n Estimate total loss R and confirm Q gives the right bandwidth.\n 5\n Add Trim\n Include a trimmer or tuning element for tolerance.\n 6\n Verify\n Measure the LC resonance response and fine tune on the bench.\n Remember that stray capacitance of wiring, PCB traces and the transistor input adds to C, often by 5 to 20 pF at radio frequencies. Include it in the calculation, or the measured LC resonance will land lower than the design value.\n Quick Tip\n Use C0G or NP0 ceramic or silver mica capacitors in tuned circuits, because their capacitance barely moves with temperature. X7R and Y5V types drift and shift the resonant frequency as the board warms up.\n Where LC Resonance Is Used\n Radio Tuning\n Selects one station from many in AM and FM receivers.\n Oscillators\n Sets the frequency of Colpitts, Hartley and Clapp circuits.\n Proximity Sensors\n An LC oscillator detects metal by losing Q near a target.\n Filters and Traps\n Band pass, band stop and harmonic trap filters.\n Wireless Charging\n Tuned coils transfer power efficiently at one frequency.\n In an inductive proximity sensor , a metal target near the coil absorbs energy through eddy currents, the tank Q collapses and the oscillator amplitude drops. The sensor electronics watch that amplitude and switch the output.\n For very stable frequencies, a quartz crystal replaces the LC tank because its equivalent Q runs into tens of thousands, as covered in crystal oscillator working principle . A cheaper middle ground is described in ceramic resonators .\n In power systems, LC resonance is often a problem rather than a feature. Capacitor banks can resonate with the supply transformer inductance at a harmonic frequency, which is why designers use detuned reactors, as discussed in capacitor bank sizing for power factor correction .\n Myth: Resonance means infinite current.\n Fact: Only in an ideal loop; real resistance limits current to V \u00f7 R in a series circuit.\n Myth: A bigger inductor always gives a better tank.\n Fact: Q depends on \u221a(L \u00f7 C) and on loss, so a big lossy coil can give a worse Q.\n Myth: LC resonance only matters in radios.\n Fact: It also appears in sensors, power factor banks, SMPS ringing and PCB power planes.\n Advantages of Tuned LC Circuits\n Selects one frequency with simple passive parts.\n High Q gives sharp selectivity and low noise.\n Parallel tank provides high impedance for gain.\n Easy to tune with a variable C or a varactor.\n Limitations of Tuned LC Circuits\n Coils are bulky at low frequencies.\n Component tolerance and temperature shift f0.\n Stray capacitance lowers the actual frequency.\n Unwanted resonance can cause overvoltage and ringing.\n Advertisement \n Troubleshooting a Tuned Circuit\n Measure L and C separately with an LCR meter at the working frequency.\n Add an estimate of stray and transistor capacitance to C.\n Sweep the circuit with a signal generator and scope to find the real peak.\n Check the capacitor voltage rating against Q times the drive voltage.\n Look for a lossy coil core or wrong ferrite grade if Q is low.\n Retest after warm up to see temperature drift.\n An oscilloscope with a swept source quickly shows whether the peak is at the right place and how wide it is. The basics of using one are covered in the cathode ray oscilloscope , and the same method works with a modern digital scope.\n Series and Parallel Tank Lecture Notes\n PDF\n Series and Parallel Resonant Tank Circuits, Stanford EE133\n Stanford University lecture notes on tank impedance, Q and oscillators\n LC Resonant Circuit Tutorial Video\n LC Resonance FAQ\n What is LC resonance?\n It is the condition where the reactance of an inductor equals the reactance of a capacitor in the same circuit. The two cancel and energy swings between the magnetic and electric fields at one frequency.\n That frequency is called the resonant frequency f0. It depends only on the values of L and C, following f0 = 1 \u00f7 (2\u03c0\u221a(LC)) for a low loss circuit.\n How do I calculate the resonant frequency?\n Convert L into henry and C into farad, multiply them and take the square root. Then divide one by 2\u03c0 times that square root to get f0 in hertz.\n For example, 100 \u00b5H with 100 pF gives about 1591.55 kHz. Doubling either L or C lowers the frequency by a factor of about 1.414, not by half.\n What is the difference between series and parallel resonance?\n A series circuit has minimum impedance at resonance, so it passes maximum current at that frequency. This is why engineers often call it an acceptor circuit.\n A parallel tank has maximum impedance at resonance, so it draws minimum line current. Engineers call it a rejector, and it is widely used in oscillators and tuned amplifiers for LC resonance.\n What does the Q factor mean?\n Q describes how sharp and selective the resonant peak is. It equals the reactance at LC resonance divided by the total loss resistance present in the circuit.\n A high Q gives a narrow bandwidth and strong selectivity. A low Q gives a broad response that passes a much wider range of frequencies with less peak gain.\n How is bandwidth related to Q?\n Bandwidth equals the resonant frequency divided by the quality factor of the circuit. It is measured between the two half power points where the response is 0.707 of the peak.\n A tank at 1591.55 kHz with a Q of 100 has a bandwidth of about 15.92 kHz. Raising Q to 200 would halve that bandwidth to about 7.96 kHz.\n Why does my measured frequency differ from the calculation?\n Stray capacitance from wiring, PCB traces and active devices adds to the design value of capacitance. Component tolerance, often 5 or 10 percent, also shifts the result.\n Measure the real parts at the working frequency and include strays in the sum. A small trimmer capacitor then lets you set the exact LC resonance frequency on the bench.\n Where is LC resonance used in industry?\n It sets the frequency of oscillators in inductive proximity sensors, radio links and wireless chargers. It also forms the band pass and trap filters used in many communication and power circuits.\n Unwanted LC resonance matters too, for example between capacitor banks and transformer inductance. Detuned reactors are fitted to stop harmonic currents from being amplified.\n Advertisement \n Related Articles\n What Is Reactance \n Inductor Working Principle \n Crystal Oscillator Working Principle \n Types of Transistor Oscillators \n Impedance and Reactance in AC Circuits \n External References\n Series and Parallel Resonant Tank Circuits, Stanford University EE133 \n Q and Bandwidth of a Resonant Circuit, All About Circuits \n LC Circuit, Wikipedia \n What We Learn Today\n LC resonance happens when inductive and capacitive reactance are equal, giving a natural frequency f0 = 1 \u00f7 (2\u03c0\u221a(LC)) set only by L and C.\n A series circuit shows minimum impedance at resonance while a parallel tank shows maximum impedance, which suits acceptor filters and oscillator tanks respectively.\n Q equals reactance divided by loss resistance and bandwidth equals f0 \u00f7 Q, so 100 \u00b5H, 100 pF and 10 \u03a9 give Q of 100.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

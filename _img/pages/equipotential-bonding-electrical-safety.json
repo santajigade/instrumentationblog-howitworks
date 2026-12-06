@@ -1,0 +1,105 @@
+{
+ "id": 20202,
+ "slug": "equipotential-bonding-electrical-safety",
+ "mode": "elementor",
+ "title": "Equipotential Bonding: 7 Essential Rules for Safer Plants",
+ "focus": "equipotential bonding",
+ "queries": [
+  "equipotential bonding"
+ ],
+ "h2s": [
+  {
+   "text": "What Is Equipotential Bonding?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why Bonding Matters Even With Good Earthing",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Types of Equipotential Bonding in an Installation",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "IEC, IS and BS Rules for Equipotential Bonding",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Equipotential Bonding Conductor Sizes and Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Supplementary Bonding Resistance Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: RCD Protected Bathroom Circuit",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "7 Essential Rules for Equipotential Bonding",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Bathrooms, Pools and Other Special Locations",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Equipotential Bonding in Hazardous Areas and for Static",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Testing Equipotential Bonding on Site",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Benefits and Practical Limits",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Equipotential Bonding Is Applied",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "IET Earthing and Bonding in Hazardous Locations PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Main Protective Bonding Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Equipotential Bonding FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Electrical Safety & Standards\n Equipotential Bonding: 7 Essential Rules for Safer Plants\n A person touching a water pipe and a faulty appliance at the same time can be exposed to a dangerous voltage difference, even when the earthing looks perfect. Good bonding joins all touchable metalwork so that difference stays too small to hurt anyone.\n Main Bonding \r\n Supplementary Bonding \r\n Extraneous Parts \r\n IEC 60364 \r\n Continuity Tests \r\n Earthing gives fault current a path, but it does not by itself keep nearby metal parts at the same voltage. Equipotential bonding closes that gap by joining pipes, steelwork and equipment frames with properly sized conductors.\n Hello everyone, today we are going to learn what equipotential bonding is, how main and supplementary bonding conductors are sized and tested, and where IEC 60364 and IS 732 demand them.\r\n Quick Answer\n What Is Equipotential Bonding?\n Equipotential bonding connects all exposed and extraneous conductive parts, such as motor frames, water pipes and structural steel, with low resistance conductors so they rise and fall in voltage together during a fault. This keeps touch voltage safe while the protective device clears the fault.\n Per IEC 60364 5 54, S \u2265 0.5 \u00d7 S earthing conductor , minimum 6 mm\u00b2 copper, need not exceed 25 mm\u00b2. Example: a 16 mm\u00b2 earthing conductor needs at least 8 mm\u00b2 bonding.\n What Is Equipotential Bonding?\n Equipotential bonding is the practice of connecting all exposed conductive parts and extraneous conductive parts in an installation with low resistance conductors, so that they rise and fall in voltage together during a fault. It works alongside the earthing arrangement described in TN, TT and IT earthing systems , and it is the main reason touch voltages stay safe while a protective device clears the fault.\n An exposed conductive part is the metal body of equipment, such as a motor frame, which becomes live only under fault. An extraneous conductive part is metal outside the installation that can introduce a potential, such as a water pipe, gas line or structural steel.\n Image credit: Electrical Engineering Portal . Photo courtesy of Electrical Engineering Portal, shown here for educational reference. \r\n The photo shows an equipotential busbar, where bonding conductors from services and steelwork meet the main earthing terminal. Without it, a fault can leave a pipe at a very different voltage from the frame beside it, a classic cause of electric shock in plant rooms.\n Advertisement \n Why Bonding Matters Even With Good Earthing\n When a phase conductor touches a metal enclosure, fault current flows through the protective conductor and develops a voltage across it. A good earth electrode, sized as shown in earthing resistance calculation , does not remove this voltage, it only sets how much current flows back to the source.\n If a nearby water pipe is still at true earth potential, a person holding both the pipe and the enclosure sees the full voltage drop on the protective conductor. Equipotential bonding pulls the pipe up to the same voltage as the frame, so the hand to hand voltage becomes small.\n 6 mm\u00b2 Minimum copper main bonding conductor \n 25 mm\u00b2 Copper size need not exceed \n 50 V Touch voltage limit in IEC 60364 4 41 \n 600 mm Bond within this distance of a meter \n Do You Know?\n Substation earth grids use the same idea on a larger scale, with a buried mesh acting as equipotential bonding for the whole switchyard. IEEE 80 calls the resulting limits step and touch voltage.\n Types of Equipotential Bonding in an Installation\n Main Protective Bonding\n Joins incoming metal services and building steel to the main earthing terminal near their point of entry.\n Best for: every building and plant substation\n Mandatory \n Supplementary Bonding\n Joins exposed and extraneous parts that can be touched together in one location.\n Best for: bathrooms, plant rooms and pump houses\n Local \n Functional Bonding\n Provides a clean reference for electronics, screens and signal circuits.\n Best for: control rooms and instrument panels\n Signal \n Lightning and Static Bonding\n Joins metal parts to stop flashover and spark discharge.\n Best for: tank farms, roof steel and hazardous areas\n Protective \n Main and supplementary equipotential bonding protect people from shock. Functional bonding for instruments follows the rules in grounding techniques and earthing in process plants , yet all of them meet at one earthing system.\n IEC, IS and BS Rules for Equipotential Bonding\n Standard\n What It Covers\n Key Requirement\n IEC 60364 4 41\n Protection against electric shock\n Main bonding in every building, supplementary bonding where disconnection is not fast enough\n IEC 60364 5 54\n Earthing arrangements and protective conductors\n Conductor sizes for main and supplementary bonding\n IS 732\n Indian code for wiring installations\n Follows the IEC 60364 approach for bonding\n IS 3043\n Indian code of practice for earthing\n Earth electrodes, earthing conductors and bonding of metalwork\n BS 7671\n UK wiring regulations\n Clause 544 for bonding sizes and connection points\n IEC 60079 14\n Electrical installations in hazardous areas\n Potential equalisation of all exposed and extraneous parts\n Quick Tip\n Before you size anything, ask which earthing system the site uses, because the bonding conductor size is linked to the main earthing conductor. A TN C S supply in a city building and a TT supply on a remote pump site lead to different numbers.\n Equipotential Bonding Conductor Sizes and Formula\n Electrical Engineering Portal, quoting IEC 60364 5 54, gives 6 mm\u00b2 copper as the minimum main bonding conductor and notes that copper need not exceed 25 mm\u00b2. The same article lists 2.5 mm\u00b2 copper for supplementary bonding with mechanical protection and 4 mm\u00b2 copper without it.\n IEC 60364 5 54 also requires the main bonding conductor to be at least half the cross section of the largest protective earthing conductor, with 16 mm\u00b2 aluminium or 50 mm\u00b2 steel as alternatives to 6 mm\u00b2 copper. For the effectiveness of supplementary equipotential bonding, IEC 60364 4 41 gives the resistance check shown below.\n Main bonding size S \u2265 0.5 \u00d7 S earthing conductor, minimum 6 mm\u00b2 copper, need not exceed 25 mm\u00b2 copper \n Supplementary bonding: R \u2264 50 V \u00f7 Ia for AC, R \u2264 120 V \u00f7 Ia for DC \nIa is the current that operates the protective device in the required time\nExample: 32 A Type B MCB, magnetic trip at 5 \u00d7 In\nIa = 5 \u00d7 32 = 160 A\n R \u2264 50 \u00f7 160 = 0.313 \u03a9 \r\n For a circuit breaker, Ia is the instantaneous trip current, which is 5 times the rating for Type B, 10 times for Type C and 20 times for Type D, as explained in MCB, MCCB, ELCB and RCCB . For an RCD, Ia is simply the rated residual current, so the allowed resistance becomes very large.\n Supplementary Bonding Resistance Calculator\n Maximum Resistance of a Supplementary Bond\n Device rating In or RCD rating, A \n Trip multiplier, 5 for B, 10 for C, 1 for RCD \n Touch voltage limit, V \n Calculate \r\n Result\n Ia = 160.0 A, maximum bond resistance 0.313 ohm\n Advertisement \n Second Worked Example: RCD Protected Bathroom Circuit\n Take a geyser circuit in a hotel bathroom protected by a 30 mA RCD, so Ia is 0.03 A. The limit becomes R \u2264 50 \u00f7 0.03 = 1666.7 \u03a9, which any copper bond meets easily.\n This is why codes relax supplementary equipotential bonding when every circuit in a wet room has 30 mA protection, unlike breaker circuits sized as in how to calculate MCB rating . The RCD then does most of the protective work.\n 7 Essential Rules for Equipotential Bonding\n 1\n Bond at the Entry Point\n Connect water, gas, oil and other metal services as close as practicable to where they enter.\n 2\n Bond Structural Steel\n Join building steel, cable trays and metal ducts that are extraneous parts.\n 3\n Size From the Earthing Conductor\n Use at least half its size, never below 6 mm\u00b2 copper.\n 4\n Use Proper Clamps\n Fit bonding clamps rated for the pipe size and material, never wrapped wire.\n 5\n Keep Bonds Continuous\n Run conductors unbroken from the clamp to the main earthing terminal.\n 6\n Label Every Connection\n Fix a safety label reading Safety Electrical Connection, Do Not Remove at each clamp.\n 7\n Test and Record\n Measure continuity and record the resistance on the test certificate.\n Professional Electrician magazine, discussing BS 7671 clause 544.1.2, notes that main bonding should be made as near as practicable to the point of entry and, where practicable, within 600 mm of the meter outlet union. That keeps the full length of the service on the consumer side at the bonded potential.\n Protective conductors are sized by the adiabatic method in earth conductor size calculation , using the fault level from short circuit current calculation . Equipotential bonding sizes then follow from that earthing conductor.\n Bathrooms, Pools and Other Special Locations\n Bathrooms carry a higher shock risk because wet skin has low resistance and people touch taps and pipes. The IET Wiring Matters article on equipotential bonding shows a bathroom where metal pipes and equipment are bonded together locally.\n BS 7671 allows supplementary bonding in a bathroom to be omitted only when all circuits in the room have 30 mA RCD protection, meet the disconnection times and the building already has main bonding. Swimming pools, saunas, agricultural sheds and medical rooms have their own part 7 rules, and many still demand a local bonding grid.\n Do You Know?\n Plastic water pipes do not need bonding, but a short metal section joined by plastic pipe at both ends is usually not an extraneous part. Bonding such isolated metal can even import a fault voltage into an area where it was not present.\n Equipotential Bonding in Hazardous Areas and for Static\n In plants with flammable gases or dust, IEC 60079 14 requires potential equalisation, which means every exposed and extraneous part is connected into the equipotential bonding system. The zone concept behind this is covered in hazardous area classification .\n Mark Coles, writing in IET Wiring Matters, notes that resistance between well contacted metal parts is typically only a few ohms. A metal part needs a resistance to earth above 1 M\u03a9 to hold a significant static charge, so normal bonding drains it easily.\n Quick Tip\n On flanged pipe runs in tank farms, check whether flange bolts give metal to metal contact before adding jumpers. Painted or gasketed flanges with insulating kits need a bonding strap across them unless the insulation is intentional for cathodic protection.\n Testing Equipotential Bonding on Site\n Isolate the supply and prove dead before disconnecting any bond.\n Null the test leads of the low resistance ohmmeter.\n Measure from the main earthing terminal to each service clamp.\n Compare readings with the design limit or the R \u2264 50 V \u00f7 Ia value.\n Check clamps are tight, clean and correctly labelled.\n Confirm the bond is on the consumer side of meters and insulating joints.\n Record every reading on the installation test certificate.\n Continuity of equipotential bonding is normally measured with the low resistance range of a multifunction tester at around 200 mA test current. It is a separate test from the insulation resistance test with a megger , which checks that conductors are not leaking to earth.\n Electrical Engineering Portal mentions a guide value of less than 1 \u03a9 as sufficient for connections in equipotential bonding. Loop impedance at the far end of a circuit, covered in earth fault loop impedance testing , confirms that the protective device will actually trip in time.\n Myth: Good earthing makes bonding unnecessary.\n Fact: Earthing sets the fault current, while equipotential bonding limits the voltage between parts a person can touch.\n Myth: Every metal object must be bonded.\n Fact: Only extraneous parts that can introduce a potential need bonding, small isolated metal items do not.\n Myth: Thicker bonding wire is always better.\n Fact: Above 25 mm\u00b2 copper there is little gain for main bonding, and a good clamp matters more.\n Myth: Bonding and earthing mean the same thing.\n Fact: Earthing connects to the ground, bonding connects parts to each other, and both meet at the main earthing terminal.\n Benefits and Practical Limits\n Advantages of Equipotential Bonding\n Keeps touch voltage low during earth faults.\n Reduces risk of sparks between metal parts in hazardous areas.\n Drains static charge from pipes and vessels.\n Helps lightning protection by preventing side flashes.\n Limitations\n Does not replace fast fault disconnection.\n Clamps loosen and corrode over time.\n Later plastic pipe changes can break the bond path.\n Poor routing can create loops that pick up noise.\n Advertisement \n Where Equipotential Bonding Is Applied\n Plant Substations\n Cable trays, doors, fences and steel columns tied to the earth grid.\n Pump Houses\n Pipes, valves and motor frames bonded at the pump skid.\n Tank Farms\n Tanks, loading arms and road tanker connections for static control.\n Bathrooms and Kitchens\n Taps, metal pipes and appliance frames in wet areas.\n Control Rooms\n Raised floor pedestals, cabinets and cable screens.\n Rooftop Solar\n Module frames and mounting structures joined to the earthing system.\n IET Earthing and Bonding in Hazardous Locations PDF\n PDF\n Earthing and Bonding in Hazardous Locations\n IET Wiring Matters technical article by Mark Coles\n Main Protective Bonding Video\n Equipotential Bonding FAQ\n What is equipotential bonding in simple words?\n It means joining all the metal parts a person can touch with copper conductors so they stay at nearly the same voltage. If a fault makes one part live, the others rise with it.\n Because the difference between them stays small, very little current can pass through a body touching both. Fast disconnection by the protective device then clears the fault safely.\n What is the difference between main and supplementary bonding?\n Main bonding connects incoming services such as water and gas pipes and building steel to the main earthing terminal. It is made near the point where each service enters the premises.\n Supplementary bonding is local and joins parts that can be touched together within one room or area. It is used where shock risk is high or where disconnection may be too slow.\n What size should a main bonding conductor be?\n Under IEC 60364 5 54 it must be at least half the size of the main earthing conductor. The minimum is 6 mm\u00b2 copper and it need not exceed 25 mm\u00b2 in copper.\n Aluminium and steel conductors are allowed with larger minimum sizes of 16 and 50 square millimetres. Always follow the local supply authority and the project specification as well.\n How do you check if supplementary bonding is effective?\n Measure the resistance between the two parts with a low resistance ohmmeter. Then compare it with 50 volts divided by the current that trips the protective device.\n For a 32 A Type B breaker, the trip current is 160 amps and the limit works out near 0.31 ohm. With a 30 mA RCD the limit rises to about 1667 ohms.\n Is bonding needed in a bathroom with plastic pipes?\n Plastic pipes are not conductive, so they do not need bonding themselves. Short metal sections joined only by plastic pipe are normally not extraneous parts either.\n Supplementary bonding may be omitted in many cases if all circuits in the room have 30 mA RCD protection. The main bonding of the whole building must still be present, correctly sized and tested.\n Why is equipotential bonding important in hazardous areas?\n A voltage difference between two metal parts can produce a spark that ignites gas or dust. Bonding removes that difference and also drains static charge from pipes and vessels.\n IEC 60079 14 therefore requires potential equalisation of all exposed and extraneous parts. Flanges, road tanker connections, hoses and loading arms are the usual points that need regular checks.\n How often should equipotential bonding be tested?\n It should be tested at commissioning and then at every periodic inspection of the installation. Many plants al"
+}
