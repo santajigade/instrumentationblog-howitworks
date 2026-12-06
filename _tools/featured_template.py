@@ -102,7 +102,10 @@ HUB_OF = {
 }
 
 POSTS = [
-    ('openplc-installation-on-linux', 'OpenPLC Installation on Linux', 'Steps, Diagram & Table', 'PLC Tutorials', ['OpenPLC', 'Ubuntu', 'Modbus'], 'ladder', None),
+    ('mitsubishi-plc-programming-software-gx-works', 'Mitsubishi PLC Programming Software', 'GX Works2 vs GX Works3 Comparison Table', 'PLC', ['GX Works3', 'FX5U', 'Ladder'], 'binary', None),
+    ('scada-values-not-updating', 'SCADA Values Not Updating', '7 Causes Behind Frozen Screens', 'SCADA', ['OPC Quality', 'Deadband', 'Polling'], 'scada', None),
+    ('open-loop-system-mcq', 'Open Loop System MCQ', '25 Questions & Gain Calculator', 'DCS', ['Open loop', 'Feedback', 'Loop gain'], 'dcs', None),
+    ('openplc-editor-first-program', 'OpenPLC Editor First Program', 'Ladder Diagram & Table', 'PLC Tutorials', ['OpenPLC', 'Ladder', 'Monitoring'], 'ladder', None),
 ]
 
 if __name__ == '__main__':
