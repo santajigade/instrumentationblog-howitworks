@@ -1,0 +1,14 @@
+{
+ "slug": "thermowell-u-length-wake-frequency",
+ "reason": "f_n scales with 1/U squared and 24.87 already includes U = 0.150 m, so sqrt(641/80.7) = 2.82 is the ratio U_max/U; U_max = 0.150 x 2.82 = 0.42 m, not 2.82 m",
+ "pairs": [
+  [
+   "U_max = sqrt(24.87 × 25.78 / 80.7) = sqrt(641 / 80.7) = sqrt(7.94)",
+   "U_max / U = sqrt(24.87 × 25.78 / 80.7) = sqrt(641 / 80.7) = sqrt(7.94) = 2.82"
+  ],
+  [
+   "U_max ≈ 2.82 m (281 cm): extremely conservative for this geometry",
+   "U_max ≈ 0.150 × 2.82 ≈ 0.42 m (423 mm): far longer than the proposed 150 mm"
+  ]
+ ]
+}

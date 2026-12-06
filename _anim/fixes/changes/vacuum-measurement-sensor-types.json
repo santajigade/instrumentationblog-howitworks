@@ -1,0 +1,22 @@
+{
+ "slug": "vacuum-measurement-sensor-types",
+ "reason": "1 atm is about 100,000 Pa (1000 mbar), as the article's own scale says; and a gauge that reads high shows a higher pressure than actual, not lower",
+ "pairs": [
+  [
+   "Approximately 1000 Pa (1 atm) down to",
+   "Approximately 100,000 Pa (1 atm) down to"
+  ],
+  [
+   "(1000 Pa to 0.1 Pa)",
+   "(100,000 Pa to 0.1 Pa)"
+  ],
+  [
+   "Hydrogen reads high (appears at lower pressure than actual)",
+   "Hydrogen reads high (indicates a higher pressure than actual)"
+  ],
+  [
+   "Argon reads low (appears at higher pressure than actual)",
+   "Argon reads low (indicates a lower pressure than actual)"
+  ]
+ ]
+}

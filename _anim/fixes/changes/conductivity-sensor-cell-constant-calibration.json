@@ -1,0 +1,10 @@
+{
+ "slug": "conductivity-sensor-cell-constant-calibration",
+ "reason": "polarisation adds series impedance, so it increases the measured resistance; only that gives the low conductivity reading the sentence describes",
+ "pairs": [
+  [
+   "ionic buildup, reducing the effective measured resistance and causing a low reading",
+   "ionic buildup, increasing the effective measured resistance and causing a low reading"
+  ]
+ ]
+}
