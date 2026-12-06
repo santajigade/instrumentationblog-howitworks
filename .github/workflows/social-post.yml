@@ -41,19 +41,28 @@ jobs:
       - name: Check the video URL is live
         run: |
           UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-          echo "--- diagnostic: homepage GET ---"
-          curl -s -o /dev/null -w "homepage: %{http_code}\n" -A "$UA" "https://www.instrumentationblog.in/"
-          echo "--- diagnostic: video HEAD ---"
-          curl -s -o /dev/null -w "video HEAD: %{http_code}\n" -A "$UA" -I "${{ steps.data.outputs.video_url }}"
-          echo "--- diagnostic: video GET ---"
-          curl -s -o /tmp/vid_head -w "video GET: %{http_code}\n" -A "$UA" -r 0-200 "${{ steps.data.outputs.video_url }}"
-          file /tmp/vid_head || true
-          set -o pipefail
           echo "Checking ${{ steps.data.outputs.video_url }}"
-          curl -s -o /dev/null -w "%{http_code}" -A "$UA" "${{ steps.data.outputs.video_url }}" > /tmp/code.txt
-          CODE=$(cat /tmp/code.txt)
-          echo "Final status code: $CODE"
-          [ "$CODE" = "200" ] || [ "$CODE" = "206" ]
+          VID_CODE=$(curl -s -o /tmp/vid_body -w "%{http_code}" -A "$UA" "${{ steps.data.outputs.video_url }}")
+          echo "video status: $VID_CODE"
+
+          if [ "$VID_CODE" = "200" ] || [ "$VID_CODE" = "206" ]; then
+            echo "Video URL confirmed live."
+            exit 0
+          fi
+
+          # instrumentationblog.in sits behind Cloudflare bot protection that can 403 the whole
+          # site for GitHub Actions runner IPs, not just this file. Tell that apart from a real
+          # miss by checking whether the homepage gets the same Cloudflare challenge right now.
+          HOME_CODE=$(curl -s -o /tmp/home_body -w "%{http_code}" -A "$UA" "https://www.instrumentationblog.in/")
+          echo "homepage status (for comparison): $HOME_CODE"
+
+          if [ "$VID_CODE" = "403" ] && [ "$HOME_CODE" = "403" ] && grep -qi "cloudflare\|challenge" /tmp/vid_body /tmp/home_body; then
+            echo "::warning::Cloudflare is blocking this GitHub Actions runner site-wide (homepage also 403 with a bot challenge). Cannot verify the video URL from here; relying on the deploy workflow's successful FTP upload instead."
+            exit 0
+          fi
+
+          echo "Video URL did not come back live (status $VID_CODE) and this does not look like the site-wide Cloudflare block."
+          exit 1
 
       - name: Stop here if check_only
         if: ${{ inputs.check_only == true || inputs.check_only == 'true' }}
