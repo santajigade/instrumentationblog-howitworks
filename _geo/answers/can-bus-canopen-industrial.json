@@ -1,0 +1,5 @@
+{
+ "slug": "can-bus-canopen-industrial",
+ "question": "What Is CAN Bus and How Does CANopen Use It?",
+ "body_html": "<p style=\"margin:0 0 8px;\">CAN bus is a multi master serial bus defined in ISO 11898 that uses a differential pair, CAN_H and CAN_L, terminated by 120 Ω at both ends (about 60 Ω measured). The lowest message ID always wins arbitration without collisions. CANopen adds PDOs, SDOs, network management and an object dictionary for up to 127 nodes.</p><p style=\"margin:0 0 8px;\"><strong>Bus load = Messages per second × Bits per frame ÷ Bit rate × 100</strong></p><p style=\"margin:0;\">Example: 2000 × 125 ÷ 500,000 × 100 = 50 percent.</p>"
+}

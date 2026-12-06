@@ -1,0 +1,5 @@
+{
+ "slug": "namur-output-sensor",
+ "question": "What Is a NAMUR Output Sensor?",
+ "body_html": "<p style=\"margin:0 0 8px;\">A NAMUR output sensor is a two wire proximity sensor built to EN 60947 5 6 that never opens its circuit. Instead it shifts its current between two current limited levels, so it cannot produce a spark and suits intrinsically safe hazardous area loops.</p><table style=\"width:100%;border-collapse:collapse;margin:8px 0 4px;font-size:16px;\"><tr style=\"background:#1a2b4a;color:#fff;\"><th style=\"padding:8px;text-align:left;\">Parameter</th><th style=\"padding:8px;text-align:left;\">Typical value</th></tr><tr style=\"background:#eef4fb;\"><td style=\"padding:8px;\">Supply</td><td style=\"padding:8px;\">8.2 V DC across 1 kΩ</td></tr><tr style=\"background:#fff;\"><td style=\"padding:8px;\">Detected state</td><td style=\"padding:8px;\">Less than 1 mA</td></tr><tr style=\"background:#eef4fb;\"><td style=\"padding:8px;\">Undetected state</td><td style=\"padding:8px;\">Greater than 2.2 mA</td></tr></table><p style=\"margin:0;\">A PLC, DCS or IS barrier interface reads these levels and also flags open or shorted cables.</p>"
+}

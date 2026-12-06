@@ -1,0 +1,5 @@
+{
+ "slug": "dcs-historian-explained-data-storage",
+ "question": "What Is a DCS Historian and How Does It Store Data?",
+ "body_html": "<p style=\"margin:0 0 8px;\">A DCS historian is a dedicated node that collects process values from controllers at set intervals, compresses them and stores them long term for trends, reports and event analysis. Each sample holds a timestamp, a value and a quality flag, and exception and swinging door compression saves points only when a deadband is exceeded.</p><p style=\"margin:0 0 8px;\"><strong>Storage = (Tags × Samples per day × Bytes ÷ Compression) × Days</strong></p><p style=\"margin:0;\">Example: 500 tags every 5 s, 12 bytes, 10:1, 730 days ≈ 7.57 GB.</p>"
+}

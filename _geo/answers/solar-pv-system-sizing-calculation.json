@@ -1,0 +1,5 @@
+{
+ "slug": "solar-pv-system-sizing-calculation",
+ "question": "How to Calculate Solar PV System Size?",
+ "body_html": "<p style=\"margin:0 0 8px;\">Solar PV system sizing starts from daily load in kWh and peak sun hours (PSH), then applies a derating factor: <strong>Array kWp = Daily kWh ÷ (PSH × Derating)</strong>.</p><p style=\"margin:0;\">Example: a 10 kWh per day load with 5 PSH and 0.75 derating needs 10 ÷ 3.75 = 2.67 kWp, or five 540 Wp panels. Battery Ah = 10 × 1000 ÷ (48 V × 0.8) ≈ 260 Ah at 48 V for one day of autonomy.</p>"
+}

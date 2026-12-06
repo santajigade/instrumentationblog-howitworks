@@ -1,0 +1,5 @@
+{
+ "slug": "plc-interrupt-event-periodic-tasks",
+ "question": "What Is a PLC Interrupt and How Does It Work?",
+ "body_html": "<p style=\"margin:0 0 8px;\">A PLC interrupt is a timer or signal that pauses the normal program, runs a separate block of logic immediately and then returns to where it stopped. Siemens uses organisation blocks, such as OB30 to OB38 cyclic and OB40 to OB47 hardware interrupts, while Rockwell uses periodic and event tasks.</p><p style=\"margin:0;\">Example: a 10 ms periodic task runs five times during a 50 ms main scan. Keep interrupt code short, or the watchdog may fault the CPU.</p>"
+}

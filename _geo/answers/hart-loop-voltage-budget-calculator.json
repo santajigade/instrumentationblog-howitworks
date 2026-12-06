@@ -1,0 +1,5 @@
+{
+ "slug": "hart-loop-voltage-budget-calculator",
+ "question": "How to Calculate HART Loop Voltage Budget?",
+ "body_html": "<p style=\"margin:0 0 8px;\">HART loop voltage budget applies Kirchhoff's voltage law to find the voltage left at the transmitter after cable, receiver and barrier drops. HART also needs at least 250 ohms of loop resistance.</p><p style=\"margin:0 0 8px;\"><strong>V_device = V_supply − (I × R_total) − V_barrier</strong>, and margin = V_device − V_min.</p><p style=\"margin:0;\">Example: 24 V supply, 20 mA, 250 ohm card plus 11 ohm cable gives 24 − 0.02 × 261 = 18.78 V, a margin of 8.28 V over a 10.5 V minimum.</p>"
+}

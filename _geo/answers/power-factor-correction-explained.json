@@ -1,0 +1,5 @@
+{
+ "slug": "power-factor-correction-explained",
+ "question": "How to Calculate Capacitor kVAR for Power Factor Correction?",
+ "body_html": "<p style=\"margin:0 0 8px;\">Power factor correction adds capacitors that supply leading kVAR to cancel the lagging kVAR of inductive loads. Size the bank with <strong>Qc = P × [tan(cos⁻¹ PF1) − tan(cos⁻¹ PF2)]</strong>.</p><p style=\"margin:0;\">Example: 100 kW at PF 0.75 corrected to 0.95 gives Qc = 100 × (0.882 − 0.329) = 55.3 kVAR. Size the bank against peak demand load, not average load, to avoid under correction.</p>"
+}

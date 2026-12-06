@@ -1,0 +1,5 @@
+{
+ "slug": "scada-sql-database-logging",
+ "question": "What Is SCADA SQL Database Logging?",
+ "body_html": "<p style=\"margin:0 0 8px;\">SCADA SQL logging is writing tag values, events and batch records from a SCADA server into a relational database such as SQL Server, MySQL or PostgreSQL, so standard SQL queries can feed reports, audits and analytics.</p><table style=\"width:100%;border-collapse:collapse;margin:8px 0 4px;font-size:16px;\"><tr style=\"background:#1a2b4a;color:#fff;\"><th style=\"padding:8px;text-align:left;\">Method</th><th style=\"padding:8px;text-align:left;\">Stores</th><th style=\"padding:8px;text-align:left;\">Best for</th></tr><tr style=\"background:#eef4fb;\"><td style=\"padding:8px;\">Tag history</td><td style=\"padding:8px;\">Each tag with its own timestamp</td><td style=\"padding:8px;\">Continuous processes and trends</td></tr><tr style=\"background:#fff;\"><td style=\"padding:8px;\">Transaction groups</td><td style=\"padding:8px;\">Many items under one timestamp</td><td style=\"padding:8px;\">Batch reports and audits</td></tr></table><p style=\"margin:0;\">Plan table design, indexes and retention so the database stays fast.</p>"
+}

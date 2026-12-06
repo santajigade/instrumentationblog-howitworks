@@ -1,0 +1,5 @@
+{
+ "slug": "pid-controller-tuning-parameters",
+ "question": "How to Calculate PID Controller Tuning Parameters?",
+ "body_html": "<p style=\"margin:0 0 8px;\">PID controller tuning parameters can be found with the Ziegler Nichols closed loop method: run the loop proportional only, raise the gain until steady oscillation, then record the ultimate gain Ku and ultimate period Tu. Classic PID uses <strong>Kp = 0.6 × Ku, Ti = 0.5 × Tu, Td = 0.125 × Tu</strong>.</p><p style=\"margin:0;\">Example: Ku = 4.0 and Tu = 12 s give Kp = 2.4, Ti = 6.0 s and Td = 1.5 s, then fine tune to reduce overshoot.</p>"
+}

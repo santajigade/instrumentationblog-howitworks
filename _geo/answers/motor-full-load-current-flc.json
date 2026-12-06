@@ -1,0 +1,5 @@
+{
+ "slug": "motor-full-load-current-flc",
+ "question": "How to Calculate Motor Full Load Current (FLC)?",
+ "body_html": "<p style=\"margin:0 0 8px;\">Motor full load current is the current a motor draws at its rated HP or kW output and rated voltage. For a three phase motor use <strong>FLC = (HP × 746) ÷ (√3 × V × PF × Eff)</strong>.</p><p style=\"margin:0;\">Example: a 20 HP motor at 415 V, PF 0.85 and efficiency 0.88 gives 14,920 ÷ 537.7 ≈ 27.8 A. Single phase drops the √3 factor and DC also drops PF. Always prefer the nameplate FLC when it is available.</p>"
+}

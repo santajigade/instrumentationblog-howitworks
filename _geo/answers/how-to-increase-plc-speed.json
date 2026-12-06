@@ -1,0 +1,5 @@
+{
+ "slug": "how-to-increase-plc-speed",
+ "question": "How to Increase PLC Speed and Reduce Scan Time?",
+ "body_html": "<p style=\"margin:0 0 8px;\">To increase PLC speed, reduce the scan time, the time the PLC takes to read inputs, execute logic and update outputs in one cycle.</p><ol style=\"margin:0 0 0 20px;\"><li>Simplify code with subroutines or function blocks.</li><li>Use interrupts for fast signals such as turbine pulses and emergency shutdowns.</li><li>Use light data types like INT and BOOL instead of REAL where possible.</li><li>Manage timers and counters so only needed ones run.</li><li>Keep routine signals in the normal scan.</li></ol>"
+}

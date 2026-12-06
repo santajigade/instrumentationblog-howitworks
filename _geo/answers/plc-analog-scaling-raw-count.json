@@ -1,0 +1,5 @@
+{
+ "slug": "plc-analog-scaling-raw-count",
+ "question": "How Does PLC Analog Scaling Convert Raw Count?",
+ "body_html": "<p style=\"margin:0 0 8px;\">PLC analog scaling converts the raw count from the analog input ADC into engineering units with a straight line formula: <strong>EU = EUmin + (Raw − Rawmin) × (EUmax − EUmin) ÷ (Rawmax − Rawmin)</strong>.</p><p style=\"margin:0;\">Example: on a 0 to 27648 count range scaled to 0 to 10 bar, a 12 mA signal gives 13824 counts and 5.00 bar. Raw count ranges differ between PLC brands, so using the wrong range gives wrong readings even when the wiring is correct.</p>"
+}

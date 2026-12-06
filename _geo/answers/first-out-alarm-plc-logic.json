@@ -1,0 +1,5 @@
+{
+ "slug": "first-out-alarm-plc-logic",
+ "question": "How Does First Out Alarm Logic Work in a PLC?",
+ "body_html": "<p style=\"margin:0 0 8px;\">First out alarm logic identifies which trip condition occurred first when several alarms activate together, so operators see the root cause instead of the cascade. ISA 18.1 defines first out annunciator sequences.</p><ol style=\"margin:0 0 0 20px;\"><li>List every trip input that can stop the machine.</li><li>Give each cause its own seal in first out bit.</li><li>Use an OR of all first out bits to block new latches.</li><li>Show the first alarm in a distinct colour or flash.</li><li>Time stamp and log it, then reset when inputs are healthy.</li></ol>"
+}
