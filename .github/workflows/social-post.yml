@@ -1,0 +1,108 @@
+name: Social post to LinkedIn (via Make)
+
+on:
+  workflow_dispatch:
+    inputs:
+      post:
+        description: "Path to the post JSON under _social/posts/ (e.g. _social/posts/2026-12-06-proximity-sensor-range.json)"
+        required: true
+        type: string
+      check_only:
+        description: "Only verify the video URL is live; do not post"
+        required: false
+        type: boolean
+        default: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Read post JSON and build video URL
+        id: data
+        run: |
+          POST_FILE="${{ inputs.post }}"
+          if [ ! -f "$POST_FILE" ]; then
+            echo "Post file not found: $POST_FILE"; exit 1
+          fi
+          VIDEO_PATH=$(jq -r '.video_path' "$POST_FILE")
+          TITLE=$(jq -r '.title' "$POST_FILE")
+          VIDEO_URL="https://www.instrumentationblog.in/${VIDEO_PATH}"
+          echo "video_url=${VIDEO_URL}" >> "$GITHUB_OUTPUT"
+          {
+            echo "title<<EOF_TITLE"
+            echo "$TITLE"
+            echo "EOF_TITLE"
+          } >> "$GITHUB_OUTPUT"
+          # Raw text straight from JSON (not yet escaped for LinkedIn little-text format)
+          jq -r '.text' "$POST_FILE" > /tmp/raw_text.txt
+
+      - name: Check the video URL is live
+        run: |
+          echo "Checking ${{ steps.data.outputs.video_url }}"
+          curl -sf -I "${{ steps.data.outputs.video_url }}" | head -20
+
+      - name: Stop here if check_only
+        if: ${{ inputs.check_only == true || inputs.check_only == 'true' }}
+        run: echo "check_only set: video URL confirmed live, not posting."
+
+      - name: Build LinkedIn little-text escaped body and post to Make
+        if: ${{ inputs.check_only != true && inputs.check_only != 'true' }}
+        env:
+          MAKE_WEBHOOK: ${{ secrets.MAKE_LINKEDIN_WEBHOOK }}
+          VIDEO_URL: ${{ steps.data.outputs.video_url }}
+          TITLE: ${{ steps.data.outputs.title }}
+        run: |
+          if [ -z "$MAKE_WEBHOOK" ]; then
+            echo "MAKE_LINKEDIN_WEBHOOK secret is missing"; exit 2
+          fi
+
+          python3 - <<'PYEOF'
+          import json, os, re
+
+          with open("/tmp/raw_text.txt", "r", encoding="utf-8") as f:
+              text = f.read()
+              if text.endswith("\n"):
+                  text = text[:-1]
+
+          # Escape LinkedIn "little text" special characters with a backslash
+          specials = r'\|{}@[]()<>#*_~;'
+          escaped = []
+          for ch in text:
+              if ch in specials:
+                  escaped.append('\\' + ch)
+              else:
+                  escaped.append(ch)
+          escaped_text = ''.join(escaped)
+
+          # Turn every escaped "\#Word" at a word start into "{hashtag|\#|Word}" so hashtags stay clickable
+          def hashtag_sub(m):
+              return '{hashtag|\\#|' + m.group(1) + '}'
+
+          escaped_text = re.sub(r'\\#(\w+)', hashtag_sub, escaped_text)
+
+          payload = {
+              "video_url": os.environ["VIDEO_URL"],
+              "title": os.environ["TITLE"],
+              "text": escaped_text,
+          }
+
+          with open("/tmp/payload.json", "w", encoding="utf-8") as f:
+              json.dump(payload, f, ensure_ascii=False)
+          PYEOF
+
+          HTTP_CODE=$(curl -s -o /tmp/make_response.txt -w "%{http_code}" -X POST \
+            -H "Content-Type: application/json" \
+            --data-binary @/tmp/payload.json \
+            "$MAKE_WEBHOOK")
+
+          BODY=$(cat /tmp/make_response.txt)
+          echo "HTTP status: $HTTP_CODE"
+          echo "Response body: $BODY"
+
+          if [ "$HTTP_CODE" != "200" ] || [ "$BODY" != "Accepted" ]; then
+            echo "Make webhook did not accept the post"; exit 1
+          fi
+
+          echo "Posted successfully."
