@@ -97,14 +97,12 @@ HUB_OF = {
     'Switches': 'Process Instrumentation', 'Analytical': 'Process Instrumentation', 'Temperature': 'Process Instrumentation',
     'Analytical Measurements': 'Process Instrumentation', 'Temperature Measurement': 'Process Instrumentation',
     'Flow Measurement': 'Process Instrumentation', 'Pressure Measurement': 'Process Instrumentation', 'Level Measurement': 'Process Instrumentation',
-    'PLC': 'Automation', 'SCADA': 'Automation', 'DCS': 'Automation', 'Communication': 'Automation', 'Cybersecurity': 'Automation',
+    'PLC': 'Automation', 'PLC Tutorials': 'Automation', 'SCADA': 'Automation', 'DCS': 'Automation', 'Communication': 'Automation', 'Cybersecurity': 'Automation',
     'Safety Systems': 'Automation', 'Industrial AI': 'Automation',
 }
 
 POSTS = [
-    ('resistor-power-rating-calculation', 'Resistor Power Rating', 'Calculator, Formula & Solved Example', 'Electronics Fundamentals', ['P = I²R', '2x margin', 'Derating'], 'power', None),
-    ('rise-time-and-bandwidth', 'Rise Time and Bandwidth', 'Formula, Calculator & Example', 'PCB Design & Signal Integrity', ['0.35 rule', 'Knee freq', 'Scope BW'], 'pcb', None),
-    ('full-wave-controlled-rectifier-midpoint', 'Full Wave Controlled Rectifier', 'Formula, Working & Calculator', 'Power Electronics & Protection', ['2 SCRs', 'Midpoint', 'PIV 2Vm'], 'diode', None),
+    ('openplc-installation-on-linux', 'OpenPLC Installation on Linux', 'Steps, Diagram & Table', 'PLC Tutorials', ['OpenPLC', 'Ubuntu', 'Modbus'], 'ladder', None),
 ]
 
 if __name__ == '__main__':
