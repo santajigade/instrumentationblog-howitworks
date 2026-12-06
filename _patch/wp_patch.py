@@ -1,3 +1,4 @@
+# title: set the post title from _patch/wp/<slug>.title.txt
 # fetch: save raw content of posts listed in _patch/wp/slugs.txt to _patch/wp/<slug>.raw.html
 # apply: for each slug with _patch/wp/<slug>.add.html and <slug>.anchor.txt, insert the addition right before
 #        the first occurrence of the anchor text in the raw content and update the post.
@@ -16,9 +17,15 @@ def call(path, data=None):
         raise
 mode = sys.argv[1]
 for slug in open('_patch/wp/slugs.txt').read().split():
-    posts = call(f'/posts?slug={slug}&context=edit')
+    posts = call(f'/posts?slug={slug}&context=edit&status=publish,draft,pending,future')
     if not posts: print('NOTFOUND', slug); continue
     p = posts[0]; raw = p['content']['raw']
+    if mode == 'title':
+        tf = f'_patch/wp/{slug}.title.txt'
+        if not os.path.exists(tf): continue
+        t = open(tf).read().strip()
+        if p['title']['raw'] == t: print('SAME', slug); continue
+        r = call(f"/posts/{p['id']}", {'title': t}); print('TITLE', slug, p['id'], r['title']['raw']); continue
     if mode == 'fetch':
         open(f'_patch/wp/{slug}.raw.html', 'w').write(raw); print('FETCHED', slug, p['id'], len(raw))
     else:
