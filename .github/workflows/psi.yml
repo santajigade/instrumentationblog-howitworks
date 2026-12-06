@@ -1,0 +1,39 @@
+name: PageSpeed check (read only)
+on:
+  workflow_dispatch:
+    inputs:
+      urls: {description: 'space separated URLs', required: true}
+      strategy: {default: 'mobile'}
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          URLS: ${{ inputs.urls }}
+          ST: ${{ inputs.strategy }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.parse, time
+          out={}
+          for u in os.environ['URLS'].split():
+              q='https://www.googleapis.com/pagespeedonline/v5/runPagespeed?'+urllib.parse.urlencode({'url':u,'strategy':os.environ['ST']})+'&category=performance'
+              for t in range(3):
+                  try:
+                      d=json.loads(urllib.request.urlopen(q,timeout=180).read()); break
+                  except Exception as e: d={'error':str(e)}; time.sleep(20)
+              if 'error' in d: out[u]=d; continue
+              lh=d['lighthouseResult']; a=lh['audits']
+              fe=d.get('loadingExperience',{}).get('metrics',{})
+              out[u]={'score':lh['categories']['performance']['score'],
+                'lab':{k:a[k].get('displayValue') for k in ['first-contentful-paint','largest-contentful-paint','total-blocking-time','cumulative-layout-shift','speed-index']},
+                'field':{k:v.get('category')+' '+str(v.get('percentile')) for k,v in fe.items()},
+                'lcp_element':a.get('largest-contentful-paint-element',{}).get('details',{}).get('items',[{}])[0] if a.get('largest-contentful-paint-element') else None,
+                'opps':sorted([(a[k]['title'],a[k].get('displayValue',''),a[k].get('details',{}).get('overallSavingsMs',0)) for k in a if a[k].get('details',{}).get('type')=='opportunity' and a[k].get('details',{}).get('overallSavingsMs',0)>100],key=lambda x:-x[2])[:8],
+                'diag':[(a[k]['title'],a[k].get('displayValue','')) for k in ['mainthread-work-breakdown','bootup-time','third-party-summary','total-byte-weight','dom-size'] if k in a]}
+          os.makedirs('_psi',exist_ok=True); json.dump(out,open('_psi/last.json','w'),indent=1,default=str)
+          PY
+          git config user.name ib-bot; git config user.email ib-bot@users.noreply.github.com
+          git add _psi && git commit -qm "PSI results" && git pull --rebase -q && git push -q || true
