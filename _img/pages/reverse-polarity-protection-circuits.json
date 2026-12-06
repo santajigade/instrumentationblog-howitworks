@@ -1,0 +1,105 @@
+{
+ "id": 19190,
+ "slug": "reverse-polarity-protection-circuits",
+ "mode": "elementor",
+ "title": "Reverse Polarity Protection: 6 Proven Safe Circuit Methods",
+ "focus": "reverse polarity protection",
+ "queries": [
+  "reverse polarity protection"
+ ],
+ "h2s": [
+  {
+   "text": "What Is Reverse Polarity Protection?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How a Reversed Supply Damages a Board",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "6 Proven Reverse Polarity Protection Circuits",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Series Diode and Schottky Diode",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Shunt Diode with Fuse",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "P Channel MOSFET on the High Side",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "N Channel MOSFET on the Low Side",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Ideal Diode Controller ICs",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Power Loss Formula for Diode and MOSFET",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Reverse Polarity Protection Loss Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Example: 24 V Industrial Controller",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Automotive 12 V and 24 V Reverse Battery Tests",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Choosing the Right Reverse Polarity Protection Circuit",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "onsemi MOSFET Selection PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "MOSFET Protection Circuit Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Reverse Polarity Protection FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Power Electronics & Protection\n Reverse Polarity Protection: 6 Proven Safe Circuit Methods\n A battery or 24 V supply connected the wrong way round can destroy regulators, capacitors and microcontrollers within milliseconds. A small reverse polarity protection stage at the input stops that damage while wasting very little power in normal operation.\n Series Diode \r\n P Channel MOSFET \r\n Ideal Diode IC \r\n ISO 16750 2 \r\n Swapped supply wires are one of the most common field mistakes in automotive, battery and industrial 24 V equipment. The right protection circuit blocks reverse current with the lowest possible voltage drop and heat.\n Hello everyone, today we are going to learn how reverse polarity protection works, compare six practical circuits, and calculate the power each one wastes at your load current.\r\n Quick Answer\n What Is Reverse Polarity Protection and How Does It Work?\n Reverse polarity protection is any circuit that stops current flowing backwards through electronics when supply plus and minus are swapped, protecting ICs and polarised capacitors.\n Circuit\n Best for\n Series diode\n Very low current, low cost\n Series Schottky\n Loads of about 2 to 3 A\n Shunt diode and fuse\n No drop in normal use\n P channel MOSFET (high side)\n Medium and high current\n N channel MOSFET (low side)\n Non automotive low side designs\n Ideal diode controller\n Automotive and high current\n What Is Reverse Polarity Protection?\n Reverse polarity protection is any circuit that stops current from flowing backwards through electronics when the supply is connected with plus and minus swapped. Without it, the body diodes of ICs and polarised capacitors conduct heavily, as explained in diode types explained .\n Monolithic Power Systems lists reverse polarity among the classic automotive power disturbances, together with load dump, voltage sags and negative pulses. A wrong jumper cable connection during a jump start is the typical real world cause.\n Image credit: Monolithic Power Systems . Diagram courtesy of Monolithic Power Systems, shown here for educational reference. \r\n Industrial panels face the same risk whenever a technician rewires a field device or replaces a power supply. A single wrong connection on a shared 24 V bus can damage many devices at once.\n Advertisement \n How a Reversed Supply Damages a Board\n Wires Swapped Negative voltage reaches the input\n Body Diodes Conduct ICs and MOSFETs pass reverse current\n Current Surges Only wiring and source limit it\n Heat Builds Parts overheat within milliseconds\n Failure Short circuit, smoke or open tracks\n Electrolytic and tantalum capacitors are especially vulnerable, because reverse voltage breaks down their oxide layer. A reversed tantalum capacitor can fail short and burn even at a few volts.\n Regulator ICs usually have internal ESD and substrate diodes from ground to input, so a reversed input drives large current straight through the chip. Our comparison of linear vs switching regulators explains why both types need protection upstream.\n Do You Know?\n Many PLC digital input cards accept a reversed 24 V supply without damage, because the maker already built in reverse polarity protection. Always check the datasheet rather than assuming every device survives a wiring mistake.\n 6 Proven Reverse Polarity Protection Circuits\n Series Diode\n A silicon diode in the positive line.\n Best for: very low current, low cost\n Simple \n Series Schottky\n Lower drop Schottky diode in series.\n Best for: loads of about 2 to 3 A\n Popular \n Shunt Diode and Fuse\n Reverse biased diode across the input with a fuse.\n Best for: no drop in normal use\n No drop \n P Channel High Side\n PMOS in the positive line, gate to ground.\n Best for: medium and high current\n Efficient \n N Channel Low Side\n NMOS in the ground return.\n Best for: non automotive low side designs\n Cheap FET \n Ideal Diode Controller\n IC with charge pump driving an N channel FET.\n Best for: automotive and high current\n Best \n Each method trades cost, voltage drop, power loss and fault behaviour differently. The sections below explain how each circuit behaves in normal and reversed connection.\n Series Diode and Schottky Diode\n A diode in series with the positive line conducts in normal use and blocks when the supply is reversed. The onsemi note puts the drop at about 0.7 V for a standard silicon diode and as low as 0.3 V for a Schottky diode.\n The drop wastes power equal to load current times forward voltage, and it also lowers the voltage reaching the load. Schottky diodes cut that loss but leak more at high temperature, as covered in Schottky diode advantages and limitations .\n Monolithic Power Systems notes that series Schottky diodes are typically used for low current loads of about 2 to 3 A. Above that level, the diode heat quickly becomes hard to manage on a small board.\n Quick Tip\n When a diode must survive a reversed battery, pick one with a reverse voltage rating at least twice the supply. A 40 V Schottky on a 12 V line leaves margin for spikes and jump start events.\n Shunt Diode with Fuse\n In this method a diode sits across the input, reverse biased in normal operation, so it adds no series drop. When the supply is reversed the diode conducts heavily and blows a fuse placed ahead of it, sized using our fuse selection guide .\n The circuit is cheap and efficient, but it needs a fuse replacement after every mistake. The diode must also survive the full fault current until the fuse clears, so its surge rating matters more than its average rating.\n P Channel MOSFET on the High Side\n A P channel MOSFET placed in the positive line with its gate pulled toward ground turns fully on when the supply is correct. With reversed input the gate to source voltage has the wrong sign, so the channel stays off and the body diode is reverse biased, as explained in MOSFET working principle .\n A Zener diode and resistor clamp the gate to source voltage, because 24 V systems exceed the usual 20 V gate rating. Monolithic Power Systems suggests a high side P channel MOSFET once load current rises beyond about 3 A.\n The onsemi note explains that hole mobility is roughly 2.5 times lower than electron mobility. A P channel device therefore needs a larger die than an N channel device for the same on resistance, which raises cost at high current.\n Do You Know?\n A P channel protection FET is connected with its drain toward the supply and its source toward the load, which looks backwards at first sight. That orientation lets the body diode conduct at power up until the channel turns on.\n N Channel MOSFET on the Low Side\n An N channel MOSFET can sit in the ground return, with its gate tied to the positive input. It is cheaper and has lower on resistance, but it lifts the board ground away from the supply ground by the small channel drop.\n That floating ground is a problem for communication ports and shared sensor returns, so Monolithic Power Systems notes it is rarely used in automotive designs. It suits simple standalone loads where no other circuit references the battery negative.\n Advertisement \n Ideal Diode Controller ICs\n An ideal diode controller drives an N channel MOSFET in the positive line using an internal charge pump, because the gate must rise above the source. The onsemi note points out that this driver adds cost and complexity, similar to the drivers in MOSFET gate driver ICs .\n The Texas Instruments LM74700 Q1 is a well known example that regulates the MOSFET drop to about 20 mV and turns it off quickly when current reverses. It also blocks reverse current during input dropouts, which a simple P channel circuit cannot do.\n Method\n Typical Drop at 5 A\n Blocks Reverse Current\n Relative Cost\n Silicon diode\n 0.7 to 1.0 V\n Yes\n Very low\n Schottky diode\n 0.3 to 0.5 V\n Yes, some leakage\n Low\n Shunt diode and fuse\n Fuse drop only\n Blows fuse\n Very low\n P channel MOSFET\n I \u00d7 Rds on\n Only reversed supply\n Medium\n N channel low side\n I \u00d7 Rds on\n Only reversed supply\n Low\n Ideal diode controller\n About 20 mV regulated\n Yes, fast\n Higher\n The last column shows why simple diodes stay popular for small loads. At several amperes, however, the power saved by a MOSFET based reverse polarity protection circuit usually pays for the extra parts.\n Power Loss Formula for Diode and MOSFET\n Diode loss = I \u00d7 Vf \n MOSFET loss = I\u00b2 \u00d7 Rds on \n Efficiency of stage = (1 minus Vdrop \u00f7 Vsupply) \u00d7 100 \nExample: 12 V supply, 5 A load\nSchottky Vf = 0.5 V, MOSFET Rds on = 10 m\u03a9\nDiode loss = 5 \u00d7 0.5 = 2.50 W\nMOSFET loss = 5\u00b2 \u00d7 0.010 = 0.25 W\n Diode 95.83 percent, MOSFET 99.58 percent \r\n The diode loss grows linearly with current, while the MOSFET loss grows with the square of current from a very low starting point. At light loads they are close, but at 5 A the MOSFET wastes ten times less heat in this example.\n Reverse Polarity Protection Loss Calculator\n Diode vs MOSFET Loss and Efficiency\n Load current, A \n Supply voltage, V \n Diode forward voltage, V \n MOSFET Rds on, m\u03a9 \n =v||i*r>=v){o.innerText='Please enter positive values with drops smaller than the supply';}else{var pd=i*f,pm=i*i*r,ed=(1-f/v)*100,em=(1-i*r/v)*100;o.innerText='Diode '+pd.toFixed(2)+' W, '+ed.toFixed(2)+' percent; MOSFET '+pm.toFixed(2)+' W, '+em.toFixed(2)+' percent; saving '+Math.abs(pd-pm).toFixed(2)+' W';}document.getElementById('rpp-res').style.display='block';\">Calculate \r\n Result\n Diode 2.50 W, 95.83 percent; MOSFET 0.25 W, 99.58 percent; saving 2.25 W\n Use the hot Rds on value from the datasheet, which can be about 1.5 times the room temperature figure. Use the diode forward voltage at your actual current, not the lowest value on the first page.\n Second Example: 24 V Industrial Controller\n A 24 V controller drawing 2 A through a Schottky diode with a 0.45 V drop wastes 0.9 W, which a small SMA package can struggle to dissipate. The same load through a 20 m\u03a9 P channel MOSFET wastes only 0.08 W.\n In a 24 V PLC system the lower drop also leaves more headroom when the supply sags. That matters for panels powered through long cables or by ageing power supplies .\n 0.3 V Schottky drop, onsemi \n 0.7 V Silicon diode drop \n 2 to 3 A Schottky limit, MPS \n 20 mV Ideal diode regulation \n Automotive 12 V and 24 V Reverse Battery Tests\n ISO 16750 2 defines electrical loads for road vehicle equipment, including a reverse voltage test. Commonly used values are 14 V reversed for 12 V systems and 28 V reversed for 24 V systems, applied for about 60 s.\n Monolithic Power Systems also describes the supply dropout test from the same standard, where a P channel circuit stays on and lets output capacitors discharge back into the input. Ideal diode controllers avoid this backflow, and a TVS diode still handles load dump transients.\n Quick Tip\n Place the TVS diode before the protection MOSFET when you need to clamp reversed transients too. Check that it is bidirectional or that reverse conduction is taken care of by the fuse.\n Myth: A diode is always enough.\n Fact: At a few amperes the diode heat and drop become a real design problem.\n Myth: A P channel FET blocks every reverse current.\n Fact: It blocks a reversed supply but not backflow during dropouts.\n Myth: The fuse alone protects the board.\n Fact: A fuse is too slow to stop damage without a shunt path or blocking element.\n Myth: Low side protection suits every board.\n Fact: A shifted ground breaks communication ports and shared returns.\n Advertisement \n Choosing the Right Reverse Polarity Protection Circuit\n 1\n Know the Current\n List normal and peak load current.\n 2\n Set the Budget\n Decide the allowed drop and heat.\n 3\n Check Standards\n Apply ISO 16750 2 or the site spec.\n 4\n Pick a Method\n Diode, MOSFET or ideal diode IC.\n 5\n Size Parts\n Rate voltage, current and gate clamp.\n 6\n Test It\n Reverse the supply on the bench.\n Protection circuits often sit next to redundant PLC power supplies , where ideal diode ICs also combine two sources as diode ORing. After the protection stage, a buck converter usually steps the voltage down for logic circuits.\n Reverse voltage rating above the maximum reversed input.\n Gate to source voltage clamped below its rating.\n Hot Rds on or hot Vf used in loss calculation.\n Copper area enough to dissipate the loss.\n Capacitors placed after the blocking element.\n Reverse connection tested on a real prototype.\n Advantages\n Stops expensive damage from wiring errors.\n MOSFET methods waste very little power.\n Ideal diode ICs block backflow.\n Easy to add at the design stage.\n Limitations\n Diodes drop voltage and create heat.\n MOSFET circuits need gate protection.\n Controller ICs add cost and parts.\n Shunt methods need fuse replacement.\n onsemi MOSFET Selection PDF\n PDF\n AND90146, MOSFET Selection for Reverse Polarity Protection\n onsemi application note\n MOSFET Protection Circuit Video\n Reverse Polarity Protection FAQ\n What is reverse polarity protection?\n It is a circuit at the power input that blocks current when the supply wires are swapped. It protects regulators, capacitors and ICs from the large reverse current that would otherwise flow.\n Common methods use a diode, a MOSFET or an ideal diode controller IC. The choice depends mainly on load current, allowed voltage drop and cost.\n Why not just use a series diode?\n A series diode is simple and reliable, but it drops about 0.3 to 0.7 V and wastes power as heat. At 5 A a Schottky with 0.5 V drop dissipates 2.5 W.\n That heat needs board area or a heatsink, and the drop reduces headroom on low voltage rails. MOSFET based circuits cut this loss dramatically at higher currents.\n How does a P channel MOSFET protect the circuit?\n With correct polarity the gate is pulled below the source, so the channel turns fully on and conducts with a tiny drop. With reversed polarity the gate voltage has the wrong sign and the channel stays off.\n The body diode is also reverse biased in that case, so no current flows. A Zener diode clamps the gate on higher voltage systems.\n Why do automotive designs prefer N channel FETs?\n Electrons are about 2.5 times more mobile than holes, so an N channel device gives lower resistance for the same die size. That makes it cheaper at high current.\n However, the gate must be driven above the source, which needs a charge pump. Ideal diode controller ICs include that charge pump and extra protection features.\n What does ISO 16750 2 require?\n It sets electrical test conditions for road vehicle equipment, including a reverse voltage test. Common values are 14 V reversed for 12 V systems and 28 V reversed for 24 V systems.\n The device must survive the test and often must work normally afterwards. Always read the exact test class agreed with the vehicle maker.\n How do I calculate the losses?\n For a diode, multiply load current by forward voltage to get power loss in watts. For a MOSFET, multiply the square of current by the on resistance.\n Always use the hot values from the datasheet for both parts, because resistance and drop change with temperature. The calculator above compares both reverse polarity protection methods and shows the efficiency of each stage.\n Is a fuse still needed with a MOSFET circuit?\n Yes, a fuse still protects wiring against short circuits and component failures downstream of the protection stage. The MOSFET only handles the reversed supply case.\n In shunt diode designs the fuse is part of the reverse polarity protection itself. It must blow quickly, before the diode is damaged by the full fault current from the battery.\n Advertisement \n Related Articles\n Schottky Diode Advantages and Limitations \n What Is a MOSFET \n TVS Diode Explained \n Fuse Selection Guide \n MOSFET Gate Driver ICs Explained \n External References\n AND90146 MOSFET Selection for Reverse Polarity Protection, onsemi \n Designing a Reverse Polarity Protection Circuit, Part I, Monolithic Power Systems \n Power MOSFET, Wikipedia \n What We Learn Today\n Reverse polarity protection blocks current when supply wires are swapped, using diodes, MOSFETs or ideal diode controller ICs at the power input.\n Diode loss "
+}

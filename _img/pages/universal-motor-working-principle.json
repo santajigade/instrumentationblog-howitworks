@@ -1,0 +1,94 @@
+{
+ "id": 19590,
+ "slug": "universal-motor-working-principle",
+ "mode": "elementor",
+ "title": "Universal Motor: 6 Essential Parts and Easy Working Guide",
+ "focus": "universal motor",
+ "queries": [
+  "igbt working principle",
+  "rtd working principle",
+  "rtd working principle in hindi",
+  "potentiometer working principle",
+  "differential pressure transmitter working principle"
+ ],
+ "h2s": [
+  {
+   "text": "What Is a Universal Motor?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "6 Essential Parts of a Universal Motor",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How a Universal Motor Works on AC and DC",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Speed and Torque Characteristics",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Uncompensated and Compensated Types",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Speed Control With a Triac",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Torque at Rated Speed",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Brush Wear and Maintenance",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where These Motors Are Used",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Selecting a Universal Motor for a Product",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "NXP Motor Drive Application Note",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Animated Motor Working Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Universal Motor FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Electrical Machines\n Universal Motor: 6 Essential Parts and Easy Working Guide\n The mixer grinder in an Indian kitchen and the drill in a workshop share the same small, fast and powerful machine. It runs on AC or DC, reaches very high speed and packs a lot of power into a light body.\n Series Wound \r\n AC and DC \r\n Commutator and Brushes \r\n Triac Speed Control \r\n A universal motor is a series wound commutator motor that runs on both AC and DC supplies. Its high speed and high starting torque make it the heart of mixers, drills, vacuum cleaners and many other portable appliances.\n Hello everyone, today we are going to learn the universal motor, its parts, how it works on AC and DC, how its speed is controlled with a triac and how to look after its brushes.\r\n Quick Answer\n What Is a Universal Motor and How Does It Work?\n A universal motor is a series wound commutator motor that runs on both AC and DC at about the same rated voltage. Because the field winding and armature are in series, the current reverses in both together on AC, so the torque keeps acting in the same direction.\n Its main parts are a laminated stator, field winding, armature, commutator, carbon brushes and bearings with a fan. It gives high speed and high starting torque in mixers, drills and vacuum cleaners, with triac speed control.\n What Is a Universal Motor?\n A universal motor is a series wound commutator motor that can run on either AC or DC supply at about the same rated voltage. Its field winding and armature are connected in series, exactly like the series motor described in DC motor types, series, shunt and compound .\n The name comes from this ability to work on both kinds of supply. In practice almost every one you meet today runs from the 230 V single phase AC mains, inside a household or workshop appliance.\n Image credit: Eltra Trade . Diagram courtesy of Eltra Trade, shown here for educational reference. \r\n The diagram shows the universal motor stator with its field coils, the rotating armature, the commutator on the shaft and the carbon brushes pressing on it. Every part has a clear job, and knowing them makes fault finding much easier.\n Advertisement \n 6 Essential Parts of a Universal Motor\n 1\n Laminated Stator\n Carries the field poles and is built from thin steel sheets to cut eddy current loss on AC.\n 2\n Field Winding\n Coils on the stator poles, connected in series with the armature.\n 3\n Armature\n Laminated rotor core with many coils that carry the load current.\n 4\n Commutator\n Copper segments on the shaft that reverse current in each armature coil as it turns.\n 5\n Carbon Brushes\n Spring loaded carbon blocks that feed current into the commutator.\n 6\n Bearings and Fan\n Support the high speed shaft and push cooling air through the motor.\n The stator must be laminated because, on AC, its flux reverses 100 times every second on a 50 Hz supply. A solid iron stator, which is acceptable in many DC machines, would overheat from eddy currents.\n Insulation on the windings must survive heat from high current density and fast speed. Appliance makers choose the insulation class with the same thinking explained in motor insulation classes .\n Do You Know?\n A series motor on AC develops torque in the same direction during both half cycles. Field and armature currents reverse together, so their product, and hence the torque, stays positive.\n How a Universal Motor Works on AC and DC\n Current flows through the field winding and then through the armature via the brushes and commutator. The armature conductors sit in the field flux, so each one feels a force, and the commutator keeps that force turning the rotor in one direction, just as in any brushed DC machine.\n On AC, both the field current and the armature current reverse every half cycle at the same instant, because they are the same series current. Torque is proportional to flux times armature current, so it is roughly proportional to current squared and always acts in one direction.\n Torque: T \u221d \u03a6 \u00d7 Ia, and in a series motor \u03a6 \u221d I, so T \u221d I\u00b2 \n Back EMF: Eb = V minus I \u00d7 (Ra + Rf) on DC \n Speed: N \u221d Eb \u00f7 \u03a6 \nAt light load, I is small, \u03a6 is small and speed rises sharply\r\n The rotating armature generates a back EMF that opposes the supply, as explained in AC motors, generators and back EMF . Because the field weakens when load current falls, the motor speeds up a lot at light load.\n Electrical Easy points out that the same motor runs slower on AC than on DC at the same voltage. On AC the windings also have reactance, so part of the supply voltage is lost across that reactance and less is left to drive speed.\n Quick Tip\n Never run a large universal motor completely unloaded for long periods. Its no load speed can climb high enough to damage bearings and throw commutator segments.\n Speed and Torque Characteristics\n 1000 to 15000 rpm Operating range, NXP AN4609 \n Up to 20000 rpm High end appliances, Eltra Trade \n 55 to 80 percent Typical efficiency range, Eltra Trade \n Above 3500 rpm Usual design speed, Electrical Easy \n NXP, in application note AN4609, says these motors work from about 1000 to 15000 rpm and are used in vacuum cleaners, washers, hand tools and food processors. Eltra Trade reports speeds up to 20000 rpm and efficiency of roughly 55 to 80 percent, depending on design and supply.\n Eltra Trade also notes that a universal motor can deliver about twice the output of an induction motor of the same size. That is because it is not tied to the 3000 rpm synchronous limit of a 2 pole machine on 50 Hz, and power rises with speed.\n The speed and torque curve is steep, like a DC series motor, and very different from a synchronous motor . Torque is very high at start and at low speed, and falls as speed rises, which suits tools that must push through a hard load and then spin freely.\n Uncompensated and Compensated Types\n Uncompensated\n Salient poles with concentrated field coils, simple and cheap.\n Best for: small appliances such as mixers and hair dryers\n Low cost \n Compensated\n Distributed field with a compensating winding that cancels armature reaction.\n Best for: larger tools and higher ratings\n Better commutation \n Tapped Field\n Field coil with taps selected by a switch for two or three speeds.\n Best for: fans, blenders with speed selector\n Simple speeds \n In the uncompensated type, armature reaction and winding reactance cause more sparking and lower performance on AC. The compensated type adds a winding that opposes armature flux, which reduces reactance and improves commutation at higher ratings.\n Advertisement \n Speed Control With a Triac\n The most common universal motor speed control is phase angle control with a triac. The triac, described in thyristor and triac explained , is fired at a delay angle \u03b1 after each zero crossing, so only part of each half cycle reaches the motor.\n NXP AN4609 describes exactly this method, where shifting the gate pulses changes the effective voltage seen by the motor. A larger firing angle gives lower RMS voltage and lower speed.\n Vrms = Vs \u00d7 \u221a(1 minus \u03b1 \u00f7 180 + sin(2\u03b1) \u00f7 (2\u03c0)) \n\u03b1 in degrees, Vs is the supply RMS voltage\nExample: Vs = 230 V, \u03b1 = 90 degrees\nsin(180 degrees) = 0, so the root term = \u221a(1 minus 0.5) = 0.7071\n Vrms = 230 \u00d7 0.7071 = 162.63 V \r\n This RMS value is what drives the motor, so it is worth knowing how RMS value is defined. Simple drills and dimmer style controllers fire the triac through a diac and RC network, while better controllers use a microcontroller with tacho feedback for regulated speed.\n Triac Phase Control RMS Voltage\n Supply voltage Vs, V RMS \n Firing angle \u03b1, degrees \n 180){o.innerText='Please enter a positive supply voltage and a firing angle from 0 to 180 degrees';}else{var r=a*Math.PI/180;var f=Math.sqrt(Math.max(0,1-a/180+Math.sin(2*r)/(2*Math.PI)));o.innerText='RMS motor voltage '+(v*f).toFixed(2)+' V, '+(f*100).toFixed(2)+' percent of supply';}document.getElementById('unm-res').style.display='block';\">Calculate \r\n Result\n RMS motor voltage 162.63 V, 70.71 percent of supply\n At a firing angle of 60 degrees, the same formula gives about 0.897 of supply, or roughly 206 V. At 120 degrees the motor receives only about 0.442 of supply, around 102 V.\n Do You Know?\n A triac in a phase controlled drive switches near the voltage peak at mid speeds, which creates sharp current edges. That is why such controllers need a small RC snubber and an EMI filter capacitor across the mains.\n Second Worked Example: Torque at Rated Speed\n A mixer grinder motor is rated 600 W output at 18000 rpm. Shaft torque is T = P \u00d7 60 \u00f7 (2\u03c0 \u00d7 N) = 600 \u00d7 60 \u00f7 (2\u03c0 \u00d7 18000) = 0.318 N m.\n An induction motor delivering 600 W at about 2850 rpm would need about 2.0 N m, more than six times the torque and a much larger frame. This simple sum shows why the universal motor dominates light, high power appliances, while a BLDC motor is now replacing it where long life matters.\n Brush Wear and Maintenance\n Carbon brushes are the main wearing part of a universal motor. They slide on a commutator that may turn hundreds of times per second, so they slowly wear down and leave conductive carbon dust inside the machine.\n Remove brushes and measure their length against the minimum mark.\n Check that springs press both brushes with equal force.\n Look for an even, dark brown film on the commutator.\n Watch for heavy ring fire or long sparks while running.\n Blow out carbon dust from the housing and windings.\n Spin the shaft by hand to feel for rough or noisy bearings.\n Test insulation between winding and frame before reuse.\n Use a 500 V insulation tester for a 230 V tool, as explained in insulation resistance test with a megger , because carbon dust can track to the frame. Replace brushes in pairs and let new brushes bed in at light load for a few minutes.\n Quick Tip\n If new brushes spark heavily, check for a raised or burnt commutator segment before blaming the brushes. A worn commutator can be skimmed on a lathe and undercut so that the mica sits below the copper.\n Myth: A universal motor runs equally well on AC and DC.\n Fact: It runs on both, but on AC its speed and efficiency are lower due to winding reactance.\n Myth: Sparking at the brushes is always a fault.\n Fact: Light, even sparking is normal, while long or ring sparking signals wear or damage.\n Myth: Slowing the motor with a triac reduces its torque capacity.\n Fact: Lower voltage reduces speed, but series characteristics still give strong torque at low speed.\n Myth: Brushes last the whole life of the appliance.\n Fact: Brushes are consumable and wear faster with heavy, dusty or high speed use.\n Where These Motors Are Used\n Mixer Grinders\n High speed blades in Indian kitchens.\n Portable Drills and Grinders\n High power in a light tool.\n Vacuum Cleaners\n Fast fans need high speed.\n Food Processors and Blenders\n Variable speed with a simple switch.\n Washing Machines\n Older top loaders with triac and tacho control.\n Sewing Machines\n Foot pedal speed control.\n Electrical Easy also lists sewing machines, food mixers and portable drills as common uses. Where these appliances cause radio noise, the cause is commutator sparking, which is covered in what is electromagnetic interference .\n Advantages of the Universal Motor\n Works on both AC and DC supply.\n Very high speed, far above synchronous speed.\n High starting torque from series field.\n High power for its size and weight.\n Simple, low cost speed control with a triac.\n Limitations\n Brushes and commutator wear and need service.\n Sparking produces noise and EMI.\n Speed rises dangerously at no load.\n Lower efficiency than induction or BLDC motors.\n Short life compared with brushless machines.\n Selecting a Universal Motor for a Product\n Define Load Torque and speed at the working point\n Check Duty Short time rating suits most appliances\n Pick Type Uncompensated for small, compensated for larger\n Plan Control Switch taps, triac or closed loop\n Add Filters Snubber and EMI capacitor for compliance\n Most appliance motors are rated for short time duty, so check the on time limit on the label before using one for continuous work. For continuous industrial duty, an efficient IEC 60034 class induction motor or a brushless drive is usually the better choice.\n NXP Motor Drive Application Note\n PDF\n AN4609: Low Cost Universal Motor Drive Using Kinetis L Family\n NXP Semiconductors application note on phase angle control\n Advertisement \n Animated Motor Working Video\n Universal Motor FAQ\n What is a universal motor?\n It is a series wound commutator motor that runs on both AC and DC supply. The field winding and the armature carry exactly the same current at every instant.\n Its main strengths are high speed, high starting torque and a small, light body. It powers mixer grinders, drills, vacuum cleaners and many other portable appliances found in Indian homes.\n Why does a universal motor run on AC?\n On alternating supply, the field current and armature current reverse at the same moment because they are in series. Their product, which sets the torque, therefore stays in one direction.\n The stator is laminated to limit eddy current loss on alternating supply. The motor still runs a little slower than on DC because the windings add reactance.\n Why is a universal motor so fast?\n It has no fixed synchronous speed, so its speed depends only on voltage, load and field strength. At light load the series field weakens and the speed rises sharply.\n Typical appliance speeds run from a few thousand to around 20000 rpm. This high speed lets a small motor produce a large output power without a heavy frame.\n How is the speed of a universal motor controlled?\n The most common method is triac phase angle control, which delays the firing point in each half cycle. A larger delay gives a lower RMS voltage and a lower speed.\n Other methods include tapped field windings, series resistors and closed loop control with a tachometer. Electronic control is now standard in drills, mixers and washing machines.\n Why do the brushes spark?\n Each armature coil is switched by the commutator while it still carries current, and the coil inductance resists that sudden change. A small, even spark at the brush edge is therefore normal.\n Heavy or ring shaped sparking points to worn brushes, weak springs or a damaged commutator. It also raises electrical noise and should be checked quickly by a technician.\n How often should carbon brushes be replaced?\n There is no fixed interval, because wear depends on load, speed, dust and running hours. Check the brush length against the minimum mark given by the maker during every service.\n Always replace both brushes together and clean the carbon dust from the housing. Run new brushes at light load for a few minutes so that they bed in properly on the commutator.\n Is a BLDC motor better than a universal motor?\n A BLDC motor has no brushes, so it lasts longer, runs quieter and is usually more efficient. It needs an electronic driver, which adds cost and design effort.\n The brushed design remains popular where low price, high speed and simple control matter most. Many premium appliances, however, are now moving to brushless motors for longer life.\n Advertisement \n Related Articles\n DC Motor Types, Series, Shunt and Compound \n Thyristor and Triac Explained \n Brushless DC Motor Working Principle \n How an AC Induction Motor Works \n AC Motors, Generators and Back EMF \n External References\n AN4609 Low Cost Universal Motor Drive, NXP Semiconductors \n What Is Universal Motor and How It Works, Eltra Trade \n Universal Motor, Wikipedia \n What We Learn Today\n A universal motor is a series wound commutator motor whose field and armature currents reverse together, so it gives one way torque on both AC and DC.\n Speeds of several thousand to about 20000 rpm let a small, light motor deliver high power in mixers, drills and vacuum cleaners.\n Triac phase angle control sets the RMS voltage and speed, while regular checks of brushes and commutator keep the motor running safely.\n Advertisement \n I hope yo"
+}

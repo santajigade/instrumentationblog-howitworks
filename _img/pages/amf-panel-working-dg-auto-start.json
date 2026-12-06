@@ -1,0 +1,98 @@
+{
+ "id": 19338,
+ "slug": "amf-panel-working-dg-auto-start",
+ "mode": "elementor",
+ "title": "AMF Panel Working: 7 Smart Steps to a Reliable DG Auto Start",
+ "focus": "AMF panel",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is an AMF Panel?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Main Parts Inside the Panel",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "7 Steps of the AMF Panel Operating Sequence",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Mains Sensing and Protection Settings",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How the AMF Panel Starts the DG",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Interlocks That Prevent Back Feeding",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Operating Modes and Test Mode",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Interruption Time Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "AMF Panel Interruption Time Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: A Cold Morning Start",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Selection and Commissioning Guide",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Troubleshooting Common AMF Faults",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "DSE7320 MKII AMF Controller Datasheet",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Panel Wiring and Working Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "AMF Panel FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Industrial Electrical Systems\n AMF Panel Working: 7 Smart Steps to a Reliable DG Auto Start\n When grid power fails at night, nobody should have to run to the generator room and start the DG by hand. An automatic mains failure panel senses the outage, starts the engine, shifts the load and hands it back safely when the grid returns.\n Mains Sensing \r\n DG Auto Start \r\n Changeover Interlocks \r\n Timers and Test Mode \r\n An AMF panel watches the utility supply and starts a standby diesel generator the moment the mains fail. It then transfers the load, protects the engine and returns everything to normal without human action.\n Hello everyone, today we are going to learn how an AMF panel works, from mains failure sensing and DG auto start to changeover, interlocks, timers, controllers and test mode.\r\n Quick Answer\n How Does an AMF Panel Work?\n An AMF panel (automatic mains failure panel) watches the utility supply, starts the standby diesel generator when mains fail and transfers the load automatically.\n Controller senses mains failure (about 0.5 to 2 s).\n It cranks the DG, with retries if the engine does not start.\n DG voltage and frequency stabilise (about 10 to 15 s).\n Interlocked changeover moves the load to the DG.\n When mains stay healthy (about 5 to 10 min), load returns to mains and the DG stops after a cooling run.\n Interlocks stop both sources closing together.\n What Is an AMF Panel?\n An AMF panel, or automatic mains failure panel, is a control and switching panel that monitors the utility supply, starts a standby diesel generator when the mains fail and transfers the load to it automatically. When the mains return and stay healthy, it transfers the load back and stops the DG after a cooling run.\n It combines an engine controller with a changeover arrangement, very similar to an automatic transfer switch . The difference is that the panel also starts, monitors and protects the engine itself.\n Image credit: Shenton Group . Image courtesy of Shenton Group, shown here for educational reference. \r\n In India, these panels are standard in hospitals, apartments, telecom sites, banks and factories wherever grid outages are frequent.\n Advertisement \n Main Parts Inside the Panel\n AMF Controller\n Microprocessor module that senses mains and DG, runs timers, cranks the engine and trips on faults.\n Best for: all modern panels\n Brain \n Changeover Devices\n Pair of contactors, motorised MCCBs or ACBs that switch the load between mains and DG.\n Best for: load transfer\n Power Path \n Interlocks\n Mechanical, electrical and software locks that stop both sources closing together.\n Best for: safety of people and DG\n Safety \n Around the controller, an AMF panel also holds the battery charger, start and fuel relays, meters, current transformers and control fuses. The engine start and stop outputs usually drive heavy duty electromagnetic relays rather than the starter motor directly.\n The mains and DG breakers are selected like any feeder breaker, using the full load current and fault level, as shown in how to select the right MCCB rating . For large sets, air circuit breakers are common, and their differences are covered in ACB vs VCB vs SF6 breakers .\n Quick Tip\n Keep the DG battery charger on a supply that the AMF panel does not switch off during a mains failure test. A flat battery is the most common reason a standby set fails to start.\n 7 Steps of the AMF Panel Operating Sequence\n 1\n Sense Mains Failure\n Controller detects low, high or missing voltage, phase loss or wrong frequency.\n 2\n Mains Fail Delay\n Waits a short time to ignore brief dips and flickers.\n 3\n Open Mains Breaker\n Disconnects the load from the failed grid supply.\n 4\n Crank the Engine\n Energises fuel and starter, with repeat attempts if it fails to fire.\n 5\n Warm Up and Stabilise\n Waits for DG voltage and frequency to settle inside limits.\n 6\n Transfer to DG\n Closes the DG breaker so the load runs on the generator.\n 7\n Retransfer and Cool Down\n When mains are stable again, transfers back and stops the DG after cooling.\n Subtech, an Indian switchgear maker, gives typical values for this sequence. Mains failure detection takes about 0.5 to 2 seconds, DG stabilisation about 10 to 15 seconds, and the mains stabilisation delay before reverse transfer about 5 to 10 minutes.\n Subtech also quotes a starter retry interval of about 5 to 10 seconds between crank attempts. As an example of an under voltage setting, it gives 180 V for a 230 V nominal system.\n Mains Healthy Load on grid, DG at rest\n Mains Fail Delay timer runs\n DG Cranking Up to three attempts\n DG Healthy Voltage and frequency in limits\n Load on DG Controller monitors engine\n Mains Back Return delay, retransfer, cool down\n Do You Know?\n Shenton Group notes that a generator typically needs around 15 seconds after mains failure before the AMF panel transfers the load to it. That short gap is why critical loads still need a UPS.\n Mains Sensing and Protection Settings\n The AMF panel controller measures all three phase voltages and the frequency of the mains continuously. It declares a failure on under voltage, over voltage, phase loss, phase reversal or frequency outside limits, not only on a total blackout.\n Setting\n Typical Value\n Purpose\n Under voltage\n About 180 V on a 230 V system\n Detect a weak or failing supply\n Over voltage\n About 260 V to 270 V\n Protect loads from surges\n Mains fail delay\n 0.5 to 5 s\n Ignore short dips\n Crank time\n 5 to 10 s per attempt\n Protect the starter motor\n Crank rest\n 5 to 10 s\n Let battery and starter recover\n Crank attempts\n 3\n Declare fail to start after this\n Mains return delay\n 1 to 10 min\n Confirm grid is stable\n Cooling run\n 3 to 5 min\n Cool the turbocharger and engine\n These are common starting values, so always follow the engine maker and site needs. Voltage limits must also suit the local grid, since many rural feeders sit low for hours.\n Deep Sea Electronics states in its DSE7320 MKII datasheet that the module monitors mains voltage from 15 V to 333 V AC line to neutral and frequency from 3.5 Hz to 75 Hz. It also accepts a DC supply of 8 V to 35 V continuous, which lets it survive the voltage dip during cranking.\n How the AMF Panel Starts the DG\n To start the engine, the AMF panel first energises the fuel solenoid or ECU, then the crank relay drives the starter motor. It stops cranking as soon as it sees engine speed, from a magnetic pickup, the charging alternator or generator frequency.\n If the engine does not fire within the crank time, the AMF panel rests and tries again. After the set number of attempts, it raises a fail to start alarm so that an operator can investigate.\n Once running, the controller waits until the generator excitation and AVR bring voltage and frequency inside limits. Only then does it close the DG breaker, which protects motor loads from a weak supply.\n Quick Tip\n Check the crank time setting after any battery or starter change. A crank time that is too long overheats the starter, while one that is too short can stop cranking before a cold engine fires.\n Advertisement \n Interlocks That Prevent Back Feeding\n The most important safety rule of any AMF panel is that the mains and DG breakers must never close together. Paralleling a standalone DG with the grid can damage the engine and can feed the grid lines that linesmen believe are dead.\n Mechanical interlock between mains and DG breakers or contactors.\n Electrical interlock using NC auxiliary contacts in each closing circuit.\n Controller logic that opens one source before closing the other.\n Neutral switching arranged as per the earthing design.\n Phase sequence of DG matched to mains before first use.\n Manual changeover handles lockable and clearly labelled.\n In an AMF panel, electrical interlocks alone are not enough, because a welded contact can defeat them. A mechanical interlock bar gives a second, independent layer, just as protective relays are backed up by other devices.\n Do You Know?\n A contactor based changeover typically includes both a mechanical interlock and electrical interlocks through auxiliary contacts. Using both makes it very unlikely that the two supplies ever close together.\n Operating Modes and Test Mode\n Auto\n Normal mode, the panel starts and transfers on mains failure.\n Manual\n Operator starts and stops the DG with panel buttons.\n Test Off Load\n DG runs without taking load, to prove it starts.\n Test On Load\n DG runs and takes load while mains are healthy.\n Stop or Off\n DG cannot start, used for maintenance with lockout.\n A weekly off load test of the AMF panel proves the starting system, while a monthly on load test proves the alternator, breakers and changeover. Always inform the site before an on load test, because there is a short break in supply.\n Maintenance work on the DG should use the Stop mode together with lockout tagout , since an Auto mode panel can crank the engine without warning. That is the most common cause of injuries around standby generators.\n Interruption Time Formula\n For UPS and process planning, you need to know how long an AMF panel leaves the load dead after a mains failure. The time is the sum of the delays in the start sequence.\n t = Mains fail delay + (n \u00d7 Crank time) + ((n minus 1) \u00d7 Crank rest) + Warm up + Transfer delay \nn = number of crank attempts needed\nExample:\nDelay = 2 s, Crank time = 5 s, n = 1, Crank rest = 10 s, Warm up = 10 s, Transfer = 1 s\nt = 2 + 5 + 0 + 10 + 1\n t = 18 s, about 0.30 min \r\n AMF Panel Interruption Time Calculator\n Load Interruption After a Mains Failure\n Mains fail delay, s \n Crank time per attempt, s \n Crank attempts needed \n Rest between attempts, s \n Warm up and stabilise, s \n Transfer delay, s \n Calculate \r\n Result\n Load interruption 18.0 s, about 0.30 min\n Second Worked Example: A Cold Morning Start\n Suppose a cold engine needs all three crank attempts, with the same 2 second delay, 5 second cranks, 10 second rests, 10 second warm up and 1 second transfer. The time becomes 2 + 15 + 20 + 10 + 1 = 48 seconds.\n Any UPS feeding servers or a PLC must therefore bridge at least 48 seconds plus margin. You can check this using battery backup time calculation and the UPS types in UPS working principle .\n Myth: An AMF panel gives no break power.\n Fact: The load is dead for the delay, cranking and warm up time, often 10 to 60 seconds.\n Myth: A short mains fail delay is always better.\n Fact: Too short a delay starts the DG for every flicker and wears the starter and engine.\n Myth: Electrical interlocks are enough.\n Fact: A welded contact can defeat them, so a mechanical interlock is also needed.\n Myth: The DG can stop as soon as mains return.\n Fact: A cooling run protects the turbocharger and prevents heat soak.\n Selection and Commissioning Guide\n Start with the DG rating, which comes from the connected and starting loads, as explained in how to calculate generator size . The panel busbars, breakers and cables must carry the DG full load current with margin. You can verify the result in seconds with the generator size calculator .\n Choose the AMF panel changeover type by rating, with contactors common at lower ratings and motorised MCCBs or ACBs at higher ones. Transfer switching equipment should comply with IEC 60947 part 6 1, and breakers with IEC 60947 part 2.\n For large motors, check the voltage dip when they start on the DG, using motor starting voltage dip calculation . Staggered restart of big motors after transfer avoids tripping the DG on overload.\n Advantages of an AMF Panel\n Starts the DG and restores power without an operator.\n Protects the engine with automatic shutdowns.\n Records events for maintenance and audits.\n Allows scheduled test runs with little effort.\n Limitations\n There is always a break in supply during transfer.\n Wrong settings cause nuisance starts or failed starts.\n Depends on a healthy battery and fuel system.\n Needs regular testing to stay reliable.\n Advertisement \n Troubleshooting Common AMF Faults\n If the DG does not start, check the battery voltage during cranking, the fuel solenoid, the emergency stop circuit and the controller mode. A reading that collapses below about 9 V on a 12 V battery while cranking usually points to a weak battery or loose terminals.\n If the DG starts but will not take load, look for a voltage or frequency alarm, a tripped DG breaker or a failed interlock contact. Battery faults are covered in detail in causes of battery failure .\n Frequent nuisance starts from an AMF panel usually mean the mains fail delay is too short or the under voltage limit is set too tight for the local grid. Read the controller event log, which the DSE7320 MKII datasheet says can store 250 events.\n DSE7320 MKII AMF Controller Datasheet\n PDF\n DSE7310 MKII and DSE7320 MKII Auto Start and Auto Mains Failure Control Modules\n Deep Sea Electronics datasheet, controller features and specifications\n Panel Wiring and Working Video\n AMF Panel FAQ\n What is an AMF panel?\n It is an automatic mains failure panel that watches the grid supply and starts a standby diesel generator when the mains fail. It then transfers the load to the generator without any operator action.\n When the mains return and stay healthy, it transfers the load back to the grid. The DG then runs for a short cooling period and stops automatically.\n How long does the changeover take?\n The load is usually dead for about 10 to 60 seconds, depending on delays, cranking and warm up. Subtech quotes DG stabilisation times of about 10 to 15 seconds after starting.\n With the example settings in this article, the break is 18 seconds on the first crank. It can reach 48 seconds if the engine needs three attempts.\n What is the difference between AMF and ATS?\n An ATS only switches the load between two sources that are already available and running. An AMF panel also senses the mains, starts the generator engine, monitors it and stops it after a cooling run.\n Many modern panels combine both functions in one enclosure. The AMF controller then drives the motorised transfer switch or contactors as one step of its sequence.\n Why is there a mains return delay?\n After an outage, the grid often comes back unstable and may fail again within seconds or minutes. The return delay confirms that voltage and frequency stay healthy before the load is moved back.\n Subtech quotes typical mains stabilisation delays of about 5 to 10 minutes. This avoids repeated transfers that stress breakers, motors and the generator.\n What interlocks are needed?\n A mechanical interlock between the two breakers or contactors is the first and strongest layer of protection. Electrical interlocks through NC auxiliary contacts and controller logic add further independent layers.\n Together they ensure that the generator can never close onto the grid. This protects the engine, the loads and linesmen working on the utility network.\n How should the AMF panel be tested?\n Run a short off load test every week to prove that the engine starts reliably. Run an on load test every month to prove the alternator, breakers and changeover under real load.\n Log battery voltage, start time and any alarms during each test. Inform users before an on load test because the load sees a short break.\n Why does the DG fail to start on auto?\n The most common causes are a weak battery, a faulty fuel solenoid, an active emergency stop or the panel left in Manual or Stop mode. Wrong crank time settings can also stop a cold engine from firing.\n Read the event log first to see which alarm was raised. Then measure battery voltage while cranking and check the start and fuel relay outputs.\n Advertisement \n Related Articles\n Automatic Transfer Switch ATS Explained \n How to Calculate Generator Size for Industrial Load \n UPS Working Principle \n Generator Synchronizing Procedure \n Calculate Battery Backup Time \n External References\n DSE7310 MKII and DSE7320 MKII Datasheet, Deep Sea Electronics \n AMF Panel Working, Components and Selection Guide, Subtech \n Transfer Switch, Wikipedia \n What We Learn Today\n"
+}

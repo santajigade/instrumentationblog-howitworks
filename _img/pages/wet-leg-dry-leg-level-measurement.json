@@ -1,0 +1,96 @@
+{
+ "id": 19706,
+ "slug": "wet-leg-dry-leg-level-measurement",
+ "mode": "elementor",
+ "title": "Wet Leg vs Dry Leg: 6 Essential Steps for Accurate DP Level",
+ "focus": "wet leg",
+ "queries": [
+  "dry leg and wet leg level measurement",
+  "wet leg dp level transmitter"
+ ],
+ "h2s": [
+  {
+   "text": "What Is a Wet Leg in DP Level Measurement?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How a Dry Leg Works",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How a Wet Leg Works",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Wet Leg vs Dry Leg Comparison",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Choosing the Fill Fluid for a Wet Leg",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "6 Essential Steps to Calculate LRV and URV",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Wet Leg LRV and URV Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Same Tank With a Dry Leg",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Installation Rules for a Wet Leg System",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Errors and Troubleshooting",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Each Arrangement Fits",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "CANTEACH Level Instrumentation Notes",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Rosemount DP Level Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Wet Leg FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Level\n Wet Leg vs Dry Leg: 6 Essential Steps for Accurate DP Level\n A closed vessel pushes its vapour pressure onto both sides of a DP transmitter, and the way you connect the low side decides whether that pressure cancels cleanly. Choosing between a dry or filled reference line, and ranging it correctly, is the heart of reliable DP level.\n Dry Leg \r\n Filled Reference Leg \r\n Zero Elevation \r\n LRV and URV \r\n A wet leg is a reference line filled with a stable liquid that connects the vessel top to the low side of a DP level transmitter. It removes condensation errors but needs zero elevation, careful fill fluid choice and a correct LRV and URV calculation.\n Hello everyone, today we are going to learn how a wet leg and a dry leg work in DP level measurement, when to use each one and how to calculate the LRV and URV.\r\n Quick Answer\n What Is the Difference Between Wet Leg and Dry Leg Level Measurement?\n Wet leg and dry leg describe how the low side impulse line of a closed tank DP level transmitter is kept: filled with liquid or kept full of gas. Both cancel the vapour pressure above the liquid.\n Item\n Dry leg\n Wet leg\n Low side line\n Gas or vapour\n Constant liquid column\n Best for\n Non condensing vapour\n Vapour that condenses, steam drums\n Ranging\n DP rises with level\n Zero elevation, LRV negative, URV near zero\n What Is a Wet Leg in DP Level Measurement?\n A wet leg is the low pressure impulse line of a closed tank DP level transmitter, deliberately kept full of liquid from the upper vessel tap down to the transmitter. A dry leg is the same line kept full of gas or vapour, as introduced in DP transmitter level measurement .\n In a closed vessel, the gas pressure above the liquid acts on both taps. Connecting the upper tap to the low side of a differential pressure transmitter subtracts that pressure, so only the liquid head remains.\n Image credit: Control Global . Illustration courtesy of Control Global, shown here for educational reference. \r\n Control Global, in an article by contributing editor Paul Miller, explains that dry legs suit non condensing vapour spaces while filled reference legs handle vapours that may condense. The same article quotes an instrumentation specialist who calls DP perhaps the most simple and reliable technology for measuring level as well as flow.\n Do You Know?\n The reading of a filled reference line runs backwards compared with a dry leg. The DP is most negative when the tank is empty and rises toward zero as the tank fills.\n Advertisement \n How a Dry Leg Works\n In a dry leg, the high side senses vapour pressure plus liquid head while the low side senses vapour pressure alone. The two vapour pressures cancel, so DP equals level times specific gravity, plus any head below the lower tap.\n The method works only while the line stays dry. CANTEACH training notes from the CANDU nuclear industry explain that condensable vapour such as steam forms condensate in the low side line, which then needs a knock out pot and frequent draining, much like a condensate pot in steam applications .\n Quick Tip\n On a dry leg, slope the line continuously back toward the vessel so any condensate drains away by itself. A single sag can trap liquid and shift the zero without warning.\n How a Wet Leg Works\n In this arrangement, the low side line is filled completely with liquid, either the condensed process vapour or a separate seal fluid. Its head is constant, so it can be subtracted during ranging, which is called zero elevation in zero elevation and zero suppression .\n Vapour Space Same pressure acts on both taps\n Upper Tap Connects to a seal or condensing pot\n Filled Line Constant liquid column to the low side\n Lower Tap Process liquid to the high side\n DP Output Level head minus fixed leg head\n Ranging LRV negative, URV near zero\n Because the leg head is larger than the level head, the DP stays negative across the range. Steam drums use this arrangement, as described in boiler drum level control , because steam condenses and keeps the leg naturally full.\n 73 percent Density of 304 \u00b0C drum water vs 38 \u00b0C water \n 5 percent Saturated steam density at 1310 psig \n 1 inch Minimum pipe to the condensing pot \n 13 inch False DP from an uncompensated full drum \n Control Engineering, in an article by Chris Hardy of Cross Company, notes that water at 580 \u00b0F, about 304 \u00b0C, is only 73 percent as dense as water at 100 \u00b0F. He also states that the condensing pot must not be insulated, since insulation stops the condensation that keeps the leg full.\n Wet Leg vs Dry Leg Comparison\n Feature\n Dry Leg\n Wet Leg\n Low side line contents\n Gas or vapour\n Liquid, condensate or seal fluid\n Vapour type suited\n Non condensing\n Condensing, such as steam\n Ranging\n Zero suppression or true zero\n Zero elevation, LRV negative\n Main error source\n Condensate collecting in line\n Leg losing fluid or changing density\n Maintenance\n Drain knock out pot\n Refill and check leg level\n The same choice appears on vessels with remote seals, where a capillary filled with oil acts as a sealed wet leg. Fill fluid choice is covered in fill fluid selection for diaphragm seals , and capillary routing rules appear in capillary tubing in pressure measurements .\n Choosing the Fill Fluid for a Wet Leg\n Process Condensate\n Vapour condenses in a pot and keeps the leg full automatically.\n Best for: steam drums, deaerators\n Self filling \n Glycol Water Mixture\n Lower freezing point for outdoor legs.\n Best for: cold climates, chilled service\n Freeze safe \n Silicone Oil\n Stable density over a wide temperature range.\n Best for: capillary seals, sealed systems\n Low drift \n Inert Seal Liquid\n Immiscible liquid that protects the transmitter.\n Best for: corrosive or toxic vapours\n Isolating \n The fill must not mix with or dissolve into the process, and its specific gravity must stay stable, as explained in what is specific gravity . A seal pot at the top lets you top up the leg and see its level.\n Do You Know?\n If a filled leg slowly loses fluid, the DP rises and the indicated level climbs even though the tank is unchanged. Operators then see a high level that does not exist.\n 6 Essential Steps to Calculate LRV and URV\n 1\n Collect Dimensions\n Note tap spacing H and transmitter elevation e below the lower tap.\n 2\n Find Gravities\n Note process SG and fill SG at operating temperature.\n 3\n Compute High Side\n High side head = (level + e) \u00d7 process SG.\n 4\n Compute Low Side\n Low side head = (H + e) \u00d7 fill SG for a filled leg.\n 5\n Set LRV and URV\n LRV at zero level and URV at full level, from high minus low.\n 6\n Check Sign and Span\n Expect negative values for a wet leg and span = H \u00d7 process SG.\n DP = (L + e) \u00d7 SGp minus (H + e) \u00d7 SGw \n LRV = e \u00d7 SGp minus (H + e) \u00d7 SGw \n URV = (H + e) \u00d7 SGp minus (H + e) \u00d7 SGw \nHeads in mm of water column\nExample:\nH = 3 m, e = 0.5 m, SGp = 0.95, SGw = 1.0\nLRV = 0.5 \u00d7 0.95 minus 3.5 \u00d7 1.0 = 0.475 minus 3.5 = minus 3.025 m\nURV = 3.5 \u00d7 0.95 minus 3.5 = 3.325 minus 3.5 = minus 0.175 m\n LRV = minus 3025 mmH2O, URV = minus 175 mmH2O, span = 2850 mmH2O \r\n The span always equals the tap spacing times the process specific gravity, whatever the leg type. A complete range worksheet is given in how to calculate the range for DP level transmitters .\n Wet Leg LRV and URV Calculator\n LRV and URV for a Wet Leg DP Transmitter\n Tap spacing H, m \n Process specific gravity \n Wet leg fill specific gravity \n Transmitter below lower tap e, m \n Calculate \r\n Result\n LRV minus 3025 mmH2O, URV minus 175 mmH2O, span 2850 mmH2O\n Multiply mmH2O by 0.00980665 to get kPa, so the example gives an LRV of about minus 29.67 kPa and a URV of about minus 1.72 kPa. Many HART transmitters accept the range directly in mmH2O, which avoids rounding errors.\n Advertisement \n Second Worked Example: Same Tank With a Dry Leg\n Keep H = 3 m, e = 0.5 m and SGp = 0.95, but now the low side line is dry. The low side head is zero, so LRV = 0.5 \u00d7 0.95 = 475 mmH2O and URV = 3.5 \u00d7 0.95 = 3325 mmH2O.\n Here the LRV is positive, which is called zero suppression, and the span is again 2850 mmH2O. The procedure for checking such a range on the bench is described in DP level transmitter calibration . If you prefer not to do it by hand, use this online calculator .\n Quick Tip\n Before ranging any filled leg transmitter, open the equalising valve on the manifold and confirm a true zero. Then close it and fill the leg slowly to avoid trapped air.\n Installation Rules for a Wet Leg System\n Mount the transmitter below the lower tap so both lines stay full of liquid and gas bubbles rise back into the vessel. Slope all impulse lines at least as recommended in impulse line installation slope , and fit a 3 valve or 5 valve manifold for isolation and equalising.\n Outdoor legs in cold regions need protection against freezing, either by glycol fill or by heat tracing in piping systems . Tracing must be gentle and even, since heating one leg more than the other changes its density and shifts the zero.\n Condensing or seal pot fitted at the upper tap, level with or above it.\n Condensing pot left uninsulated on steam service.\n Leg filled completely, with vents opened to remove air.\n Fill fluid specific gravity recorded on the datasheet.\n LRV and URV entered with the correct negative signs.\n Both impulse lines routed together at the same temperature.\n Leg level checked during routine maintenance.\n Errors and Troubleshooting\n Myth: A wet leg never needs maintenance.\n Fact: Leaks, evaporation and vent losses slowly empty it and shift the zero.\n Myth: Dry legs suit every closed tank.\n Fact: Condensable vapours fill the dry line with liquid and create large errors.\n Myth: The span changes with leg type.\n Fact: The span is H \u00d7 process SG in both cases; only the zero moves.\n Myth: Temperature does not matter once ranged.\n Fact: Changes in fluid density with temperature directly shift the reading.\n If the level reads high and steady after a maintenance job, suspect a partly drained leg that was not refilled. If it drifts with ambient temperature, check whether the leg and process side see different heating, a problem similar to the one in remote seal temperature effect .\n Steam drums add another error, because the density of the hot water inside the drum differs from the cool water in the leg. Control Engineering shows that an uncompensated drum full of 304 \u00b0C water can register over 13 inches of DP when it should read zero, which is why density compensation as in DP level measurement with varying density is essential.\n Advantages of a Wet Leg\n Handles condensing vapours such as steam.\n Constant reference head, easy to compensate.\n No condensate traps to drain daily.\n Works with standard DP transmitters.\n Limitations\n Leg can lose fluid and shift the zero.\n Fill density changes with temperature.\n Needs freeze protection outdoors.\n Ranging with negative values confuses new technicians.\n Advertisement \n Where Each Arrangement Fits\n Boiler Steam Drums\n Wet leg kept full by a condensing pot.\n Deaerators and Heaters\n Condensing steam above hot water.\n Nitrogen Blanketed Tanks\n Dry leg with non condensing gas.\n Distillation Column Bases\n Wet leg or remote seals with stable fill.\n Ammonia and LPG Vessels\n Wet leg with a compatible seal liquid.\n Atmospheric Tanks\n No leg needed, low side vented.\n Where the leg itself becomes a maintenance burden, many plants move to capillary seals, electronic remote seals or a different principle altogether, such as guided wave radar. The basic hydrostatic method is reviewed in hydrostatic level measurement .\n CANTEACH Level Instrumentation Notes\n PDF\n Instrumentation Equipment, Module 4: Level Instrumentation\n CANTEACH training notes on dry leg, filled reference leg, suppression and elevation\n Rosemount DP Level Video\n Wet Leg FAQ\n What is a wet leg?\n It is the low side impulse line of a closed tank DP level transmitter that is kept full of liquid. The liquid may be condensed process vapour or a separate seal fluid.\n Its head is constant, so it can be removed during ranging. This lets the transmitter measure level even when the vapour space keeps condensing.\n When should I use a dry leg instead?\n Use a dry leg when the vapour above the liquid does not condense at the operating and ambient temperatures. Nitrogen or air blanketed tanks are common examples.\n The low side line must stay free of liquid at all times. Slope it back toward the vessel and fit a knock out pot if small amounts of condensate can appear.\n Why is the LRV negative for a wet leg?\n At zero level the low side sees the full head of the filled leg, while the high side sees almost nothing. The differential pressure is therefore negative.\n As the tank fills, the high side head rises and the DP climbs toward zero. Setting a negative LRV in this way is called zero elevation in level work.\n How do I calculate LRV and URV?\n Write the high side head as level plus elevation times process gravity, and the low side head as tap spacing plus elevation times fill gravity. Subtract the low side from the high side.\n For H = 3 m, e = 0.5 m, SG 0.95 and fill SG 1.0, the LRV is minus 3025 mmH2O for this tank. The URV is minus 175 mmH2O, giving a span of 2850 mmH2O across the range.\n Why must the condensing pot stay uninsulated?\n The pot works by cooling steam until it condenses and keeps the leg topped up. Insulation keeps the pot hot and stops this condensation.\n Control Engineering makes the same point for steam drum installations. It also advises a pipe of at least 1 inch from the drum to the pot and tubing that slopes down to the transmitter.\n Which fluid is best for filling a wet leg?\n Process condensate is the simplest choice on steam service because it refills the line by itself. Glycol water mixtures protect outdoor legs against freezing during the winter months.\n Silicone oil or another stable liquid suits sealed systems and capillaries. The fluid must not mix with the process, and its density must be known accurately at the operating temperature.\n Why does my wet leg level reading drift?\n The most common cause is fluid loss from the leg through leaks, venting or evaporation. A partly empty leg makes the indicated level read too high.\n Temperature differences between the leg and the vessel also change density and shift the zero. Check the leg level, refill it and route both lines together at similar temperature.\n Advertisement \n Related Articles\n DP Transmitter Level Measurement \n Zero Elevation and Zero Suppression \n Condensate Pot in Steam Applications \n Boiler Drum Level Control \n DP Level Transmitter Calibration \n External References\n Level Instrumentation Training Notes, CANTEACH \n Density Compensation for Steam Drum Levels, Control Engineering \n Pressure Measurement, Wikipedia \n What We Learn Today\n A dry leg suits non condensing vapour, while a wet leg keeps the low side line full of liquid so condensing vapours such as steam cause no error.\n For a filled leg, LRV = e \u00d7 SGp minus (H + e) \u00d7 SGw, so the range is negative and the span still equals H \u00d7 SGp.\n Reliable installations use an uninsulated condensing pot, a stable fill fluid, sloped lines, freeze protection and regular checks of the leg level.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

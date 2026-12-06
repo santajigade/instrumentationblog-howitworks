@@ -1,0 +1,93 @@
+{
+ "id": 20459,
+ "slug": "thermocouple-mv-to-temperature",
+ "mode": "elementor",
+ "title": "Thermocouple mV to Temperature: K, J, T Table & Calculator",
+ "focus": "thermocouple mV to temperature",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is Thermocouple mV to Temperature Conversion?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Thermocouple mV Table for Type K, J and T",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why Thermocouple Output Is Not Linear",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Cold Junction Compensation Formula and Method",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Solved Example: Thermocouple mV to Temperature for Type K",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Example: Type J with a Warm Panel",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Thermocouple mV to Temperature Calculator for Type K",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How to Test a Thermocouple With a Multimeter",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Extension Wire, Copper Joints and Other Error Sources",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Converting mV in a Transmitter or PLC",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Advantages and Limits of Manual Conversion",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Texas Instruments Thermocouple Measurement Guide PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Video: Understanding Cold Junction Compensation",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Thermocouple mV to Temperature FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 3,
+ "text": "Temperature\n Thermocouple mV to Temperature: Type K, J and T mV Tables, Cold Junction Compensation Math, Multimeter Test and Solved Examples\n A thermocouple only gives you a few millivolts, and that number means nothing until you add the cold junction voltage and read the right table. This guide shows the exact method with NIST values, two solved examples and a calculator you can use in the field.\n Type K, J, T mV Table \r\n Cold Junction Math \r\n NIST ITS 90 \r\n Multimeter Test \r\n Calculator \r\n Converting thermocouple millivolts to temperature is easy once you know why the curve is not a straight line and where the cold junction voltage goes. We use NIST ITS 90 values, solved examples and a Type K calculator to make the method stick.\n Hello everyone, today we are going to learn thermocouple mV to temperature conversion step by step, from reading the NIST table and adding cold junction voltage to testing a sensor with a multimeter.\r\n What Is Thermocouple mV to Temperature Conversion?\n Thermocouple mV to temperature conversion turns the small voltage of a thermocouple into the hot junction temperature, using a standard reference table or polynomial made for a cold junction at 0 \u00b0C. You first add the voltage of the actual cold junction to the measured millivolts, then look up the total in the table for that thermocouple type.\n Quick Answer\n Total emf = measured mV + emf of the cold junction temperature\n Look up the total emf in the NIST ITS 90 table for the correct type\n Type K: 4.096 mV at 100 \u00b0C and 41.276 mV at 1000 \u00b0C\n Type J: 5.269 mV at 100 \u00b0C, Type T: 4.279 mV at 100 \u00b0C\n Never add the cold junction temperature to the table temperature\n The voltage comes from the Seebeck effect at the junction of two different metals, a basic idea covered in our page on basics of thermocouples and RTD . Each letter type uses a different metal pair, so each has its own table and range, as listed in types of thermocouples and ranges .\n NIST thermocouple output voltage versus temperature chart for common thermocouple types \r\n Each line on the chart bends slightly, which is why a fixed mV per degree factor is never exact.\n Advertisement \n Thermocouple mV Table for Type K, J and T\n The values below come straight from the NIST ITS 90 Thermocouple Database, with the reference junction at 0 \u00b0C. Keep this short table on your calibration sheet for quick checks during a thermocouple mV to temperature conversion.\n Temperature\n Type K (mV)\n Type J (mV)\n Type T (mV)\n 0 \u00b0C\n 0.000\n 0.000\n 0.000\n 20 \u00b0C\n 0.798\n 1.019\n 0.790\n 25 \u00b0C\n 1.000\n 1.277\n 0.992\n 30 \u00b0C\n 1.203\n 1.537\n 1.196\n 100 \u00b0C\n 4.096\n 5.269\n 4.279\n 200 \u00b0C\n 8.138\n 10.779\n 9.288\n 300 \u00b0C\n 12.209\n 16.327\n 14.862\n 400 \u00b0C\n 16.397\n 21.848\n 20.872\n 500 \u00b0C\n 20.644\n 27.393\n not in range\n 600 \u00b0C\n 24.905\n 33.102\n not in range\n 700 \u00b0C\n 29.129\n 39.132\n not in range\n 800 \u00b0C\n 33.275\n 45.494\n not in range\n 1000 \u00b0C\n 41.276\n 57.953\n not in range\n For Type K the NIST table ends at 54.886 mV at 1370 \u00b0C, while Type T stops at 400 \u00b0C and suits low ranges.\n Do You Know?\n Type K gives exactly 1.000 mV at 25 \u00b0C in the NIST table. That makes it a handy mental check, since a Type K loop sitting at room temperature should read close to zero on a meter at the same temperature.\n Why Thermocouple Output Is Not Linear\n The Seebeck coefficient, or the mV produced per degree, changes with temperature. Texas Instruments lists it at 0 \u00b0C as 39.48 \u00b5V/\u00b0C for Type K, 50.37 \u00b5V/\u00b0C for Type J and 38.74 \u00b5V/\u00b0C for Type T in its application note on thermocouple measurements.\n From the NIST table, Type K rises 4.042 mV between 100 and 200 \u00b0C but only 3.950 mV between 900 and 1000 \u00b0C. Dividing the millivolts by one fixed factor would therefore give a different error at every point of the range.\nType K slope from 300 to 400 \u00b0C\n(16.397 minus 12.209) \u00f7 100 = 0.0419 mV/\u00b0C\n \u2248 41.9 \u00b5V/\u00b0C, not 39.48 \u00b5V/\u00b0C \nUsing the 0 \u00b0C slope here would read about 6 % high\r\n This is why transmitters store the full NIST curve or polynomial for each type. Our note on thermocouple types comparison shows how the curves of different types also differ in shape, not only in size.\n Cold Junction Compensation Formula and Method\n The meter or transmitter terminals form a second junction, called the cold or reference junction, and it creates its own voltage. Fluke notes that the traditional reference was 0 \u00b0C in an ice bath, which is simply not practical in many applications, so modern instruments measure the terminal temperature and correct for it, as explained in cold junction compensation in thermocouples .\n E total = E measured + E(T cold junction) \n T hot = table lookup of E total \nE(T cold junction) is read from the same table\nNever use T hot = T table + T cold junction\r\n Texas Instruments explains that because the output is nonlinear, it is wrong to simply add the cold junction temperature to the temperature found from the measured voltage. The cold junction temperature must first be turned into a voltage, added, and only then converted back.\n 1\n Identify the Type\n Confirm K, J, T or other from the tag, colour code or datasheet.\n 2\n Measure the mV\n Read the DC millivolts at the terminals with a good meter.\n 3\n Read Terminal Temperature\n Measure the temperature where the copper meets the thermocouple wire.\n 4\n Convert Cold Junction\n Look up the mV for that temperature in the same table.\n 5\n Add the Voltages\n Add the cold junction mV to the measured mV.\n 6\n Look Up Temperature\n Find the total mV in the table and interpolate between rows.\n These six steps are the whole thermocouple mV to temperature method, whether you do it by hand, in a PLC block or inside a smart transmitter.\n Quick Tip\n Measure the cold junction temperature right at the terminal strip, not the room or panel air. A hot field panel can sit well above control room temperature, and any error in that value goes straight into the result.\n Solved Example: Thermocouple mV to Temperature for Type K\n A Type K thermocouple reads 12.000 mV at the transmitter terminals, and the terminal block is at 25 \u00b0C. We need the furnace temperature using the NIST table.\nE(25 \u00b0C) for Type K = 1.000 mV\nE total = 12.000 + 1.000 = 13.000 mV\nNIST table: 319 \u00b0C = 12.998 mV, 320 \u00b0C = 13.040 mV\n T hot \u2248 319.05 \u00b0C, shown as 319.1 \u00b0C \nWrong method: 12.000 mV \u2248 295 \u00b0C, plus 25 = 320 \u00b0C\r\n In this case the wrong method is only about 1 degree out, because the Type K slope near room temperature and near 300 \u00b0C is similar. The habit is still wrong, so always add voltages, not temperatures.\n Second Example: Type J with a Warm Panel\n A Type J sensor on a reactor jacket gives 14.000 mV, and the marshalling panel terminals are at 30 \u00b0C. From the NIST table, E(30 \u00b0C) for Type J is 1.537 mV.\nE total = 14.000 + 1.537 = 15.537 mV\nNIST: 285 \u00b0C = 15.496 mV, 286 \u00b0C = 15.552 mV\nFraction = (15.537 minus 15.496) \u00f7 0.056 = 0.73\n T hot \u2248 285.7 \u00b0C \r\n Linear interpolation between two rows one degree apart is accurate enough for any field check. A multifunction process calibrator with the full table built in saves even that step.\n Advertisement \n Thermocouple mV to Temperature Calculator for Type K\n Type K Hot Junction Temperature from Measured mV\n Measured emf at terminals, mV \n Cold junction temperature, \u00b0C \n 60){o.innerText='Please enter the measured mV and a cold junction temperature between 0 and 60 degrees C';}else{var a=[-0.017600413686,0.038921204975,0.000018558770032,-9.9457592874e-8,3.1840945719e-10,-5.6072844889e-13,5.6075059059e-16,-3.2020720003e-19,9.7151147152e-23,-1.2104721275e-26];var f=0;for(var i=0;i 54.886){o.innerText='Corrected emf is outside the Type K table range of 0 to 54.886 mV, so recheck the reading and the sensor type';}else{var d=t Calculate \r\n Result\n Cold junction emf 1.000 mV, corrected emf 13.000 mV, hot junction temperature 319.1 \u00b0C\n The calculator uses the NIST ITS 90 Type K reference function for the cold junction and the NIST inverse polynomial for the total. In our check it matched the NIST table within about 0.05 degrees from 0 to 1300 \u00b0C.\n Free Temperature Tools for Your Next Loop Check\n Cross check RTD readings, mA values and your own theory with these free tools.\n Calculator RTD Resistance to Temperature Calculator Convert Pt100 ohms to temperature when your loop uses an RTD instead of a thermocouple. Open Calculator \r\n Calculator 4 to 20 mA Signal Conversion Calculator Turn the converted temperature into the expected transmitter mA for any configured range. Open Calculator \r\n Quiz Temperature Measurement Questions Test your thermocouple, RTD and cold junction knowledge with practical interview style questions. Open Quiz \r\n Once you have the temperature, check what the loop should show in mA with our 4 to 20 mA signal conversion calculator . If the loop uses a Pt100 instead, the matching tool is the RTD resistance to temperature calculator .\n How to Test a Thermocouple With a Multimeter\n A multimeter on the DC mV range is enough for a first check. Remember that it reads the voltage relative to its own terminals.\n Isolate Take a permit, put the loop in manual or bypass and disconnect the sensor from the transmitter.\n Continuity Measure loop resistance; an open circuit means a broken junction or wire.\n Insulation Check each leg to sheath or earth to find a grounded or wet cable.\n mV Reading Read DC mV at the head with the process running and note the terminal temperature.\n Convert Add the cold junction mV and look up the total in the right table.\n Compare Compare with the DCS value and a reference sensor if one is installed.\n If the reading falls when the process gets hotter, the legs are probably reversed somewhere, and our guide on thermocouple polarity identification shows how to find the swap. A steady reading near zero at a hot point often means the junction has failed or the loop is shorted at a junction box.\n Do You Know?\n A thermocouple only senses the temperature difference between its two junctions, not an absolute value. Dwyer Omega puts it simply: the output voltage corresponds to the temperature differential between the two junctions.\n Extension Wire, Copper Joints and Other Error Sources\n Every joint between dissimilar metals between the sensor and the terminals adds a small unwanted voltage. That is why the run must use matching thermocouple extension wire all the way to the reference junction, with no copper section in between.\n Symptom\n Likely Cause\n Field Fix\n Reads low by a steady amount\n Copper cable or wrong extension grade\n Replace with matching extension cable\n Reads down when process rises\n Reversed polarity at one joint\n Check colour code at every termination\n Reading jumps or goes upscale\n Open junction, burnout drive active\n Check continuity, replace element\n Slow drift over months\n Sensor ageing at high temperature\n Replace or recalibrate in a dry block\n Wrong value on new loop\n Transmitter set for wrong type\n Correct the type in configuration\n An open circuit pushes the transmitter to the burnout value, a feature explained in thermocouple burnout detection . A slow change after long service at high temperature is usually drift, and thermocouple drift causes and prevention covers why it happens.\n Myth: You can add the cold junction temperature to the table temperature.\n Fact: Texas Instruments states this is wrong because the curve is nonlinear; add voltages instead.\n Myth: Any copper cable is fine between sensor and panel.\n Fact: Copper creates new junctions, so only matching extension wire keeps the reading true.\n Myth: A thermocouple has one fixed mV per degree.\n Fact: The NIST table shows the slope changes, for example 4.042 mV per 100 degrees near 150 \u00b0C and 3.950 mV near 950 \u00b0C.\n Advertisement \n Converting mV in a Transmitter or PLC\n Smart temperature transmitters store the NIST tables and measure their own terminal temperature, so the thermocouple mV to temperature work happens inside the device. You only choose the right type and range, as described in thermocouple transmitter configuration with HART .\n Quick Tip\n When a DCS reading looks wrong, read the raw mV and terminal temperature first, then convert by hand. If your hand result matches the DCS, the problem is in the sensor or wiring, not in the conversion.\n Advantages and Limits of Manual Conversion\n Why Manual Conversion Helps\n Proves whether the sensor or the transmitter is at fault.\n Needs only a meter, a thermometer and a table.\n Builds a clear picture of cold junction effects.\n Limits to Remember\n Slow compared with a calibrator.\n Errors creep in from wrong table rows.\n Meter terminal temperature is easy to misread.\n Thermocouple type confirmed from tag, cable colour and transmitter setting.\n Terminal temperature measured at the actual reference junction.\n Cold junction mV taken from the same type table.\n Voltages added before the table lookup, never temperatures.\n Result compared with DCS value and noted on the loop sheet.\n For a formal check, follow the steps in our thermocouple calibration procedure and record as found and as left values. Our guide to temperature measurement errors lists other effects such as immersion and radiation that no table can correct.\n Texas Instruments Thermocouple Measurement Guide PDF\n PDF\n A Basic Guide to Thermocouple Measurements\n Texas Instruments application note SBAA274A by Joseph Wu, covering Seebeck voltage, cold junction compensation and conversion\n Video: Understanding Cold Junction Compensation\n Thermocouple mV to Temperature FAQ\n How do you convert thermocouple mV to temperature?\n Measure the millivolts at the terminals and note the terminal temperature. Convert that terminal temperature to mV using the table for the same type and add it to the reading.\n Then find the total millivolts in the NIST table and read the temperature. Interpolate between the two nearest rows for a more exact answer at site.\n How many mV is a Type K thermocouple at 100 degrees?\n The NIST ITS 90 table gives 4.096 mV for Type K at 100 degrees with the reference junction at 0 degrees. At 1000 degrees the value rises to 41.276 millivolts.\n These figures assume the cold end is at zero. With a warm cold end the meter shows less, so you must add the cold junction voltage back.\n Why do you add cold junction voltage and not temperature?\n The thermocouple curve is not a straight line, so a degree at room temperature is worth a different number of millivolts than a degree at the hot end. Adding temperatures mixes two different slopes.\n Adding voltages keeps everything on the same curve. Texas Instruments describes this voltage method as the correct approach for cold junction compensation.\n How do you check a thermocouple with a multimeter?\n Disconnect it from the transmitter and check continuity first, since an open loop means a broken junction or wire. Then check insulation from each leg to the sheath.\n Next read the DC millivolts with the process hot and note the terminal temperature. Convert by hand and compare with the DCS reading to see which part is at fault.\n Is the thermocouple mV to temperature relation linear?\n No, the relation is nonlinear, and the slope changes across the range. For Type K, Texas Instruments gives 39.48 \u00b5V per degree at zero, while the NIST table shows about 41.9 \u00b5V per degree near 350 degrees.\n A single factor is only good for a rough estimate. Use the NIST table or polynomial for any real measurement or calibration.\n Advertisement \n Related Articles\n Cold Junction Compensation in Thermocouple \n Types of Thermocouples and Ranges \n Thermocouple Calibration Procedure \n Thermocouple Extension Wire \n Thermocouple Burnout Detection \n External References\n A Basic Guide to Thermocouple Measurements, Texas Instruments \n What Is Cold Junction Compensation in Thermocouples, Fluke \n Thermocouple, Wikipedia \n What We Learn Today\n Thermocouple mV to temperature conversion needs the measured voltage plus the cold junction voltage, and the total is then looked up in the NIST table.\n The thermocouple output is nonlinear, so the Type K slope moves from 39.48 \u00b5V per degree at"
+}

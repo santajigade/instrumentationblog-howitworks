@@ -1,0 +1,93 @@
+{
+ "id": 19139,
+ "slug": "motor-nameplate-details-explained",
+ "mode": "elementor",
+ "title": "Motor Nameplate Explained: 12 Essential Fields Made Easy",
+ "focus": "motor nameplate",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is a Motor Nameplate?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "12 Essential Motor Nameplate Fields",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Reading a Sample Motor Nameplate",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Speed, Slip and Synchronous Speed",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Slip and Current Check Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Voltage, Connection and Current",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Efficiency, IE Class and Power Factor",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Insulation Class, Ambient and Service Factor",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Duty Types S1 to S9",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "IP Rating, Frame Size and Bearings",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How to Use a Motor Nameplate in the Field",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Nameplate Standards Course PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Nameplate Walkthrough Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Motor Nameplate FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Electrical Machines\n Motor Nameplate Explained: 12 Essential Fields Made Easy\n A small metal plate riveted to the motor frame holds almost everything you need to select a starter, size a cable and set an overload relay. Learning to read it correctly saves hours of guesswork during commissioning and breakdowns.\n kW and FLC \r\n Slip and rpm \r\n IE Efficiency \r\n Insulation Class \r\n Duty and IP \r\n Every induction motor carries a rating plate that describes how it was designed to run. Those numbers decide protection settings, cable size, spare parts and whether a replacement motor will really fit.\n Hello everyone, today we are going to learn how to read a motor nameplate field by field, from kW, voltage and full load current to slip, efficiency class, insulation, duty, IP rating, frame size and bearings.\r\n Quick Answer\n How to Read a Motor Nameplate?\n A motor nameplate is the rating plate that lists a motor's output, voltage, current, speed and efficiency.\n Field\n Sample Entry\n Meaning\n Output\n 11 kW\n Shaft power, not input\n Voltage, current\n 415 V \u0394, 20.5 A\n Full load line current\n Speed\n 1460 rpm, 50 Hz\n 4 pole motor\n Efficiency\n 91.4 %, IE3\n Premium efficiency class\n Insulation, IP\n Class F, IP55\n 155 \u00b0C class, jet protected\n Slip % = (Ns \u2212 N) \u00f7 Ns \u00d7 100 : (1500 \u2212 1460) \u00f7 1500 \u00d7 100 = 2.67 %.\n What Is a Motor Nameplate?\n A motor nameplate is the permanent rating plate fixed to an electric motor that lists its rated output, voltage, current, speed, efficiency and construction details. It tells you the conditions under which the manufacturer guarantees the performance of the AC induction motor .\n In India, three phase induction motors are built to IS 12615 for efficiency and IS 325 for general requirements, both aligned with the IEC 60034 series. Imported motors may follow NEMA MG 1, which uses horsepower and a slightly different layout.\n Image credit: ABB . Nameplate image courtesy of ABB, shown here for educational reference. \r\n Do You Know?\n ABB notes that the most common motor frequency in the United States is 60 Hz, while most of the rest of the world, including India, uses 50 Hz. The same motor runs about 20 percent faster on 60 Hz.\n Advertisement \n 12 Essential Motor Nameplate Fields\n 1\n Rated Output\n Shaft power in kW, or HP on NEMA plates.\n 2\n Voltage and Connection\n Line voltage with star or delta symbol.\n 3\n Full Load Current\n Current at rated kW, voltage and frequency.\n 4\n Frequency\n Supply frequency in Hz, 50 Hz in India.\n 5\n Rated Speed\n Full load rpm, slightly below synchronous speed.\n 6\n Power Factor\n Cos \u03c6 at full load, usually 0.80 to 0.90.\n 7\n Efficiency and IE Class\n Full load efficiency and IE1 to IE5 class.\n 8\n Insulation and Ambient\n Class F or H, and maximum ambient such as 40 or 50 \u00b0C.\n 9\n Duty Type\n S1 continuous up to S9 variable duty.\n 10\n IP Rating\n Enclosure protection, IP55 is common.\n 11\n Frame Size\n Shaft height and mounting, such as 160M.\n 12\n Bearings\n Drive end and non drive end bearing numbers.\n Read the output first, because every other value relates to it. The motor nameplate kW is mechanical shaft output, not electrical input, a difference explained further in motor full load current FLC .\n On the motor nameplate, voltage and current are usually printed together for each connection. A plate marked 415 V delta with 20.5 A tells you the line current you will measure in the supply cable.\n Reading a Sample Motor Nameplate\n Field\n Typical Entry\n What It Means\n Output\n 11 kW, 15 HP\n Rated shaft power\n Voltage\n 415 V \u0394\n Connect in delta on a 415 V supply\n Current\n 20.5 A\n Full load line current\n Speed\n 1460 rpm, 50 Hz\n 4 pole motor, 2.7 percent slip\n Power Factor\n cos \u03c6 0.85\n Ratio of kW to kVA at full load\n Efficiency\n 91.4 %, IE3\n Premium efficiency class\n Insulation\n Class F, rise B\n 155 \u00b0C insulation, 80 K rise limit\n Duty and IP\n S1, IP55\n Continuous duty, dust and jet protected\n Frame\n 160M\n 160 mm shaft height, medium length\n Bearings\n DE 6309 2Z C3, NDE 6209 2Z C3\n Shielded ball bearings, C3 clearance\n This example is a typical 11 kW, 4 pole, 415 V motor used for pumps and fans in Indian plants. Your plate may show slightly different values, but every motor nameplate from a reputed maker carries these same fields.\n The current value here is the one to use when setting the overload relay, described in thermal overload relay explained . It is also the starting point for cable sizing for motor feeders .\n Quick Tip\n Photograph the motor nameplate the day a motor is installed and store it with the loop or equipment file. Paint, heat and corrosion often make the plate unreadable years later, just when you need a replacement.\n Speed, Slip and Synchronous Speed\n Synchronous speed depends only on supply frequency and number of poles, Ns = 120 \u00d7 f \u00f7 P. The rotor always turns slightly slower, and that difference is called slip.\n Ns = 120 \u00d7 f \u00f7 P \n Slip % = (Ns minus N) \u00f7 Ns \u00d7 100 \n Input kW = Output kW \u00f7 Efficiency \n I = Input kW \u00d7 1000 \u00f7 (\u221a3 \u00d7 V \u00d7 PF) \nExample from the sample plate:\nf = 50 Hz, P = 4, N = 1460 rpm\nNs = 120 \u00d7 50 \u00f7 4 = 1500 rpm\nSlip = (1500 minus 1460) \u00f7 1500 \u00d7 100 = 2.67 %\nInput = 11 \u00f7 0.914 = 12.04 kW\nI = 12035 \u00f7 (1.732 \u00d7 415 \u00d7 0.85) = 19.7 A\n Calculated 19.7 A against 20.5 A on the plate \r\n The small gap between calculated and printed current comes from rounded efficiency and power factor values and manufacturing tolerance. Slip behaviour under load is covered in induction motor slip explained .\n A 2 pole motor at 50 Hz runs near 2900 rpm, a 4 pole near 1450, a 6 pole near 960 and an 8 pole near 720. So the rpm on the motor nameplate quickly reveals the pole count.\n Advertisement \n Slip and Current Check Calculator\n Nameplate Slip and Input Current Check\n Number of poles \n Supply frequency, Hz \n Rated speed, rpm \n Rated output, kW \n Line voltage, V \n Power factor \n Efficiency, % \n 1||ef 100){o.innerText='Please enter an even pole count, positive values, PF up to 1 and efficiency up to 100';}else{var ns=120*f/P,s=(ns-N)/ns*100,pi=k/(ef/100),I=pi*1000/(Math.sqrt(3)*V*pf);o.innerText='Ns '+ns.toFixed(0)+' rpm, slip '+(s Calculate \r\n Result\n Ns 1500 rpm, slip 2.67 %, input 12.04 kW, current 19.7 A\n Voltage, Connection and Current\n A motor nameplate often shows two voltages with two symbols, such as 400 V \u0394 and 690 V Y. The motor is connected in delta for 400 V and in star for 690 V, and the current for each connection is printed beside it.\n Star and delta wiring of the terminal box is shown in star vs delta connection . A motor rated 415 V delta is suitable for a star delta starter, as compared in DOL vs star delta starter .\n According to CED Engineering course notes, standard induction motors are designed to run within plus or minus 10 percent of nameplate voltage. Outside that range current, heating and torque change noticeably.\n Efficiency, IE Class and Power Factor\n IE1\n Standard efficiency, older designs.\n Best for: replacement only where allowed\n Standard \n IE2\n High efficiency.\n Best for: general industry, VFD fed drives\n High \n IE3\n Premium efficiency.\n Best for: long running pumps and fans\n Premium \n IE4\n Super premium efficiency.\n Best for: high duty energy saving projects\n Super \n The IE class comes from IEC 60034 30 1 and is adopted in India through IS 12615, with IE5 now defined as ultra premium. Test methods and class limits are explained in motor efficiency classes IEC 60034 .\n Power factor on the motor nameplate is at full load, and it falls sharply at light load. Its link to kVA and reactive power is covered in power factor, kW, kVA and kVAR .\n Do You Know?\n An 11 kW motor running 8000 hours a year uses roughly 96000 kWh of electricity. Moving from IE2 to IE3 saves close to 1.6 percentage points of efficiency, which is well over 1000 kWh per year.\n Insulation Class, Ambient and Service Factor\n Insulation class states the maximum hot spot temperature the winding materials can withstand: Class B 130 \u00b0C, Class F 155 \u00b0C and Class H 180 \u00b0C. ABB explains that Class F insulation is suitable for a 105 \u00b0C rise by resistance at a 40 \u00b0C ambient.\n Many motors use Class F insulation but are designed for Class B rise of 80 K, which leaves a thermal margin for longer life. More detail is in motor insulation classes .\n Ambient temperature on the motor nameplate is usually 40 \u00b0C, but many Indian plants specify 45 or 50 \u00b0C. Above the rated ambient or above 1000 m altitude, the motor must be derated.\n Service factor appears mainly on a NEMA motor nameplate. ABB states that a 1.15 service factor lets a motor handle infrequent loads up to 15 percent above rated horsepower, though IEC motors usually show 1.0.\n Advertisement \n Duty Types S1 to S9\n Duty\n Name\n Typical Use\n S1\n Continuous running\n Pumps, fans, compressors\n S2\n Short time duty, such as S2 30 min\n Valve actuators, gates\n S3\n Intermittent periodic\n Hoists with rest periods\n S4\n Intermittent periodic with starting\n Cranes, frequent starts\n S5\n Intermittent with electric braking\n Positioning drives\n S6\n Continuous operation periodic duty\n Machine tools with idle periods\n S7\n Continuous with electric braking\n Reversing drives\n S8\n Continuous with speed and load changes\n Multi speed drives\n S9\n Non periodic load and speed variation\n Inverter fed variable loads\n Most industrial motors carry S1 on the motor nameplate, and using an S1 motor for frequent starts can overheat the rotor. Crane and hoist motors carry S3 or S4 with a cyclic duration factor such as 40 percent.\n IP Rating, Frame Size and Bearings\n The first IP digit is protection against solids and the second against water, so IP55 means dust protected and safe against water jets. The full code table is in IP rating explained .\n For IEC motors, the frame number is the shaft height in millimetres, so a 160M frame has its shaft centre 160 mm above the feet. The CED Engineering notes add that for NEMA foot mounted motors, the first two frame digits divided by four give shaft height in inches.\n Bearing numbers on the motor nameplate, such as 6309 2Z C3, identify a deep groove ball bearing with two shields and C3 internal clearance. Keep matching bearings in stores, and note that roller bearings at the drive end suit belt drives.\n 155 \u00b0C Class F insulation limit \n 40 \u00b0C Standard rated ambient \n \u00b110 % Typical voltage tolerance \n 1500 rpm Ns for 4 pole, 50 Hz \n Quick Tip\n When replacing a motor, match frame size, shaft diameter, flange type and mounting code, not just kW and rpm. A different frame can mean new base plates and couplings on site.\n How to Use a Motor Nameplate in the Field\n Read the Plate Note kW, V, A, rpm, PF and efficiency\n Check Supply Confirm voltage and frequency match\n Size Protection Set overload near FLC, select breaker\n Size Cable Use FLC with derating factors\n Commission Measure current and compare with plate\n Protection relays for bigger motors also use motor nameplate data for thermal models, see motor protection relay types . Before first start, test the winding with an insulation resistance megger test .\n Supply voltage and frequency match the motor nameplate.\n Terminal connection matches the voltage marked for star or delta.\n Overload relay set at or slightly below full load current.\n Cable and breaker sized from full load current.\n Duty type suits the start and stop pattern.\n IP rating suits the location, including washdown areas.\n Ambient and altitude within the rated limits.\n Myth: Nameplate kW is the power drawn from the supply.\n Fact: It is shaft output, and input equals output divided by efficiency.\n Myth: A motor can always run at its service factor.\n Fact: Service factor is for occasional overloads, and continuous use shortens insulation life.\n Myth: Rated rpm is the speed at no load.\n Fact: Rated rpm is at full load, and no load speed is close to synchronous speed.\n Myth: Any motor with the same kW is a direct replacement.\n Fact: Frame, mounting, voltage, speed and duty must all match as well.\n Advantages of Reading the Plate\n Correct protection settings.\n Right cable and starter selection.\n Faster replacement and spares.\n Energy audits with real efficiency.\n Limitations\n Plates fade or get painted over.\n Values are at rated load only.\n Rewound motors may differ from plate data.\n Drive fed operation not fully described.\n Nameplate Standards Course PDF\n PDF\n Understanding Motor Nameplate Information, NEMA vs IEC Standards\n A. Bhatia, CED Engineering course notes\n Nameplate Walkthrough Video\n Motor Nameplate FAQ\n What is written on a motor nameplate?\n It lists rated output, voltage, full load current, frequency, speed, power factor and efficiency at the rated operating point. It also shows insulation class, duty type, IP rating, frame size and often the bearing numbers.\n These values define how the manufacturer designed the motor to run safely. They are the basis for protection settings, cable sizing and starter selection on site.\n Is nameplate kW input or output?\n The kW value is the mechanical output available at the motor shaft. Electrical input is always higher because of copper, iron, friction and stray losses inside the motor.\n Divide the output by efficiency to get the electrical input power. For example, 11 kW at 91.4 percent efficiency needs about 12.04 kW of input from the supply.\n How do I find slip from the plate?\n First calculate synchronous speed as 120 times frequency divided by the number of poles. Then subtract the rated rpm and divide the difference by the synchronous speed.\n A 4 pole, 50 Hz motor rated at 1460 rpm has a synchronous speed of 1500 rpm. Its slip is therefore about 2.67 percent at full load, which is typical for this size.\n What does 415 V delta mean?\n It means the stator windings must be connected in delta for a 415 V three phase line supply. Each phase winding then sees the full line voltage during normal running.\n Such motors are suitable for star delta starting to reduce starting current. In star, each winding sees only about 58 percent of the line voltage during the start.\n What is the difference between insulation class and temperature rise?\n Insulation class is the maximum temperature the winding materials can survive over their design life. Temperature rise is how much the winding heats above the ambient temperature at full load.\n A Class F motor designed for Class B rise runs well below its insulation limit. This thermal margin noticeably extends winding life in hot Indian plants.\n What do S1 and IP55 mean?\n S1 means the motor is rated for continuous running at a constant load. It reaches thermal equilibrium and can then run indefinitely without overheating.\n IP55 means protection against harmful dust deposits and against low pressure water jets from any direction. It is the most common enclosure rating for industrial motors in Indian pumps, fans and conveyors.\n Why is the motor nameplate current higher than my calculation?\n The printed current includes the exact efficiency and power factor measured during type testing. Hand calculations use rounded values and ignore manufacturing tolerance on both figures.\n A difference of a few percent is normal and not a cause for concern. A large gap usually means a wrong input value, a misread plate or a rewound motor.\n Advertisement \n Related Articles\n Motor Full Load Current FLC \n Motor Efficiency Classes IEC 60034 \n Motor Insulation Classes \n Induction Motor Slip Explained \n Star vs Delta Connection \n External References\n Understanding Motor Nameplate Information, NEMA vs IEC Standards, CED Engineering \n How to Read a NEMA Motor Nameplate, ABB \n Induction Motor, Wikipedia \n What We Learn Today\n A motor nameplate gives rated kW output, voltage and connection, full load current, rpm, power factor, efficiency class, insulation, duty, IP rating and frame.\n Synchronous speed equals 120 times frequency divided by poles, and the gap to rated rpm gives slip, typically 1 to 5 percent at full load.\n Input current can be checked from kW, voltage, power factor and efficiency, then used for overload settings, cable sizing and starter selection.\n Ad"
+}

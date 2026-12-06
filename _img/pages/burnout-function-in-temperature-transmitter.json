@@ -1,0 +1,91 @@
+{
+ "id": 2745,
+ "slug": "burnout-function-in-temperature-transmitter",
+ "mode": "classic",
+ "title": "Burnout Function in Temperature Transmitter: How It Works?",
+ "focus": "Burnout Function in Temperature Transmitter",
+ "queries": [
+  "temperature transmitter",
+  "what is the main function of pid inverter controller ? 1 point a) provides \nfast cooling b) maintains voltage fluctuations c) maintains precise \ntemperature d) auto restarts the ac after power cut"
+ ],
+ "h2s": [
+  {
+   "text": "Burnout Function in Temperature Transmitters: How It Protects Your Process",
+   "unique": true,
+   "where": "classic"
+  },
+  {
+   "text": "What is the Burnout Function?",
+   "unique": true,
+   "where": "classic"
+  },
+  {
+   "text": "Why is Burnout Protection Required?",
+   "unique": true,
+   "where": "classic"
+  },
+  {
+   "text": "How Does the Burnout Function Work?",
+   "unique": true,
+   "where": "classic"
+  },
+  {
+   "text": "What is Burnout High?",
+   "unique": true,
+   "where": "classic"
+  },
+  {
+   "text": "What is Burnout Low?",
+   "unique": true,
+   "where": "classic"
+  },
+  {
+   "text": "Burnout High vs Burnout Low",
+   "unique": true,
+   "where": "classic"
+  },
+  {
+   "text": "Burnout Function for Thermocouples",
+   "unique": true,
+   "where": "classic"
+  },
+  {
+   "text": "Burnout Function for RTDs",
+   "unique": true,
+   "where": "classic"
+  },
+  {
+   "text": "Relationship Between Burnout and NAMUR NE43",
+   "unique": true,
+   "where": "classic"
+  },
+  {
+   "text": "How PLC and DCS Systems Use Burnout Signals",
+   "unique": true,
+   "where": "classic"
+  },
+  {
+   "text": "Common Troubleshooting Steps",
+   "unique": true,
+   "where": "classic"
+  },
+  {
+   "text": "Advantages of the Burnout Function",
+   "unique": true,
+   "where": "classic"
+  },
+  {
+   "text": "Conclusion",
+   "unique": true,
+   "where": "classic"
+  },
+  {
+   "text": "Frequently Asked Questions (FAQs)",
+   "unique": true,
+   "where": "classic"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 1,
+ "text": "Burnout Function in Temperature Transmitters: How It Protects Your Process\n Imagine a temperature transmitter measuring the temperature of a furnace operating at 800\u00b0C. Suddenly, the thermocouple cable breaks.\n What temperature should the transmitter send to the control system?\n Should it show 0\u00b0C?\n Should it hold the last measured value?\n Or should it immediately indicate that something has gone wrong?\n This is where the Burnout Function comes into play.\n The burnout function is one of the most important safety features built into modern temperature transmitters. It helps operators, technicians, and control systems quickly identify sensor failures and prevent dangerous process conditions.\n In this article, we'll explain how burnout works, why it is necessary, and how Burnout High and Burnout Low are used in industrial automation systems.\n[caption id=\"attachment_12947\" align=\"alignnone\" width=\"1536\"] Burnout Function[/caption]\r\n Advertisement\n What is the Burnout Function?\n The burnout function is a transmitter feature that forces the output signal to a predefined value whenever an RTD or thermocouple sensor fails.\n Instead of transmitting an incorrect temperature value, the transmitter sends a special fault signal that alerts the PLC, DCS, or operator that the sensor is no longer providing valid measurements.\n This makes troubleshooting faster and improves process safety.\n Why is Burnout Protection Required?\n Temperature sensors are often installed in harsh industrial environments.\n Common causes of sensor failure include:\n Broken thermocouple wires\n Open RTD circuits\n Loose terminal connections\n Corroded junction boxes\n Damaged extension cables\n Mechanical vibration\n Without burnout protection, the control system may continue operating based on false temperature readings.\n This can result in:\n Product quality issues\n Equipment damage\n Process instability\n Safety hazards\n Production losses\n How Does the Burnout Function Work?\n Under normal operation, a temperature transmitter converts the sensor signal into a standard 4-20 mA output signal.\n For example:\n 4 mA = 0\u00b0C\n 20 mA = 400\u00b0C\n If the sensor fails, the transmitter detects the fault and automatically drives the output outside the normal operating range.\n This abnormal output informs the control system that a sensor failure has occurred.\n What is Burnout High?\n Burnout High forces the transmitter output above the normal measurement range during a sensor failure.\n Typical output:\n 22 mA\n 21.8 mA\n 22.5 mA\n depending on the manufacturer.\n Example\n Suppose a transmitter is measuring a reactor temperature.\n Normal range:\n 0\u00b0C = 4 mA\n 200\u00b0C = 20 mA\n If the thermocouple breaks, the transmitter may immediately drive the output to 22 mA.\n The PLC interprets this as a sensor fault rather than a valid temperature measurement.\n Advertisement\n What is Burnout Low?\n Burnout Low forces the transmitter output below the normal operating range when a sensor failure is detected.\n Typical output:\n 3.6 mA\n 3.8 mA\n depending on the configuration.\n Example\n An RTD monitoring a storage tank becomes disconnected.\n Instead of displaying an incorrect temperature, the transmitter drives the signal to 3.6 mA, allowing maintenance personnel to quickly identify the fault.\n Burnout High vs Burnout Low\n Feature\n Burnout High\n Burnout Low\n Output Signal\n Above 20 mA\n Below 4 mA\n Typical Value\n 22 mA\n 3.6 mA\n Fault Indication\n High Signal\n Low Signal\n Common Use\n Heating Applications\n Cooling Applications\n Sensor Failure Response\n Maximum Fault Output\n Minimum Fault Output\n Burnout Function for Thermocouples\n Thermocouples are especially vulnerable to open-circuit failures because they generate very small millivolt signals.\n When a thermocouple wire breaks:\n The transmitter detects the open circuit.\n Burnout protection activates.\n The output moves to the configured fault value.\n The control system generates an alarm.\n This prevents operators from acting on false temperature data.\n Please read our article : Thermocouple Burnout Detection | Causes, Circuit and Industrial Importance \n Burnout Function for RTDs\n RTDs can also fail due to broken leads, loose terminals, or cable damage.\n When an RTD circuit opens:\n The transmitter detects abnormal resistance.\n Burnout mode is activated.\n A fault signal is transmitted.\n Operators receive an alarm notification.\n Advertisement\n Relationship Between Burnout and NAMUR NE43\n Many modern transmitters follow the NAMUR NE43 standard.\n According to NAMUR NE43:\n < 3.6 mA indicates a low fault\n 21 mA indicates a high fault\n These standardized fault signals help PLCs and DCS systems recognize transmitter failures consistently across different manufacturers.\n How PLC and DCS Systems Use Burnout Signals\n Modern control systems continuously monitor analog input signals.\n When the signal exceeds predefined limits:\n A fault alarm is generated.\n Maintenance personnel are notified.\n The process may enter a safe operating state.\n Automatic shutdown logic may be activated if required.\n This helps prevent accidents and process disruptions.\n Common Troubleshooting Steps\n If a burnout alarm occurs:\n Check sensor wiring continuity.\n Inspect terminal connections.\n Verify RTD resistance values.\n Examine thermocouple extension cables.\n Check for moisture ingress.\n Confirm transmitter configuration.\n Review diagnostic messages using a HART communicator.\n Advantages of the Burnout Function\n Improves process safety.\n Detects sensor failures immediately.\n Reduces troubleshooting time.\n Prevents false temperature readings.\n Supports predictive maintenance.\n Improves control system reliability.\n Complies with industrial standards.\n Advertisement\n Conclusion\n The burnout function is a critical diagnostic feature in temperature transmitters. By driving the output signal outside the normal 4-20 mA range during sensor failures, it allows operators and control systems to quickly recognize problems and take corrective action.\n Whether using RTDs or thermocouples, properly configuring Burnout High or Burnout Low can significantly improve process safety, reduce downtime, and prevent costly operating errors.\n Frequently Asked Questions (FAQs)\n 1. What is the burnout function in a temperature transmitter?\n The burnout function is a diagnostic feature that forces the transmitter output to a predefined fault value when an RTD or thermocouple sensor fails. This helps operators quickly identify sensor problems and avoid relying on incorrect temperature measurements.\n 2. Why is the burnout function important?\n The burnout function prevents false temperature readings from reaching the PLC or DCS during sensor failures. It improves process safety, reduces troubleshooting time, and helps prevent equipment damage.\n 3. What is Burnout High in a temperature transmitter?\n Burnout High is a fault condition where the transmitter drives its output above the normal measurement range when a sensor failure is detected. In a standard 4-20 mA system, the output is typically around 22 mA.\n 4. What is Burnout Low in a temperature transmitter?\n Burnout Low is a fault condition where the transmitter drives its output below the normal measurement range. In a standard 4-20 mA loop, the output is typically around 3.6 mA.\n 5. What is the difference between Burnout High and Burnout Low?\n Burnout High sends a signal above 20 mA during a sensor fault, while Burnout Low sends a signal below 4 mA. The selection depends on plant safety philosophy and control system requirements.\n 6. Does the burnout function work with both RTD and thermocouple sensors?\n Yes. Modern temperature transmitters support burnout protection for both RTD and thermocouple inputs. The transmitter continuously monitors the sensor circuit and activates burnout mode when a fault is detected.\n 7. What output signal indicates a sensor failure in a 4-20 mA loop?\n A signal below 4 mA (typically 3.6 mA) or above 20 mA (typically 22 mA) often indicates a sensor failure, wiring problem, or transmitter fault condition.\n 8. What happens when a thermocouple breaks?\n When a thermocouple wire breaks, the transmitter detects the open circuit and activates the configured burnout mode. The output then moves to a predefined fault value, allowing the control system to generate an alarm.\n 9. What is the relationship between burnout function and NAMUR NE43?\n NAMUR NE43 defines standardized fault signal levels for transmitters. According to the standard, signals below 3.6 mA or above 21 mA indicate fault conditions, making it easier for PLC and DCS systems to detect transmitter failures.\n 10. Can Burnout High or Burnout Low be configured by the user?\n Yes. Most smart temperature transmitters allow users to select Burnout High or Burnout Low using HART communicators, local displays, or configuration software based on application requirements.\n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!"
+}
