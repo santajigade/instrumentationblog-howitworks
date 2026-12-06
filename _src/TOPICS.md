@@ -80,9 +80,9 @@ Add new topics anywhere; keep slugs unique and blog slugs from _src/blog_slugs.t
 - [x] thermistor | NTC Thermistor | Temperature | ntc-ptc-thermistor-working
 - [x] v-cone-flow-meter | V Cone Flow Meter | Flow | v-cone-flow-meter-working-principle
 - [x] magnetostrictive-level | Magnetostrictive Level Transmitter | Level | magnetostrictive-level-transmitter-working
-- [ ] globe-control-valve | Globe Control Valve | Control Valve | control-valve-body-types-globe-angle-rotary-three-way
-- [ ] zirconia-oxygen-analyzer | Zirconia Oxygen Analyzer | Analytical | zirconia-oxygen-analyzer-working-principle
-- [ ] diaphragm-seal | Diaphragm Seal | Pressure | what-is-a-diaphragm-seal
+- [x] globe-control-valve | Globe Control Valve | Control Valve | control-valve-body-types-globe-angle-rotary-three-way
+- [x] zirconia-oxygen-analyzer | Zirconia Oxygen Analyzer | Analytical | zirconia-oxygen-analyzer-working-principle
+- [x] diaphragm-seal | Diaphragm Seal | Pressure | what-is-a-diaphragm-seal
 - [ ] bimetallic-thermometer | Bimetallic Thermometer | Temperature | bimetallic-thermometer-working-principle
 - [ ] parshall-flume | Parshall Flume | Flow | parshall-flume-open-channel-flow
 - [ ] servo-level-gauge | Servo Level Gauge | Level | servo-level-gauge-working-principle
