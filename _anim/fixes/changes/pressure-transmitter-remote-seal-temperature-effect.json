@@ -1,0 +1,18 @@
+{
+ "slug": "pressure-transmitter-remote-seal-temperature-effect",
+ "reason": "stat card said 0.4% per 10°C but the article's own beta of 0.00096 per °C gives about 1% per 10°C; a 5 m capillary of 2 mm ID holds 15.7 cm³, not 1.57 cm³, so the volume change is 0.151 cm³",
+ "pairs": [
+  [
+   "<div class=\"rms-stat-val\">0.4%/10°C</div>",
+   "<div class=\"rms-stat-val\">1%/10°C</div>"
+  ],
+  [
+   "V_cap ≈ 5 × π/4 × (0.002)² × 100 = 1.57 cm³",
+   "V_cap ≈ 5 × π/4 × (0.002)² m³ = 15.7 cm³"
+  ],
+  [
+   "0.00096 × 1.57 × 10 = 0.0151 cm³",
+   "0.00096 × 15.7 × 10 = 0.151 cm³"
+  ]
+ ]
+}
