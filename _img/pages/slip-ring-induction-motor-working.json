@@ -1,0 +1,95 @@
+{
+ "id": 19611,
+ "slug": "slip-ring-induction-motor-working",
+ "mode": "elementor",
+ "title": "Slip Ring Induction Motor: 5 Smart Steps for Best Torque",
+ "focus": "slip ring induction motor",
+ "queries": [
+  "induction motor slip formula"
+ ],
+ "h2s": [
+  {
+   "text": "What Is a Slip Ring Induction Motor?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Construction of a Wound Rotor Motor",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How a Slip Ring Induction Motor Works",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Torque Equation of a Slip Ring Induction Motor",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Rotor Resistance and Starting Torque Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "5 Steps to Start a Wound Rotor Motor",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Types of Rotor Starters and Controllers",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Slip Ring vs Squirrel Cage Induction Motor",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Speed Control and Slip Power Recovery",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Applications of the Slip Ring Induction Motor",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Slip Ring Induction Motor Maintenance and Troubleshooting",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "ABB Slip Ring Motors Brochure",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Wound Rotor Motor in Industry Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Slip Ring Induction Motor FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Motors & Drives\n Slip Ring Induction Motor: 5 Smart Steps for Best Torque\n Heavy loads like crushers, ball mills and cranes need huge torque from standstill without pulling a damaging current from the grid. The wound rotor motor solves this by letting you add resistance to the rotor circuit and remove it step by step as the machine speeds up.\n Wound Rotor \r\n Rotor Resistance Starter \r\n High Starting Torque \r\n Slip Power Recovery \r\n A wound rotor motor brings its rotor winding out through slip rings so external resistance can shape its torque and current. This guide covers construction, working, starting, speed control and maintenance with a torque calculator.\n Hello everyone, today we are going to learn how a slip ring induction motor works, why it gives high starting torque, how its rotor resistance starter is operated and where it is used.\r\n Quick Answer\n How Does a Slip Ring Induction Motor Work?\n A slip ring induction motor is a 3 phase induction motor whose wound rotor is brought out through slip rings and brushes to an external resistance bank, giving high starting torque with lower starting current.\n Peak torque occurs at sm = R2 \u00f7 X2 , so added rotor resistance shifts maximum torque toward standstill.\n Example: R2 = 0.2 \u03a9 and X2 = 1 \u03a9 gives sm = 0.2. Resistance is cut out step by step, then the rings are shorted.\n What Is a Slip Ring Induction Motor?\n A slip ring induction motor is a 3 phase induction motor whose rotor carries a 3 phase insulated winding, brought out through three slip rings and carbon brushes to an external resistance bank. It works on the same rotating field principle described in how an AC induction motor works , but the rotor circuit can be changed from outside.\n Because of this winding, the slip ring induction motor is also called a wound rotor motor. Electrical4u describes it as a special 3 phase induction motor designed to provide high starting torque by connecting an external resistance to the rotor circuit.\n Image credit: Electrical4U . Diagram courtesy of Electrical4U, shown here for educational reference. \r\n The curves above show the key idea. As rotor resistance increases, the peak torque stays the same but moves towards standstill, so the motor can deliver its maximum torque right at starting.\n Advertisement \n Construction of a Wound Rotor Motor\n Stator\n Laminated core with a 3 phase distributed winding, identical to a squirrel cage machine.\n Best for: producing the rotating field\n Same Design \n Wound Rotor\n Laminated rotor with a 3 phase star connected insulated winding, wound for the same pole count.\n Best for: carrying induced current\n Insulated \n Slip Rings\n Three copper or bronze rings on the shaft, insulated from it and from each other.\n Best for: connecting the rotating winding\n Rotating Contact \n Brushes and Gear\n Carbon or metal graphite brushes, often with a short circuiting and brush lifting gear.\n Best for: linking to external resistance\n Wear Parts \n The stator is the same as in any cage motor, and the rotor winding is normally star connected with its three ends taken to the rings. The rotor insulation must withstand the open circuit rotor voltage, which can reach several hundred volts on large machines, so its class is chosen as carefully as described in motor insulation classes .\n Electrical4u notes that wound rotor machines make up roughly 5 to 10 percent of industrial motors, while squirrel cage motors account for about 90 percent. Their share is small but they dominate heavy duty drives in cement, mining and steel plants.\n Do You Know?\n Many large wound rotor motors have a brush lifting device that shorts the slip rings and lifts the brushes once full speed is reached. This removes brush friction and wear during normal running.\n How a Slip Ring Induction Motor Works\n Rotating Field 3 phase stator current creates a field at synchronous speed.\n Induced EMF The field cuts the rotor conductors and induces a voltage.\n Rotor Current Current flows through the rotor winding and external resistance.\n Torque Rotor current reacts with the field to produce torque.\n Acceleration Resistance is cut out step by step as speed rises.\n Normal Run Rings are shorted and the motor runs like a cage motor.\n The induced rotor voltage follows Faraday law of electromagnetic induction . At standstill the slip is 1, so rotor voltage and frequency are at their highest, and they fall in proportion to slip as the rotor speeds up, as explained in induction motor slip .\n Adding external resistance has two effects at start. It limits rotor current, and therefore stator current, and it improves the rotor power factor so the current that does flow produces more useful torque.\n Torque Equation of a Slip Ring Induction Motor\n For an induction motor, maximum torque occurs at the slip where rotor resistance equals rotor reactance at standstill. The value of maximum torque itself does not depend on rotor resistance, which is why the whole curve can be shifted.\n Slip at maximum torque: sm = R2 \u00f7 X2 \n Starting torque ratio: Tst \u00f7 Tmax = 2 \u00d7 sm \u00f7 (1 + sm\u00b2) \nR2 = total rotor resistance per phase, internal plus external\nX2 = rotor reactance per phase at standstill\nExample: internal R2 = 0.2 \u03a9, external = 0.3 \u03a9, X2 = 1.0 \u03a9\nsm = (0.2 + 0.3) \u00f7 1.0 = 0.50\nTst \u00f7 Tmax = 2 \u00d7 0.5 \u00f7 (1 + 0.25) = 0.80\n Starting torque = 80 percent of maximum torque \nExternal resistance for full torque at start = 1.0 minus 0.2 = 0.8 \u03a9\r\n With no external resistance the same rotor gives sm = 0.2 and a starting torque of only about 38 percent of maximum. The external resistance therefore more than doubles the starting torque while also reducing the starting current.\n Rotor Resistance and Starting Torque Calculator\n Starting Torque With External Rotor Resistance\n Internal rotor resistance R2, \u03a9 per phase \n Rotor standstill reactance X2, \u03a9 per phase \n External resistance added, \u03a9 per phase \n 0?(need.toFixed(2)+' \u03a9'):'none needed';o.innerText='Starting torque '+t.toFixed(2)+' percent of maximum, slip at max torque '+sm.toFixed(2)+', Rext for full torque '+ns;}document.getElementById('srm-res').style.display='block';\">Calculate \r\n Result\n Starting torque 80.00 percent of maximum, slip at max torque 0.50, Rext for full torque 0.80 \u03a9\n Advertisement \n 5 Steps to Start a Wound Rotor Motor\n 1\n Check Full Resistance\n Confirm the starter is at the first notch with all resistance in circuit.\n 2\n Close Stator Supply\n Energise the stator through the breaker or contactor.\n 3\n Cut Resistance in Steps\n Short each resistance section by timer, current relay or speed.\n 4\n Short the Slip Rings\n At full speed close the final contactor or short circuit gear.\n 5\n Lift the Brushes\n Where fitted, lift brushes to cut wear during running.\n An interlock prevents the stator from closing unless the rotor resistance is fully in circuit. Without it, a slip ring induction motor started with shorted rings draws a direct on line current, defeating the purpose described in motor starting methods compared .\n Sizing the resistor steps is a balance between smooth acceleration and resistor heating. Each step is usually set so the current peaks near 1.5 to 2 times full load current, which keeps the voltage dip within limits found in a motor starting voltage dip calculation .\n Quick Tip\n Check the step timers against the actual load. A timer that cuts resistance before the motor has gained speed causes a current surge and a torque jerk on couplings and gearboxes.\n Types of Rotor Starters and Controllers\n Starter Type\n How It Works\n Typical Use\n Metal grid resistor\n Steel or cast iron grids shorted by contactors in steps\n Cranes, hoists, small mills\n Liquid rheostat\n Electrodes move in soda solution for stepless resistance\n Large mills and crushers\n Rotor thyristor control\n Electronic switching varies effective rotor resistance\n Retrofits, soft acceleration\n Stator VFD\n Variable frequency drive with rings permanently shorted\n Modern speed control upgrades\n Liquid resistance starters give a smooth, stepless start and are common for high power mill drives in India. Smaller cranes still use drum controllers and grid resistors, while many plants now short the rings and add a VFD for speed control.\n A soft starter on a wound rotor machine with shorted rings reduces current by lowering stator voltage, but it also cuts torque by the square of voltage. For high inertia loads this may leave too little torque, so the rotor resistance method is often kept.\n Slip Ring vs Squirrel Cage Induction Motor\n Feature\n Slip Ring Motor\n Squirrel Cage Motor\n Rotor\n 3 phase insulated winding\n Bars shorted by end rings\n Starting torque\n High, adjustable\n Fixed, moderate\n Starting current\n Low, controlled\n 5 to 8 times full load with DOL\n Speed control\n Rotor resistance or slip recovery\n Needs VFD\n Maintenance\n Brushes and rings need care\n Very low\n Cost\n Higher\n Lower\n For most pumps and fans, a cage motor with a DOL or star delta starter is cheaper and simpler. The slip ring induction motor earns its place when the load needs high torque at standstill on a weak supply.\n Myth: A slip ring motor has more maximum torque than a cage motor.\n Fact: Maximum torque does not change with rotor resistance; only the speed at which it occurs moves.\n Myth: Running with resistance in the rotor is efficient speed control.\n Fact: Slip power is burned as heat in the resistors, so efficiency falls almost in proportion to slip.\n Myth: The slip rings carry the full stator current.\n Fact: They carry rotor current, which depends on the rotor voltage and turns ratio.\n Speed Control and Slip Power Recovery\n Keeping some resistance in the rotor during running lowers the speed, because more slip is needed to produce the same torque. The price is efficiency, since rotor copper loss equals slip times air gap power.\n Second worked example: a 100 kW air gap power at 30 percent slip means 0.3 \u00d7 100 = 30 kW becomes heat in the rotor resistors. Only 70 kW reaches the shaft, which is why resistance speed control suits only short duty such as crane hoisting.\n Slip power recovery schemes avoid this waste. The Kramer drive rectifies rotor power and returns it through a motor or inverter, while the static Scherbius drive feeds it back to the supply.\n Doubly fed machines use the same wound rotor idea in wind turbines, where the rotor converter controls both motor and generator action described in AC motors and generators . A modern wound rotor drive can therefore save energy instead of burning it.\n Do You Know?\n Most modern wind turbines in the 1.5 to 3 MW range use doubly fed wound rotor generators. A converter rated near 30 percent of turbine power controls the rotor, which keeps the cost of power electronics low.\n Applications of the Slip Ring Induction Motor\n Cranes and Hoists\n Smooth acceleration and controlled lifting torque.\n Crushers\n High breakaway torque with jammed material.\n Ball and Cement Mills\n Huge inertia started on weak rural grids.\n Conveyors\n Gentle starts that protect long belts.\n Compressors and Pumps\n Large machines on limited supply capacity.\n ABB, in its slip ring motors brochure, lists outputs up to 10000 kW at 2.3 to 13.8 kV for heavy load inertia drives such as mills, cement, mining and water pumping stations. It highlights high starting torque and low starting current as the reason these motors suit weak networks.\n 10000 kW ABB maximum output \n 2.3 to 13.8 kV ABB voltage range \n 4 to 16 Pole options \n 5 to 10 percent Share of industrial motors \n Advertisement \n Slip Ring Induction Motor Maintenance and Troubleshooting\n Measure brush length and replace before the wear mark.\n Check brush spring pressure and free movement in holders.\n Inspect slip rings for grooves, ovality and black film.\n Clean carbon dust from the ring enclosure and insulation.\n Test rotor and stator insulation resistance.\n Verify resistor bank connections and contactor tips.\n Confirm the short circuit and brush lift gear operates fully.\n Sparking at the rings usually means worn brushes, wrong grade, low spring pressure or a rough ring surface. Measure rotor winding insulation with an insulation resistance tester , remembering that the rotor test voltage is based on the open circuit rotor voltage on the nameplate.\n If the motor runs slow and hot, check whether one rotor phase is open or the rings are not fully shorted. Protection relays of the type described in motor protection relay types detect the resulting unbalance and overload.\n Quick Tip\n Never let the rotor circuit stay open while the stator is energised, because the open rotor voltage can be dangerous at the rings. Lock out both the stator supply and the rotor starter before touching the brush gear.\n Advantages of the Wound Rotor Design\n High starting torque, up to maximum torque at standstill.\n Low starting current that protects weak networks.\n Smooth, controlled acceleration of high inertia loads.\n Speed control and slip power recovery are possible.\n Limitations of the Wound Rotor Design\n Brushes and slip rings need regular maintenance.\n Higher cost and larger size than cage motors.\n Resistance speed control wastes energy.\n Brush sparking limits use in hazardous areas.\n ABB Slip Ring Motors Brochure\n PDF\n ABB Slip Ring Motors Brochure\n ABB data on heavy duty wound rotor motors up to 10000 kW\n Wound Rotor Motor in Industry Video\n Slip Ring Induction Motor FAQ\n What is a slip ring induction motor?\n It is a 3 phase induction motor whose rotor has a 3 phase insulated winding connected to three slip rings. Brushes on the rings let external resistance be added to the rotor circuit.\n This resistance raises starting torque and lowers starting current. Once the motor reaches speed, the rings are shorted and it runs like a cage machine.\n Why does rotor resistance increase starting torque?\n The slip at maximum torque equals rotor resistance divided by rotor reactance at standstill. Adding resistance therefore shifts the point of maximum torque towards zero speed.\n It also improves the rotor power factor at start, so more of the current produces useful torque. When total resistance equals reactance, the motor gives its maximum torque right at standstill.\n Does external resistance change the maximum torque?\n No, the value of maximum torque stays the same whatever the rotor resistance is. Only the slip at which that maximum occurs changes with the resistance.\n This is why a family of torque speed curves for a wound rotor motor all reach the same peak height. The peaks simply move left or right along the speed axis as resistance changes.\n Where are wound rotor motors used?\n They drive cranes, hoists, crushers, ball mills, cement kilns, long conveyors and large compressors. These loads need very high torque from rest or a carefully controlled start.\n They also suit sites with weak supplies where a direct on line start would cause a deep voltage dip. Doubly fed wind generators use the same rotor design on a much larger scale.\n What maintenance does the rotor need?\n Brushes wear and must be measured and replaced before they reach the wear limit mark. Slip rings need regular inspection for grooves, ovality, sparking marks and uneven film.\n Carbon dust must be cleaned regularly to avoid tracking across the insulation. The resistor bank, starter contactors and short circuit gear also need periodic checks and tightening.\n How is the speed of a wound rotor motor controlled?\n Speed can be reduced by leaving resistance in the rotor, which increases slip for the same load torque. The extra slip power is wasted as heat in the resistor bank.\n Slip power recovery drives such as Kramer and static Scherbius return that power instead of wasting it. Today many plants short the rings and add a variable frequency drive on the stator.\n Can a soft starter replace the rotor starter?\n A soft starter lowers the stator voltage, and motor torque falls with the square of that voltage. For light loads this can work well with the rings permanently shorted.\n For crushers and mills the reduced torque may be t"
+}
