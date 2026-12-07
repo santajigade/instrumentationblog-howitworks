@@ -1,0 +1,109 @@
+{
+ "id": 19787,
+ "slug": "flow-totalizer-working-principle",
+ "mode": "elementor",
+ "title": "Flow Totalizer: 7 Proven Setup Steps for Accurate Totals",
+ "focus": "flow totalizer",
+ "queries": [
+  "igbt working principle",
+  "rtd working principle",
+  "rtd working principle in hindi",
+  "potentiometer working principle",
+  "differential pressure transmitter working principle"
+ ],
+ "h2s": [
+  {
+   "text": "What Is a Flow Totalizer?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How a Flow Totalizer Works",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Types of Flow Totalizer Devices",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "K Factor and Scaling Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Flow Totalizer Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: 4 to 20 mA Input",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Resettable and Non Resettable Totals",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "7 Proven Steps to Set Up a Flow Totalizer",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Rollover, Overflow and Display Resolution",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Batch Control With a Flow Totalizer",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Custody Transfer and Compensation",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Troubleshooting a Wrong Flow Totalizer Reading",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Flow Totalizers Are Used",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Yokogawa Rate Totalizer Datasheet",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "K Factor Setup Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Flow Totalizer FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 3,
+ "text": "Flow\n Flow Totalizer: 7 Proven Setup Steps for Accurate Totals\n A flow rate tells you how fast product is moving, but the plant bill, the batch recipe and the tanker receipt all depend on how much has actually passed. A well configured totalizer turns every pulse or milliamp into a trusted running volume.\n K Factor Scaling \r\n Pulse and 4 to 20 mA \r\n Resettable Totals \r\n Batch Control \r\n Rollover \r\n Every flow meter tells you a rate, yet billing, batching and stock control need the accumulated quantity. A flow totalizer integrates that rate over time, and correct K factor scaling decides whether the total can be trusted.\n Hello everyone, today we are going to learn how a flow totalizer works, how pulse and 4 to 20 mA inputs are scaled with a K factor, and how to set up resettable totals, rollover and batch control.\r\n Quick Answer\n How Does a Flow Totalizer Work?\n A flow totalizer works by integrating flow rate over time: it counts meter pulses, or samples a 4 to 20 mA rate signal every cycle, and adds each increment to a running total.\n Total volume = Pulse count \u00f7 K factor , where K is pulses per unit volume from the calibration certificate.\n Example: K = 50 pulses per litre and 1,250,000 pulses gives 1,250,000 \u00f7 50 = 25,000 L, or 25 m\u00b3.\n What Is a Flow Totalizer?\n A flow totalizer is an instrument or software function that adds up the quantity of fluid passing a meter over time and shows it as a running total in litres, cubic metres, kilograms or barrels. It usually sits next to a turbine flow meter , a magnetic meter or a Coriolis meter and displays both the rate and the accumulated volume.\n Image credit: Control.com . Image courtesy of Control.com, shown here for educational reference. \r\n Older meters used a mechanical gear register, much like a household water meter, while modern units are electronic. You will also find the same function inside smart transmitters, PLCs, DCS blocks and the flow computer used for gas and oil metering.\n Advertisement \n How a Flow Totalizer Works\n The working principle is integration: total equals the sum of flow rate multiplied by time. With a pulse input, every pulse already represents a fixed volume, so the instrument simply counts pulses and divides by the K factor.\n Primary Element Rotor, magnetic field or vibrating tube senses flow\n Signal Output Pulse frequency or 4 to 20 mA current\n Input Stage Counts pulses or samples the analog value\n Scaling K factor or range converts to engineering units\n Accumulation Adds each increment to the running total\n Display and Outputs Rate, total, grand total, relays and retransmission\n With an analog input the flow totalizer first converts current into rate, then multiplies by the sampling interval and adds the result every cycle. If the transmitter sends a differential pressure signal, the totalizer must apply square root extraction before integrating, or the total will be badly wrong at low flow.\n Control.com author Shawn Dietrich describes a small rotor sensor whose datasheet gives F = 7.5 \u00d7 Q, which produces 225 Hz at 30 litres per minute. He notes that a PLC with a 4 ms scan time cannot reliably catch such pulses on a normal input, so fast pulses need a hardware counter.\n Do You Know?\n A pulse input flow totalizer is naturally more accurate than an analog one, because each pulse is an exact slice of volume. An analog input adds conversion error at the transmitter, the cable and the input card before integration even starts.\n Types of Flow Totalizer Devices\n Mechanical Register\n Gear train on the meter drives a number wheel counter.\n Best for: water meters and PD fuel meters\n No power \n Pulse Input Rate Totalizer\n Panel or field unit counts pulses and scales them with a K factor.\n Best for: turbine, PD and vortex meters\n Most common \n Analog Input Totalizer\n Integrates a 4 to 20 mA rate signal over time.\n Best for: DP, magnetic and older meters\n Simple wiring \n Built In Transmitter Totals\n Meter electronics keep several totals internally.\n Best for: modern magnetic and Coriolis meters\n No extra box \n PLC or DCS Totalizer Block\n Software integrates the rate or counts pulses.\n Best for: plant wide reporting\n Flexible \n Flow Computer\n Adds pressure and temperature compensation and audit logs.\n Best for: custody transfer of gas and oil\n Legal metrology \n Positive displacement and turbine meters naturally produce pulses, so a positive displacement flow meter paired with a pulse totalizer is a classic fuel and oil combination. Magnetic and Coriolis meters offer a scaled pulse output as well as a current output, so you can choose either path.\n For a PLC based solution, the pulse wire goes to a high speed counter channel rather than a standard digital input. Slow pulses below a few hertz can still use ordinary CTU and CTD counter instructions without missing counts.\n K Factor and Scaling Formula\n The K factor is the number of pulses a meter produces for one unit of volume, for example 50 pulses per litre. It comes from the meter calibration certificate, and the method of deriving it is covered in flow meter K factor calculations .\n Total volume = Pulse count \u00f7 K factor \n Flow rate per second = Frequency \u00f7 K factor \nRate per hour = Frequency \u00f7 K \u00d7 3600\nExample:\nK = 50 pulses per litre, count = 1250000 pulses, frequency = 400 Hz\nTotal = 1250000 \u00f7 50 = 25000 L = 25.000 m\u00b3\nRate = 400 \u00f7 50 = 8 L per second\n Rate = 8 \u00d7 3600 \u00f7 1000 = 28.80 m\u00b3/h \r\n Yokogawa states in its YPP6300 datasheet that the field programmable K factor can be set anywhere from 0.00001 to 999,999 pulses per unit. That wide range lets one flow totalizer model serve a tiny dosing meter and a large pipeline turbine meter.\n Flow Totalizer Calculator\n Pulse Input Total and Rate\n K factor, pulses per litre \n Pulses counted \n Present frequency, Hz \n Calculate \r\n Result\n Total 25000.0 L (25.000 m\u00b3), flow rate 28.80 m\u00b3/h\n Quick Tip\n Always copy the K factor from the latest calibration certificate, not from the catalogue nominal value. Industrial Monitor Direct notes that actual K factors can differ from nominal by 1 to 3 percent, which is a big error on a billing meter.\n Advertisement \n Second Worked Example: 4 to 20 mA Input\n Suppose a magnetic meter is ranged 0 to 50 m\u00b3/h on a 4 to 20 mA signal and reads a steady 12 mA. The rate is (12 minus 4) \u00f7 16 \u00d7 50 = 25 m\u00b3/h, so in 2 hours the analog flow totalizer adds 25 \u00d7 2 = 50 m\u00b3.\n If the same input drifts by just 0.1 mA, the rate error is 0.1 \u00f7 16 \u00d7 50 = 0.31 m\u00b3/h, which grows to about 7.5 m\u00b3 per day. This is why the raw count to engineering unit conversion in PLC analog scaling must be checked during loop testing.\n Resettable and Non Resettable Totals\n Total Type\n Who Can Reset\n Typical Use\n Resettable total\n Operator, push button or remote contact\n Shift, batch or daily quantity\n Non resettable grand total\n Nobody, or only with password\n Lifetime audit and billing\n Batch total\n Automatic at each batch start\n Filling and dosing\n Forward and reverse totals\n Configured per direction\n Bidirectional lines\n Net total\n Calculated as forward minus reverse\n Tank transfer balance\n A good flow totalizer keeps at least two registers: a resettable total for daily work and a grand total that cannot be cleared from the front panel. The grand total is your audit trail when someone questions a delivery.\n Do You Know?\n Many electronic totalizers save the running total to non volatile memory, so a power cut does not erase the count. Older battery backed units lose the total if the backup cell is flat, which is a common complaint on remote skids.\n 7 Proven Steps to Set Up a Flow Totalizer\n 1\n Confirm Signal Type\n Check pulse type, NPN, PNP, contact or sine wave, or 4 to 20 mA.\n 2\n Enter the K Factor\n Use the certificate value and the correct volume unit.\n 3\n Set Rate and Total Units\n Choose m\u00b3/h for rate and m\u00b3 or litres for total.\n 4\n Set Decimal Resolution\n Pick display decimals that avoid early rollover.\n 5\n Configure Low Flow Cut Off\n Ignore tiny signals when the line is stopped.\n 6\n Assign Outputs\n Map relays, scaled pulse and 4 to 20 mA retransmission.\n 7\n Verify Against a Reference\n Compare with a tank dip, weighbridge or prover run.\n Step seven is the one most often skipped, yet it catches wrong units and wrong decimal points immediately. A simple bucket and stopwatch test on small lines or a wet calibration on larger meters gives real confidence.\n Rollover, Overflow and Display Resolution\n 0.00001 to 999,999 K factor range, YPP6300 \n 999,999,999 Total with overflow feature \n 2 to 32 Linearisation points \n 0.1 Hz Typical zero flow threshold \n A six digit display counts to 999,999 and then rolls over to zero. At 28.8 m\u00b3/h with a resolution of 1 litre, that six digit counter fills in about 34.7 hours, so a daily report would be wrong every second day.\n Yokogawa specifies a total overflow feature up to 999,999,999, after which the register rolls over. In a PLC or DCS, use a double integer or a floating point pair and handle rollover in logic, as the classic digital counter does when it wraps around.\n Quick Tip\n Choose the total unit so the display needs at least one week before it rolls over. If the plant reads totals once a shift, cubic metres with one decimal usually beats litres with no decimal.\n Batch Control With a Flow Totalizer\n In batching, the flow totalizer counts up from zero and closes a valve when the preset is reached. The same idea is formalised for recipe plants in ISA 88 batch control , where the totalizer becomes a phase in the procedure.\n Load Preset Operator or recipe sets target volume\n Start Batch total resets and valve opens\n Prewarn Relay 1 switches to slow fill near target\n Stop Relay 2 closes the valve at preset\n Overrun Correction Unit learns valve closing overrun and compensates\n Custody Transfer and Compensation\n When a flow totalizer reading becomes an invoice, the system falls under custody transfer rules and legal metrology approval. In India that means Legal Metrology approval of the meter and totalizer, sealing of the configuration and periodic verification.\n Myth: A totalizer is always as accurate as the meter.\n Fact: Wrong K factor, poor scaling or missed pulses add their own error on top of the meter.\n Myth: Analog totalizing is good enough for billing.\n Fact: Pulse or digital totals avoid the conversion errors of a current loop and are preferred for billing.\n Myth: Resetting the display clears the history.\n Fact: A proper grand total keeps counting and should never be reset by operators.\n Myth: Higher pulse rate means better accuracy.\n Fact: Only if the input can count it, since missed pulses reduce the total silently.\n Advantages of a Flow Totalizer\n Gives the real quantity for billing and stock.\n Enables simple batch and dosing control.\n Works with almost every meter output.\n Keeps an audit trail through the grand total.\n Limitations\n Error builds up over time if scaling is wrong.\n Analog inputs integrate zero offset and drift.\n Low resolution causes early rollover.\n Basic units lack pressure and temperature compensation.\n Advertisement \n Troubleshooting a Wrong Flow Totalizer Reading\n Confirm K factor and units match the calibration certificate.\n Check pulse type and pull up resistor for NPN outputs.\n Verify input frequency limit is above the maximum meter frequency.\n Look for noise pulses from VFD cables on a scope.\n Check low flow cut off and zero when the pump is stopped.\n Confirm square root is applied once, not twice, on DP meters.\n Compare totals against a tank dip or weighbridge.\n Double counting on a flow totalizer usually comes from noise or contact bounce, while low totals usually mean missed pulses. Use shielded twisted pair cable, ground the shield at one end and keep signal cables away from power, as advised for magnetic flow meter installations.\n Where Flow Totalizers Are Used\n Water Distribution\n Bulk supply and consumer billing meters.\n Chemical Dosing\n Batch addition of acid, caustic and additives.\n Fuel and Oil\n Tanker loading, diesel issue and boiler fuel.\n Utilities Monitoring\n Steam, compressed air and cooling water totals.\n Effluent Discharge\n Daily volume reports for pollution boards.\n Yokogawa Rate Totalizer Datasheet\n PDF\n PROPLUS YPP6200 and YPP6300 Flow Rate and Totalizer Datasheet\n Yokogawa datasheet, analog and pulse input rate totalizers\n K Factor Setup Video\n Flow Totalizer FAQ\n What is a flow totalizer?\n It is a device or software function that adds up the quantity of fluid passing a meter and shows the running total. A flow totalizer usually displays the instantaneous flow rate as well, either on the same screen or on a second line.\n Totals are shown in litres, cubic metres, kilograms or barrels. They are used for billing, batching, stock control and daily plant reports.\n How does a pulse input totalizer calculate volume?\n It counts every pulse from the meter and divides the count by the K factor. A meter with 50 pulses per litre that sends 1250000 pulses has passed 25000 litres.\n The rate is found by dividing the frequency by the same K factor. At 400 Hz the example meter shows 8 litres per second, or 28.8 cubic metres per hour.\n Where do I get the correct K factor?\n Take it from the calibration certificate supplied with the meter, not from the catalogue. Industrial Monitor Direct notes that real K factors can differ from nominal by 1 to 3 percent.\n Recheck the value after every recalibration or rotor replacement. Enter it with the correct volume unit, because pulses per gallon and pulses per litre differ by a factor of about 3.785.\n What is the difference between resettable and grand totals?\n A resettable total can be cleared by the operator for each shift, day or batch. It shows the quantity for that period only.\n A grand total keeps counting for the life of the instrument and is protected by a password or seal. It acts as the audit trail when a delivery or bill is questioned.\n Why does my flow totalizer keep counting when the pump is off?\n An analog input integrates any small zero offset, so a few microamps above 4 mA add volume all day. Noise pulses on a pulse input cause the same effect.\n Set a low flow cut off and check the transmitter zero with the line full and still. Also route signal cables away from motor and VFD power cables.\n What is totalizer rollover?\n Rollover happens when the display reaches its largest number and returns to zero. A six digit flow totalizer display rolls over after 999,999 units, for example litres.\n Choose a larger unit or fewer decimals so rollover takes at least a week. In PLC logic, use a double integer or floating point pair and handle the wrap around in code.\n Can a basic flow totalizer be used for custody transfer?\n Usually not, because billing meters need legal metrology approval, sealing and often pressure and temperature compensation. Gas totals must also be corrected from actual to standard conditions before any invoice is raised.\n Plants therefore use an approved flow computer with an audit log. A basic flow totalizer remains fine for internal reporting, chemical dosing, utility monitoring and similar plant work.\n Advertisement \n Related Articles\n Flow Meter K Factor Calculations \n Flow Computer Working Principle \n Turbine Flow Meter Working Principle \n PLC High Speed Counter and Encoder \n What Is Custody Transfer \n External References\n YPP6200 and YPP6300 Flow Rate and Totalizer Datasheet, Yokogawa \n Developing a Flow Totalizer Function on a PLC, Control.com \n Flow Measurement, Wikipedia \n What We Learn Today\n A flow totalizer integrates flow rate over time, and with a pulse input the total is simply the pulse count divided by the K factor.\n Analog 4 to 20 mA totalizing needs a low flow cut off, because a small zero offset keeps adding volume when the line is stopped.\n Keep a protected grand total, choose units that delay rollover, and verify the K factor against a tank dip, weighbridge or prover.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media."
+}

@@ -1,0 +1,98 @@
+{
+ "id": 19656,
+ "slug": "pull-up-pull-down-resistor-values",
+ "mode": "elementor",
+ "title": "Pull Up Pull Down Resistor Values: 6 Simple Rules for Reliable Inputs",
+ "focus": "Pull Up Pull Down Resistor",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is a Pull Up Resistor?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why Floating Inputs Cause Trouble",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Pull Up vs Pull Down Resistor",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How the Pull Up Resistor Value Works",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "6 Simple Rules for Choosing Values",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "I2C Pull Up Resistor Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "I2C Pull Up Range Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Internal Pull Ups in Microcontrollers",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Open Drain and Open Collector Outputs",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Common Mistakes With Pull Ups",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Inspection and Troubleshooting Checklist",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Pull Ups Are Used",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "TI I2C Pullup Resistor Calculation Note",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Pull Up and Pull Down Video Lesson",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Pull Up Resistor FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Electronics Fundamentals\n Pull Up Pull Down Resistor Values: 6 Simple Rules for Reliable Inputs\n A digital input that is left unconnected picks up noise and reads random highs and lows, which makes buttons, sensors and buses behave strangely. One correctly chosen resistor gives that pin a defined default state and keeps your logic calm and predictable.\n Floating Inputs \r\n Pull Up vs Pull Down \r\n Value Selection \r\n I2C Rise Time \r\n Open Drain \r\n Every button, open drain output and I2C bus depends on a resistor that quietly holds the line at a known level. Choosing that value well is a simple balance between speed, power and noise immunity.\n Hello everyone, today we are going to learn what a pull up resistor does, how it differs from a pull down, how to choose its value and how to size it for an I2C bus.\r\n Quick Answer\n How to Choose Pull Up and Pull Down Resistor Values?\n Pull up and pull down resistor values balance speed, power and noise immunity. A pull up ties the line to Vcc so it idles high; a pull down ties it to ground so it idles low.\n Application\n Typical value\n General purpose input\n 10 k\u03a9\n I2C at 100 kHz\n 4.7 k\u03a9 to 10 k\u03a9\n I2C at 400 kHz\n 1.5 k\u03a9 to 2.2 k\u03a9\n Battery powered switch\n 100 k\u03a9 to 470 k\u03a9\n Low state current is I = Vcc \u00f7 R , so 5 V across 5 k\u03a9 gives 1 mA.\n What Is a Pull Up Resistor?\n A pull up resistor is a resistor connected between a signal line and the positive supply, so that the line sits at a logic high whenever nothing else is driving it. It is one of the most common parts on any microcontroller board, yet many beginners only notice it when an input starts misbehaving.\n The reason is simple: a CMOS input has a very high impedance and draws almost no current. As explained in TTL vs CMOS logic families , such an input left open behaves like a tiny antenna and can settle anywhere between 0 and Vcc.\n Image credit: SparkFun Electronics . Schematic courtesy of SparkFun Electronics, shown here for educational reference. \r\n In the schematic, the resistor holds the pin high while the button is open. When the button is pressed, the pin connects directly to ground and reads low, while the resistor limits the current that flows from Vcc to ground.\n Do You Know?\n SparkFun notes that microcontroller input pins typically present an impedance of about 100 k\u03a9 to 1 M\u03a9. That is why even a fairly large resistor can hold such a pin firmly at a defined level.\n Advertisement \n Why Floating Inputs Cause Trouble\n A floating input has no defined voltage, so nearby wiring, mains hum or a finger near the board can push it across the switching threshold. The result is random toggling, false interrupts and extra current, because a CMOS gate drawing a mid level voltage turns on both of its output transistors partly, which is also discussed in noise reduction techniques for digital ICs .\n 10 k\u03a9 Typical general purpose value \n 100 k\u03a9 to 1 M\u03a9 Typical MCU input impedance \n 1 to 4.7 k\u03a9 Fast lines such as USB, I2C \n 0.8473 I2C rise time constant factor \n Pull Up vs Pull Down Resistor\n A pull down resistor does the opposite job: it connects the line to ground, so the default state is low and a switch to Vcc makes it high. Both use the same value logic, and the choice depends on which default state is safe for your circuit.\n Pull Up to Vcc\n Default state is logic high.\n Button or open drain output pulls the line low.\n Natural choice for I2C, reset pins and open collector outputs.\n Matches active low signals common in digital ICs.\n Pull Down to Ground\n Default state is logic low.\n Button or sensor drives the line high.\n Useful where an output must stay off at power up.\n Common on MOSFET gates and enable pins.\n Active low pins such as nRESET or chip select almost always want a pull up resistor. For a MOSFET gate driven from a microcontroller, a pull down is preferred so the transistor stays off while the controller boots.\n Quick Tip\n Decide the safe state first, then choose pull up or pull down. Ask what the output should do if the controller is in reset, unprogrammed or has a broken wire, and let that answer decide.\n How the Pull Up Resistor Value Works\n The resistor and the input impedance of the pin form a simple divider, as described in voltage divider rule . If the resistor is too large compared with the input impedance or leakage current, the pin voltage drops toward the undefined region.\n SparkFun suggests keeping the pull up resistor at about one tenth of the input impedance, and recommends values from 10 k\u03a9 to 100 k\u03a9 for most switch inputs. When the button closes, the current is simply Vcc divided by R from Ohm\u2019s law , so 5 V across 5 k\u03a9 gives 1 mA.\n A small pull up resistor gives faster edges and better noise immunity, but wastes current whenever the line is low. A large one saves power on battery devices, but makes the line slow and easier to disturb.\n 6 Simple Rules for Choosing Values\n 1\n Find the Safe Default\n Decide whether the line must idle high or low.\n 2\n Check Leakage\n Keep the drop from input leakage well below the noise margin.\n 3\n Limit the Current\n Low state current is Vcc \u00f7 R; keep it within driver limits.\n 4\n Check the Speed\n Rise time is about R \u00d7 C; make it short enough for the signal.\n 5\n Mind the Battery\n On always low lines, choose a larger value to save energy.\n 6\n Pick a Standard Value\n Choose an E12 value such as 4.7k, 10k or 47k.\n Rule two needs real numbers from the datasheet. If a pin leaks 1 \u00b5A and you use 100 k\u03a9, the drop is only 0.1 V, but a 1 M\u03a9 resistor would drop 1 V and eat your margin, as the Schmitt trigger hysteresis article explains for threshold bands.\n Rule four matters because every line has capacitance from pins, traces and cables. The rising edge follows the RC curve covered in RC and RL time constant , so 10 k\u03a9 with 100 pF gives a time constant of 1 \u00b5s.\n Application\n Typical Value\n Reason\n Push button on MCU pin\n 10 k\u03a9 to 47 k\u03a9\n Low current, slow signal\n Reset pin of MCU\n 10 k\u03a9\n Firm default, datasheet advice\n I2C at 100 kHz\n 4.7 k\u03a9 to 10 k\u03a9\n Meets 1000 ns rise time\n I2C at 400 kHz\n 1.5 k\u03a9 to 2.2 k\u03a9\n Meets 300 ns rise time\n Open collector sensor to PLC\n 1 k\u03a9 to 4.7 k\u03a9\n Noisy plant wiring, long cables\n Battery powered switch\n 100 k\u03a9 to 470 k\u03a9\n Minimum standby drain\n Advertisement \n I2C Pull Up Resistor Formula\n I2C lines are open drain, so devices can only pull them low and a pull up resistor must raise them high again. The bus is described in SPI vs I2C protocol comparison , and its speed limit comes from how fast that resistor can charge the bus capacitance.\n Texas Instruments application note SLVA689 gives two limits. The minimum value keeps the sink current within what the weakest device can handle, and the maximum value meets the rise time from 30 percent to 70 percent of Vcc, which takes 0.8473 times RC.\n Rp min = (Vcc minus VOL max) \u00f7 IOL \n Rp max = tr \u00f7 (0.8473 \u00d7 Cb) \nStandard mode: tr = 1000 ns, VOL = 0.4 V, IOL = 3 mA\nExample: Vcc = 3.3 V, Cb = 200 pF\nRp min = (3.3 minus 0.4) \u00f7 3 mA = 0.97 k\u03a9\nRp max = 1000 ns \u00f7 (0.8473 \u00d7 200 pF) = 5.90 k\u03a9\n Any value from 0.97 k\u03a9 to 5.90 k\u03a9 works, so 4.7 k\u03a9 is a good choice \r\n TI also notes that a smaller resistor gives higher speed while a larger one gives lower power, and the I2C standard caps bus capacitance at 400 pF. In practice, a 4.7 k\u03a9 pull up resistor is the classic choice for short 100 kHz buses.\n I2C Pull Up Range Calculator\n Minimum and Maximum I2C Pull Up Resistance\n Supply Vcc, volts \n Maximum low voltage VOL, volts \n Sink current IOL, mA \n Rise time limit tr, ns \n Bus capacitance Cb, pF \n =v||i mx){msg+=', no valid value, reduce capacitance or speed';}o.innerText=msg;}document.getElementById('pur-res').style.display='block';\">Calculate \r\n Result\n Rp min 0.97 k\u03a9, Rp max 5.90 k\u03a9\n Second worked example: a fast mode bus at 400 kHz has tr = 300 ns, and with 200 pF at 3.3 V the maximum becomes 300 \u00f7 (0.8473 \u00d7 200) = 1.77 k\u03a9. The minimum stays at 0.97 k\u03a9, so a 1.5 k\u03a9 resistor fits and 4.7 k\u03a9 would be far too slow.\n Do You Know?\n Each I2C device module often carries its own 4.7 k\u03a9 or 10 k\u03a9 pull ups. Connect three such modules and the effective resistance falls to a third, which can push the bus below Rp min.\n Internal Pull Ups in Microcontrollers\n Most microcontrollers have built in weak pull ups that firmware can switch on, such as INPUT_PULLUP in Arduino code. On the ATmega328P the internal value is specified between 20 k\u03a9 and 50 k\u03a9, which is fine for buttons on short wires.\n Internal pull ups are weak and loosely specified, so they are poor for I2C at 400 kHz, long cables or noisy panels. Fit an external pull up resistor close to the receiving pin instead.\n Quick Tip\n When a board works on the bench but fails in the panel, measure the line with an oscilloscope for slow edges or ringing. Swapping a weak internal pull up for an external 4.7 k\u03a9 often fixes it at once.\n Open Drain and Open Collector Outputs\n An open drain output has only a transistor to ground, so it can sink current but cannot drive high by itself. This allows several devices to share one line in a wired AND fashion, and it lets a 3.3 V chip signal a 5 V input simply by tying the pull up to the higher rail, much like the ideas in digital logic gates .\n In plants, NPN proximity switches with open collector outputs follow the same rule, as described in NPN and PNP proximity sensors . A PLC sourcing input card provides its own internal pull up, which links to the ideas in sinking and sourcing in PLC .\n Open Drain MOSFET\n Only an N channel transistor to ground, line pulled high externally.\n Best for: I2C, interrupts, level shifting\n Shared Bus \n Open Collector BJT\n NPN transistor to ground, same principle as open drain.\n Best for: sensors, older TTL logic\n Classic \n Push Pull\n Drives both high and low actively, no pull up needed.\n Best for: SPI, UART, GPIO outputs\n Fastest \n Common Mistakes With Pull Ups\n Myth: Bigger resistor is always better because it saves power.\n Fact: Too large a value gives slow edges and noise pickup, especially on long wires.\n Myth: Internal pull ups are good enough for every job.\n Fact: They are weak and loosely specified, so I2C and field wiring need external parts.\n Myth: More pull ups on a bus improve reliability.\n Fact: Paralleled resistors lower the value and may exceed the sink current limit.\n Myth: A floating unused pin is harmless.\n Fact: It can toggle randomly and raise supply current, so tie it high or low.\n Another frequent error is tying a pull up resistor to 5 V on a pin that is only 3.3 V tolerant. Check absolute maximum ratings first, and see RS485 termination and biasing resistors for a similar biasing idea on differential buses.\n Advertisement \n Inspection and Troubleshooting Checklist\n Confirm every input has a defined default state.\n Measure idle voltage on each line with a multimeter.\n Check the low level stays below VIL with all loads connected.\n Scope rise time on I2C and compare with the standard limit.\n Count all pull ups in parallel on shared buses.\n Verify the pull up rail matches the input voltage rating.\n Look for slow edges or ringing on long cables.\n For field inputs such as a limit switch on a long cable, a lower value like 2.2 k\u03a9 to 4.7 k\u03a9 gives a stiffer line that resists induced noise. Use a metal film part from the resistor color code guide range, and the power is rarely an issue, since 5 V across 2.2 k\u03a9 dissipates only about 11 mW.\n Where Pull Ups Are Used\n Push Buttons and Keypads\n Give a firm high level until the key is pressed.\n I2C and SMBus Lines\n Raise SDA and SCL after every low bit.\n Open Collector Sensors\n Convert transistor outputs into logic levels.\n Level Shifting\n Let a low voltage open drain signal reach a higher rail.\n TI I2C Pullup Resistor Calculation Note\n PDF\n I2C Bus Pullup Resistor Calculation, SLVA689\n Texas Instruments application report with Rp min and Rp max formulas\n Pull Up and Pull Down Video Lesson\n Pull Up Resistor FAQ\n What does a pull up resistor do?\n It connects a signal line to the positive supply so the line reads high when nothing drives it. This removes the floating condition that makes digital inputs read random values.\n When a switch or transistor pulls the line to ground, the resistor limits the current that flows. The pin then reads low cleanly until the switch opens again.\n What is the most common value?\n For general switch inputs, 10 k\u03a9 is the usual starting point on 3.3 and 5 volt boards. SparkFun recommends a range of 10 to 100 k\u03a9 for most microcontroller inputs.\n Fast lines such as I2C need smaller values, often between 2.2 and 4.7 k\u03a9 in practice. Battery devices may use 100 k\u03a9 or more to save standby current.\n When should I use pull down instead?\n Use a pull down when the safe default state of a line is low. MOSFET gates, motor enables and heater outputs usually need this so loads stay off during power up.\n The value rules are the same as for a pull up on that line. Only the connection changes, going to ground instead of the supply rail.\n How do I size pull ups for I2C?\n Calculate a minimum from the supply, the low level voltage and the sink current of the weakest device. Then calculate a maximum from the rise time limit and the bus capacitance.\n Texas Instruments gives Rp max as tr divided by 0.8473 times Cb. Any standard value between the two limits will work on that bus.\n Are internal pull ups enough?\n They work well for buttons and short wires on a single board. The ATmega328P internal value lies between 20 and 50 k\u03a9, which is quite weak for many jobs.\n For I2C at 400 kHz, long cables or noisy industrial panels, add an external pull up resistor instead. Place it near the receiving device for the cleanest result.\n Why does my I2C bus fail with many modules?\n Each breakout board often carries its own resistors, and they all appear in parallel on the bus. Three 4.7 k\u03a9 pull ups together behave like about 1.6 k\u03a9 in total.\n That can exceed the 3 mA sink limit of weaker devices. Remove the extra resistors from the modules so that only one pair remains on the whole bus.\n Does a pull up resistor waste power?\n It draws current only while the line is held low, equal to the supply voltage divided by the resistance. At 5 volts, a 10 k\u03a9 part draws only 0.5 mA in that state.\n Lines that idle high waste almost nothing at all. For lines that stay low for long periods, pick a larger value or rethink the logic polarity.\n Advertisement \n Related Articles\n TTL vs CMOS Logic Families \n SPI vs I2C Protocol Comparison \n Schmitt Trigger Hysteresis \n NPN and PNP Proximity Sensors \n Voltage Divider Rule Explained \n External References\n I2C Bus Pullup Resistor Calculation SLVA689, Texas Instruments \n Pull up Resistors Tutorial, SparkFun Electronics \n Pull up Resistor, Wikipedia \n What We Learn Today\n A pull up resistor ties an idle line to the supply so a high impedance CMOS input never floats and reads random values.\n Choose the value as a balance: small resistors give fast edges and noise immunity, while large ones save power on battery devices.\n For I2C, Rp min equals (Vcc minus VOL) \u00f7 IOL and Rp max equals tr \u00f7 (0.8473 \u00d7 Cb) from the TI method.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

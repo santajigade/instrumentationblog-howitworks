@@ -1,0 +1,59 @@
+{
+ "id": 17527,
+ "slug": "plc-data-move-instructions",
+ "mode": "elementor",
+ "title": "PLC Data Move Instructions: MOV, FILL, COP in Ladder Logic Explained",
+ "focus": "PLC data move instructions",
+ "queries": [
+  "plc data types",
+  "data types in plc",
+  "data type in plc",
+  "data types in plc programming",
+  "comparison instructions in plc"
+ ],
+ "h2s": [
+  {
+   "text": "PLC Data Move Instructions MOV FILL COP: What Each One Does",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "MOV Instruction: Copy a Single Value",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "FILL Instruction: Write One Value to an Entire Array",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "COP Instruction: Copy an Entire Array Block",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "MOV vs FILL vs COP: Side by Side",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Real Applications of MOV FILL COP in PLC Programs",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Watch: PLC Data Move Instructions Explained",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "PLC Data Move Instruction Questions Engineers Ask",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 1,
+ "text": "DCS and Automation\n PLC Data Move Instructions: MOV, FILL, COP in Ladder Logic Explained\n PLC data move instructions copy values between memory locations. MOV copies a single value. FILL writes one value into a range of registers. COP copies a block of consecutive registers.\n MOV Instruction \r\n FILL Instruction \r\n COP Instruction \r\n Ladder Logic \r\n Data Handling \r\n Data move instructions are among the most frequently used in any PLC program. They are the foundation of recipe management, setpoint loading, data logging, and initialisation routines in industrial automation.\n Hello everyone, today we are going to learn about PLC data move instructions: MOV, FILL, and COP .\n We will understand what each instruction does, how the source and destination parameters work, and when to use each one.\r\n We will also cover the key differences between MOV, FILL, and COP, look at worked examples for each instruction, and see real application uses in PLC ladder logic programs.\r\n Quick Answer\n What Is the Difference Between MOV, FILL and COP in PLC?\n PLC data move instructions copy values between memory locations: MOV copies one value, FILL writes one value into a whole array, and COP copies a block of consecutive elements.\n Instruction\n Action\n Typical use\n MOV\n Source to one destination\n HMI setpoint to PID block\n FILL\n One value to Array[0..N]\n Reset or initialise an array\n COP\n Array to array, same length\n Copy recipes or snapshot data\n All three run every scan while the rung is true.\n PLC Data Move Instructions MOV FILL COP: What Each One Does\n MOV (Move)\n Source \u2192 Destination\n Copies a single value from a source tag or constant into a single destination tag. The source is not cleared. MOV executes every scan when the rung is true.\n FILL (File Fill)\n Value \u2192 Array[0..N]\n Writes the same single value into every element of a destination array over a specified length. Used to initialise or reset arrays to a known value.\n COP (Copy File)\n Array[0..N] \u2192 Array[0..N]\n Copies a block of consecutive elements from a source array into a destination array of the same length. Used to copy recipes, buffer data, or snapshot an array.\n Advertisement \n MOV Instruction: Copy a Single Value\n The MOV instruction has two parameters: Source and Destination. When the rung is true, the source value is copied into the destination every scan. The source is not changed by the instruction.\n MOV Instruction Parameters\n MOV \n \u00a0\u00a0Source: Setpoint_HMI \u00a0 ( any tag, constant, or input register ) \n \u00a0\u00a0Dest: \u00a0\u00a0 PID_Setpoint \u00a0 ( any writable tag or register ) \n MOV Example: Transfer HMI setpoint to PID block\n Rung: [HMI_Write_Bit] ----[MOV]----\n Source: HMI_Setpoint_Tag (value = 75.0)\n Dest: PID_SP_Tag\n Result: \nWhen HMI_Write_Bit is ON, PID_SP_Tag = 75.0\nHMI_Setpoint_Tag is unchanged = 75.0\nOn the next scan, the copy repeats while the rung stays true.\r\n Executes\n Every scan while rung is true. Use a one-shot (OSR) if you only want the copy to happen once per rising edge.\n Data types\n INT, DINT, REAL, BOOL. The source and destination must be compatible data types or use a conversion instruction first.\n Source options\n Any tag, input register, constant value, or the result of a math instruction stored in a temporary tag.\n Common use\n Transfer a setpoint from HMI to a PID block. Copy an analogue input value into a calculation tag. Load a constant into a register at startup.\n FILL Instruction: Write One Value to an Entire Array\n The FILL instruction has three parameters: Source, Destination, and Length. It writes the same value into every destination array element up to the number specified by Length.\n FILL Instruction Parameters\n FILL \n \u00a0\u00a0Source: 0 \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 ( value to write into every element ) \n \u00a0\u00a0Dest: \u00a0\u00a0 Alarm_Array[0] \u00a0 ( starting element of the destination array ) \n \u00a0\u00a0Length: 50 \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 ( number of elements to fill ) \n FILL Example: Clear an alarm array on startup\n Rung: [First_Scan_Bit] ----[FILL]----\n Source: 0\n Dest: Alarm_Array[0]\n Length: 50\n Result: \nAlarm_Array[0] = 0\nAlarm_Array[1] = 0\n...\nAlarm_Array[49] = 0\nAll 50 elements set to 0 in a single scan.\r\n Tip: FILL with a value of 0 is the fastest way to clear an array in ladder logic. One rung replaces 50 or more individual MOV 0 instructions. Use the First Scan bit (S:FS in RSLogix 500, or a one-shot on the first scan in Studio 5000) to run the FILL once at PLC startup.\n Advertisement \n COP Instruction: Copy an Entire Array Block\n The COP instruction has three parameters: Source, Destination, and Length. It copies a block of array elements from source to destination. COP is used for recipe loading, buffering, and snapshotting arrays.\n COP Instruction Parameters\n COP \n \u00a0\u00a0Source: Recipe_A[0] \u00a0\u00a0\u00a0 ( starting element of the source array ) \n \u00a0\u00a0Dest: \u00a0\u00a0 Active_Recipe[0] ( starting element of the destination array ) \n \u00a0\u00a0Length: 10 \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 ( number of elements to copy ) \n COP Example: Load Recipe A into the active recipe array\n Rung: [Load_Recipe_A_Bit] ----[COP]----\n Source: Recipe_A[0] ( 10 elements: temp, pressure, time... )\n Dest: Active_Recipe[0]\n Length: 10\n Result: \nActive_Recipe[0] = Recipe_A[0]\nActive_Recipe[1] = Recipe_A[1]\n...\nActive_Recipe[9] = Recipe_A[9]\n Source array Recipe_A is unchanged. \r\n MOV vs FILL vs COP: Side by Side\n Parameter\n MOV\n FILL\n COP\n What it copies \n Single value to single destination\n One value to every element of an array\n Block of array elements to another array\n Source \n Single tag or constant\n Single value or constant\n Array starting element\n Destination \n Single tag\n Array starting element\n Array starting element\n Length parameter \n Not used\n Required (number of elements to fill)\n Required (number of elements to copy)\n Source cleared? \n No\n Not applicable\n No\n Typical use \n Setpoint transfer, constant loading\n Array initialisation, clearing registers\n Recipe loading, array snapshot, buffer copy\n Executes \n Every scan rung is true\n Every scan rung is true\n Every scan rung is true\n Real Applications of MOV FILL COP in PLC Programs\n Recipe management\n Store multiple recipes as separate arrays. Use COP to load the selected recipe into the active process array when the operator selects a product.\n Startup initialisation\n Use FILL to clear all counters, timers accumulated values, and alarm arrays to zero on the first scan after a PLC restart.\n Setpoint transfer\n Use MOV to transfer a setpoint from an HMI tag into a PID instruction setpoint tag. Use a one-shot to prevent continuous overwriting during normal operation.\n Data logging buffer\n Use COP to copy a snapshot of live process data into a separate buffer array before transmitting or archiving, so the live data is not disturbed during the transfer.\n Default value loading\n Use MOV to write default setpoints into control tags when a manual reset pushbutton is pressed, restoring known safe values after an operator adjustment.\n Watch: PLC Data Move Instructions Explained\n Advertisement \n PLC Data Move Instruction Questions Engineers Ask\n What does the MOV instruction do in PLC ladder logic?\n The MOV instruction copies a single value from a source tag or constant into a destination tag. The source is not cleared. MOV executes every scan while the rung condition is true.\n What is the difference between MOV and COP in ladder logic?\n MOV copies a single value to a single destination. COP copies a block of array elements from one array to another. COP requires a Length parameter specifying how many elements to copy.\n What does the FILL instruction do in PLC programming?\n FILL writes the same single value into every element of a destination array over a specified Length. It is used to initialise or clear arrays quickly without using multiple MOV instructions.\n Does MOV clear the source value after copying?\n No. MOV only reads the source and writes to the destination. The source remains unchanged. To clear the source after copying, add a separate MOV 0 instruction to the source tag.\n When should I use a one-shot with a MOV instruction?\n Use a one-shot (OSR) when you want the MOV to execute only once per rising edge, not every scan. This prevents the destination from being overwritten continuously while the rung stays true.\n You May Also Like\n PLC Math Instructions Explained\n Learn how ADD, SUB, MUL, DIV, and scaling instructions work in PLC ladder logic with examples for analogue signal processing and setpoint calculations.\n Read Full Article \u2192 \r\n Related Articles on This Site\n PLC Compare Instructions Explained \n PLC Memory Addressing Explained \n 9 PLC Data Types Explained \n PLC Counter Instructions: CTU and CTD \n Ladder Logic for Beginners \n External References\n Logix5000 General Instructions Reference Manual | Rockwell Automation \n PLC Instruction Reference | PLCdev \n Advertisement \n What We Learn Today\n MOV copies a single value from source to destination every scan the rung is true. FILL writes one value into every element of an array over a specified length. COP copies a block of consecutive array elements from one array to another. All three instructions leave the source unchanged.\n Use MOV for single setpoint transfers and constant loading. Use FILL to initialise or clear arrays at startup with one rung instead of many MOV instructions. Use COP to load recipes, snapshot live data into a buffer array, or copy process parameter sets between arrays.\n MOV executes every scan while the rung is true. Add a one-shot (OSR) contact in series when you only want the copy to occur once per trigger. This prevents the destination from being overwritten on every scan while the enabling condition stays active.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

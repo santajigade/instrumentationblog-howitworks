@@ -1,0 +1,68 @@
+{
+ "id": 18720,
+ "slug": "plc-high-speed-counter-encoder",
+ "mode": "elementor",
+ "title": "PLC High Speed Counter: 5 Practical Encoder Setup Steps",
+ "focus": "high speed counter",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is a High Speed Counter?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Counting Modes",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How the Counter Handles an Encoder",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "5 Practical High Speed Counter Setup Steps",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Encoder Frequency Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Frequency Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Opto 22 Quadrature Counter PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "HSC Encoder Setup Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "High Speed Counter FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "PLC\n PLC High Speed Counter: 5 Practical Encoder Setup Steps\n A normal PLC input misses pulses once they arrive faster than the scan, so encoder counts drift and positions go wrong. Dedicated counter hardware catches every edge in real time, independent of the program.\n Quadrature Encoder \r\n x4 Decoding \r\n Preset and Reset \r\n Index Pulse \r\n Encoders, flow meters and proximity sensors on gear teeth can produce thousands of pulses per second. Special counter inputs count them in hardware so the program only reads the result.\n Hello everyone, today we are going to learn how a PLC high speed counter works with encoders, which counting modes to choose, and how to check the input frequency before you wire anything.\r\n Quick Answer\n What Is a PLC High Speed Counter?\n A PLC high speed counter is a hardware counting circuit inside a PLC or on a dedicated module that counts input pulses independently of the program scan, so it catches fast encoder pulses that ordinary CTU and CTD counters miss. High speed inputs usually accept up to about 100 kHz.\n Input frequency = PPR \u00d7 RPM \u00f7 60 . Example: a 1024 PPR encoder at 3000 RPM gives 1024 \u00d7 3000 \u00f7 60 = 51.2 kHz, and x4 decoding gives 204.8 k counts per second.\n What Is a High Speed Counter?\n A high speed counter is a hardware counting circuit inside a PLC or on a dedicated module that counts input pulses independently of the program scan. Ordinary CTU and CTD counters only see an input once per scan, so they miss fast pulses.\n Maple Systems notes that high speed inputs usually accept up to about 100 kHz. Standard inputs often have millisecond filters that limit them to a few hundred hertz.\n Image credit: Maple Systems \r\n A scan based counter can only catch pulses slower than about half the scan rate. With a 10 ms scan cycle , that is only 50 Hz.\n The counter value is read into a register the program uses like any other tag. Compare values and interrupts let the hardware act instantly when a count is reached.\n Advertisement\n Counting Modes\n Up or Down\n One pulse input, direction from a fixed setting.\n Best for: simple totalising and flow pulses\n Basic \n Pulse and Direction\n One pulse input plus a direction input.\n Best for: stepper style signals\n Direction \n Quadrature x1 or x2\n A and B channels, count on some edges.\n Best for: noisy environments, lower resolution\n Robust \n Quadrature x4\n Count every edge of A and B.\n Best for: precise position and speed\n Highest Resolution \n Maple Systems explains that quadrature encoders give A and B signals 90\u00b0 apart, so the counter knows both count and direction. In x4 mode it adds four counts per encoder cycle.\n An index or Z pulse arrives once per revolution and can reset or capture the count. It is used for homing machines.\n How the Counter Handles an Encoder\n Encoder Rotates A and B square waves are produced\n Edge Detection Hardware sees each rising and falling edge\n Direction Logic Phase order sets up or down\n Count Register Value updates in real time\n Program Reads Speed and position calculated\n Opto 22 describes the same quadrature decoding in its technical note on quadrature counters. The logic runs in hardware, so the program scan time does not matter.\n Speed is found by taking the change in count over a fixed time. Many modules also provide a direct frequency mode for VFD speed feedback.\n Advertisement\n 5 Practical High Speed Counter Setup Steps\n 1\n Check Frequency\n Calculate encoder frequency at maximum speed.\n 2\n Match Signal Type\n 24 V HTL or 5 V line driver to the right input.\n 3\n Wire With Shielded Cable\n Twisted pairs, shield grounded at one end.\n 4\n Configure Mode\n Select quadrature multiplier, presets and limits.\n 5\n Test at Low Speed\n Rotate by hand and confirm count direction.\n Match sinking or sourcing encoder outputs to the input card, as explained in sinking and sourcing . Most industrial encoders use 24 V DC push pull outputs.\n Noise causes extra counts, so route encoder cables away from motor leads and use shielded twisted pair cable .\n Encoder Frequency Formula\n Input frequency = PPR \u00d7 RPM \u00f7 60 \n Count rate = Input frequency \u00d7 Multiplier \nExample:\n1024 PPR encoder at 3000 RPM\nInput frequency = 1024 \u00d7 3000 \u00f7 60 = 51.2 kHz\nx4 decoding gives 204.8 k counts per second\n 51.2 kHz is inside a 100 kHz input limit \r\n The input limit applies to the pulse frequency on each channel, not the multiplied count rate. Always check the datasheet definition.\n If the frequency is too high, use a lower PPR encoder or a dedicated motion module.\n Frequency Calculator\n Encoder Input Check\n Encoder PPR \n Maximum speed, RPM \n Multiplier, 1, 2 or 4 \n Input limit, kHz \n Calculate \r\n Result\n Input 51.2 kHz, 204.8 k counts per s, within limit\n Leave at least 20 percent margin below the limit for overspeed and signal distortion on long cables.\n Advantages\n Counts independently of scan time.\n Accurate position and speed.\n Hardware compare outputs react instantly.\n Direction detection with quadrature.\n Watch Outs\n Noise creates false counts.\n Signal type must match the input.\n Counter rollover must be handled.\n Frequency limits vary by model.\n When choosing hardware, list counter needs early, as advised in how to select the right PLC .\n Advertisement\n Opto 22 Quadrature Counter PDF\n PDF\n Using Quadrature Counters, Technical Note 1823\n Opto 22 note on quadrature decoding and wiring\n HSC Encoder Setup Video\n Advertisement\n High Speed Counter FAQ\n What does a high speed counter do?\n It counts fast pulses in hardware, independent of the PLC scan. The program then reads the count as a normal register value.\n Why can normal inputs not count encoders?\n They are sampled once per scan and often filtered by several milliseconds. Pulses faster than about half the scan rate are simply missed.\n What does x4 mode mean?\n The counter adds a count on every rising and falling edge of both A and B. That gives four times the encoder PPR per revolution.\n What is the Z pulse for?\n It is a once per revolution index pulse used for homing. The counter can reset or capture its value when the pulse arrives.\n How do I prevent false counts?\n Use shielded twisted pair cable, keep it away from motor leads and ground the shield correctly. Matching signal levels and good filtering also help.\n What input frequency is typical?\n Many compact PLCs accept up to about 100 kHz on fast inputs. Dedicated motion modules can handle several MHz with line driver encoders.\n How is speed calculated?\n Take the change in count over a fixed sample time and divide by counts per revolution. Some modules provide a built in frequency mode for this.\n Related Articles\n PLC Counter Instructions \n How the PLC Scan Cycle Works \n Sinking and Sourcing in PLC \n How to Increase PLC Speed \n Servo Motor vs Stepper Motor \n External References\n Using Quadrature Counters, Opto 22 \n HSC With an Encoder, Maple Systems \n Incremental Encoder, Wikipedia \n What We Learn Today\n A high speed counter counts pulses in hardware outside the scan.\n Quadrature modes give direction and up to 4 counts per cycle.\n Check frequency, signal type and wiring before commissioning.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}
