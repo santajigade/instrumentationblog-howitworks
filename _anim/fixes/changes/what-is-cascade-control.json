@@ -1,0 +1,10 @@
+{
+ "slug": "what-is-cascade-control",
+ "reason": "the rule said the secondary loop dynamics should be 5 times the primary, which makes the inner loop slower and contradicts the same sentence; the primary loop must be at least 5 times slower",
+ "pairs": [
+  [
+   "the dynamic (time constant x dead time) of secondary loop should be at least 5 times of the dynamic of primary loop, means",
+   "the dynamic (time constant x dead time) of primary loop should be at least 5 times of the dynamic of secondary loop, means"
+  ]
+ ]
+}
