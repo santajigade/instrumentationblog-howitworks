@@ -1,0 +1,5 @@
+{
+ "slug": "voltage-reference-ic-selection",
+ "question": "How to Select a Voltage Reference IC for an ADC?",
+ "body_html": "<p style=\"margin:0 0 8px;\">A voltage reference is an IC that gives a precise, stable DC voltage that sets the full scale of an ADC or DAC, so its error appears directly in every reading.</p><p style=\"margin:0 0 8px;\">Check initial accuracy, tempco in ppm per °C, noise, current and cost. Series references give better accuracy and low quiescent current, while shunt references work from any supply through a resistor.</p><p style=\"margin:0;\">For the TL431 shunt, <strong>Vout = 2.495 × (1 + R1 ÷ R2)</strong>, so R1 = R2 = 10 kΩ gives 4.99 V.</p>"
+}

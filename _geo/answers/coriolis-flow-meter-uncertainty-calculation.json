@@ -1,0 +1,5 @@
+{
+ "slug": "coriolis-flow-meter-uncertainty-calculation",
+ "question": "How to Calculate Coriolis Flow Meter Uncertainty?",
+ "body_html": "<p style=\"margin:0 0 8px;\">Coriolis flow meter uncertainty calculation combines base accuracy, zero stability, temperature effect and pressure effect into one expanded uncertainty instead of relying on the data sheet accuracy alone.</p><ol style=\"margin:0 0 0 20px;\"><li>List every source from the data sheet</li><li>Convert each source to percent of flow rate</li><li>Combine by root sum square: <strong>u = √(a² + b² + c² + d²)</strong></li><li>Multiply by a coverage factor of 2 for about 95% confidence</li></ol><p style=\"margin:0;\">Adding the sources directly overstates the result, and forgetting the coverage factor understates it.</p>"
+}

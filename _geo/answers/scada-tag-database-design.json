@@ -1,0 +1,5 @@
+{
+ "slug": "scada-tag-database-design",
+ "question": "How to Design a SCADA Tag Database for Large Systems?",
+ "body_html": "<p style=\"margin:0 0 8px;\">SCADA tag database design is the practice of structuring, naming and organizing every measurement point so the system stays searchable, consistent and easy to expand.</p><ol style=\"margin:0 0 0 20px;\"><li>Use one naming rule for every engineer.</li><li>Build names in levels: area, unit, equipment, instrument, such as AR1-U01-PMP01-PT001.</li><li>Avoid flat, unstructured tag lists.</li><li>Plan growth before adding new units.</li><li>Check the license limit with <strong>Projected Tags = Current Tags × (1 + Growth Rate)^Years</strong>.</li></ol>"
+}

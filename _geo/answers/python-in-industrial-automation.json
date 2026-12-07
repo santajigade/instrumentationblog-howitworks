@@ -1,0 +1,5 @@
+{
+ "slug": "python-in-industrial-automation",
+ "question": "How Is Python Used in Industrial Automation?",
+ "body_html": "<p style=\"margin:0 0 8px;\">Python in industrial automation works above the PLC layer: it reads data, generates reports and builds dashboards, while the PLC keeps deterministic real time control.</p><p style=\"margin:0 0 8px;\">Libraries such as pymodbus, asyncua and snap7 read PLC and OPC UA data, and pandas processes it. Common uses are production data analysis, automated shift reports, browser dashboards and predictive maintenance alerts.</p><p style=\"margin:0;\">Example OEE report: 480 min planned, 30 min downtime, 45 s ideal cycle, 550 made, 520 good gives <strong>OEE = Availability × Performance × Quality = 81.25%</strong>.</p>"
+}

@@ -1,0 +1,5 @@
+{
+ "slug": "mosfet-power-loss-calculation",
+ "question": "How to Calculate MOSFET Power Loss?",
+ "body_html": "<p style=\"margin:0 0 8px;\">MOSFET power loss calculation adds conduction, switching and gate charge losses, then checks the junction with <strong>Tj = Ta + P × Rθ</strong>.</p><p style=\"margin:0 0 8px;\"><strong>P_cond = I² × Rds(on) × D</strong>: 10² × 0.010 × 1.5 × 0.5 = 0.75 W.</p><p style=\"margin:0 0 8px;\"><strong>P_sw = ½ × V × I × (tr + tf) × fsw</strong>: 0.5 × 24 V × 10 A × 40 ns × 100 kHz = 0.48 W. Use hot Rds(on), not the 25 °C value.</p><p style=\"margin:0;\">Gate loss is <strong>Qg × Vgs × fsw</strong>.</p>"
+}

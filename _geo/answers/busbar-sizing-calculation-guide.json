@@ -1,0 +1,5 @@
+{
+ "slug": "busbar-sizing-calculation-guide",
+ "question": "How Do You Calculate Busbar Size?",
+ "body_html": "<p style=\"margin:0 0 8px;\">Busbar sizing calculation divides the design current by a safe current density, then checks temperature rise to IEC 61439 1 and short circuit withstand.</p><p style=\"margin:0 0 8px;\"><strong>A = I ÷ J</strong>, for example 2000 A ÷ 2.0 A/mm² = 1000 mm² of copper.</p><p style=\"margin:0 0 8px;\"><strong>A = (Isc × √t) ÷ k</strong>, with k = 143 for copper: 25,000 A for 0.1 s needs 55.3 mm².</p><p style=\"margin:0;\">Copper uses about 1.2 to 2.5 A/mm², aluminium about 0.7 to 1.2 A/mm². Finally derate for enclosure, mounting and skin effect.</p>"
+}

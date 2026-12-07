@@ -1,0 +1,5 @@
+{
+ "slug": "sensor-scaling-instrumentation",
+ "question": "What Is Sensor Scaling in Instrumentation?",
+ "body_html": "<p style=\"margin:0 0 8px;\">Sensor scaling is the linear conversion of a sensor electrical signal, such as mA or volts, into engineering units like bar or °C.</p><p style=\"margin:0 0 8px;\"><strong>Y = M × X + B</strong>, where M = engineering span ÷ signal span and B is the offset.</p><p style=\"margin:0;\">Example: a 0 to 180 bar sensor with 3 to 15 V output gives M = 180 ÷ 12 = 15 bar per volt and B = −(3 × 15) = −45, so Y = 15X − 45. At 15 V this gives 180 bar.</p>"
+}

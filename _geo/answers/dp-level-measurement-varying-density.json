@@ -1,0 +1,5 @@
+{
+ "slug": "dp-level-measurement-varying-density",
+ "question": "Why Does DP Level Measurement Fail With Varying Density?",
+ "body_html": "<p style=\"margin:0 0 8px;\">DP level measurement fails with varying density because a DP transmitter measures hydrostatic pressure, which depends on both liquid height and specific gravity.</p><p style=\"margin:0 0 8px;\"><strong>Level = Differential Pressure ÷ Specific Gravity</strong>, so the reading is only correct while specific gravity stays known and constant. A density rise reads as a higher level and a density fall as a lower level.</p><p style=\"margin:0;\">Recalibration only treats the symptom. Guided wave radar and non contact radar measure signal travel time instead, so they are largely independent of density.</p>"
+}

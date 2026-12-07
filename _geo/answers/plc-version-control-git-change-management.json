@@ -1,0 +1,5 @@
+{
+ "slug": "plc-version-control-git-change-management",
+ "question": "What Is PLC Version Control?",
+ "body_html": "<p style=\"margin:0 0 8px;\">PLC version control is the practice of storing every saved revision of a controller program in a managed archive, with the author, date and reason for each change, so any two versions can be compared and an earlier one restored.</p><p style=\"margin:0;\">Unlike a plain backup, a version records who changed what and why. Common tools are Git with XML or text export, Siemens TIA Portal Version Control Interface from V16, and Rockwell FactoryTalk AssetCentre with check out, check in and audit trail.</p>"
+}

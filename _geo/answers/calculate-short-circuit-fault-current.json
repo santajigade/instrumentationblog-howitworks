@@ -1,0 +1,5 @@
+{
+ "slug": "calculate-short-circuit-fault-current",
+ "question": "How to Calculate Short Circuit Fault Current?",
+ "body_html": "<p style=\"margin:0 0 8px;\">Short circuit fault current at a transformer secondary is estimated from the transformer kVA, secondary voltage and nameplate percent impedance.</p><p style=\"margin:0 0 8px;\"><strong>FLC = (kVA × 1000) ÷ (√3 × V)</strong> and <strong>Isc = FLC ÷ (%Z ÷ 100)</strong>.</p><p style=\"margin:0 0 8px;\">Example: a 500 kVA, 400 V transformer with 4% impedance gives FLC = 721.7 A and Isc = 721.7 ÷ 0.04 = 18,043 A.</p><p style=\"margin:0;\">Every downstream breaker must have an interrupting rating at least this high. Cable impedance lowers the fault current further downstream.</p>"
+}

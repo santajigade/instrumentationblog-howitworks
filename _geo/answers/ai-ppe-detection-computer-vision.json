@@ -1,0 +1,5 @@
+{
+ "slug": "ai-ppe-detection-computer-vision",
+ "question": "How Does AI PPE Detection With Computer Vision Work?",
+ "body_html": "<p style=\"margin:0 0 8px;\">AI PPE detection uses a computer vision model to check live CCTV frames for helmets, vests, gloves and safety glasses, then alerts when a worker is not compliant.</p><ol style=\"margin:0 0 0 20px;\"><li>IP cameras stream video over RTSP</li><li>Frames are decoded and resized to the model input</li><li>A YOLO style network detects persons and PPE items</li><li>Zone rules check the required gear, then alert and log</li></ol><p style=\"margin:0;\">Pixel density matters: <strong>PPM = resolution ÷ scene width</strong>, so 1920 px over 20 m gives 96 px per metre.</p>"
+}
