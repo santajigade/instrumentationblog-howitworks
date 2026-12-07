@@ -1,0 +1,415 @@
+<div class="ibl-dcp">
+<style>
+.ibl-dcp,.ibl-dcp p,.ibl-dcp li,.ibl-dcp td,.ibl-dcp th,.ibl-dcp div,.ibl-dcp span,.ibl-dcp a{font-family:'Segoe UI',Arial,sans-serif !important;}
+.ibl-dcp,.ibl-dcp p,.ibl-dcp li,.ibl-dcp td,.ibl-dcp th{font-size:17px !important;font-weight:400 !important;line-height:1.7 !important;}
+.ibl-dcp{text-align:left !important;}
+.ibl-dcp p,.ibl-dcp li,.ibl-dcp h2,.ibl-dcp h3,.ibl-dcp ul,.ibl-dcp ol,.ibl-dcp td,.ibl-dcp th{text-align:left !important;}
+.ibl-dcp ul,.ibl-dcp ol{list-style-position:outside;padding-left:24px;margin-left:0;}
+.ibl-dcp h2{font-size:24px !important;font-weight:700 !important;color:#0186e0;margin:34px 0 16px;}
+.ibl-dcp h3{font-size:19px !important;font-weight:700 !important;color:#1a2b4a;margin:20px 0 10px;}
+.ibl-dcp a{color:#c2410c;font-weight:600 !important;text-decoration:none;}
+.ibl-dcp a:hover{text-decoration:underline;}
+.ibl-dcp strong{font-weight:700 !important;}
+.dcp-hero{background:linear-gradient(135deg,#c2410c,#7c2d12);border-radius:16px;padding:36px 30px;color:#fff;margin-bottom:22px;}
+.dcp-hero-cat{text-transform:uppercase;letter-spacing:2px;font-size:13px !important;font-weight:700 !important;color:#fed7aa;margin-bottom:10px;}
+.dcp-headline{font-size:30px !important;font-weight:800 !important;line-height:1.3;margin-bottom:14px;color:#fff;}
+.dcp-hero p{color:#ffedd5;}
+.dcp-pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;}
+.dcp-pill{background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.3);border-radius:20px;padding:6px 16px;font-size:14px !important;color:#fff;}
+.dcp-excerpt{font-size:18px !important;color:#374151;font-style:italic;border-left:4px solid #c2410c;padding-left:16px;margin:20px 0;}
+.mcr-intro-box{background:#fff7ed;border-left:4px solid #c2410c;border-radius:8px;padding:20px 22px;margin:20px 0;color:#c2410c;font-size:17px !important;}
+.dcp-faq-item{margin-bottom:14px;}
+.dcp-faq-q{background:#ffedd5;border-radius:8px 8px 0 0;padding:12px 16px;font-weight:700 !important;color:#c2410c;}
+.dcp-faq-a{background:#fff;border:1px solid #ffedd5;border-radius:0 0 8px 8px;padding:12px 16px;color:#374151;}
+.dcp-refs{list-style:disc;padding-left:22px;margin:16px 0;}
+.dcp-refs li{margin-bottom:10px;font-size:17px !important;}
+.mcr-rel li{margin-bottom:8px;}
+.mcr-rel a,.dcp-refs a{font-weight:400 !important;}
+.dcp-learn{background:#c2410c;border-radius:12px;padding:22px 26px;color:#fff;margin:26px 0;}
+.dcp-learn h3{color:#fff;margin-top:0;}
+.dcp-learn ul{color:#fed7aa;padding-left:20px;}
+.dcp-quote{text-align:center;font-style:italic;color:#6b7280;margin:26px 0;padding:18px;border-top:1px solid #e5e7eb;border-bottom:1px solid #e5e7eb;}
+.ib-author{position:relative;overflow:hidden;display:flex;flex-wrap:wrap;align-items:center;gap:28px;margin:30px 0;padding:30px 34px;border-radius:16px;background:linear-gradient(120deg,#0b1f45 0%,#12306b 60%,#1557b0 100%);background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(120deg,#0b1f45 0%,#12306b 60%,#1557b0 100%);background-size:28px 28px,28px 28px,100% 100%;}
+.ib-author:after{content:"";position:absolute;right:-70px;top:-40px;width:230px;height:230px;border:22px solid rgba(255,255,255,.08);border-radius:50%;}
+.ib-author-photo img{width:150px;height:150px;object-fit:cover;border-radius:4px;display:block;}
+.ib-author-body{flex:1;min-width:240px;position:relative;z-index:1;}
+.ib-author-badge{display:inline-block;padding:5px 14px;border:1px solid #38bdf8;border-radius:20px;background:rgba(56,189,248,.12);color:#fff;font-size:12px !important;font-weight:700;letter-spacing:.06em;text-transform:uppercase;}
+.ib-author-name{color:#fff;font-size:34px !important;font-weight:500;margin:10px 0 6px;line-height:1.2;}
+
+.ib-author-bio{color:#cbd5e1;font-size:15px !important;line-height:1.6;margin:10px 0 4px;}
+.ib-author-role,.ib-author-topics{color:#e2e8f0;font-size:16px !important;margin:4px 0;}
+.ib-author-review{display:inline-flex;align-items:center;gap:8px;margin:10px 0 2px;padding:6px 12px;border-radius:8px;background:rgba(34,197,94,.15);color:#bbf7d0;font-size:14px !important;font-weight:600;}
+.ib-tick{width:14px;height:14px;border-radius:50%;background:#22c55e;display:inline-block;}
+.ib-author-btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:14px;}
+.ib-author-btns a{padding:10px 20px;border-radius:6px;text-decoration:none !important;font-weight:700 !important;font-size:15px !important;}
+.ib-li{background:#0a66c2;color:#fff !important;}
+.ib-arc{border:1px solid #fff;color:#fff !important;}
+@media(max-width:600px){.ib-author{padding:22px;}.ib-author-name{font-size:26px !important;}}
+.dcp-social{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:24px 0;}
+.dcp-social a{display:flex;align-items:center;gap:8px;padding:10px 20px;border-radius:24px;text-decoration:none !important;font-weight:700 !important;font-size:15px !important;}
+.dcp-social .wa{background:#1ebe5d;color:#fff !important;}
+.dcp-social .tg{background:#189cd8;color:#fff !important;}
+.dcp-social .bmc{background:#ffdd00;color:#1a1a1a !important;}
+.dcp-yt{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;margin:20px 0;}
+.dcp-yt iframe{position:absolute;top:0;left:0;width:100%;height:100%;}
+.dcp-matrix{overflow-x:auto;margin:20px 0;}
+.dcp-matrix table{width:100%;border-collapse:collapse;}
+.dcp-matrix th{background:#c2410c;color:#fff;padding:10px 12px;text-align:left;font-size:17px !important;}
+.dcp-matrix td{padding:10px 12px;border-bottom:1px solid #e5e7eb;font-size:17px !important;color:#374151;}
+.dcp-matrix tr:nth-child(even) td{background:#f8fafc;}
+.mcr-step-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:22px 0;}
+.mcr-step-card{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:16px;box-shadow:0 2px 8px rgba(0,0,0,0.05);}
+.mcr-step-num{width:32px;height:32px;border-radius:50%;background:#c2410c;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700 !important;margin-bottom:8px;}
+.mcr-step-title{font-weight:700 !important;margin-bottom:6px;color:#111827;}
+.mcr-step-desc{font-size:17px !important;color:#4b5563;}
+.mcr-type-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:22px 0;}
+.mcr-type-card{border-radius:12px;padding:16px;border-left:5px solid;background:#fafafa;}
+.mcr-type-name{font-weight:700 !important;margin-bottom:6px;color:#111827;}
+.mcr-type-best{font-size:17px !important;color:#374151;margin-top:8px;}
+.mcr-type-best strong{color:#111827;}
+.mcr-type-badge{display:inline-block;font-size:17px !important;color:#fff;border-radius:6px;padding:2px 10px;margin-top:8px;}
+.mcr-flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:22px 0;}
+.mcr-flow-box{background:#0f172a;color:#e5e7eb;border-radius:12px;padding:16px;text-align:center;border-top:4px solid #fed7aa;}
+.mcr-flow-box strong{display:block;color:#fed7aa;margin-bottom:6px;}
+.mcr-tip{background:#fff7ed;border:1px solid #fed7aa;border-radius:10px;padding:14px 18px;margin:20px 0;}
+.mcr-tip-label{font-weight:700 !important;color:#c2410c;margin-bottom:4px;}
+.mcr-tools{background:linear-gradient(135deg,#0f172a,#1e293b);border-radius:16px;padding:22px;margin:26px 0;}
+.mcr-tools-head{color:#fff;font-weight:700 !important;font-size:20px !important;margin-bottom:4px;}
+.mcr-tools-sub{color:#cbd5e1;font-size:15px !important;margin-bottom:14px;}
+.mcr-tools-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;}
+.mcr-tool{display:block;background:#fff;border-radius:12px;padding:14px 16px;text-decoration:none !important;border-top:4px solid #c2410c;transition:transform .15s,box-shadow .15s;}
+.mcr-tool:hover{transform:translateY(-3px);box-shadow:0 8px 22px rgba(0,0,0,.25);}
+.mcr-tool-tag{display:inline-block;background:#fff7ed;color:#c2410c;font-size:12px !important;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:3px 10px;border-radius:12px;}
+.mcr-tool-t{display:block;color:#0f172a;font-weight:700 !important;font-size:16px !important;margin:8px 0 4px;}
+.mcr-tool-d{display:block;color:#475569;font-weight:400 !important;font-size:14px !important;line-height:1.5;}
+.mcr-tool-go{display:inline-block;margin-top:10px;color:#c2410c;font-weight:700 !important;font-size:14px !important;}
+.mcr-sum{border:2px solid #c2410c;background:#fff7ed;border-radius:12px;padding:18px 22px;margin:20px 0;}
+.mcr-sum-label{display:inline-block;background:#c2410c;color:#fff;font-size:13px !important;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:4px 12px;border-radius:14px;margin-bottom:10px;}
+.mcr-sum ul{margin:0;padding-left:20px;}
+.mcr-sum li{margin:6px 0;font-size:17px !important;}
+.mcr-formula{background:#111827;color:#e5e7eb;border-radius:12px;padding:20px;overflow-x:auto;overflow-wrap:anywhere;max-width:100%;font-family:'Courier New',monospace !important;font-size:17px !important;margin:22px 0;line-height:1.8;}
+.mcr-formula span{font-family:'Courier New',monospace !important;}
+.mcr-hl{color:#fed7aa;font-weight:700 !important;}
+.mcr-app-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:22px 0;}
+.mcr-app-card{background:#fff;border:1px solid #e5e7eb;border-top:4px solid #7c2d12;border-radius:12px;padding:16px;}
+.mcr-app-title{font-weight:700 !important;margin-bottom:8px;color:#111827;}
+.mcr-app-desc{font-size:17px !important;color:#4b5563;}
+.mcr-pc{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:22px 0;}
+.mcr-pc-col{border-radius:12px;padding:18px;}
+.mcr-pc-col ul{padding-left:20px;margin:8px 0 0;}
+.mcr-pro{background:#ecfdf5;border:1px solid #6ee7b7;}
+.mcr-con{background:#fef2f2;border:1px solid #fca5a5;}
+.mcr-pc-head{font-weight:700 !important;font-size:19px !important;}
+.mcr-calc{background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:22px;margin:22px 0;box-shadow:0 2px 10px rgba(0,0,0,0.05);}
+.mcr-calc-header{font-weight:700 !important;margin-bottom:14px;font-size:19px !important;color:#c2410c;}
+.mcr-calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;}
+.mcr-calc-field label{display:block;font-size:17px !important;color:#4b5563;margin-bottom:4px;}
+.mcr-calc-field input{width:100%;padding:8px 10px;border:1px solid #d1d5db;border-radius:8px;font-size:17px !important;box-sizing:border-box;}
+.mcr-calc-btn{background:#c2410c;color:#fff;border:none;border-radius:8px;padding:10px 18px;cursor:pointer;font-weight:600 !important;font-size:17px !important;margin-top:14px;}
+.mcr-calc-result{display:none;margin-top:14px;background:#fff7ed;border-radius:10px;padding:12px 16px;}
+.mcr-calc-stat{font-size:22px !important;font-weight:800 !important;color:#c2410c;}
+.mcr-pdf{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:14px 18px;margin:18px 0;text-decoration:none !important;color:#111827;}
+.mcr-pdf-icon{background:#c2410c;color:#fff;font-weight:700 !important;border-radius:8px;padding:8px 12px;font-size:17px !important;}
+.mcr-pdf-title{font-weight:700 !important;color:#111827;}
+.mcr-pdf-sub{font-size:17px !important;color:#6b7280;font-weight:400 !important;}
+.dcp-ad{margin:30px 0;text-align:center;min-height:100px;background:#f9fafb;border:1px dashed #e5e7eb;border-radius:8px;padding:8px;}
+.whc-ad{margin:30px 0;text-align:center;min-height:100px;}
+.whc-ad-label{display:flex;align-items:center;gap:10px;margin-bottom:6px;}
+.whc-ad-label span{font-size:12px !important;color:#9ca3af;text-transform:uppercase;letter-spacing:1px;}
+.whc-ad-label .line{flex:1;height:1px;background:#e5e7eb;}
+.dcp-ad-label{font-size:12px !important;color:#9ca3af;text-transform:uppercase;letter-spacing:1px;}
+.mcr-dyk{background:linear-gradient(135deg,#fff7ed,#ffffff);border:2px solid #7c2d12;border-radius:14px;padding:16px 20px;margin:24px 0;}
+.mcr-dyk-label{display:inline-block;background:#7c2d12;color:#fff;font-weight:700 !important;border-radius:20px;padding:3px 14px;margin-bottom:8px;}
+.mcr-dyk p{margin:6px 0 0;}
+.mcr-qtip{background:#fffbeb;border-left:6px solid #f59e0b;border-radius:10px;padding:14px 18px;margin:24px 0;}
+.mcr-qtip-label{font-weight:800 !important;color:#c2410c;margin-bottom:4px;text-transform:uppercase;letter-spacing:1px;}
+.mcr-qtip p{margin:4px 0 0;}
+.mcr-myth{display:grid;gap:12px;margin:22px 0;}
+.mcr-myth-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;border-radius:12px;overflow:hidden;border:1px solid #e5e7eb;}
+.mcr-myth-m{background:#fef2f2;padding:14px 16px;}
+.mcr-myth-f{background:#ecfdf5;padding:14px 16px;}
+.mcr-myth-m strong{color:#b91c1c;}
+.mcr-myth-f strong{color:#047857;}
+.mcr-check{list-style:none;padding:0;margin:22px 0;display:grid;gap:10px;}
+.mcr-check li{position:relative;background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:12px 14px 12px 46px;}
+.mcr-check li::before{content:"";position:absolute;left:14px;top:15px;width:18px;height:18px;border:2px solid #c2410c;border-radius:4px;background:#fff7ed;}
+.mcr-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:22px 0;}
+.mcr-stat{background:linear-gradient(135deg,#c2410c,#7c2d12);color:#fff;border-radius:14px;padding:18px;text-align:center;}
+.mcr-stat-v{font-size:26px !important;font-weight:800 !important;display:block;color:#fff;}
+.mcr-stat-l{font-size:17px !important;color:#fff;}
+.mcr-svg svg{width:100%;height:auto;display:block;}
+</style>
+
+<div class="dcp-hero">
+  <div class="dcp-hero-cat">Communication</div>
+  <div class="dcp-headline">Modbus CRC Calculation: How CRC16 Is Built for an RTU Frame</div>
+  <p>Every Modbus RTU frame ends with two CRC bytes, and the slave checks them before it answers. We work out the CRC16 for a real read request, then give you a calculator and the fixes for CRC errors on RS485 lines.</p>
+  <div class="dcp-pills">
+    <span class="dcp-pill">CRC16 polynomial 0xA001</span>
+    <span class="dcp-pill">Start value 0xFFFF</span>
+    <span class="dcp-pill">Low byte sent first</span>
+    <span class="dcp-pill">Free CRC calculator</span>
+    <span class="dcp-pill">RS485 troubleshooting</span>
+  </div>
+</div>
+
+<p class="dcp-excerpt">Modbus CRC calculation decides whether a slave accepts your request or silently drops it. We work the full CRC16 method on the frame 01 03 00 00 00 0A and add a calculator and an RS485 fault finding checklist.</p>
+
+<div class="mcr-intro-box">
+  Hello everyone, today we are going to learn Modbus CRC calculation step by step, from the first XOR to the two bytes that go out on the RS485 wire.
+</div>
+<figure style="text-align:center; margin:30px 0;">
+    <img src="{{IMG}}"
+        alt="modbus crc calculation"
+        title="modbus crc calculation"
+        style="max-width:100%; height:auto; border-radius:8px; box-shadow:0 4px 12px rgba(0,0,0,0.12);">
+</figure>
+
+<div style="border:2px solid #0186e0;border-left:8px solid #0186e0;background:#f3f9ff;border-radius:10px;padding:18px 22px;margin:24px 0;"><div style="font-weight:700;color:#0186e0;font-size:14px;letter-spacing:1px;text-transform:uppercase;margin-bottom:6px;">Quick Answer</div><h2 style="font-size:21px;margin:0 0 10px;color:#1a2b4a;">How is Modbus CRC calculation done for an RTU frame?</h2><p style="margin:0;">Modbus CRC calculation uses CRC16 with the reflected polynomial 0xA001 and a start value of 0xFFFF. Each frame byte is XORed into the low byte of the register, then the register is shifted right eight times, with an XOR of 0xA001 whenever the bit shifted out is 1. For the request 01 03 00 00 00 0A the result is 0xCDC5, sent as C5 then CD.</p><ol style="margin:12px 0 0;padding-left:22px;"><li>Load the register with 0xFFFF.</li><li>XOR the next byte into the low byte.</li><li>Shift right; if a 1 dropped out, XOR with 0xA001.</li><li>Do 8 shifts per byte.</li><li>Append the CRC low byte, then the high byte.</li></ol></div>
+
+<h2 id="mcr-what">What Is Modbus CRC Calculation?</h2>
+<p>Modbus CRC calculation is the way a Modbus RTU device turns every byte of a frame into a 16 bit check value, the Cyclic Redundancy Check, which travels as the last two bytes of the message. The receiver repeats the same calculation and accepts the frame only when its own result matches the two CRC bytes it received.</p>
+<div class="mcr-sum"><div class="mcr-sum-label">Key Facts</div><ul><li>CRC16, reflected polynomial 0xA001, start value 0xFFFF, no final XOR.</li><li>Covers every byte from the slave address to the last data byte.</li><li>CRC low byte is sent first, unlike register data.</li><li>01 03 00 00 00 0A gives 0xCDC5, sent as C5 CD.</li><li>Bad CRC: the slave stays silent and the master times out.</li></ul></div>
+<p>The CRC belongs only to the RTU form of the protocol described in our <a href="https://www.instrumentationblog.in/modbus-protocol-explained/">Modbus protocol guide</a>. An RTU request has four parts: slave address, <a href="https://www.instrumentationblog.in/modbus-function-codes-explained/">function code</a>, data and the CRC.</p>
+<figure class="mcr-fig" style="text-align:center; margin:30px 0;">
+<div class="mcr-svg" style="max-width:820px; margin:0 auto;"><img src="{{IMG:modbus-crc-calculation-rtu-frame-diagram.webp}}" alt="Modbus CRC calculation diagram of RTU request frame with CRC bytes C5 CD" title="Modbus CRC calculation diagram of RTU request frame with CRC bytes C5 CD" width="1200" height="705" loading="lazy" style="width:100%; height:auto; border:1px solid #e5e7eb; border-radius:12px; box-shadow:0 4px 20px rgba(0,0,0,0.08);"></div>
+<figcaption style="font-size:14px; color:#8a8a94; font-style:italic; margin-top:8px;">Diagram by Instrumentation Blog showing the Modbus RTU request 01 03 00 00 00 0A with CRC bytes C5 CD, travelling from a PLC master to slave 1 over RS485.</figcaption>
+</figure>
+
+<!-- OPENING ADSENSE CODE -->
+<div class="whc-ad"><div class="whc-ad-label"><div class="line"></div><span>Advertisement</span><div class="line"></div></div>
+<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3931314195561246" data-ad-slot="5950781970" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>
+
+
+<h2 id="mcr-algo">How Does the CRC16 Algorithm Work in Modbus RTU?</h2>
+<p>The CRC16 algorithm behind Modbus CRC calculation feeds each byte into a 16 bit register and shifts it right eight times, folding in 0xA001 whenever a 1 falls out of the bottom. Modbus sends the least significant bit first, so the polynomial is used in reflected form and the register shifts right.</p>
+<div class="mcr-step-grid">
+  <div class="mcr-step-card"><div class="mcr-step-num">1</div><div class="mcr-step-title">Preset</div><div class="mcr-step-desc">Load the CRC register with 0xFFFF.</div></div>
+  <div class="mcr-step-card"><div class="mcr-step-num">2</div><div class="mcr-step-title">XOR the byte</div><div class="mcr-step-desc">XOR the frame byte into the low 8 bits.</div></div>
+  <div class="mcr-step-card"><div class="mcr-step-num">3</div><div class="mcr-step-title">Test the LSB</div><div class="mcr-step-desc">Note bit 0 before you shift.</div></div>
+  <div class="mcr-step-card"><div class="mcr-step-num">4</div><div class="mcr-step-title">Shift right</div><div class="mcr-step-desc">Shift right one bit, top bit becomes 0.</div></div>
+  <div class="mcr-step-card"><div class="mcr-step-num">5</div><div class="mcr-step-title">Fold in 0xA001</div><div class="mcr-step-desc">If the bit shifted out was 1, XOR with 0xA001.</div></div>
+  <div class="mcr-step-card"><div class="mcr-step-num">6</div><div class="mcr-step-title">Repeat and append</div><div class="mcr-step-desc">8 shifts per byte, then append CRC low and high bytes.</div></div>
+</div>
+<div class="mcr-formula">
+CRC = <span class="mcr-hl">0xFFFF</span><br>CRC = CRC XOR byte<br>If LSB = 1: CRC = (CRC &gt;&gt; 1) XOR <span class="mcr-hl">0xA001</span><br>If LSB = 0: CRC = CRC &gt;&gt; 1<br>Repeat 8 shifts per byte<br>Send <span class="mcr-hl">CRC low byte, then CRC high byte</span>
+</div>
+<p>If XOR and bit shifts feel rusty, our notes on <a href="https://www.instrumentationblog.in/digital-logic-gates-explained/">the XOR gate and other logic gates</a> and on <a href="https://www.instrumentationblog.in/introduction-to-number-systems/">binary and hexadecimal number systems</a> cover the basics. Work in hex, because one hex digit is exactly four bits.</p>
+<div class="mcr-dyk"><div class="mcr-dyk-label">Do You Know?</div><p>The Modbus generator polynomial is x16 + x15 + x2 + 1, or 0x8005 in normal form. Reverse its 16 bit pattern and you get 0xA001, the constant in the right shifting routine.</p></div>
+<h2 id="mcr-example">Modbus CRC Calculation Example Step by Step</h2>
+<p>For the read request 01 03 00 00 00 0A, which asks slave 1 for 10 holding registers starting at address 0, the Modbus CRC calculation ends at 0xCDC5. Use the table to check your own code or hand working after each byte.</p>
+<div class="dcp-matrix">
+<table>
+<tr><th>Step</th><th>Frame byte</th><th>After XOR</th><th>After 8 shifts</th></tr>
+<tr><td>Start</td><td>none</td><td>none</td><td>FFFF</td></tr>
+<tr><td>1</td><td>01</td><td>FFFE</td><td>807E</td></tr>
+<tr><td>2</td><td>03</td><td>807D</td><td>2140</td></tr>
+<tr><td>3</td><td>00</td><td>2140</td><td>F020</td></tr>
+<tr><td>4</td><td>00</td><td>F020</td><td>D8F1</td></tr>
+<tr><td>5</td><td>00</td><td>D8F1</td><td>8419</td></tr>
+<tr><td>6</td><td>0A</td><td>8413</td><td><strong>CDC5</strong></td></tr>
+</table>
+</div>
+<p>Bit by bit, the first byte goes like this: FFFF XOR 01 gives FFFE, and eight shifts take it to 807E.</p>
+<div class="mcr-formula">
+FFFF XOR 01 = <span class="mcr-hl">FFFE</span><br>Shift 1: LSB 0, result 7FFF<br>Shift 2: LSB 1, 3FFF XOR A001 = 9FFE<br>Shift 3: LSB 0, result 4FFF<br>Shift 4: LSB 1, 27FF XOR A001 = 87FE<br>Shift 5: LSB 0, result 43FF<br>Shift 6: LSB 1, 21FF XOR A001 = 81FE<br>Shift 7: LSB 0, result 40FF<br>Shift 8: LSB 1, 207F XOR A001 = <span class="mcr-hl">807E</span>
+</div>
+<p>The same eight shift routine runs for the other five bytes, and the final register value is 0xCDC5. The low byte C5 goes on the wire first and the high byte CD goes last, so the complete frame is 01 03 00 00 00 0A C5 CD.</p>
+<figure class="mcr-fig" style="text-align:center; margin:30px 0;">
+<div class="mcr-svg" style="max-width:820px; margin:0 auto;"><img src="{{IMG:modbus-crc-calculation-solved-example-infographic.webp}}" alt="Modbus CRC calculation solved example table showing CRC register after each byte" title="Modbus CRC calculation solved example table showing CRC register after each byte" width="1200" height="750" loading="lazy" style="width:100%; height:auto; border:1px solid #e5e7eb; border-radius:12px; box-shadow:0 4px 20px rgba(0,0,0,0.08);"></div>
+<figcaption style="font-size:14px; color:#8a8a94; font-style:italic; margin-top:8px;">Diagram by Instrumentation Blog showing the CRC register after each byte of the request 01 03 00 00 00 0A, ending at 0xCDC5 and sent as C5 CD.</figcaption>
+</figure>
+<div class="mcr-qtip"><div class="mcr-qtip-label">Quick Tip</div><p>To check a received frame, run the CRC over all eight bytes, including the two CRC bytes. A good frame always leaves the register at 0x0000, which is how many slave drivers test a frame in one pass.</p></div>
+<p>Two more frames to test your code: 11 03 00 6B 00 03 gives the CRC bytes 76 87, and the write request 01 06 00 01 00 03 gives 98 0B as its CRC bytes. If your code prints 87 76 or 0B 98 instead, the two bytes are swapped.</p>
+<h2 id="mcr-calc">Modbus CRC Calculator for RTU Request Frames</h2>
+<p>The calculator below builds a request for function codes such as 03, 04, 05 or 06 from four numbers and prints the full frame with its CRC. Enter the slave address, function code, start register and quantity or value in decimal, and it does the Modbus CRC calculation in your browser.</p>
+<div class="mcr-calc">
+  <div class="mcr-calc-header">Modbus CRC Calculator (RTU Request Frame)</div>
+  <div class="mcr-calc-grid">
+    <div class="mcr-calc-field"><label for="mcr-ad">Slave address (0 to 247)</label><input type="number" id="mcr-ad" value="1" step="any"></div>
+    <div class="mcr-calc-field"><label for="mcr-fc">Function code (1 to 127)</label><input type="number" id="mcr-fc" value="3" step="any"></div>
+    <div class="mcr-calc-field"><label for="mcr-st">Start register address (0 to 65535)</label><input type="number" id="mcr-st" value="0" step="any"></div>
+    <div class="mcr-calc-field"><label for="mcr-qt">Quantity or value (0 to 65535)</label><input type="number" id="mcr-qt" value="10" step="any"></div>
+  </div>
+  <button class="mcr-calc-btn" onclick="var a=parseFloat(document.getElementById(&#x27;mcr-ad&#x27;).value),f=parseFloat(document.getElementById(&#x27;mcr-fc&#x27;).value),s=parseFloat(document.getElementById(&#x27;mcr-st&#x27;).value),q=parseFloat(document.getElementById(&#x27;mcr-qt&#x27;).value);var o=document.getElementById(&#x27;mcr-out&#x27;);var bad=[a,f,s,q].some(function(v){return isNaN(v)||v%1!==0;});if(bad||a&lt;0||a&gt;247||f&lt;1||f&gt;127||s&lt;0||s&gt;65535||q&lt;0||q&gt;65535){o.innerText=&#x27;Please enter whole numbers: address 0 to 247, function 1 to 127, register and value 0 to 65535&#x27;;}else{var b=[a,f,s&gt;&gt;8,s&amp;255,q&gt;&gt;8,q&amp;255];var c=65535;for(var k=0;k&lt;b.length;k++){c^=b[k];for(var j=0;j&lt;8;j++){c=(c&amp;1)?((c&gt;&gt;1)^40961):(c&gt;&gt;1);}}var hx=function(v){var t=v.toString(16).toUpperCase();return t.length&lt;2?&#x27;0&#x27;+t:t;};b.push(c&amp;255,c&gt;&gt;8);o.innerText=&#x27;CRC 0x&#x27;+hx(c&gt;&gt;8)+hx(c&amp;255)+&#x27;, full frame &#x27;+b.map(hx).join(&#x27; &#x27;);}document.getElementById('mcr-res').style.display='block';">Calculate</button>
+  <div class="mcr-calc-result" id="mcr-res">
+    <div>CRC and complete frame (CRC low byte first)</div>
+    <div class="mcr-calc-stat" id="mcr-out">CRC 0xCDC5, full frame 01 03 00 00 00 0A C5 CD</div>
+  </div>
+</div>
+<p>With the default values, the Modbus CRC calculation prints 0xCDC5 and the frame 01 03 00 00 00 0A C5 CD, the same as the hand worked example. Paste that frame into any serial test tool and compare it with what your PLC or gateway sends.</p>
+<p>For your own driver, the Python routine below takes the frame bytes and returns the CRC.</p>
+<div class="mcr-formula">
+def crc16(data):<br>&nbsp;&nbsp;crc = <span class="mcr-hl">0xFFFF</span><br>&nbsp;&nbsp;for b in data:<br>&nbsp;&nbsp;&nbsp;&nbsp;crc ^= b<br>&nbsp;&nbsp;&nbsp;&nbsp;for i in range(8):<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if crc &amp; 1:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;crc = (crc &gt;&gt; 1) ^ <span class="mcr-hl">0xA001</span><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;else:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;crc &gt;&gt;= 1<br>&nbsp;&nbsp;return crc
+</div>
+<p>crc16(bytes.fromhex("01030000000A")) returns 0xCDC5, and to_bytes(2, "little") gives C5 CD in sending order. In a PLC, write the same loop in structured text with FOR, SHR and XOR on a WORD, one of the <a href="https://www.instrumentationblog.in/9-plc-data-types-explained/">PLC data types</a> built for bit work.</p>
+<div class="mcr-pc">
+  <div class="mcr-pc-col mcr-pro"><div class="mcr-pc-head" style="color:#065f46;">What the CRC catches</div>
+    <ul>
+      <li>Any single flipped bit</li>
+      <li>Every error with an odd number of flipped bits</li>
+      <li>Any error burst up to 16 bits long</li>
+      <li>Most longer bursts (about 1 in 65,536 slip through)</li>
+    </ul>
+  </div>
+  <div class="mcr-pc-col mcr-con"><div class="mcr-pc-head" style="color:#b91c1c;">What the CRC cannot catch</div>
+    <ul>
+      <li>A valid request to the wrong register</li>
+      <li>A wrong address or function code in the program</li>
+      <li>Wrong scaling or byte order in register data</li>
+      <li>A frame that never arrives</li>
+    </ul>
+  </div>
+</div>
+
+<!-- OPENING ADSENSE CODE -->
+<div class="whc-ad"><div class="whc-ad-label"><div class="line"></div><span>Advertisement</span><div class="line"></div></div>
+<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3931314195561246" data-ad-slot="5950781970" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>
+
+
+<h2 id="mcr-errors">Why Do Modbus CRC Errors Happen on RS485?</h2>
+<p>Modbus CRC errors happen when the bytes the slave receives are not the bytes the master sent, so the slave's own Modbus CRC calculation no longer matches. On RS485 the usual causes are mismatched serial settings, missing termination or bias, electrical noise and code that sends the CRC bytes in the wrong order.</p>
+<p>Modbus RTU defaults to even parity, and a link with no parity must use 2 stop bits. Our <a href="https://www.instrumentationblog.in/rs485-termination-biasing-resistors/">RS485 termination and biasing guide</a> sizes the end resistors, and the <a href="https://www.instrumentationblog.in/shielded-cable-and-twisted-pair/">shielded twisted pair article</a> explains why the twist matters.</p>
+<div class="dcp-matrix">
+<table>
+<tr><th>Symptom</th><th>Likely cause</th><th>Fix</th></tr>
+<tr><td>Every frame fails</td><td>Settings differ or CRC bytes swapped</td><td>One setting on all nodes, CRC low byte first</td></tr>
+<tr><td>Only far slaves fail</td><td>No far end terminator or weak bias</td><td>Terminate both ends, bias once</td></tr>
+<tr><td>Errors when VFDs start</td><td>Induced noise, shield earthed twice</td><td>Separate cables, earth shield at one end</td></tr>
+<tr><td>Errors at high baud</td><td>Long stubs or star wiring</td><td>Daisy chain, shorten stubs, lower baud</td></tr>
+<tr><td>Fails via USB adapter</td><td>Gaps longer than 1.5 characters inside a frame</td><td>Use a converter with proper RTU timing</td></tr>
+</table>
+</div>
+<div class="mcr-tip">
+  <div class="mcr-tip-label">Field Tip</div>
+  <div>Put a USB to RS485 sniffer on the bus and capture a failing request in hex. If its Modbus CRC calculation passes in the calculator above, the cable corrupts it; if not, the sending software is wrong.</div>
+</div>
+<h2 id="mcr-field">How to Troubleshoot Modbus CRC Errors in the Field</h2>
+<p>Troubleshoot Modbus CRC errors from the cheapest check to the most expensive: serial settings first, then CRC byte order, then termination and bias, then cable routing and earthing. The flowchart follows that order, and the first two checks need nothing more than a laptop.</p>
+<figure class="mcr-fig" style="text-align:center; margin:30px 0;">
+<div class="mcr-svg" style="max-width:820px; margin:0 auto;"><img src="{{IMG:modbus-crc-calculation-error-troubleshooting-flowchart.webp}}" alt="Flowchart for troubleshooting Modbus CRC errors on an RS485 network" title="Flowchart for troubleshooting Modbus CRC errors on an RS485 network" width="1200" height="780" loading="lazy" style="width:100%; height:auto; border:1px solid #e5e7eb; border-radius:12px; box-shadow:0 4px 20px rgba(0,0,0,0.08);"></div>
+<figcaption style="font-size:14px; color:#8a8a94; font-style:italic; margin-top:8px;">Diagram by Instrumentation Blog showing a troubleshooting flowchart for Modbus CRC errors on RS485, checking settings, byte order, termination, bias and cable routing.</figcaption>
+</figure>
+<ul class="mcr-check">
+  <li>Same baud, parity and stop bits on every node</li>
+  <li>Unique slave addresses from 1 to 247</li>
+  <li>CRC low byte first in custom code</li>
+  <li>Terminators only at the two trunk ends</li>
+  <li>Bias fitted once, usually at the master</li>
+  <li>Shield earthed at one point only</li>
+  <li>Cable away from VFD output cables</li>
+  <li>Master timeout longer than the slowest reply</li>
+</ul>
+<p>For deeper fault finding on a live network, our <a href="https://www.instrumentationblog.in/modbus-rtu-troubleshooting/">Modbus RTU troubleshooting guide</a> covers timeouts and exception codes. When errors follow motor starts, read about <a href="https://www.instrumentationblog.in/ground-loop-causes-and-prevention/">ground loops</a> and check <a href="https://www.instrumentationblog.in/plc-to-vfd-wiring/">PLC to VFD wiring</a>.</p>
+<p>Each RTU character is 11 bits on the wire, as our <a href="https://www.instrumentationblog.in/uart-communication-frame-baud-rate/">UART frame and baud rate</a> article shows. This <a href="https://zentacalculator.com/electronics/uart-baud-rate-error/" target="_blank" rel="noopener">baud rate error calculator</a> tells you how much clock drift a byte can survive.</p>
+<div class="mcr-myth">
+  <div class="mcr-myth-row"><div class="mcr-myth-m"><strong>Myth:</strong> A CRC error always means a noisy cable.</div><div class="mcr-myth-f"><strong>Fact:</strong> Wrong settings or swapped CRC bytes fail every frame on a perfect cable.</div></div>
+  <div class="mcr-myth-row"><div class="mcr-myth-m"><strong>Myth:</strong> More terminators make the line stronger.</div><div class="mcr-myth-f"><strong>Fact:</strong> Only the two trunk ends get one; extras load the drivers.</div></div>
+  <div class="mcr-myth-row"><div class="mcr-myth-m"><strong>Myth:</strong> A bad CRC gets an error reply.</div><div class="mcr-myth-f"><strong>Fact:</strong> The slave stays silent, so the master sees a timeout.</div></div>
+</div>
+<div class="mcr-dyk"><div class="mcr-dyk-label">Do You Know?</div><p>Above 19200 baud the silent intervals are fixed at 1.75 ms between frames and 750 µs between characters. Below that rate they are 3.5 and 1.5 character times.</p></div>
+
+<!-- OPENING ADSENSE CODE -->
+<div class="whc-ad"><div class="whc-ad-label"><div class="line"></div><span>Advertisement</span><div class="line"></div></div>
+<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3931314195561246" data-ad-slot="5950781970" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>
+
+
+<h2 id="mcr-compare">Modbus RTU CRC vs ASCII LRC vs TCP: Which Check Is Used?</h2>
+<p>Only Modbus RTU uses the CRC16; Modbus ASCII uses an 8 bit Longitudinal Redundancy Check and Modbus TCP adds no checksum of its own. The table shows which check to code for each link.</p>
+<div class="dcp-matrix">
+<table>
+<tr><th>Item</th><th>Modbus RTU</th><th>Modbus ASCII</th><th>Modbus TCP</th></tr>
+<tr><td>Error check</td><td>CRC16, 2 bytes</td><td>LRC, 1 byte sent as 2 characters</td><td>None in Modbus, left to TCP and Ethernet</td></tr>
+<tr><td>Start value</td><td>0xFFFF</td><td>0x00</td><td>Not used</td></tr>
+<tr><td>Method</td><td>XOR and shift with 0xA001</td><td>Add the bytes, then take the two's complement</td><td>Not used</td></tr>
+<tr><td>Order on the line</td><td>Low byte first</td><td>High character first</td><td>Not used</td></tr>
+<tr><td>End of frame</td><td>3.5 character silent gap</td><td>CR LF characters</td><td>Length field in MBAP header</td></tr>
+</table>
+</div>
+<p>When an <a href="https://www.instrumentationblog.in/industrial-protocol-gateway/">industrial protocol gateway</a> converts Modbus TCP to RTU, it adds the CRC itself, so a CRC error behind it points to the serial side. See our <a href="https://www.instrumentationblog.in/modbus-rtu-vs-modbus-tcp/">Modbus RTU vs Modbus TCP comparison</a> and this short <a href="https://zentaengineering.com/automation-robotics/modbus-rtu-vs-tcp/" target="_blank" rel="noopener">side by side summary of RTU and TCP</a>.</p>
+<div class="mcr-qtip"><div class="mcr-qtip-label">Quick Tip</div><p>Register data is high byte first, while the CRC is low byte first. Mixing up the two rules causes many scaling and CRC bugs in custom drivers.</p></div>
+<a class="mcr-pdf" href="https://millenia.cars.aps.anl.gov/software/epics/Modbus_over_serial_line_V1_02.pdf" target="_blank" rel="noopener">
+  <div class="mcr-pdf-icon">PDF</div>
+  <div><div class="mcr-pdf-title">Modbus over Serial Line Specification V1.02 (PDF)</div><div class="mcr-pdf-sub">The serial line guide that defines Modbus CRC calculation, the CRC16 routine, RTU timing, RS485 wiring, termination and bias rules.</div></div>
+</a>
+<p>The video below works the same method on paper. Pause after each byte and compare with our table.</p>
+<div class="dcp-yt">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ixwsN0Nwo5Y" title="16 bit CRC Calculation for Modbus RTU Using the Reflected Polynomial" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+<p>To estimate polls per second on a line, try our <a href="https://www.instrumentationblog.in/calculating-network-speed-bandwidth-and-throughput/">network bandwidth calculator</a>, or start with <a href="https://www.instrumentationblog.in/what-is-serial-communication/">serial communication basics</a>.</p>
+<div class="mcr-tools"><div class="mcr-tools-head">Keep Practising Industrial Communication</div><div class="mcr-tools-sub">Free resources from Instrumentation Blog for students and plant engineers</div><div class="mcr-tools-grid">
+  <a class="mcr-tool" href="https://www.instrumentationblog.in/calculating-network-speed-bandwidth-and-throughput/" target="_blank" rel="noopener"><span class="mcr-tool-tag">Calculator</span><span class="mcr-tool-t">Network Bandwidth Calculator</span><span class="mcr-tool-d">Work out link speed, bandwidth and throughput for serial and Ethernet plant networks.</span><span class="mcr-tool-go">Open Calculator</span></a>
+  <a class="mcr-tool" href="https://www.instrumentationblog.in/scada-and-dcs-questions-answers/" target="_blank" rel="noopener"><span class="mcr-tool-tag">Quiz</span><span class="mcr-tool-t">SCADA and DCS Questions</span><span class="mcr-tool-d">Test your knowledge of SCADA, DCS and field communication with practice questions and answers.</span><span class="mcr-tool-go">Open Quiz</span></a>
+  <a class="mcr-tool" href="https://www.instrumentationblog.in/list-of-free-scada-software/" target="_blank" rel="noopener"><span class="mcr-tool-tag">Free Download</span><span class="mcr-tool-t">Free SCADA Software List</span><span class="mcr-tool-d">Free SCADA packages you can install to poll Modbus slaves on a test bench.</span><span class="mcr-tool-go">Open Resource</span></a>
+</div></div>
+<h2 id="mcr-faq">Modbus CRC Calculation FAQ</h2>
+<div class="dcp-faq">
+  <div class="dcp-faq-item"><div class="dcp-faq-q">What is Modbus CRC calculation and why does every RTU frame need it?</div><div class="dcp-faq-a"><p style="margin:0 0 8px;">Modbus CRC calculation produces a 16 bit check value from every byte of an RTU frame and appends it as the last two bytes.</p><p style="margin:0 0 8px;">The receiver repeats the calculation and rejects the frame if the values differ, which stops a noise corrupted command from writing a wrong setpoint to a drive or controller.</p></div></div>
+  <div class="dcp-faq-item"><div class="dcp-faq-q">How to calculate Modbus CRC16 step by step for 01 03 00 00 00 0A?</div><div class="dcp-faq-a"><p style="margin:0 0 8px;">Start with 0xFFFF, XOR each byte into the low byte and shift right eight times, with an XOR of 0xA001 whenever a 1 drops out.</p><p style="margin:0 0 8px;">For 01 03 00 00 00 0A the register ends at 0xCDC5, so the frame on the line is 01 03 00 00 00 0A C5 CD with the low byte first.</p></div></div>
+  <div class="dcp-faq-item"><div class="dcp-faq-q">Which CRC byte is sent first in Modbus RTU, low or high?</div><div class="dcp-faq-a"><p style="margin:0 0 8px;">The low byte of the CRC is sent first and the high byte last, so a CRC of 0xCDC5 goes out as C5 and then CD.</p><p style="margin:0 0 8px;">This is the opposite of register data, which Modbus sends high byte first, and swapping the two CRC bytes makes every frame fail.</p></div></div>
+  <div class="dcp-faq-item"><div class="dcp-faq-q">Why does my Modbus RS485 network show CRC errors only when motors start?</div><div class="dcp-faq-a"><p style="margin:0 0 8px;">Errors that appear only when motors or VFDs start point to induced noise rather than software.</p><p style="margin:0 0 8px;">Route the RS485 cable away from VFD output cables, earth the shield at one end only, make sure both trunk ends are terminated and confirm the bias resistors are fitted once on the bus.</p></div></div>
+  <div class="dcp-faq-item"><div class="dcp-faq-q">What happens when a Modbus slave receives a frame with a bad CRC?</div><div class="dcp-faq-a"><p style="margin:0 0 8px;">The slave throws the frame away and sends nothing back, because it cannot trust even the address inside it.</p><p style="margin:0 0 8px;">The master waits for its configured timeout and then retries or reports a communication fault, so CRC trouble usually shows up as timeouts in the PLC.</p></div></div>
+</div>
+
+<!-- OPENING ADSENSE CODE -->
+<div class="whc-ad"><div class="whc-ad-label"><div class="line"></div><span>Advertisement</span><div class="line"></div></div>
+<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3931314195561246" data-ad-slot="5950781970" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>
+
+
+<h2>Related Articles</h2>
+<ul class="mcr-rel">
+  <li><a href="https://www.instrumentationblog.in/modbus-protocol-explained/">Modbus Protocol Explained</a></li>
+  <li><a href="https://www.instrumentationblog.in/modbus-rtu-troubleshooting/">Modbus RTU Troubleshooting</a></li>
+  <li><a href="https://www.instrumentationblog.in/modbus-function-codes-explained/">Modbus Function Codes Explained</a></li>
+  <li><a href="https://www.instrumentationblog.in/rs485-termination-biasing-resistors/">RS485 Termination and Biasing Resistors</a></li>
+  <li><a href="https://www.instrumentationblog.in/modbus-rtu-vs-modbus-tcp/">Modbus RTU vs Modbus TCP</a></li>
+</ul>
+
+<h2>External References</h2>
+<ul class="dcp-refs">
+  <li><a href="https://millenia.cars.aps.anl.gov/software/epics/Modbus_over_serial_line_V1_02.pdf" target="_blank" rel="noopener">Modbus over Serial Line Specification and Implementation Guide V1.02 (PDF)</a></li>
+  <li><a href="https://ctlsys.com/How_to_Compute_the_Modbus_RTU_Message_CRC" target="_blank" rel="noopener">How to Compute the Modbus RTU Message CRC</a></li>
+  <li><a href="https://en.wikipedia.org/wiki/Cyclic_redundancy_check" target="_blank" rel="noopener">Cyclic redundancy check (Wikipedia)</a></li>
+</ul>
+
+<div class="dcp-learn">
+<h3>What We Learn Today</h3>
+<ul>
+  <li>Modbus CRC calculation uses CRC16 with start value 0xFFFF and the reflected polynomial 0xA001, giving every frame byte one XOR and eight right shifts.</li>
+  <li>The read request 01 03 00 00 00 0A gives a CRC of 0xCDC5, which goes out low byte first as C5 CD at the end.</li>
+  <li>Typical RS485 CRC errors come from mismatched serial settings, swapped CRC bytes, missing termination or bias, and noise picked up from VFD and motor power cables.</li>
+</ul>
+</div>
+
+<div class="dcp-quote">I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!</div>
+
+<div class="ib-author">
+<div class="ib-author-photo"><img src="https://www.instrumentationblog.in/wp-content/uploads/2025/02/1737044651971-1.jpg" alt="Sunayana Gadepatil, author at Instrumentation Blog" width="150" height="150" loading="lazy"></div>
+<div class="ib-author-body">
+<span class="ib-author-badge">Author · instrumentationblog.in</span>
+<div class="ib-author-name"><a href="https://www.instrumentationblog.in/sunayana-gadepatil/" style="color:#fff !important;text-decoration:none !important;">Sunayana Gadepatil</a></div>
+<div class="ib-author-bio">Ms. Sunayana Gadepatil is an instrumentation professional, technical writer, and the author behind Instrumentation Blog. With a strong interest in industrial instrumentation, process measurement, and automation, she specializes in simplifying complex technical concepts into clear, practical, and easy to understand insights. Through her articles, Ms. Sunayana shares valuable knowledge on flow, pressure, level, temperature, control systems, and industrial automation for engineers, students, technicians, and industry professionals.</div>
+<div class="ib-author-review"><span class="ib-tick"></span>Technically reviewed on <time class="ib-pubdate" datetime="2026-12-07">7 December 2026</time></div><script>(function(){var m=document.querySelector('meta[property=\'article:published_time\']')||document.querySelector('meta[itemprop=\'datePublished\']');var v=m&&m.getAttribute('content');if(!v){var t=document.querySelector('time.entry-date.published,time.published,.elementor-post-info__item--type-date time');v=t&&(t.getAttribute('datetime')||'');}if(!v)return;var d=new Date(v);if(isNaN(d))return;var M=['January','February','March','April','May','June','July','August','September','October','November','December'];document.querySelectorAll('.ib-pubdate').forEach(function(e){e.setAttribute('datetime',v.slice(0,10));e.textContent=d.getDate()+' '+M[d.getMonth()]+' '+d.getFullYear();});})();</script>
+<div class="ib-author-btns"><a class="ib-li" href="https://www.linkedin.com/in/sunayana-gadepatil-instru/" target="_blank" rel="noopener">Connect On LinkedIn</a><a class="ib-arc" href="https://www.instrumentationblog.in/sunayana-gadepatil/">About Author</a><a class="ib-arc" href="https://www.instrumentationblog.in/author/gpsunayana/">Read Her Articles →</a></div>
+</div>
+</div>
+<!--ib-author-end-->
+<div class="dcp-social">
+  <a class="wa" href="https://whatsapp.com/channel/0029Vare99K3mFY3QVjKF43r" target="_blank" rel="noopener">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    WhatsApp
+  </a>
+  <a class="tg" href="http://t.me/Instrumentationblogs" target="_blank" rel="noopener">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+    Telegram
+  </a>
+  <a class="bmc" href="https://buymeacoffee.com/instrumentationblog" target="_blank" rel="noopener">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="#1a1a1a"><path d="M20.216 6.415l-.132-.666c-.119-.598-.388-1.163-1.001-1.379-.197-.069-.42-.098-.57-.241-.152-.143-.196-.366-.231-.572-.065-.378-.125-.756-.192-1.133-.057-.325-.102-.69-.25-.987-.195-.4-.597-.634-.996-.788a5.723 5.723 0 00-.315-.093c.78 1.454 1.215 3.083 1.215 4.809v2.085a3.5 3.5 0 01-3.5 3.5h-5a3.5 3.5 0 01-3.5-3.5V7.562a8.522 8.522 0 011.402-4.763 5.516 5.516 0 00-.315.093c-.4.154-.801.388-.997.788-.147.297-.192.662-.249.987-.067.377-.127.755-.192 1.133-.035.206-.08.428-.231.572-.151.143-.374.172-.57.241-.613.216-.882.781-1.001 1.379l-.132.666c-.068.34.058.694.341.895a.861.861 0 00.901-.044 1.77 1.77 0 00.505-.647 1.077 1.077 0 00.07-.168c.04-.1.07-.197.1-.3a3.5 3.5 0 003.391 2.663h5a3.5 3.5 0 003.391-2.663c.03.103.06.2.1.3a1.077 1.077 0 00.07.168c.13.258.307.483.505.647a.861.861 0 00.901.044.861.861 0 00.341-.895z"/></svg>
+    Buy Me a Coffee
+  </a>
+</div>
+</div>

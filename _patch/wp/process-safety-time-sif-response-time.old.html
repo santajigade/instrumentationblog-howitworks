@@ -1,0 +1,399 @@
+<div class="ibl-dcp">
+<style>
+.ibl-dcp,.ibl-dcp p,.ibl-dcp li,.ibl-dcp td,.ibl-dcp th,.ibl-dcp div,.ibl-dcp span,.ibl-dcp a{font-family:'Segoe UI',Arial,sans-serif !important;}
+.ibl-dcp,.ibl-dcp p,.ibl-dcp li,.ibl-dcp td,.ibl-dcp th{font-size:17px !important;font-weight:400 !important;line-height:1.7 !important;}
+.ibl-dcp{text-align:left !important;}
+.ibl-dcp p,.ibl-dcp li,.ibl-dcp h2,.ibl-dcp h3,.ibl-dcp ul,.ibl-dcp ol,.ibl-dcp td,.ibl-dcp th{text-align:left !important;}
+.ibl-dcp ul,.ibl-dcp ol{list-style-position:outside;padding-left:24px;margin-left:0;}
+.ibl-dcp h2{font-size:24px !important;font-weight:700 !important;color:#0186e0;margin:34px 0 16px;}
+.ibl-dcp h3{font-size:19px !important;font-weight:700 !important;color:#1a2b4a;margin:20px 0 10px;}
+.ibl-dcp a{color:#c2410c;font-weight:600 !important;text-decoration:none;}
+.ibl-dcp a:hover{text-decoration:underline;}
+.ibl-dcp strong{font-weight:700 !important;}
+.dcp-hero{background:linear-gradient(135deg,#c2410c,#7c2d12);border-radius:16px;padding:36px 30px;color:#fff;margin-bottom:22px;}
+.dcp-hero-cat{text-transform:uppercase;letter-spacing:2px;font-size:13px !important;font-weight:700 !important;color:#fdba74;margin-bottom:10px;}
+.dcp-headline{font-size:30px !important;font-weight:800 !important;line-height:1.3;margin-bottom:14px;color:#fff;}
+.dcp-hero p{color:#ffedd5;}
+.dcp-pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;}
+.dcp-pill{background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.3);border-radius:20px;padding:6px 16px;font-size:14px !important;color:#fff;}
+.dcp-excerpt{font-size:18px !important;color:#374151;font-style:italic;border-left:4px solid #c2410c;padding-left:16px;margin:20px 0;}
+.pst-intro-box{background:#fff7ed;border-left:4px solid #c2410c;border-radius:8px;padding:20px 22px;margin:20px 0;color:#c2410c;font-size:17px !important;}
+.dcp-faq-item{margin-bottom:14px;}
+.dcp-faq-q{background:#ffedd5;border-radius:8px 8px 0 0;padding:12px 16px;font-weight:700 !important;color:#c2410c;}
+.dcp-faq-a{background:#fff;border:1px solid #ffedd5;border-radius:0 0 8px 8px;padding:12px 16px;color:#374151;}
+.dcp-refs{list-style:disc;padding-left:22px;margin:16px 0;}
+.dcp-refs li{margin-bottom:10px;font-size:17px !important;}
+.pst-rel li{margin-bottom:8px;}
+.pst-rel a,.dcp-refs a{font-weight:400 !important;}
+.dcp-learn{background:#c2410c;border-radius:12px;padding:22px 26px;color:#fff;margin:26px 0;}
+.dcp-learn h3{color:#fff;margin-top:0;}
+.dcp-learn ul{color:#fdba74;padding-left:20px;}
+.dcp-quote{text-align:center;font-style:italic;color:#6b7280;margin:26px 0;padding:18px;border-top:1px solid #e5e7eb;border-bottom:1px solid #e5e7eb;}
+.ib-author{position:relative;overflow:hidden;display:flex;flex-wrap:wrap;align-items:center;gap:28px;margin:30px 0;padding:30px 34px;border-radius:16px;background:linear-gradient(120deg,#0b1f45 0%,#12306b 60%,#1557b0 100%);background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(120deg,#0b1f45 0%,#12306b 60%,#1557b0 100%);background-size:28px 28px,28px 28px,100% 100%;}
+.ib-author:after{content:"";position:absolute;right:-70px;top:-40px;width:230px;height:230px;border:22px solid rgba(255,255,255,.08);border-radius:50%;}
+.ib-author-photo img{width:150px;height:150px;object-fit:cover;border-radius:4px;display:block;}
+.ib-author-body{flex:1;min-width:240px;position:relative;z-index:1;}
+.ib-author-badge{display:inline-block;padding:5px 14px;border:1px solid #38bdf8;border-radius:20px;background:rgba(56,189,248,.12);color:#fff;font-size:12px !important;font-weight:700;letter-spacing:.06em;text-transform:uppercase;}
+.ib-author-name{color:#fff;font-size:34px !important;font-weight:500;margin:10px 0 6px;line-height:1.2;}
+
+.ib-author-bio{color:#cbd5e1;font-size:15px !important;line-height:1.6;margin:10px 0 4px;}
+.ib-author-role,.ib-author-topics{color:#e2e8f0;font-size:16px !important;margin:4px 0;}
+.ib-author-review{display:inline-flex;align-items:center;gap:8px;margin:10px 0 2px;padding:6px 12px;border-radius:8px;background:rgba(34,197,94,.15);color:#bbf7d0;font-size:14px !important;font-weight:600;}
+.ib-tick{width:14px;height:14px;border-radius:50%;background:#22c55e;display:inline-block;}
+.ib-author-btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:14px;}
+.ib-author-btns a{padding:10px 20px;border-radius:6px;text-decoration:none !important;font-weight:700 !important;font-size:15px !important;}
+.ib-li{background:#0a66c2;color:#fff !important;}
+.ib-arc{border:1px solid #fff;color:#fff !important;}
+@media(max-width:600px){.ib-author{padding:22px;}.ib-author-name{font-size:26px !important;}}
+.dcp-social{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:24px 0;}
+.dcp-social a{display:flex;align-items:center;gap:8px;padding:10px 20px;border-radius:24px;text-decoration:none !important;font-weight:700 !important;font-size:15px !important;}
+.dcp-social .wa{background:#1ebe5d;color:#fff !important;}
+.dcp-social .tg{background:#189cd8;color:#fff !important;}
+.dcp-social .bmc{background:#ffdd00;color:#1a1a1a !important;}
+.dcp-yt{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;margin:20px 0;}
+.dcp-yt iframe{position:absolute;top:0;left:0;width:100%;height:100%;}
+.dcp-matrix{overflow-x:auto;margin:20px 0;}
+.dcp-matrix table{width:100%;border-collapse:collapse;}
+.dcp-matrix th{background:#c2410c;color:#fff;padding:10px 12px;text-align:left;font-size:17px !important;}
+.dcp-matrix td{padding:10px 12px;border-bottom:1px solid #e5e7eb;font-size:17px !important;color:#374151;}
+.dcp-matrix tr:nth-child(even) td{background:#f8fafc;}
+.pst-step-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:22px 0;}
+.pst-step-card{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:16px;box-shadow:0 2px 8px rgba(0,0,0,0.05);}
+.pst-step-num{width:32px;height:32px;border-radius:50%;background:#c2410c;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700 !important;margin-bottom:8px;}
+.pst-step-title{font-weight:700 !important;margin-bottom:6px;color:#111827;}
+.pst-step-desc{font-size:17px !important;color:#4b5563;}
+.pst-type-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:22px 0;}
+.pst-type-card{border-radius:12px;padding:16px;border-left:5px solid;background:#fafafa;}
+.pst-type-name{font-weight:700 !important;margin-bottom:6px;color:#111827;}
+.pst-type-best{font-size:17px !important;color:#374151;margin-top:8px;}
+.pst-type-best strong{color:#111827;}
+.pst-type-badge{display:inline-block;font-size:17px !important;color:#fff;border-radius:6px;padding:2px 10px;margin-top:8px;}
+.pst-flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:22px 0;}
+.pst-flow-box{background:#0f172a;color:#e5e7eb;border-radius:12px;padding:16px;text-align:center;border-top:4px solid #fdba74;}
+.pst-flow-box strong{display:block;color:#fdba74;margin-bottom:6px;}
+.pst-tip{background:#fff7ed;border:1px solid #fdba74;border-radius:10px;padding:14px 18px;margin:20px 0;}
+.pst-tip-label{font-weight:700 !important;color:#c2410c;margin-bottom:4px;}
+.pst-tools{background:linear-gradient(135deg,#0f172a,#1e293b);border-radius:16px;padding:22px;margin:26px 0;}
+.pst-tools-head{color:#fff;font-weight:700 !important;font-size:20px !important;margin-bottom:4px;}
+.pst-tools-sub{color:#cbd5e1;font-size:15px !important;margin-bottom:14px;}
+.pst-tools-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;}
+.pst-tool{display:block;background:#fff;border-radius:12px;padding:14px 16px;text-decoration:none !important;border-top:4px solid #c2410c;transition:transform .15s,box-shadow .15s;}
+.pst-tool:hover{transform:translateY(-3px);box-shadow:0 8px 22px rgba(0,0,0,.25);}
+.pst-tool-tag{display:inline-block;background:#fff7ed;color:#c2410c;font-size:12px !important;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:3px 10px;border-radius:12px;}
+.pst-tool-t{display:block;color:#0f172a;font-weight:700 !important;font-size:16px !important;margin:8px 0 4px;}
+.pst-tool-d{display:block;color:#475569;font-weight:400 !important;font-size:14px !important;line-height:1.5;}
+.pst-tool-go{display:inline-block;margin-top:10px;color:#c2410c;font-weight:700 !important;font-size:14px !important;}
+.pst-sum{border:2px solid #c2410c;background:#fff7ed;border-radius:12px;padding:18px 22px;margin:20px 0;}
+.pst-sum-label{display:inline-block;background:#c2410c;color:#fff;font-size:13px !important;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:4px 12px;border-radius:14px;margin-bottom:10px;}
+.pst-sum ul{margin:0;padding-left:20px;}
+.pst-sum li{margin:6px 0;font-size:17px !important;}
+.pst-formula{background:#111827;color:#e5e7eb;border-radius:12px;padding:20px;overflow-x:auto;overflow-wrap:anywhere;max-width:100%;font-family:'Courier New',monospace !important;font-size:17px !important;margin:22px 0;line-height:1.8;}
+.pst-formula span{font-family:'Courier New',monospace !important;}
+.pst-hl{color:#fdba74;font-weight:700 !important;}
+.pst-app-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:22px 0;}
+.pst-app-card{background:#fff;border:1px solid #e5e7eb;border-top:4px solid #7c2d12;border-radius:12px;padding:16px;}
+.pst-app-title{font-weight:700 !important;margin-bottom:8px;color:#111827;}
+.pst-app-desc{font-size:17px !important;color:#4b5563;}
+.pst-pc{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:22px 0;}
+.pst-pc-col{border-radius:12px;padding:18px;}
+.pst-pc-col ul{padding-left:20px;margin:8px 0 0;}
+.pst-pro{background:#ecfdf5;border:1px solid #6ee7b7;}
+.pst-con{background:#fef2f2;border:1px solid #fca5a5;}
+.pst-pc-head{font-weight:700 !important;font-size:19px !important;}
+.pst-calc{background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:22px;margin:22px 0;box-shadow:0 2px 10px rgba(0,0,0,0.05);}
+.pst-calc-header{font-weight:700 !important;margin-bottom:14px;font-size:19px !important;color:#c2410c;}
+.pst-calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;}
+.pst-calc-field label{display:block;font-size:17px !important;color:#4b5563;margin-bottom:4px;}
+.pst-calc-field input{width:100%;padding:8px 10px;border:1px solid #d1d5db;border-radius:8px;font-size:17px !important;box-sizing:border-box;}
+.pst-calc-btn{background:#c2410c;color:#fff;border:none;border-radius:8px;padding:10px 18px;cursor:pointer;font-weight:600 !important;font-size:17px !important;margin-top:14px;}
+.pst-calc-result{display:none;margin-top:14px;background:#fff7ed;border-radius:10px;padding:12px 16px;}
+.pst-calc-stat{font-size:22px !important;font-weight:800 !important;color:#c2410c;}
+.pst-pdf{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:14px 18px;margin:18px 0;text-decoration:none !important;color:#111827;}
+.pst-pdf-icon{background:#c2410c;color:#fff;font-weight:700 !important;border-radius:8px;padding:8px 12px;font-size:17px !important;}
+.pst-pdf-title{font-weight:700 !important;color:#111827;}
+.pst-pdf-sub{font-size:17px !important;color:#6b7280;font-weight:400 !important;}
+.dcp-ad{margin:30px 0;text-align:center;min-height:100px;background:#f9fafb;border:1px dashed #e5e7eb;border-radius:8px;padding:8px;}
+.whc-ad{margin:30px 0;text-align:center;min-height:100px;}
+.whc-ad-label{display:flex;align-items:center;gap:10px;margin-bottom:6px;}
+.whc-ad-label span{font-size:12px !important;color:#9ca3af;text-transform:uppercase;letter-spacing:1px;}
+.whc-ad-label .line{flex:1;height:1px;background:#e5e7eb;}
+.dcp-ad-label{font-size:12px !important;color:#9ca3af;text-transform:uppercase;letter-spacing:1px;}
+.pst-dyk{background:linear-gradient(135deg,#fff7ed,#ffffff);border:2px solid #7c2d12;border-radius:14px;padding:16px 20px;margin:24px 0;}
+.pst-dyk-label{display:inline-block;background:#7c2d12;color:#fff;font-weight:700 !important;border-radius:20px;padding:3px 14px;margin-bottom:8px;}
+.pst-dyk p{margin:6px 0 0;}
+.pst-qtip{background:#fffbeb;border-left:6px solid #f59e0b;border-radius:10px;padding:14px 18px;margin:24px 0;}
+.pst-qtip-label{font-weight:800 !important;color:#c2410c;margin-bottom:4px;text-transform:uppercase;letter-spacing:1px;}
+.pst-qtip p{margin:4px 0 0;}
+.pst-myth{display:grid;gap:12px;margin:22px 0;}
+.pst-myth-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;border-radius:12px;overflow:hidden;border:1px solid #e5e7eb;}
+.pst-myth-m{background:#fef2f2;padding:14px 16px;}
+.pst-myth-f{background:#ecfdf5;padding:14px 16px;}
+.pst-myth-m strong{color:#b91c1c;}
+.pst-myth-f strong{color:#047857;}
+.pst-check{list-style:none;padding:0;margin:22px 0;display:grid;gap:10px;}
+.pst-check li{position:relative;background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:12px 14px 12px 46px;}
+.pst-check li::before{content:"";position:absolute;left:14px;top:15px;width:18px;height:18px;border:2px solid #c2410c;border-radius:4px;background:#fff7ed;}
+.pst-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:22px 0;}
+.pst-stat{background:linear-gradient(135deg,#c2410c,#7c2d12);color:#fff;border-radius:14px;padding:18px;text-align:center;}
+.pst-stat-v{font-size:26px !important;font-weight:800 !important;display:block;color:#fff;}
+.pst-stat-l{font-size:17px !important;color:#fff;}
+.pst-svg svg{width:100%;height:auto;display:block;}
+</style>
+
+<div class="dcp-hero">
+  <div class="dcp-hero-cat">Safety Systems</div>
+  <div class="dcp-headline">Process Safety Time: How to Calculate It and Check SIF Response Time</div>
+  <p>Every safety instrumented function has a deadline set by the process, and we work it out here for a real tank. Then we add up the sensor, logic solver and valve times and check that they fit with margin.</p>
+  <div class="dcp-pills">
+    <span class="dcp-pill">IEC 61511</span>
+    <span class="dcp-pill">PST formula</span>
+    <span class="dcp-pill">Solved example</span>
+    <span class="dcp-pill">Half PST rule</span>
+    <span class="dcp-pill">Calculator</span>
+  </div>
+</div>
+
+<p class="dcp-excerpt">The PST is the window the process gives you before a failure turns into a hazardous event. We calculate it, compare it with the SIF response time and look at how to fix a SIF that is too slow.</p>
+
+<div class="pst-intro-box">
+  Hello everyone, today we are going to learn how to calculate process safety time for a hazard scenario and how to check that the SIF response time fits inside it with a healthy margin.
+</div>
+<figure style="text-align:center; margin:30px 0;">
+    <img src="{{IMG}}"
+        alt="process safety time"
+        title="process safety time"
+        style="max-width:100%; height:auto; border-radius:8px; box-shadow:0 4px 12px rgba(0,0,0,0.12);">
+</figure>
+
+<div style="border:2px solid #0186e0;border-left:8px solid #0186e0;background:#f3f9ff;border-radius:10px;padding:18px 22px;margin:24px 0;"><div style="font-weight:700;color:#0186e0;font-size:14px;letter-spacing:1px;text-transform:uppercase;margin-bottom:6px;">Quick Answer</div><h2 style="font-size:21px;margin:0 0 10px;color:#1a2b4a;">How do you calculate process safety time and check the SIF response?</h2><p style="margin:0;">Process safety time is the time between a process failure and the hazardous event if the SIF does not act. For the SIF check, divide the margin between the trip point and the hazard limit by the fastest rate of change. Example: a 1.227 m³ gap above the trip level filling at 150 m³/h gives 29.45 s, and a 10.5 s SIF response is 35.7% of it.</p><ol style="margin:12px 0 0;padding-left:22px;"><li>Pick the worst credible hazard scenario from the HAZOP or LOPA.</li><li>Fix the trip setpoint and the hazard limit for that variable.</li><li>Find the fastest rate of change of the variable.</li><li>Divide the margin by the rate to get the PST.</li><li>Add sensor, logic solver and final element times and compare with half the PST.</li></ol></div>
+
+<h2 id="pst-what">What Is Process Safety Time?</h2>
+<p>Process safety time is the period between a failure in the process or the basic process control system that can lead to a hazardous event and the moment that event happens if the safety function does not act. In short, it is the deadline the process gives your safety instrumented function.</p>
+<div class="pst-sum"><div class="pst-sum-label">Key Facts</div><ul><li>IEC 61511 and IEC 61508 both use the term process safety time (PST).</li><li>The SIF must bring the process to a safe state within the PST.</li><li>SIF response time = sensor + logic solver + final element time.</li><li>A common design practice keeps the response time at or below half of the PST.</li><li>Our solved example: PST 29.45 s, SIF response 10.5 s, ratio 35.7%.</li></ul></div>
+<p>Strictly, the clock starts at the initiating failure, such as a control valve failing open. Part of that time passes before the measured variable reaches the trip setpoint, so for checking the SIF we use the part that is left after the trip point is crossed.</p>
+<p>You meet this number during <a href="https://www.instrumentationblog.in/safety-instrumented-function-sif-design/">SIF design</a>, and you record it in the <a href="https://www.instrumentationblog.in/safety-requirements-specification-iec-61511/">safety requirements specification</a> together with the response time the SIF has to achieve.</p>
+<div class="pst-dyk"><div class="pst-dyk-label">Do You Know?</div><p>The current consolidated text of IEC 61511 Part 1 is the 2016 edition with Amendment 1 of 2017. It asks the SRS to state the response time the SIF needs to reach the safe state within the PST.</p></div>
+
+<!-- OPENING ADSENSE CODE -->
+<div class="whc-ad"><div class="whc-ad-label"><div class="line"></div><span>Advertisement</span><div class="line"></div></div>
+<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3931314195561246" data-ad-slot="5950781970" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>
+
+
+<h2 id="pst-fit">How Does SIF Response Time Fit Inside the PST?</h2>
+<p>The SIF response time is the time from the process crossing the trip point to the final element reaching its safe position, and it must be shorter than the time left before the hazard. Any extra process lag after the valve closes must also fit in that window.</p>
+<figure class="pst-fig" style="text-align:center; margin:30px 0;">
+<div class="pst-svg" style="max-width:820px; margin:0 auto;"><img src="{{IMG:process-safety-time-tank-overfill-sif-diagram.webp}}" alt="process safety time tank overfill SIF with level transmitter logic solver and inlet shutdown valve" title="process safety time tank overfill SIF with level transmitter logic solver and inlet shutdown valve" width="1200" height="750" loading="lazy" style="width:100%; height:auto; border:1px solid #e5e7eb; border-radius:12px; box-shadow:0 4px 20px rgba(0,0,0,0.08);"></div>
+<figcaption style="font-size:14px; color:#8a8a94; font-style:italic; margin-top:8px;">Diagram by Instrumentation Blog showing a tank overfill SIF with level transmitter, SIS logic solver and inlet SDV, plus the 0.25 m gap that sets a 29.45 s PST.</figcaption>
+</figure>
+<div class="pst-type-grid">
+  <div class="pst-type-card" style="border-color:#c2410c;"><div class="pst-type-name">Sensor</div><p>Time for the transmitter to see the change, including damping, filtering and any thermowell delay.</p><div class="pst-type-best"><strong>Best for:</strong> Fast pressure and level trips</div><span class="pst-type-badge" style="background:#c2410c;">Part 1</span></div>
+  <div class="pst-type-card" style="border-color:#7c2d12;"><div class="pst-type-name">Logic solver</div><p>Input scan, program scan, output update and any trip delay timer configured in the safety PLC.</p><div class="pst-type-best"><strong>Best for:</strong> Fixed and easy to measure</div><span class="pst-type-badge" style="background:#7c2d12;">Part 2</span></div>
+  <div class="pst-type-card" style="border-color:#b45309;"><div class="pst-type-name">Final element</div><p>Solenoid venting, actuator dead time and the full valve stroke, or a contactor dropping out.</p><div class="pst-type-best"><strong>Best for:</strong> Usually the biggest share</div><span class="pst-type-badge" style="background:#b45309;">Part 3</span></div>
+</div>
+<p>In most process SIFs the valve is the slowest part. A <a href="https://www.instrumentationblog.in/pressure-transmitter-damping-response-time/">transmitter damping</a> setting of a few seconds can also eat a big piece of the budget, so check it on every safety transmitter.</p>
+<p>The logic solver part depends on the <a href="https://www.instrumentationblog.in/how-plc-scan-cycle-works/">PLC scan cycle</a>. For a worst case figure, allow up to two full scans plus input and output module delays, because a change can arrive just after an input read.</p>
+<div class="pst-qtip"><div class="pst-qtip-label">Quick Tip</div><p>Do not take valve stroke time from the datasheet alone. Measure it on the real valve with the real solenoid and air supply, then record it in the proof test sheet.</p></div>
+<h2 id="pst-calc-steps">How to Calculate Process Safety Time Step by Step</h2>
+<p>To calculate process safety time, divide the margin between the trip setpoint and the hazard limit by the fastest credible rate at which the process variable moves towards that limit. The scenario and the rate come from your hazard study.</p>
+<div class="pst-formula">
+PST = (Hazard limit minus Trip setpoint) ÷ Max rate of change<br>Liquid overfill: <span class="pst-hl">PST = Gap volume ÷ Max inflow</span><br>Pressure rise: PST = (P hazard minus P trip) ÷ (dP/dt)
+</div>
+<p>For a quick pressure case, if the trip is 8.5 barg, the hazard limit is 10 barg and pressure rises at 0.05 bar/s, the PST is 1.5 ÷ 0.05 = 30 s.</p>
+<div class="pst-step-grid">
+  <div class="pst-step-card"><div class="pst-step-num">1</div><div class="pst-step-title">Pick the scenario</div><div class="pst-step-desc">Take the worst credible cause from the HAZOP or LOPA, such as inlet valve failing fully open.</div></div>
+  <div class="pst-step-card"><div class="pst-step-num">2</div><div class="pst-step-title">Set the limits</div><div class="pst-step-desc">Note the trip setpoint and the point where harm starts, such as overflow or vessel design pressure.</div></div>
+  <div class="pst-step-card"><div class="pst-step-num">3</div><div class="pst-step-title">Find the rate</div><div class="pst-step-desc">Use the maximum flow, heat input or pressure rise for that cause, not the normal value.</div></div>
+  <div class="pst-step-card"><div class="pst-step-num">4</div><div class="pst-step-title">Divide</div><div class="pst-step-desc">Margin divided by rate gives the time available after the trip point.</div></div>
+  <div class="pst-step-card"><div class="pst-step-num">5</div><div class="pst-step-title">Subtract allowances</div><div class="pst-step-desc">Take off trip setpoint tolerance and any process lag after the valve closes.</div></div>
+  <div class="pst-step-card"><div class="pst-step-num">6</div><div class="pst-step-title">Record it</div><div class="pst-step-desc">Write the PST and the required SIF response time in the SRS.</div></div>
+</div>
+<p>The hazard study gives you the cause; our guides on <a href="https://www.instrumentationblog.in/hazop-study-explained/">HAZOP studies</a> and <a href="https://www.instrumentationblog.in/layer-of-protection-analysis-lopa-sil-assessment/">LOPA</a> show where these scenarios come from.</p>
+<figure class="pst-fig" style="text-align:center; margin:30px 0;">
+<div class="pst-svg" style="max-width:820px; margin:0 auto;"><img src="{{IMG:process-safety-time-calculation-flowchart.webp}}" alt="flowchart to calculate process safety time and check SIF response against half PST" title="flowchart to calculate process safety time and check SIF response against half PST" width="1200" height="780" loading="lazy" style="width:100%; height:auto; border:1px solid #e5e7eb; border-radius:12px; box-shadow:0 4px 20px rgba(0,0,0,0.08);"></div>
+<figcaption style="font-size:14px; color:#8a8a94; font-style:italic; margin-top:8px;">Flowchart by Instrumentation Blog with the steps to calculate the PST, add the SIF response times and check the result against half of the PST.</figcaption>
+</figure>
+<div class="pst-tip">
+  <div class="pst-tip-label">Field Tip</div>
+  <div>Ask operations for the real maximum feed rate, including the pump running at full speed with the control valve wide open. Datasheet design flow is often lower than what the plant can deliver.</div>
+</div>
+
+<!-- OPENING ADSENSE CODE -->
+<div class="whc-ad"><div class="whc-ad-label"><div class="line"></div><span>Advertisement</span><div class="line"></div></div>
+<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3931314195561246" data-ad-slot="5950781970" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>
+
+
+<h2 id="pst-example">Process Safety Time Solved Example: Tank Overfill</h2>
+<p>For our tank, the PST from the trip point is 29.45 s and the SIF responds in 10.5 s, so it passes the half PST check.</p>
+<p>The tank is 2.5 m in diameter. The LAHH trip is at 4.00 m and the tank overflows at 4.25 m, the inlet SDV is the final element, and the maximum inflow with the upstream control valve failed open is 150 m³/h.</p>
+<div class="pst-formula">
+Area = π × 2.5² ÷ 4 = 4.909 m²<br>Gap volume = 4.909 × 0.25 = 1.227 m³<br>Max inflow = 150 ÷ 3600 = 0.04167 m³/s<br><span class="pst-hl">PST = 1.227 ÷ 0.04167 = 29.45 s</span><br>Response = 1.5 + 0.5 + 8.5 = 10.5 s<br>Half PST = 29.45 ÷ 2 = 14.73 s<br><span class="pst-hl">10.5 ÷ 29.45 = 35.7%, PASS</span>
+</div>
+<p>The sensor time of 1.5 s covers the radar transmitter update and damping. The logic solver time of 0.5 s covers input scan, program and output, and the 8.5 s final element time is 0.5 s for the solenoid to vent plus 8 s for the valve to close.</p>
+<p>Before the trip, the level has to rise from the normal 3.00 m to 4.00 m. That takes 1.0 × 4.909 ÷ 0.04167 = 117.8 s, so the total time from the failure to overflow is about 147.3 s, but the SIF can use only the last 29.45 s.</p>
+<figure class="pst-fig" style="text-align:center; margin:30px 0;">
+<div class="pst-svg" style="max-width:820px; margin:0 auto;"><img src="{{IMG:process-safety-time-sif-response-timeline-infographic.webp}}" alt="process safety time timeline with SIF response time half PST line and overflow point" title="process safety time timeline with SIF response time half PST line and overflow point" width="1200" height="630" loading="lazy" style="width:100%; height:auto; border:1px solid #e5e7eb; border-radius:12px; box-shadow:0 4px 20px rgba(0,0,0,0.08);"></div>
+<figcaption style="font-size:14px; color:#8a8a94; font-style:italic; margin-top:8px;">Infographic by Instrumentation Blog plotting the solved example timeline, with 10.5 s of SIF response, the half PST line at 14.73 s and overflow at 29.45 s.</figcaption>
+</figure>
+<p>The spare time is 29.45 minus 10.5 = 18.95 s, and that margin covers ageing of the valve, a slightly slower solenoid in winter and trip setpoint error. For other tank shapes, get the gap volume from our <a href="https://www.instrumentationblog.in/tank-volume-from-level-measurement/">tank volume from level calculator</a>.</p>
+<div class="pst-calc">
+  <div class="pst-calc-header">Process Safety Time and SIF Response Calculator</div>
+  <div class="pst-calc-grid">
+    <div class="pst-calc-field"><label for="pst-dia">Tank diameter (m)</label><input type="number" id="pst-dia" value="2.5" step="any"></div>
+    <div class="pst-calc-field"><label for="pst-gap">Gap from trip to hazard level (m)</label><input type="number" id="pst-gap" value="0.25" step="any"></div>
+    <div class="pst-calc-field"><label for="pst-q">Maximum inflow (m³/h)</label><input type="number" id="pst-q" value="150" step="any"></div>
+    <div class="pst-calc-field"><label for="pst-sen">Sensor time (s)</label><input type="number" id="pst-sen" value="1.5" step="any"></div>
+    <div class="pst-calc-field"><label for="pst-log">Logic solver time (s)</label><input type="number" id="pst-log" value="0.5" step="any"></div>
+    <div class="pst-calc-field"><label for="pst-fe">Final element time (s)</label><input type="number" id="pst-fe" value="8.5" step="any"></div>
+  </div>
+  <button class="pst-calc-btn" onclick="var d=parseFloat(document.getElementById(&#x27;pst-dia&#x27;).value);var g=parseFloat(document.getElementById(&#x27;pst-gap&#x27;).value);var q=parseFloat(document.getElementById(&#x27;pst-q&#x27;).value);var s1=parseFloat(document.getElementById(&#x27;pst-sen&#x27;).value);var s2=parseFloat(document.getElementById(&#x27;pst-log&#x27;).value);var s3=parseFloat(document.getElementById(&#x27;pst-fe&#x27;).value);var o=document.getElementById(&#x27;pst-out&#x27;);if(!(d&gt;0&amp;&amp;g&gt;0&amp;&amp;q&gt;0)||!(s1&gt;=0&amp;&amp;s2&gt;=0&amp;&amp;s3&gt;=0)){o.innerText=&#x27;Please enter positive numbers in every field.&#x27;;}else{var a=Math.PI*d*d/4;var v=a*g;var pst=v/(q/3600);var rt=s1+s2+s3;var r=rt/pst*100;var msg=r&lt;=50?&#x27;OK, within half of PST&#x27;:(r&lt;100?&#x27;Tight, above half of PST, improve it&#x27;:&#x27;Fails, slower than the PST&#x27;);o.innerText=&#x27;PST &#x27;+pst.toFixed(2)+&#x27; s, response &#x27;+rt.toFixed(1)+&#x27; s (&#x27;+r.toFixed(1)+&#x27;% of PST): &#x27;+msg;}document.getElementById('pst-res').style.display='block';">Calculate</button>
+  <div class="pst-calc-result" id="pst-res">
+    <div>PST and response check</div>
+    <div class="pst-calc-stat" id="pst-out">PST 29.45 s, response 10.5 s (35.7% of PST): OK, within half of PST</div>
+  </div>
+</div>
+<p>Change the valve time to 16 s and the response becomes 18 s, which is 61.1% of the PST. The SIF would still beat the hazard, but it fails the half PST practice and you should look for a faster valve or a lower trip.</p>
+<h2 id="pst-half">Why Keep SIF Response Time Below Half of the PST?</h2>
+<p>Keeping the SIF response time at or below half of the PST is a common design practice that leaves room for uncertainty and ageing. It is not a requirement written in IEC 61511, which only asks that the SIF reaches the safe state within the PST.</p>
+<p>The calculated PST carries errors in flow, volume and setpoint, and valves get slower as packing dries and actuators wear. Halving the time covers these unknowns without a detailed study.</p>
+<div class="pst-pc">
+  <div class="pst-pc-col pst-pro"><div class="pst-pc-head" style="color:#065f46;">Where the half PST rule works well</div>
+    <ul>
+      <li>Simple overfill and overpressure cases</li>
+      <li>Early design when valve data is uncertain</li>
+      <li>Clean service with little fouling</li>
+      <li>Gives a quick, easy to audit pass or fail</li>
+    </ul>
+  </div>
+  <div class="pst-pc-col pst-con"><div class="pst-pc-head" style="color:#b91c1c;">Where it can mislead</div>
+    <ul>
+      <li>Very slow processes where half is still hours</li>
+      <li>Very fast scenarios where half is not enough</li>
+      <li>Dirty service where valves slow down sharply</li>
+      <li>It hides a poor PST estimate behind a margin</li>
+    </ul>
+  </div>
+</div>
+<div class="dcp-matrix">
+<table>
+<tr><th>Field problem</th><th>What you see</th><th>Fix</th></tr>
+<tr><td>Valve too slow</td><td>Stroke time above the SRS value</td><td>Bigger solenoid, quick exhaust valve, service actuator</td></tr>
+<tr><td>High damping</td><td>Transmitter output lags the process</td><td>Reduce damping on the safety transmitter</td></tr>
+<tr><td>Trip delay timer</td><td>Logic adds seconds before tripping</td><td>Remove or shorten the timer after review</td></tr>
+</table>
+</div>
+
+<!-- OPENING ADSENSE CODE -->
+<div class="whc-ad"><div class="whc-ad-label"><div class="line"></div><span>Advertisement</span><div class="line"></div></div>
+<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3931314195561246" data-ad-slot="5950781970" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>
+
+
+<h2 id="pst-reduce">How to Reduce SIF Response Time When It Does Not Fit</h2>
+<p>When the response time is too long, start with the biggest piece, which is usually the final element. Then look at transmitter damping, logic delays and the trip setpoint.</p>
+<div class="pst-app-grid">
+  <div class="pst-app-card"><div class="pst-app-title">Faster valve</div><div class="pst-app-desc">Fit a quick exhaust valve or a larger solenoid so the actuator vents faster.</div></div>
+  <div class="pst-app-card"><div class="pst-app-title">Smaller damping</div><div class="pst-app-desc">Set the safety transmitter damping as low as the signal noise allows.</div></div>
+  <div class="pst-app-card"><div class="pst-app-title">Lower trip</div><div class="pst-app-desc">Move the trip further from the hazard limit to gain more time, within operating needs.</div></div>
+</div>
+<p>A <a href="https://www.instrumentationblog.in/solenoid-valve-working-principle/">solenoid valve</a> with a small exhaust port is a classic cause of a slow trip. In a <a href="https://www.instrumentationblog.in/de-energize-to-trip-vs-energize-to-trip/">de energize to trip</a> design the actuator air has to leave through that port before the spring can close the valve.</p>
+<div class="pst-myth">
+  <div class="pst-myth-row"><div class="pst-myth-m"><strong>Myth:</strong> If the SIF response is shorter than the PST, the job is done.</div><div class="pst-myth-f"><strong>Fact:</strong> You also need margin for ageing, setpoint error and process lag after the valve closes.</div></div>
+  <div class="pst-myth-row"><div class="pst-myth-m"><strong>Myth:</strong> IEC 61511 requires response time to be half of the PST.</div><div class="pst-myth-f"><strong>Fact:</strong> Half is a common practice. The standard asks for the safe state to be reached within the PST.</div></div>
+  <div class="pst-myth-row"><div class="pst-myth-m"><strong>Myth:</strong> The valve datasheet stroke time is good enough.</div><div class="pst-myth-f"><strong>Fact:</strong> Real stroke time depends on air supply, solenoid size and valve condition, so measure it in the field.</div></div>
+</div>
+<div class="pst-dyk"><div class="pst-dyk-label">Do You Know?</div><p>A SIF can have a perfect PFDavg and still fail its purpose if it is too slow. Response time and integrity are two separate checks.</p></div>
+<a class="pst-pdf" href="https://www.instmc.org/_userfiles/pages/groupfiles/functional_safety/fssig_bn_sif_response_time.pdf" target="_blank" rel="noopener">
+  <div class="pst-pdf-icon">PDF</div>
+  <div><div class="pst-pdf-title">Specifying SIF Response Time (PDF)</div><div class="pst-pdf-sub">Functional safety briefing note on response time growth and the half PST practice</div></div>
+</a>
+<h2 id="pst-verify">How Do You Verify Process Safety Time in the Field?</h2>
+<p>You verify it by timing the real SIF during validation and proof testing and comparing the measured response with the value in the SRS. The PST itself is reviewed whenever the process, the feed rate or the trip setpoint changes.</p>
+<ul class="pst-check">
+  <li>PST and required response time written in the SRS for every SIF</li>
+  <li>Valve stroke time measured with the real solenoid and air supply</li>
+  <li>Transmitter damping recorded and locked</li>
+  <li>No unreviewed trip delay timers in the safety logic</li>
+  <li>Response time recorded at each proof test and trended</li>
+</ul>
+<p>Stroke times drift, so trend them; the <a href="https://www.instrumentationblog.in/partial-stroke-testing-esd-valves/">partial stroke test</a> data and the <a href="https://www.instrumentationblog.in/proof-test-interval-coverage-safety-transmitters-iec-61511/">proof test</a> records show a valve that is slowing down.</p>
+<p>This timing check sits next to the integrity check in <a href="https://www.instrumentationblog.in/sil-verification/">SIL verification</a>. One asks if the SIF is fast enough, the other asks if it is reliable enough, and the <a href="https://www.instrumentationblog.in/pfdavg-calculation-formula/">PFDavg calculator</a> handles the second part.</p>
+<div class="pst-qtip"><div class="pst-qtip-label">Quick Tip</div><p>Keep the trip test stopwatch result in the same record as the SRS value. A 9 s valve against a 10 s requirement is close to failing and needs watching.</p></div>
+<div class="dcp-yt">
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ZoHIUC2zhQQ" title="Process Safety Time as Per IEC, CCPS and API, Learn with Animation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+<div class="pst-tools"><div class="pst-tools-head">Free Safety and Process Tools</div><div class="pst-tools-sub">Try these calculators for the numbers behind a SIF check.</div><div class="pst-tools-grid">
+  <a class="pst-tool" href="https://www.instrumentationblog.in/pfdavg-calculation-formula/" target="_blank" rel="noopener"><span class="pst-tool-tag">Calculator</span><span class="pst-tool-t">PFDavg Calculator</span><span class="pst-tool-d">Work out the average probability of failure on demand for a SIF with simple voting.</span><span class="pst-tool-go">Open Calculator</span></a>
+  <a class="pst-tool" href="https://www.instrumentationblog.in/tank-volume-from-level-measurement/" target="_blank" rel="noopener"><span class="pst-tool-tag">Calculator</span><span class="pst-tool-t">Tank Volume from Level Calculator</span><span class="pst-tool-d">Find the liquid volume between two levels for vertical and horizontal tanks quickly.</span><span class="pst-tool-go">Open Calculator</span></a>
+  <a class="pst-tool" href="https://www.instrumentationblog.in/4-to-20-ma-signal-conversion-calculator/" target="_blank" rel="noopener"><span class="pst-tool-tag">Calculator</span><span class="pst-tool-t">4 to 20 mA Signal Conversion Calculator</span><span class="pst-tool-d">Convert a level or pressure trip setpoint into the matching current signal value.</span><span class="pst-tool-go">Open Calculator</span></a>
+</div></div>
+<h2 id="pst-faq">Process Safety Time FAQ</h2>
+<div class="dcp-faq">
+  <div class="dcp-faq-item"><div class="dcp-faq-q">What is process safety time in simple words with an example?</div><div class="dcp-faq-a"><p style="margin:0 0 8px;">Process safety time is the time between a process failure and the hazardous event if nothing acts.</p><p style="margin:0 0 8px;">For example, a tank with 1.227 m³ of space above the trip level and 150 m³/h of inflow overflows 29.45 s after the trip point, so the SIF must act faster.</p></div></div>
+  <div class="dcp-faq-item"><div class="dcp-faq-q">How do you calculate process safety time for a tank overfill step by step?</div><div class="dcp-faq-a"><p style="margin:0 0 8px;">Find the volume between the trip level and the overflow level, then divide it by the maximum inflow in m³/s.</p><p style="margin:0 0 8px;">In our example, 4.909 m² times 0.25 m gives 1.227 m³, and 1.227 divided by 0.04167 m³/s gives 29.45 s.</p></div></div>
+  <div class="dcp-faq-item"><div class="dcp-faq-q">What is the difference between process safety time and SIF response time?</div><div class="dcp-faq-a"><p style="margin:0 0 8px;">The PST is set by the process and tells you how long you have before harm.</p><p style="margin:0 0 8px;">SIF response time is set by your instruments and is the sensor, logic solver and final element time added together, such as 10.5 s against a 29.45 s PST.</p></div></div>
+  <div class="dcp-faq-item"><div class="dcp-faq-q">Does IEC 61511 require the SIF response time to be half the PST?</div><div class="dcp-faq-a"><p style="margin:0 0 8px;">No, the half PST rule is a common design practice, not a clause of the standard.</p><p style="margin:0 0 8px;">IEC 61511 requires the SIF to reach the safe state within the PST, and the extra margin covers ageing valves, setpoint error and an uncertain PST estimate.</p></div></div>
+  <div class="dcp-faq-item"><div class="dcp-faq-q">What are common mistakes when checking SIF response time against PST?</div><div class="dcp-faq-a"><p style="margin:0 0 8px;">The usual mistakes are using datasheet valve stroke times, forgetting transmitter damping and ignoring trip delay timers in the logic.</p><p style="margin:0 0 8px;">Another mistake is using normal flow instead of the maximum flow, which makes the PST look longer than it really is.</p></div></div>
+  <div class="dcp-faq-item"><div class="dcp-faq-q">How can I make a slow SIF respond in time for the PST?</div><div class="dcp-faq-a"><p style="margin:0 0 8px;">Start with the final element, because the valve stroke is usually the largest part of the response.</p><p style="margin:0 0 8px;">A quick exhaust valve, a larger solenoid, lower transmitter damping or a lower trip setpoint can each bring the response time back under half of the PST.</p></div></div>
+</div>
+
+<!-- OPENING ADSENSE CODE -->
+<div class="whc-ad"><div class="whc-ad-label"><div class="line"></div><span>Advertisement</span><div class="line"></div></div>
+<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3931314195561246" data-ad-slot="5950781970" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>
+
+
+<h2>Related Articles</h2>
+<ul class="pst-rel">
+  <li><a href="https://www.instrumentationblog.in/safety-instrumented-function-sif-design/">Safety Instrumented Function (SIF) Design</a></li>
+  <li><a href="https://www.instrumentationblog.in/safety-requirements-specification-iec-61511/">Safety Requirements Specification as per IEC 61511</a></li>
+  <li><a href="https://www.instrumentationblog.in/layer-of-protection-analysis-lopa-sil-assessment/">LOPA for SIL Assessment</a></li>
+  <li><a href="https://www.instrumentationblog.in/partial-stroke-testing-esd-valves/">Partial Stroke Testing of ESD Valves</a></li>
+  <li><a href="https://www.instrumentationblog.in/emergency-shutdown-system-esd/">Emergency Shutdown System (ESD)</a></li>
+</ul>
+
+<h2>External References</h2>
+<ul class="dcp-refs">
+  <li><a href="https://www.instmc.org/_userfiles/pages/groupfiles/functional_safety/fssig_bn_sif_response_time.pdf" target="_blank" rel="noopener">Specifying SIF Response Time, Functional Safety Briefing Note (PDF)</a></li>
+  <li><a href="https://panaamconsultants.com/process-safety-time-pst-part-6-calculation-methodology/" target="_blank" rel="noopener">Process Safety Time: A Worked Out Example</a></li>
+  <li><a href="https://en.wikipedia.org/wiki/Safety_instrumented_system" target="_blank" rel="noopener">Safety instrumented system, Wikipedia</a></li>
+</ul>
+
+<div class="dcp-learn">
+<h3>What We Learn Today</h3>
+<ul>
+  <li>Process safety time is the window between a process failure and the hazardous event, and the SIF must reach the safe state inside it.</li>
+  <li>You calculate it by dividing the margin between the trip setpoint and the hazard limit by the fastest credible rate of change of the variable.</li>
+  <li>SIF response time adds sensor, logic solver and final element times, and a common practice keeps it at or below half of the PST.</li>
+</ul>
+</div>
+
+<div class="dcp-quote">I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!</div>
+
+<div class="ib-author">
+<div class="ib-author-photo"><img src="https://www.instrumentationblog.in/wp-content/uploads/2025/02/1737044651971-1.jpg" alt="Sunayana Gadepatil, author at Instrumentation Blog" width="150" height="150" loading="lazy"></div>
+<div class="ib-author-body">
+<span class="ib-author-badge">Author · instrumentationblog.in</span>
+<div class="ib-author-name"><a href="https://www.instrumentationblog.in/sunayana-gadepatil/" style="color:#fff !important;text-decoration:none !important;">Sunayana Gadepatil</a></div>
+<div class="ib-author-bio">Ms. Sunayana Gadepatil is an instrumentation professional, technical writer, and the author behind Instrumentation Blog. With a strong interest in industrial instrumentation, process measurement, and automation, she specializes in simplifying complex technical concepts into clear, practical, and easy to understand insights. Through her articles, Ms. Sunayana shares valuable knowledge on flow, pressure, level, temperature, control systems, and industrial automation for engineers, students, technicians, and industry professionals.</div>
+<div class="ib-author-review"><span class="ib-tick"></span>Technically reviewed on <time class="ib-pubdate" datetime="2026-12-07">7 December 2026</time></div><script>(function(){var m=document.querySelector('meta[property=\'article:published_time\']')||document.querySelector('meta[itemprop=\'datePublished\']');var v=m&&m.getAttribute('content');if(!v){var t=document.querySelector('time.entry-date.published,time.published,.elementor-post-info__item--type-date time');v=t&&(t.getAttribute('datetime')||'');}if(!v)return;var d=new Date(v);if(isNaN(d))return;var M=['January','February','March','April','May','June','July','August','September','October','November','December'];document.querySelectorAll('.ib-pubdate').forEach(function(e){e.setAttribute('datetime',v.slice(0,10));e.textContent=d.getDate()+' '+M[d.getMonth()]+' '+d.getFullYear();});})();</script>
+<div class="ib-author-btns"><a class="ib-li" href="https://www.linkedin.com/in/sunayana-gadepatil-instru/" target="_blank" rel="noopener">Connect On LinkedIn</a><a class="ib-arc" href="https://www.instrumentationblog.in/sunayana-gadepatil/">About Author</a><a class="ib-arc" href="https://www.instrumentationblog.in/author/gpsunayana/">Read Her Articles →</a></div>
+</div>
+</div>
+<!--ib-author-end-->
+<div class="dcp-social">
+  <a class="wa" href="https://whatsapp.com/channel/0029Vare99K3mFY3QVjKF43r" target="_blank" rel="noopener">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    WhatsApp
+  </a>
+  <a class="tg" href="http://t.me/Instrumentationblogs" target="_blank" rel="noopener">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+    Telegram
+  </a>
+  <a class="bmc" href="https://buymeacoffee.com/instrumentationblog" target="_blank" rel="noopener">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="#1a1a1a"><path d="M20.216 6.415l-.132-.666c-.119-.598-.388-1.163-1.001-1.379-.197-.069-.42-.098-.57-.241-.152-.143-.196-.366-.231-.572-.065-.378-.125-.756-.192-1.133-.057-.325-.102-.69-.25-.987-.195-.4-.597-.634-.996-.788a5.723 5.723 0 00-.315-.093c.78 1.454 1.215 3.083 1.215 4.809v2.085a3.5 3.5 0 01-3.5 3.5h-5a3.5 3.5 0 01-3.5-3.5V7.562a8.522 8.522 0 011.402-4.763 5.516 5.516 0 00-.315.093c-.4.154-.801.388-.997.788-.147.297-.192.662-.249.987-.067.377-.127.755-.192 1.133-.035.206-.08.428-.231.572-.151.143-.374.172-.57.241-.613.216-.882.781-1.001 1.379l-.132.666c-.068.34.058.694.341.895a.861.861 0 00.901-.044 1.77 1.77 0 00.505-.647 1.077 1.077 0 00.07-.168c.04-.1.07-.197.1-.3a3.5 3.5 0 003.391 2.663h5a3.5 3.5 0 003.391-2.663c.03.103.06.2.1.3a1.077 1.077 0 00.07.168c.13.258.307.483.505.647a.861.861 0 00.901.044.861.861 0 00.341-.895z"/></svg>
+    Buy Me a Coffee
+  </a>
+</div>
+</div>

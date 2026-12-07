@@ -20,6 +20,22 @@ for slug in open('_patch/wp/slugs.txt').read().split():
     posts = call(f'/posts?slug={slug}&context=edit&status=publish,draft,pending,future')
     if not posts: print('NOTFOUND', slug); continue
     p = posts[0]; raw = p['content']['raw']
+    if mode == 'replace':
+        of, nf = f'_patch/wp/{slug}.old.html', f'_patch/wp/{slug}.new.html'
+        if not os.path.exists(nf): continue
+        import re, sys as _s
+        _s.path.insert(0, '_ads'); from slots import rewrite as rewrite_ads
+        def fill(h):
+            def url(fn):
+                m = re.search(r'https://[^"\s]+/' + re.escape(fn[:-5]) + r'(?:-\d+)?\.webp', raw); assert m, (slug, fn); return m.group(0)
+            h = h.replace('{{IMG}}', url(slug + '.webp'))
+            for fn in set(re.findall(r'\{\{IMG:([a-z0-9-]+\.webp)\}\}', h)): h = h.replace('{{IMG:' + fn + '}}', url(fn))
+            return rewrite_ads(h)
+        old, new = fill(open(of).read()), fill(open(nf).read())
+        if new in raw: print('ALREADY', slug); continue
+        if old not in raw: print('OLD_NOT_FOUND', slug, len(raw), len(old)); continue
+        r = call(f"/posts/{p['id']}", {'content': raw.replace(old, new)})
+        print('REPLACED', slug, p['id'], len(old), '->', len(new)); continue
     if mode == 'title':
         tf = f'_patch/wp/{slug}.title.txt'
         if not os.path.exists(tf): continue
