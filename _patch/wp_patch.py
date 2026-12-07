@@ -20,7 +20,8 @@ for slug in open('_patch/wp/slugs.txt').read().split():
     posts = call(f'/posts?slug={slug}&context=edit&status=publish,draft,pending,future')
     if not posts: print('NOTFOUND', slug); continue
     p = posts[0]; raw = p['content']['raw']
-    if mode == 'replace':
+    if mode in ('replace', 'elpatch'):
+        mode_el = mode == 'elpatch'
         of, nf = f'_patch/wp/{slug}.old.html', f'_patch/wp/{slug}.new.html'
         if not os.path.exists(nf): continue
         import re, sys as _s
@@ -32,6 +33,10 @@ for slug in open('_patch/wp/slugs.txt').read().split():
             for fn in set(re.findall(r'\{\{IMG:([a-z0-9-]+\.webp)\}\}', h)): h = h.replace('{{IMG:' + fn + '}}', url(fn))
             return rewrite_ads(h)
         old, new = fill(open(of).read()), fill(open(nf).read())
+        if mode_el:
+            rq = urllib.request.Request('https://www.instrumentationblog.in/wp-json/ib/v1/patch', data=json.dumps({'id': p['id'], 'ops': [{'find': old, 'mode': 'replace', 'html': new}]}).encode(), method='POST',
+                headers={'Authorization': AUTH, 'User-Agent': 'ib-patch/1.0', 'Content-Type': 'application/json'})
+            with urllib.request.urlopen(rq, timeout=120) as rr: print('ELPATCH', slug, p['id'], rr.read()[:200]); continue
         if new in raw: print('ALREADY', slug); continue
         if old not in raw: print('OLD_NOT_FOUND', slug, len(raw), len(old)); continue
         r = call(f"/posts/{p['id']}", {'content': raw.replace(old, new)})
