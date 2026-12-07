@@ -83,9 +83,9 @@ Add new topics anywhere; keep slugs unique and blog slugs from _src/blog_slugs.t
 - [x] globe-control-valve | Globe Control Valve | Control Valve | control-valve-body-types-globe-angle-rotary-three-way
 - [x] zirconia-oxygen-analyzer | Zirconia Oxygen Analyzer | Analytical | zirconia-oxygen-analyzer-working-principle
 - [x] diaphragm-seal | Diaphragm Seal | Pressure | what-is-a-diaphragm-seal
-- [ ] bimetallic-thermometer | Bimetallic Thermometer | Temperature | bimetallic-thermometer-working-principle
-- [ ] parshall-flume | Parshall Flume | Flow | parshall-flume-open-channel-flow
-- [ ] servo-level-gauge | Servo Level Gauge | Level | servo-level-gauge-working-principle
+- [x] bimetallic-thermometer | Bimetallic Thermometer | Temperature | bimetallic-thermometer-working-principle
+- [x] parshall-flume | Parshall Flume | Flow | parshall-flume-open-channel-flow
+- [x] servo-level-gauge | Servo Level Gauge | Level | servo-level-gauge-working-principle
 - [ ] butterfly-valve | Butterfly Control Valve | Control Valve | butterfly-valve-vs-ball-valve-control
 - [ ] catalytic-gas-detector | Catalytic Bead Gas Detector | Analytical | gas-analyzers-explained
 - [ ] dead-weight-tester | Dead Weight Tester | Pressure | dead-weight-pressure-tester
