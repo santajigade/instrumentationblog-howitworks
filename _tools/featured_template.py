@@ -102,10 +102,10 @@ HUB_OF = {
 }
 
 POSTS = [
-    ('mitsubishi-plc-programming-software-gx-works', 'Mitsubishi PLC Programming Software', 'GX Works2 vs GX Works3 Comparison Table', 'PLC', ['GX Works3', 'FX5U', 'Ladder'], 'binary', None),
-    ('scada-values-not-updating', 'SCADA Values Not Updating', '7 Causes Behind Frozen Screens', 'SCADA', ['OPC Quality', 'Deadband', 'Polling'], 'scada', None),
-    ('open-loop-system-mcq', 'Open Loop System MCQ', '25 Questions & Gain Calculator', 'DCS', ['Open loop', 'Feedback', 'Loop gain'], 'dcs', None),
-    ('openplc-editor-first-program', 'OpenPLC Editor First Program', 'Ladder Diagram & Table', 'PLC Tutorials', ['OpenPLC', 'Ladder', 'Monitoring'], 'ladder', None),
+    ('engineering-workstation-security-mistakes', 'Engineering Workstation Security', '7 Mistakes That Expose PLCs', 'Cybersecurity', ['EWS', 'IEC 62443', 'PLC'], 'shield', None),
+    ('modbus-crc-calculation', 'Modbus CRC Calculation', 'Solved Example & Free Calculator', 'Communication', ['CRC16', 'RS485', 'Modbus RTU'], 'binary', None),
+    ('process-safety-time-sif-response-time', 'Process Safety Time', 'Calculation, Formula & Solved Example', 'Safety Systems', ['PST', 'SIF', 'IEC 61511'], 'valve', None),
+    ('normally-open-normally-closed-contacts-plc', 'Normally Open and Normally Closed Contacts PLC', 'NO & NC Contacts Truth Table', 'PLC Tutorials', ['NO contact', 'NC contact', 'OpenPLC'], 'ladder', None),
 ]
 
 if __name__ == '__main__':
