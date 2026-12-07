@@ -1,0 +1,21 @@
+name: LiteSpeed purge
+on:
+  workflow_dispatch:
+    inputs:
+      ids: {description: 'comma separated post ids, empty = purge all', default: ''}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          U: ${{ secrets.WP_USER }}
+          P: ${{ secrets.WP_APP_PASSWORD }}
+          IDS: ${{ inputs.ids }}
+        run: |
+          python3 - <<'PY'
+          import os, json, base64, urllib.request
+          a='Basic '+base64.b64encode(f"{os.environ['U']}:{os.environ['P']}".encode()).decode()
+          ids=[int(x) for x in os.environ['IDS'].split(',') if x.strip()]
+          rq=urllib.request.Request('https://www.instrumentationblog.in/wp-json/ib/v1/purge',data=json.dumps({'ids':ids}).encode(),method='POST',headers={'Authorization':a,'Content-Type':'application/json','User-Agent':'ib-import/1.0'})
+          print(urllib.request.urlopen(rq,timeout=60).read().decode())
+          PY
