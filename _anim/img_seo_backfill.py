@@ -3,7 +3,7 @@
 # and an ImageObject JSON-LD block. Progress in _anim/img_seo_backfill_done.json. Batch size N.
 import json, os, re, sys, base64, urllib.request, html
 sys.path.insert(0, '_img'); import seo
-N = 300
+N = 5
 B = 'https://www.instrumentationblog.in/wp-json'
 AUTH = 'Basic ' + base64.b64encode(f"{os.environ['U']}:{os.environ['P']}".encode()).decode()
 def call(path, data=None):
@@ -22,7 +22,6 @@ for slug in todo:
         url = 'https://www.instrumentationblog.in/' + slug + '/'
         if pg['mode'] == 'elementor': body = json.dumps(call(f'/ib/v1/widgets/{pid}').get('widgets', [])).replace('\\"', '"').replace('\\/', '/')
         else: body = call(f'/wp/v2/posts/{pid}?context=edit&_fields=content')['content']['raw']
-        if 'ImageObject' in body: done[slug] = 'already'; print(slug, 'already'); continue
         ops, notes, raw = [], [], body
         for nm in names:
             m = re.search(r'<img src="(https://[^"]*/' + re.escape(nm) + r'(?:-\d+)?\.webp)"', body)
