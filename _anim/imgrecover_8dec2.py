@@ -2,7 +2,8 @@
 # flowchart was inserted, so the diagram and infographic never reached the page.
 # Insert only the figures that are missing, reusing their already uploaded media when found.
 import subprocess, sys
-subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', 'cairosvg', 'pillow'], check=True)
+subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', '--target', '/tmp/pylib', 'cairosvg', 'pillow'], check=True)
+sys.path.insert(0, '/tmp/pylib')
 import json, os, re, io, base64, urllib.request, urllib.parse, datetime, html
 import cairosvg
 sys.path.insert(0, '_img'); import seo
