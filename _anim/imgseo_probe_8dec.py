@@ -3,14 +3,14 @@ import json, os, re, base64, urllib.request
 SITE = 'https://www.instrumentationblog.in'
 AUTH = 'Basic ' + base64.b64encode(f"{os.environ['U']}:{os.environ['P']}".encode()).decode()
 def get(url, auth=True, raw=False):
-    h = {'User-Agent': 'Mozilla/5.0 ib-probe'}
+    h = {'User-Agent': 'ib-anim/1.0'}
     if auth: h['Authorization'] = AUTH
     req = urllib.request.Request(url, headers=h)
     try:
         with urllib.request.urlopen(req, timeout=120) as r:
             b = r.read().decode('utf-8', 'replace'); return (r.status, r.geturl(), b) if raw else b
     except urllib.error.HTTPError as e:
-        return (e.code, url, '') if raw else ''
+        print('HTTPERR', e.code, url); return (e.code, url, '') if raw else ''
 slug = 'what-is-cascade-control'
 print('== robots'); print(get(SITE + '/robots.txt', False)[:800])
 idx = get(SITE + '/sitemap_index.xml', False); print('== sitemap index'); print(re.findall(r'<loc>([^<]+)</loc>', idx)[:30])
