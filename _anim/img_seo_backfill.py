@@ -3,7 +3,7 @@
 # and an ImageObject JSON-LD block. Progress in _anim/img_seo_backfill_done.json. Batch size N.
 import json, os, re, sys, base64, urllib.request, html
 sys.path.insert(0, '_img'); import seo
-N = 2
+N = 300
 B = 'https://www.instrumentationblog.in/wp-json'
 AUTH = 'Basic ' + base64.b64encode(f"{os.environ['U']}:{os.environ['P']}".encode()).decode()
 def call(path, data=None):
