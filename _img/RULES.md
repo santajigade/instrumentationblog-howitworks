@@ -23,4 +23,11 @@ Approved by Santaji on 21 Nov 2026: 20 posts a day, publish directly. Queue: `_i
 - alt: 6 to 16 words describing what the image shows the way people search; one of the 3 alts contains the focus keyword. No quotes.
 - caption: one sentence of 12 to 35 words starting "Diagram by Instrumentation Blog".
 - after_h2: the exact H2 text from the page JSON where the figure belongs (never FAQ, video, references, "What we learn today" or related posts). The 3 figures go under 3 different H2s.
+## Image search (added 8 Dec 2026, Santaji wants traffic from Google Images)
+- Write name and alt in the words people type into Google Images. Use the page's `queries` list: if a query fits what the figure shows (for example "4 20 ma loop wiring diagram", "orifice plate flow formula"), build the name and alt around it.
+- All 3 alts name the article's main topic and say what the picture shows (the parts, the steps or the numbers). The 3 alts differ from each other. No stuffing: one natural phrase, no repeated keywords.
+- Figure titles inside the SVG (the heading) also name the topic in plain search words, since Google reads the page text around the image.
+- Put each figure under the H2 whose text best matches it, so the heading, nearby paragraph, caption and alt all describe the same thing.
+- `_img/apply.py` and `_img/seo.py` add the technical image SEO automatically. Do not remove any of it: IPTC creator, credit and copyright in the WebP file, srcset and sizes, class wp-image-ID, width and height, lazy loading, an ImageObject JSON-LD block per figure, media attached to its post (attachment pages redirect to the article) with alt, title, caption and description filled.
+
 - Skip pages that are not technical articles (news, lists of courses or software, MCQ only): set queue status "skip".
