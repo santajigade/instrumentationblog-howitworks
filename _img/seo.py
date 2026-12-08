@@ -1,6 +1,6 @@
 # Image SEO helpers for article figures (added 8 Dec 2026, Santaji asked for image search traffic).
 # Used by _img/apply.py for new figures and by _anim/img_seo_backfill.py for figures already live.
-import json, html
+import json, html, re
 SITE = 'https://www.instrumentationblog.in/'
 ORG = 'Instrumentation Blog'
 SIZES = '(max-width: 820px) 100vw, 820px'
@@ -49,4 +49,7 @@ def media_fields(alt, caption, title, pid):
     return {'alt_text': alt, 'title': alt, 'caption': caption, 'post': pid,
             'description': f'{caption} From the Instrumentation Blog article: {nodash(title)}.'}
 
-def nodash(s): return html.unescape(s).replace('\u2014', ', ').replace('\u2013', ' to ').strip()
+def nodash(s):
+    s = html.unescape(s)
+    s = re.sub(r'\s*\u2014\s*', ', ', s); s = re.sub(r'\s*\u2013\s*', ' to ', s)
+    return s.strip()
