@@ -1,0 +1,10 @@
+{
+ "slug": "temperature-measurement-hazardous-area-sensors",
+ "reason": "the entity paragraph said the system is safe if barrier Co is less than cable plus sensor capacitance, but the article table and IEC 60079-14 require Co to be at least cable C plus Ci",
+ "pairs": [
+  [
+   "If the barrier capacitance Co is less than the cable capacitance plus the sensor capacitance Ci, the system is safe.",
+   "If the barrier capacitance Co is at least equal to the cable capacitance plus the sensor capacitance Ci, the system is safe."
+  ]
+ ]
+}

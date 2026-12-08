@@ -1,0 +1,10 @@
+{
+ "slug": "dnp3-iec-60870-5-104-scada-protocol-comparison",
+ "reason": "the window size line named the 12 frame sender limit parameter W, but the article later defines W as the receiver acknowledge count (default 8); per IEC 60870-5-104 the sender limit is k = 12",
+ "pairs": [
+  [
+   "Maximum 12 unacknowledged I-frames (configurable: parameter W). Sender must pause if receiver has not acknowledged W frames.",
+   "Maximum 12 unacknowledged I-frames (configurable: parameter k). Sender must pause if receiver has not acknowledged k frames."
+  ]
+ ]
+}
