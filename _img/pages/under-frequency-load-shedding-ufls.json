@@ -1,0 +1,98 @@
+{
+ "id": 19986,
+ "slug": "under-frequency-load-shedding-ufls",
+ "mode": "elementor",
+ "title": "Under Frequency Load Shedding: 4 Vital Stages Made Easy",
+ "focus": "under frequency load shedding",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is Under Frequency Load Shedding?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why Grid Frequency Falls After a Trip",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "India's 4 Stage UFR Settings Under IEGC 2023",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Rate of Change of Frequency Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Frequency Decay Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Sizing State Load Relief",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Fixed Stage, df/dt and Adaptive Schemes",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Sequence of Events During a Generation Loss",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Islanding Schemes for Plants and Cities",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "7 Steps to Design an Under Frequency Load Shedding Scheme",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Testing and Maintaining UFR Relays",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Under Frequency Load Shedding Is Applied",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "ERPC Minutes on Automatic Load Relief",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Video: How Load Shedding Protects the Grid",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Under Frequency Load Shedding FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Power Systems\n Under Frequency Load Shedding: 4 Vital Stages Made Easy\n When a large generating unit or an import line trips, grid frequency starts falling within milliseconds. Automatic relays then disconnect planned blocks of load in stages, sacrificing a few feeders so that the rest of the grid stays alive.\n UFR Stages \r\n df/dt Relays \r\n Swing Equation \r\n IEGC 2023 \r\n Islanding \r\n Under frequency load shedding is the last automatic defence that stops a generation shortfall from turning into a blackout. This guide explains the physics, the four Indian UFR stages, df/dt relays, islanding and how to calculate how fast frequency falls.\n Hello everyone, today we are going to learn how under frequency load shedding works, why grid frequency falls after a generator trips, how UFR and df/dt relays are set and how Indian utilities plan load relief.\r\n Quick Answer\n What Is Under Frequency Load Shedding (UFLS)?\n Under frequency load shedding is an automatic protection scheme that trips planned distribution feeders in steps when grid frequency falls after a loss of generation, restoring the balance between generation and load before a blackout.\n Stage (IEGC 2023)\n Frequency\n Relief\n Stage 1\n 49.4 Hz\n 5% of peak\n Stage 2\n 49.2 Hz\n 6% of peak\n Stage 3\n 49.0 Hz\n 7% of peak\n Stage 4\n 48.8 Hz\n 7% of peak\n Total planned relief is 25% of the previous year peak demand.\n What Is Under Frequency Load Shedding?\n Under frequency load shedding, often shortened to UFLS, is an automatic protection scheme that trips selected distribution feeders in planned steps when system frequency falls below set limits after a loss of generation. By reducing demand quickly, it restores the balance between generation and load before turbines, auxiliaries and protective relays start tripping healthy machines.\n Frequency in an AC grid is a direct measure of balance. When generation exceeds load, the rotating machines speed up, and when load exceeds generation, they slow down and frequency drops.\n Image credit: NOJA Power . Photo courtesy of NOJA Power, shown here for educational reference. \r\n NOJA Power describes distribution reclosers and feeder breakers as a common place for automatic load shedding, since parts of the network can be dropped progressively instead of losing everything. Once generation again matches load, operators restore those feeders one by one.\n Advertisement \n Why Grid Frequency Falls After a Trip\n All synchronous generators on a grid store kinetic energy in their rotors, and this stored energy, called inertia, feeds the deficit in the first seconds after a trip. The bigger the inertia, the slower the fall, which is why system studies express it as the inertia constant H on a common base, as explained in the per unit system .\n Governors then raise turbine output, but they need several seconds to respond. If the frequency nadir would go below what turbines and generator excitation systems can tolerate, load must be removed first.\n 50 Hz Indian nominal frequency \n 49.90 to 50.05 Hz IEGC operating band \n 4 Default UFR stages in India \n 25 % Total relief of peak demand \n The SEL and Xcel Energy paper on faster load shedding notes that hydro units can ride through a frequency drop of about 10 percent, while steam turbines are sensitive to about 5 percent. Low frequency also makes blade resonance a real risk, so turbine makers specify strict time limits for each band.\n Do You Know?\n Inverter based solar and wind plants have no rotating mass connected to the grid, so they add no natural inertia. NOJA Power notes this is a main reason frequency protection is becoming more common on modern networks.\n India's 4 Stage UFR Settings Under IEGC 2023\n Minutes of an Eastern Regional Power Committee meeting on automatic load relief, held in July 2024, quote Regulation 29(12) of the CERC Indian Electricity Grid Code 2023. It sets four default under frequency relay stages, effective from 1 October 2023.\n Stage\n Frequency Setting\n Share of Relief\n Example Relief, ER FY 2024 25\n Stage 1\n 49.4 Hz\n 5 % of peak\n 1,383 MW\n Stage 2\n 49.2 Hz\n 6 % of peak\n 1,660 MW\n Stage 3\n 49.0 Hz\n 7 % of peak\n 1,937 MW\n Stage 4\n 48.8 Hz\n 7 % of peak\n 1,937 MW\n The same minutes record that total relief is planned at 25 percent of the previous year peak demand, split by a task force as 5, 6, 7 and 7 percent. The Eastern Region proposed a revised total of 6,917 MW, with the frequency set points unchanged.\n Each State Load Despatch Centre identifies feeders for every stage and the regional committees audit them. Feeder status usually reaches the control centre through an RTU and SCADA link , so the relief actually available can be checked in real time.\n Quick Tip\n Never put hospitals, water supply, traction or other essential loads on a UFR feeder list. Choose mixed feeders with steady demand, because a feeder that carries little load at night gives almost no relief when it trips.\n Rate of Change of Frequency Formula\n For the first moments after a trip, before governors act, the swing equation gives the initial rate of fall. The SEL paper writes it for a 60 Hz system; the same relation for any nominal frequency is shown below.\n Initial df/dt = f0 \u00d7 \u0394P \u00f7 (2 \u00d7 H) \n Time to stage \u2248 (f0 minus f stage) \u00f7 df/dt \n\u0394P = lost generation as a fraction of total, H = inertia constant in seconds\nExample:\nf0 = 50 Hz, \u0394P = 10 % = 0.10, H = 4 s, stage = 49.4 Hz\ndf/dt = 50 \u00d7 0.10 \u00f7 (2 \u00d7 4) = 5 \u00f7 8 = 0.625 Hz/s\n Time to 49.4 Hz \u2248 0.6 \u00f7 0.625 = 0.96 s \r\n This linear estimate ignores load damping and governor response, so real frequency falls a little slower and the true time is longer. It is still a useful first check on whether relay delay plus breaker time is fast enough.\n Frequency Decay Calculator\n Initial ROCOF and Time to Reach a UFR Stage\n Nominal frequency f0, Hz \n Generation lost, percent of system \n System inertia constant H, s \n UFR stage setting, Hz \n =100||h =f){o.innerText='Please enter positive values with the stage below nominal frequency';}else{var r=f*(p/100)/(2*h);var t=(f-s)/r;o.innerText='Initial ROCOF '+r.toFixed(3)+' Hz/s, stage reached in about '+t.toFixed(2)+' s';}document.getElementById('ufl-res').style.display='block';\">Calculate \r\n Result\n Initial ROCOF 0.625 Hz/s, stage reached in about 0.96 s\n Advertisement \n Second Worked Example: Sizing State Load Relief\n Suppose a state had a peak demand of 20,000 MW last year. The total relief at 25 percent is 5,000 MW, split as 1,000 MW at 49.4 Hz, 1,200 MW at 49.2 Hz and 1,400 MW each at 49.0 Hz and 48.8 Hz.\n For under frequency load shedding, feeder loads change with season and hour, so planners use measured feeder demand, not connected load, and add margin. The same diversity ideas used in maximum demand calculation apply when you estimate what a feeder really carries at peak.\n The ERPC minutes also note an interim step in which load was shifted from stages 3 and 4 to stages 1 and 2 until new feeders were identified. Early stages that really shed their share reduce the depth of every disturbance.\n Fixed Stage, df/dt and Adaptive Schemes\n Fixed Frequency Stages\n Each relay trips its feeder when frequency stays below a set point for a short delay.\n Best for: large interconnected grids\n Standard \n df/dt Relays\n Trip when frequency falls faster than a set rate below an enabling frequency.\n Best for: severe losses and low inertia periods\n Fast \n Adaptive and Wide Area\n Use measured disturbance size, PMU data or contingency tables to shed the right amount.\n Best for: islanded plants and modern grids\n Smart \n The task force recommendations recorded in the ERPC minutes describe df/dt stages enabled below 49.9 Hz, with rate settings of 0.10, 0.15 and 0.20 Hz/s. Their load quantum is tied to the largest generating station or peak import in the region, whichever is higher.\n Modern numerical relays used for under frequency load shedding combine frequency, df/dt and undervoltage blocking in one device, and many substations send the trips as IEC 61850 GOOSE messages . The SEL paper reports Xcel Energy using a default delay of 6 cycles, with 30 cycles on feeders carrying significant motor load.\n Do You Know?\n In the South Australia event of September 2016, the SEL paper reports frequency falling at about 6 Hz/s. That is far faster than a typical fixed stage scheme with time delays can follow.\n Sequence of Events During a Generation Loss\n Unit Trips Generation suddenly less than demand\n Inertia Response Rotors slow, frequency falls at initial df/dt\n Storage and Pumps Pumping load trips and storage switches to discharge\n UFR Stages Act Stages at 49.4, 49.2, 49.0 and 48.8 Hz shed feeders\n Governor Recovery Turbines raise output and frequency settles\n Restoration Operators reconnect feeders as reserves allow\n The ERPC minutes state that energy storage systems should change from charging to discharging at 49.50 Hz, and that pumping load trips before the first stage. Removing such controllable load first spares ordinary consumers.\n Islanding Schemes for Plants and Cities\n If frequency keeps falling after all under frequency load shedding stages operate, islanding schemes separate a captive power plant, or a city with its own generation, from the collapsing grid. The island must hold a close match between its own generators and selected load, which needs careful load flow analysis beforehand.\n Inside a process plant, a similar internal scheme sheds non essential drives so the captive generators survive a grid outage. Fast breakers matter here, and the choice between types is covered in ACB vs VCB vs SF6 circuit breaker ; resynchronising later follows the normal generator synchronizing procedure .\n 7 Steps to Design an Under Frequency Load Shedding Scheme\n 1\n Collect Grid Data\n Gather peak demand, largest unit size and system inertia.\n 2\n Define Stages\n Use the code settings, such as the four IEGC stages.\n 3\n Allocate Relief\n Split the required MW between stages as directed.\n 4\n Select Feeders\n Pick feeders with steady, non essential load.\n 5\n Set Relays\n Program pickup, delay and undervoltage block.\n 6\n Simulate Events\n Check the nadir for credible and severe trips.\n 7\n Audit Regularly\n Verify relay health and feeder load every season.\n Myth: Load shedding means the utility is short of power.\n Fact: Automatic UFR action is protection after a sudden trip, not planned rationing.\n Myth: One big stage is better than four small ones.\n Fact: Small staged blocks avoid over shedding and the frequency overshoot that follows.\n Myth: df/dt relays replace frequency stages.\n Fact: They work alongside fixed stages and need supervision to avoid false trips.\n Myth: Once wired, the scheme needs no attention.\n Fact: Feeder loads change, so relief must be measured and audited every season.\n Advantages of Staged Load Shedding\n Prevents a full blackout after large trips.\n Acts within a fraction of a second, without operators.\n Sheds only as much load as the disturbance needs.\n Protects turbines from damaging low frequency.\n Limitations and Challenges\n Feeder load varies, so actual relief is uncertain.\n Fixed stages can be too slow in low inertia periods.\n Rooftop solar on feeders can reduce net relief.\n Wrong settings can cause over shedding and overshoot.\n Advertisement \n Testing and Maintaining UFR Relays\n Inject a ramp of falling frequency and record pickup and trip time.\n Verify the undervoltage block and the df/dt enabling frequency.\n Confirm each relay trips the correct feeder breaker.\n Check that UFR status and trip events reach SCADA.\n Measure actual feeder load at peak and off peak hours.\n Remove essential loads that crept onto shedding feeders.\n Keep relay clocks synchronised for event analysis.\n Correct time stamps let analysts compare relay records from many substations after an under frequency load shedding event, which is why time synchronization with NTP and PTP matters for protection teams too. After the July 2012 grid disturbances in northern and eastern India, regulators pressed strongly for regular checks on UFR and df/dt healthiness.\n Quick Tip\n When a UFR operates, download the disturbance record before resetting the relay. The frequency trace, the voltage at trip and the exact time tell you whether the setting, the delay and the breaker all performed as intended.\n Where Under Frequency Load Shedding Is Applied\n National Grids\n Statewide feeder groups in every region of India.\n Captive Power Plants\n Internal shedding to keep the plant running when the grid fails.\n Island Grids\n Small systems with low inertia need fast df/dt action.\n Microgrids\n Solar and battery systems shed loads during sudden shortfalls.\n DG Backed Facilities\n Large sites shed non essential loads on generator overload.\n Even on a site supplied by a DG set, a frequency dip on a large motor start can trip sensitive loads, so the generator size must suit the largest step load. Critical control systems should still sit behind a UPS .\n ERPC Minutes on Automatic Load Relief\n PDF\n Minutes of Meeting on AUFLS, Eastern Regional Power Committee\n Official minutes covering IEGC 2023 UFR stages, load relief quantum and df/dt settings\n Video: How Load Shedding Protects the Grid\n Under Frequency Load Shedding FAQ\n What is under frequency load shedding?\n It is an automatic scheme that trips planned feeder groups when grid frequency falls below set values. It restores the balance between generation and demand after a sudden loss of generation.\n Relays act in several stages, so only the needed amount of load is removed. Feeders are restored by operators once enough generation is available again.\n What are the UFR stage settings in India?\n The Indian Electricity Grid Code 2023 lists four default stages at 49.4, 49.2, 49.0 and 48.8 Hz. These settings took effect from 1 October 2023.\n Regional power committees then plan the load relief for each stage separately. Recent planning uses a total of about 25 percent of the previous year peak demand in each region.\n Why does frequency fall when a generator trips?\n The remaining generators must supply the lost power from the kinetic energy of their rotors. As they slow down, the frequency of the whole synchronous grid falls together.\n Governors raise turbine output after a few seconds of delay. Until then, the rate of fall depends mainly on the size of the loss and the system inertia.\n What is a df/dt relay?\n It measures how fast frequency is changing rather than only its value. It can therefore trip load earlier when a very large loss causes a steep fall.\n Indian task force settings discussed by ERPC use rates such as 0.10, 0.15 and 0.20 Hz/s. These elements are enabled only when frequency is already below 49.9 Hz.\n How fast must load shedding act?\n It must act before frequency reaches limits that trip turbines or auxiliaries. Typical schemes use short relay delays of a few cycles plus breaker time.\n Our calculator shows a 10 percent loss with H of 4 seconds reaching 49.4 Hz in about one second. Slow breakers or long delays can therefore let the frequency fall too far.\n Which loads should never be on a UFR feeder?\n Hospitals, water supply, defence, traction and other essential services should stay off shedding feeders. Their sudden loss can create safety risks far worse than a short planned power cut.\n Planners instead choose mixed residential and commercial feeders with fairly steady demand. They also review the list each season as new essential connections appear on the network.\n Does rooftop solar affect load shedding?\n Yes, because a feeder with heavy solar export may carry little or even reverse power at midday. Tripping it then removes generation as well as load, and the net relief becomes small.\n Planners therefore measure net feeder flow at different hours. Some utilities move such feeders to later stages or exclude them from the list.\n Advertisement \n Related Articles\n Protective Relays Explained \n Generator Excitation System and AVR \n Generator Synchronizing Procedure \n Per Unit System in Power System \n Load Flow Analysis for"
+}

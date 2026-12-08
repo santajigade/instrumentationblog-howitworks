@@ -1,0 +1,84 @@
+{
+ "id": 18335,
+ "slug": "potentiometer-working-principle",
+ "mode": "elementor",
+ "title": "Potentiometer Working Principle: 5 Handy Types Explained",
+ "focus": "potentiometer working principle",
+ "queries": [
+  "igbt working principle",
+  "rtd working principle",
+  "rtd working principle in hindi",
+  "potentiometer working principle",
+  "differential pressure transmitter working principle"
+ ],
+ "h2s": [
+  {
+   "text": "What Is the Potentiometer Working Principle?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Potentiometer Working Principle in Divider and Rheostat Modes",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "5 Handy Types of Potentiometers",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Linear vs Logarithmic Taper",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Output and Loading Effect Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Potentiometers Are Used",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Selection and Reliability Tips",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Loaded Potentiometer Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Bourns Trimmer Primer PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How to Wire a Potentiometer Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Potentiometer Working Principle FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Electronic Components\n Potentiometer Working Principle: 5 Handy Types Explained\n A resistive track and a sliding wiper give you an adjustable voltage or resistance with nothing more than a turn of a knob.\n Voltage Divider \r\n Rheostat Mode \r\n Linear and Log Taper \r\n Trimmer \r\n A potentiometer is a three terminal variable resistor whose sliding wiper picks off a voltage between two fixed ends. It is one of the simplest ways to set a level, calibrate a circuit or sense position.\n Hello everyone, today we are going to learn the potentiometer working principle, the difference between voltage divider and rheostat modes, the common types and the loading mistake many beginners make.\r\n Quick Answer\n What Is the Working Principle of a Potentiometer?\n The potentiometer working principle is a voltage divider: a wiper slides along a resistive track and picks off a voltage in proportion to its position. The two outer terminals connect to the track ends and the middle terminal to the wiper.\n Vout = Vin \u00d7 (wiper position \u00f7 full travel) , so a 10 V supply with the wiper at mid track gives 5 V.\n Using only one end and the wiper turns it into a rheostat, a variable series resistor for small currents.\n What Is the Potentiometer Working Principle?\n The potentiometer working principle is simple, a wiper slides along a resistive track and divides the applied voltage in proportion to its position. It is the adjustable form of the voltage divider rule .\n The two outer terminals connect to the ends of the track, and the middle terminal connects to the wiper. Moving the wiper changes the resistance on each side of it.\n Image credit: Components101 \r\n Potentiometers belong to the variable family of resistor types . Common values run from 500 ohms to 1 megohm, with 10k being the most popular.\n Tracks are made from carbon, cermet, conductive plastic or wire. Bourns notes that cermet trimmers cover roughly 10 ohms to 5 megohms, while wirewound types offer long life and good conformity.\n Advertisement\n Potentiometer Working Principle in Divider and Rheostat Modes\n Input Voltage Applied across the two end terminals\n Resistive Track Voltage drops evenly along the track\n Wiper Position Picks a point on the track\n Divider Output Voltage between wiper and ground\n Rheostat Option Use only two terminals for variable resistance\n In voltage divider mode all three terminals are used, and the wiper voltage follows the wiper position. This mode is used for volume controls, set points and position sensing.\n In rheostat mode only one end and the wiper are used, so the part acts as a variable resistor in series with a load. Bourns warns that almost all load current then flows through the wiper contact.\n Exceeding the wiper current rating has caused more trimmer failures than any other design error, according to Bourns. Keep wiper current low and use rheostat mode only for small currents.\n 5 Handy Types of Potentiometers\n 1\n Rotary Potentiometer\n A shaft turns the wiper through about 270 degrees for panel controls.\n 2\n Slide Potentiometer\n A straight track for audio faders and linear position.\n 3\n Trimmer Potentiometer\n Small board mounted part adjusted once with a screwdriver.\n 4\n Multi Turn Potentiometer\n Ten or more turns for very fine adjustment.\n 5\n Digital Potentiometer\n An IC with switched resistors controlled by SPI or I2C.\n Trimmers are set during calibration and then left alone, much like the adjustments in a transmitter. Multi turn versions give better setting accuracy than single turn parts.\n Digital potentiometers remove mechanical wear completely. They are popular with microcontrollers and in circuits that use analog to digital conversion .\n Linear vs Logarithmic Taper\n Feature\n Linear Taper\n Logarithmic Taper\n Common code\n B\n A\n Resistance change\n Even along rotation\n Slow at start, fast at end\n At half rotation\n About 50 percent\n About 10 to 20 percent\n Typical use\n Set points and sensors\n Audio volume\n Reason\n Proportional control\n Matches human hearing\n Linear taper is the normal choice for instrumentation and control. Log taper suits audio because the ear responds to loudness in a logarithmic way.\n Always check the taper code on the part. Using an audio taper for a set point makes adjustment feel uneven and confusing.\n Advertisement\n Output and Loading Effect Formula\n Vout = Vin \u00d7 R2 \u00f7 (R1 + R2) \n Loaded R2 = (R2 \u00d7 RL) \u00f7 (R2 + RL) \nR1 = resistance above the wiper\nR2 = resistance below the wiper\nRL = load resistance on the wiper\nWorked example, 10k pot at mid position, Vin = 5 V:\nNo load: Vout = 5 \u00d7 5k \u00f7 10k = 2.5 V\nWith RL = 10k: Loaded R2 = (5k \u00d7 10k) \u00f7 15k = 3.33k\nVout = 5 \u00d7 3.33 \u00f7 (5 + 3.33)\n Loaded Vout = 2.0 V instead of 2.5 V \r\n A load comparable to the pot resistance pulls the output down and makes the response nonlinear. Keep the load at least ten times the pot value, or buffer the wiper.\n A voltage follower is the easiest buffer. It presents a very high input resistance, so the potentiometer working principle stays close to ideal.\n Where Potentiometers Are Used\n Set Point Adjustment\n Setting thresholds on switches and controllers.\n Calibration Trimming\n Zero and span trimmers on analog boards.\n Position Sensing\n Valve feedback and joystick positions.\n Audio Controls\n Volume, tone and balance knobs.\n Motor Speed\n Speed reference inputs for drives.\n Sensor Bridges\n Balancing arms in bridge circuits.\n Trimmers once handled zero and span adjustments in many analog transmitters. Smart transmitters now do this digitally, but trimmers remain common in simpler equipment.\n In bridges, a pot balances the arms for zero output, a technique used in the Wheatstone bridge . The drive speed input on many VFDs also expects a 10k pot.\n Selection and Reliability Tips\n Check resistance value, taper, power rating and maximum wiper current before selecting. A standard panel pot often handles only about 0.3 W.\n Contact resistance variation, called CRV, causes noise as the wiper moves. Conductive plastic tracks give smoother output for position sensing.\n Dust and vibration shorten mechanical life. Sealed or digital parts suit harsh industrial panels better.\n Understanding the potentiometer working principle also speeds up troubleshooting. A jumpy or noisy reading usually points to a worn track or dirty wiper rather than a failed circuit, and measuring end to end and wiper resistance confirms it quickly.\n Advertisement\n Loaded Potentiometer Calculator\n Wiper Output With Load\n Input voltage Vin, V \n Pot resistance, ohms \n Wiper position, percent \n Load resistance, ohms \n 1){o.innerText='Please enter valid values, position 0 to 100';}else{var r2=r*p,r1=r-r2,rl2=(r2*l)/(r2+l||1);var u=v*p,w=(r1+rl2)>0?v*rl2/(r1+rl2):0;o.innerText='Unloaded '+u.toFixed(3)+' V, loaded '+w.toFixed(3)+' V';}document.getElementById('pot-res').style.display='block';\">Calculate \r\n Wiper voltage\n Unloaded 2.500 V, loaded 2.000 V\n Increase the load resistance and watch the loaded value approach the unloaded one. That is the whole case for buffering.\n Advantages\n Simple and low cost.\n No power supply needed for the part itself.\n Intuitive manual adjustment.\n Works as divider or rheostat.\n Limitations\n Mechanical wear and wiper noise.\n Loading changes output.\n Limited wiper current.\n Sensitive to dust and vibration.\n Bourns Trimmer Primer PDF\n PDF\n Trimpot Trimmer Primer\n Bourns guide to potentiometer modes, materials, resolution and wiper current\n How to Wire a Potentiometer Video\n Advertisement\n Potentiometer Working Principle FAQ\n What is the potentiometer working principle?\n A wiper slides along a resistive track and divides the applied voltage by its position.\n What is the middle pin?\n It is the wiper, which gives the variable output.\n What is rheostat mode?\n Using only one end and the wiper so the part acts as a variable resistor.\n What does B taper mean?\n B usually marks a linear taper.\n Why does my output drop with a load?\n The load resistance appears in parallel with part of the track.\n What is a trimmer?\n A small board mounted pot adjusted during calibration.\n What is a digital potentiometer?\n An IC that switches internal resistors under digital control.\n Related Articles\n Voltage Divider Rule Explained \n Resistor Types Explained \n What Is Resistance \n Basics of Ohms Law \n Resistor Color Code Guide \n External References\n Trimmer Primer, Bourns \n Potentiometer Pinout and Specs, Components101 \n Potentiometer, Wikipedia \n Trimmer, Wikipedia \n What We Learn Today\n A wiper divides the track voltage in proportion to its position.\n Divider mode uses three terminals, rheostat mode uses two and loads the wiper.\n Keep the load much larger than the pot value or add a buffer.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

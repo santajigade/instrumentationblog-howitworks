@@ -1,0 +1,73 @@
+{
+ "id": 18405,
+ "slug": "step-and-touch-voltage-ieee-80",
+ "mode": "elementor",
+ "title": "Step and Touch Voltage: 3 Lifesaving Checks From IEEE 80",
+ "focus": "step and touch voltage",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is Step and Touch Voltage?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "3 Lifesaving Checks in Earthing Design",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "IEEE 80 Tolerable Limit Formulas",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why Touch Voltage Usually Governs",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Methods to Reduce Touch and Step Hazards",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Typical Surface Materials Compared",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Tolerable Touch and Step Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Touch and Step Potential Testing Note",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Substation Grounding Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Earth Fault Safety Questions",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Electrical Safety & Standards\n Step and Touch Voltage: 3 Lifesaving Checks From IEEE 80\n During an earth fault, the ground itself becomes energized, and a person standing or touching nearby can bridge a dangerous voltage.\n Ground Potential Rise \r\n IEEE 80 \r\n Crushed Rock Layer \r\n Earth Grid Design \r\n Step and touch voltage are the potential differences a person can experience across the feet or between hand and feet during an earth fault. Keeping both below tolerable limits is the core goal of substation earthing design.\n Hello everyone, today we are going to understand step and touch voltage, how IEEE 80 sets safe limits, and how an earth grid and a surface layer keep people safe during faults.\r\n Quick Answer\n What Is Step and Touch Voltage in IEEE 80?\n Step and touch voltage are the potential differences a person can bridge during an earth fault: touch voltage between a grounded structure and the feet, step voltage between two points 1 m apart on the ground.\n E touch70 = (1000 + 1.5 \u00d7 Cs \u00d7 \u03c1s) \u00d7 0.157 \u00f7 \u221ats \n Example: bare soil 100 \u03a9\u00b7m, Cs = 1, ts = 0.5 s gives a 255 V touch limit and 355 V step limit. Crushed rock at 3000 \u03a9\u00b7m raises the touch limit to about 921 V.\n What Is Step and Touch Voltage?\n Step and touch voltage describe the dangerous voltages a person can bridge when fault current flows into the earth near equipment. They are central to earthing in industrial plants and substations.\n Touch voltage is the difference between a grounded metal structure a person touches and the ground under their feet. Step voltage is the difference between two points on the ground one metre apart, spanned by a stride.\n Image credit: EEPower \r\n Fault current flowing into soil raises the potential of the earth grid above remote earth. This rise, called ground potential rise or GPR, spreads out as a voltage gradient across the surface.\n The steeper the gradient, the higher the shock risk. Our guide on electrical shock explains why even short currents through the body can be fatal.\n Advertisement\n 3 Lifesaving Checks in Earthing Design\n 1\n Ground Potential Rise\n Grid resistance multiplied by fault current into earth.\n 2\n Touch Voltage Check\n Worst touch voltage must stay below the tolerable limit.\n 3\n Step Voltage Check\n Worst step voltage at the grid edge must stay below its limit.\n GPR depends on grid resistance, found with methods from earthing resistance calculation , and on the part of fault current returning through soil.\n If GPR is already below the tolerable touch limit, the design is safe with little extra analysis. Otherwise the detailed touch and step values must be calculated or simulated.\n IEEE 80 Tolerable Limit Formulas\n E touch70 = (1000 + 1.5 \u00d7 Cs \u00d7 \u03c1s) \u00d7 0.157 \u00f7 \u221ats \n E step70 = (1000 + 6 \u00d7 Cs \u00d7 \u03c1s) \u00d7 0.157 \u00f7 \u221ats \n1000 \u03a9 = body resistance, 0.157 = factor for a 70 kg person\n\u03c1s = surface resistivity, Cs = surface layer factor, ts = fault time\nExample, bare soil 100 \u03a9\u00b7m, Cs = 1, ts = 0.5 s:\nTouch = (1000 + 150) \u00d7 0.157 \u00f7 0.707 = 255 V\nStep = (1000 + 600) \u00d7 0.157 \u00f7 0.707 = 355 V\nWith crushed rock 3000 \u03a9\u00b7m, Cs about 0.7:\n Touch = (1000 + 3150) \u00d7 0.157 \u00f7 0.707 \u2248 921 V \r\n For a 50 kg person, IEEE 80 uses 0.116 instead of 0.157, giving lower and more conservative limits. Many utilities design to the 50 kg case for public areas.\n The example shows why a crushed rock layer is so effective. It raises the tolerable touch limit several times by adding resistance in series with the feet.\n Why Touch Voltage Usually Governs\n Fault Current Flows into the earth grid\n Grid Potential Rises by GPR above remote earth\n Surface Gradient Voltage falls with distance\n Person Touches Hand at grid potential, feet at surface potential\n Body Current Must stay below the tolerable limit\n The touch limit is lower than the step limit because current flows through the heart from hand to feet. The step path from foot to foot is less dangerous.\n Touch voltage is usually highest at the corners of the grid and at fences. Fences need special care because people outside the substation can touch them.\n Short fault clearing time also helps, because tolerable voltage rises as time falls. This links earthing to fast protection and short circuit current studies.\n Advertisement\n Methods to Reduce Touch and Step Hazards\n Denser Earth Grid\n Closer conductor spacing flattens surface gradients.\n Crushed Rock Layer\n High resistivity surface raises tolerable limits.\n Ground Rods\n Deep rods reach lower resistivity soil.\n Fence Grounding\n Bond fences and add an outer ring conductor.\n Faster Clearing\n Shorter fault time raises allowed voltage.\n Equipotential Mats\n Operator mats at switch handles.\n Conductor size for the grid is chosen for fault current and duration, as in earth conductor size calculation . The layout then controls step and touch values.\n Neutral earthing also affects fault current magnitude. Our article on neutral grounding resistor sizing shows how resistance earthing limits earth fault current.\n Typical Surface Materials Compared\n Surface Material\n Approximate Resistivity\n Effect on Touch Limit\n Wet soil\n About 50 to 200 \u03a9\u00b7m\n Low limit\n Dry gravel\n About 1000 to 3000 \u03a9\u00b7m\n Much higher limit\n Clean crushed rock\n About 3000 \u03a9\u00b7m or more\n High limit\n Asphalt\n Very high when dry\n Very high limit\n Resistivity of surface materials varies with moisture and contamination. Use tested values for the actual material and assume wet conditions for design.\n Keep the crushed rock layer clean and free of weeds. Soil mixing into the stones lowers resistivity and weakens protection over time.\n Tolerable Touch and Step Calculator\n IEEE 80 Limits\n Surface resistivity \u03c1s, \u03a9\u00b7m \n Surface layer factor Cs \n Fault duration ts, s \n Body factor, 0.157 for 70 kg or 0.116 for 50 kg \n Calculate \r\n Tolerable limits\n Touch 255 V, step 355 V\n Compare these limits with calculated or measured touch and step values from the grid study. The design passes only when actual values stay below both limits.\n Good Practice\n Design to the 50 kg case in public areas.\n Use crushed rock over the whole yard.\n Bond fences and add outer ring conductors.\n Test earth grids periodically.\n Common Oversights\n Ignoring fence touch voltage.\n Using dry soil values for design.\n Forgetting transferred potentials on cables.\n Letting the rock layer become contaminated.\n Advertisement\n Touch and Step Potential Testing Note\n PDF\n Touch and Step Potential Testing\n AEMC application note on measuring touch and step potentials in the field\n Substation Grounding Video\n Earth Fault Safety Questions\n What is step and touch voltage?\n The voltages a person can bridge across the feet or from hand to feet during an earth fault.\n Which is more dangerous?\n Touch voltage, because current passes through the chest.\n What is GPR?\n Ground potential rise, the grid voltage above remote earth during a fault.\n Why use crushed rock?\n Its high resistivity raises the tolerable touch and step limits.\n What body weight does IEEE 80 use?\n Either 50 kg or 70 kg, with 50 kg being more conservative.\n Does faster clearing help?\n Yes, tolerable voltage rises as fault duration falls.\n Can touch voltage be measured?\n Yes, with injection test equipment as described in field test guides.\n Advertisement\n Related Articles\n Earthing Resistance Calculation \n Earth Conductor Size Calculation \n TN, TT and IT Earthing Systems \n Grounding Techniques Explained \n Electrical Shock Causes and Prevention \n External References\n Tolerable Limits in Substation Grounding, EEPower \n Touch and Step Potential Testing, AEMC \n Touch and Step Voltage Calculations, EasyPower \n Earth Potential Rise, Wikipedia \n What We Learn Today\n Fault current raises ground potential and creates dangerous surface gradients.\n IEEE 80 limits depend on body weight, surface resistivity and fault duration.\n Dense grids, crushed rock and fast clearing keep people safe.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}
