@@ -1,0 +1,75 @@
+{
+ "id": 19019,
+ "slug": "override-control-selector-dcs",
+ "mode": "elementor",
+ "title": "Override Control: 5 Essential Steps for Best Selector Design",
+ "focus": "override control",
+ "queries": [
+  "what is a dcs control system"
+ ],
+ "h2s": [
+  {
+   "text": "What Is Override Control?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "High and Low Select in Override Control",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Typical Override Control Examples",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Integral Windup in Override Control",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Selector Logic Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Selector Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "5 Essential Override Control Design Steps",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External Reset Feedback PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Introduction to Selector Overrides Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Override Control FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "DCS\n Override Control: 5 Essential Steps for Best Selector Design\n A pump or compressor must meet its production target, yet it must never cross a pressure or temperature limit. Selector based strategies let a second controller take over smoothly whenever a constraint gets close, then hand control back.\n Low Select \r\n High Select \r\n External Reset \r\n Override Control \r\n Many loops have one normal goal and one or more limits that must never be crossed. Selectors in the DCS pick whichever controller output is safest and hand control back when the limit clears.\n Hello everyone, today we are going to learn how override control works with high and low selectors, why the unselected controller winds up and how external reset feedback keeps the switchover bumpless.\r\n Quick Answer\n What Is Override Control in a DCS?\n Override control is a strategy in which two or more controllers share one final element, and a high or low selector passes only one output to the valve or drive. The normal controller runs most of the time, and a constraint controller takes over when a limit is approached.\n Selector\n Passes\n Typical use\n Low select\n Smallest output\n Limit maximum pressure or load\n High select\n Largest output\n Keep a minimum flow or level\n Median select\n Middle of three\n Redundant transmitters\n External reset feedback prevents windup of the unselected controller.\n What Is Override Control?\n Override control is a strategy in which two or more controllers share one final element, and a high or low selector passes only one of their outputs to the valve or drive. The normal controller runs most of the time, while a constraint controller takes over when a limit is approached, extending ideas from PID controller types .\n This article covers process selectors, not the bypass of safety signals. For that other meaning of the word, read safety signal override explained .\n Image credit: Control.com \r\n Control.com calls this soft override, because the constraint controller acts gradually through PID action instead of a hard trip. The shutdown system still remains as the last layer.\n Advertisement\n High and Low Select in Override Control\n Control.com explains that a high select function outputs the greatest of its inputs, and a low select outputs the least. The choice depends on which direction makes the process safer.\n Low Select\n Passes the smallest output.\n Best for: limit maximum pressure or load\n LS \n High Select\n Passes the largest output.\n Best for: keep a minimum flow or level\n HS \n Median Select\n Passes the middle of three inputs.\n Best for: redundant transmitters\n MS \n Think about the fail position of the valve before choosing the selector. A fail closed valve and a fail open valve can need opposite selectors for the same constraint, much like the direction logic in cascade control .\n Typical Override Control Examples\n Pump Protection\n A flow controller normally drives the pump, while a pressure controller takes over near a pressure limit.\n Compressor Limits\n Speed is limited by discharge pressure or motor current.\n Boiler Firing\n Fuel demand is limited by available combustion air.\n Furnace Tubes\n Firing is cut back when tube skin temperature rises.\n Compressor systems use selectors heavily, along with the anti surge loop covered in compressor anti surge controller . The DCS usually builds these schemes from standard blocks, see DCS function block programming .\n Integral Windup in Override Control\n Control.com points out the main problem: the deselected controller still sees an error, so its integral action keeps ramping toward 0 or 100 percent. When the process later needs it, that controller takes a long time to unwind and respond.\n Control.com lists three fixes: disable integral action in the unselected controller, feed the selected output back as external reset, or use back calculation. External reset feedback is the classic and cleanest method.\n Selector Chooses the lowest output\n Feedback Selected output returns to each PID\n Reset Input Integral tracks the real valve signal\n Ready Idle controller sits one gain step away\n Bumpless Takeover happens without a jump\n F. G. Shinskey explains that with external reset, each controller output equals its proportional term plus the filtered selected output. The idle controller therefore stays close to the active signal and can take over quickly, which also matters when you tune PID controllers .\n Advertisement\n Selector Logic Formula\n Low select output = minimum of (Output A, Output B) \n High select output = maximum of (Output A, Output B) \nExample, low select protecting a pump:\nFlow controller output A = 72.0 percent\nPressure limit controller output B = 58.0 percent\n Selected output = 58.0 percent, pressure controller B in control \r\n In override control the selector simply compares numbers, so both outputs must use the same range and direction. Mixing a reverse acting output with a direct acting one is a common commissioning error.\n Selector Calculator\n Low or High Select Demo\n Controller A output, percent \n Controller B output, percent \n Selector type, 1 low or 2 high \n 100||b 100||(s!==1&&s!==2)){o.innerText='Please enter outputs from 0 to 100 and selector 1 or 2';}else{var v=s===1?Math.min(a,b):Math.max(a,b),w=a===b?'both equal, controller A kept':(v===a?'controller A in control':'controller B in control');o.innerText=(s===1?'Low':'High')+' select output '+v.toFixed(1)+' percent, '+w;}document.getElementById('ovc-res').style.display='block';\">Calculate \r\n Result\n Low select output 58.0 percent, controller B in control\n Try raising output B above output A to see the normal controller regain control. Then switch to high select to see the opposite behaviour.\n Advertisement\n 5 Essential Override Control Design Steps\n 1\n List Constraints\n Identify every limit that can bind the process.\n 2\n Pick the Selector\n Choose low or high based on the safe direction.\n 3\n Match Actions\n Align ranges and control actions of all controllers.\n 4\n Add External Reset\n Feed the selected output back to each PID.\n 5\n Test Takeover\n Simulate each limit and check for bumps.\n Tune each controller separately while the others are held, then test the switchover as a whole. Our guide on how to tune a PID controller covers the basics.\n Advantages\n Keeps the plant running near limits.\n Smooth takeover without trips.\n Uses standard DCS blocks.\n Protects equipment continuously.\n Limitations\n Integral windup if reset is not handled.\n Harder to troubleshoot for operators.\n Needs careful direction and range checks.\n Not a substitute for a safety system.\n Show operators which controller is in control on the faceplate. Selectors are one of many DCS control strategies used in a distributed control system .\n External Reset Feedback PDF\n PDF\n The Power of External Reset Feedback\n F. G. Shinskey, ControlGlobal via Emerson Exchange 365\n Introduction to Selector Overrides Video\n Advertisement\n Override Control FAQ\n What is override control?\n It is a scheme where several controllers share one valve through a high or low selector. A constraint controller takes over only when a limit is approached.\n Is this the same as a safety override?\n No, this is a normal process control strategy using selectors. A safety override means bypassing a protective signal, which is a separate and controlled activity.\n When do I use a low select?\n Use a low select when a smaller output is the safer direction, such as limiting pressure. The least of the controller outputs reaches the final element.\n Why does integral windup occur?\n The unselected controller still sees an error, so its integral term keeps ramping. It then responds slowly when the selector finally hands control back to it.\n What is external reset feedback?\n The selected output is fed back into the integral path of every controller. Idle controllers then track the real valve signal and take over without a bump.\n Can I simply disable integral action?\n Control.com lists it as one fix, but the controller then works with proportional action only. External reset or back calculation usually gives better results.\n Does it replace a trip system?\n No, soft overrides reduce the chance of reaching trip limits but do not replace them. Independent, certified safety systems must still protect the plant and its people.\n Related Articles\n What Is Cascade Control \n DCS Control Strategies \n PID Controller Types Explained \n Compressor Anti Surge Controller \n Safety Signal Override Explained \n External References\n The Power of External Reset Feedback, F. G. Shinskey \n Limit, Selector and Override Controls, Control.com \n Integral Windup, Wikipedia \n What We Learn Today\n Override control lets a constraint controller take over through a selector.\n Low select passes the least output and high select the greatest.\n External reset feedback prevents windup and gives bumpless takeover.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

@@ -1,0 +1,64 @@
+{
+ "id": 16979,
+ "slug": "capacitor-working-principle",
+ "mode": "elementor",
+ "title": "Capacitor Working Principle: Charging, Discharging and Energy Storage",
+ "focus": "Capacitor Working Principle",
+ "queries": [
+  "igbt working principle",
+  "rtd working principle",
+  "rtd working principle in hindi",
+  "potentiometer working principle",
+  "differential pressure transmitter working principle"
+ ],
+ "h2s": [
+  {
+   "text": "How a Capacitor Works",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Charging and Discharging Equations",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "RC Time Constant: Voltage at Each Time Step",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Energy Stored and Capacitive Reactance",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "RC Time Constant and Charging Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Capacitors Are Used: 6 Key Applications",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Capacitor Types and Where to Use Each",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Watch: Capacitors Explained -- Charging, Discharging and RC Time Constant",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Capacitor Working Principle Questions",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 1,
+ "text": "Electronics\n Capacitor Working Principle: Charging, Discharging and Energy Storage\n A capacitor stores electrical energy in an electric field between two conducting plates separated by a dielectric.\n It charges and discharges exponentially, at a rate determined entirely by \u03c4 = RC -- the time constant.\n This guide covers the physical working principle, the RC time constant, the charging and discharging equations, energy storage, and key applications -- with an interactive RC calculator.\n RC Time Constant \r\n Charging Equation \r\n Energy Storage \r\n Capacitive Reactance \r\n When voltage is first applied to an uncharged capacitor, current flows at its maximum value. As the capacitor charges, the current falls and the voltage rises -- both following exponential curves -- until the capacitor reaches supply voltage and current drops to zero.\n Quick Answer\n What Is the Working Principle of a Capacitor?\n The capacitor working principle is charge separation: two plates separated by a dielectric store energy in the electric field between them. It charges and discharges exponentially at a rate set by the time constant \u03c4 = RC .\n After 1\u03c4 the voltage reaches 63.2% of supply, and after 5\u03c4 it reaches 99.3%, treated as fully charged.\n Energy stored is E = \u00bd \u00d7 C \u00d7 V\u00b2 , so 470 \u00b5F at 400 V stores 37.6 joules.\n How a Capacitor Works\n Two parallel metal plates face each other with an insulating dielectric between them.\n When connected to a DC supply, electrons accumulate on the negative plate and leave the positive plate. This charge separation creates an electric field across the dielectric -- energy is stored in that field, not in the plates themselves.\n The capacitor cannot sustain current indefinitely -- as charge builds up, the plate voltage opposes further charging.\n Current falls as plate voltage approaches supply voltage. At full charge, current is zero. A fully charged capacitor behaves as an open circuit to DC.\n In AC circuits, the capacitor continuously charges and discharges as the voltage alternates. It passes AC but blocks DC. The capacitance fundamentals guide covers the plate geometry and dielectric constant in detail.\n Q = CV\n Charge stored equals capacitance \u00d7 voltage\n \u03c4 = RC\n Time constant -- seconds when R in ohms, C in farads\n 63.2%\n Voltage reached after exactly 1 time constant (1\u03c4)\n 5\u03c4\n Time constants needed to reach 99.3% -- considered fully charged\n Advertisement \n Charging and Discharging Equations\n Charging (capacitor initially at 0V, supply = Vs)\n V(t) = Vs \u00d7 (1 \u2212 e \u2212t/\u03c4 )\n V(t) = voltage across capacitor at time t (V)\n Vs = supply voltage (V)\n \u03c4 = RC time constant = R \u00d7 C (seconds)\n e = Euler's number \u2248 2.718\n Current during charging: I(t) = (Vs / R) \u00d7 e \u2212t/\u03c4 -- starts at maximum, falls to zero\r\n Discharging (capacitor initially charged to V\u2080)\n V(t) = V\u2080 \u00d7 e \u2212t/\u03c4 \n V\u2080 = initial capacitor voltage (V) at the start of discharge\n \u03c4 = RC time constant for the discharge path\n Current during discharge: I(t) = \u2212(V\u2080 / R) \u00d7 e \u2212t/\u03c4 -- negative because current reverses\n Both voltage and current decay exponentially to zero\r\n RC Time Constant: Voltage at Each Time Step\n The table below shows what percentage of the supply voltage the capacitor reaches at each time constant. These values are the same for every RC circuit regardless of the actual values of R and C -- only the absolute time scale changes.\n Time\n Charging progress\n % Charged\n % Remaining\n 0\u03c4\n 0%\n 100%\n 1\u03c4\n 63.2%\n 36.8%\n 2\u03c4\n 86.5%\n 13.5%\n 3\u03c4\n 95.0%\n 5.0%\n 4\u03c4\n 98.2%\n 1.8%\n 5\u03c4\n 99.3%\n 0.7%\n The same percentages apply during discharging -- but reversed. At 1\u03c4, the capacitor still holds 36.8% of its original voltage. At 5\u03c4 it has discharged to 0.7% -- effectively zero for most practical purposes. This is why engineers use 5\u03c4 as the practical definition of \"fully charged\" or \"fully discharged.\"\n Advertisement \n Energy Stored and Capacitive Reactance\n Energy Stored in a Capacitor\n E = \u00bd \u00d7 C \u00d7 V\u00b2\n E = energy stored (joules)\n C = capacitance (farads)\n V = voltage across the capacitor (V)\n Example: 470 \u00b5F at 400V stores: E = 0.5 \u00d7 470\u00d710\u207b\u2076 \u00d7 400\u00b2 = 37.6 joules \n This is why large electrolytic capacitors in power supplies must be discharged before service.\r\n Capacitive Reactance (AC Circuits)\n X c = 1 / (2\u03c0 \u00d7 f \u00d7 C)\n Xc = capacitive reactance (ohms) -- the impedance a capacitor presents to AC\n f = frequency (Hz)\n C = capacitance (farads)\n Xc falls as frequency rises -- a capacitor passes high frequency signals and blocks low frequency ones.\n Example: 100 nF at 50 Hz: Xc = 31,831 \u03a9. At 10,000 Hz: Xc = 159 \u03a9.\r\n The frequency dependent behaviour of capacitors is the basis of all filter circuits. A bypass or decoupling capacitor works because it presents very low impedance to high frequency noise (making it look like a short circuit to noise) while presenting high impedance to the DC supply voltage it is protecting. See the decoupling capacitors guide for practical PCB application.\n RC Time Constant and Charging Calculator\n RC Charging and Discharging Calculator\n Voltage, current, energy and time constant for any RC circuit\n Mode \r\n Charging (V starts at 0) \r\n Discharging (V starts at V\u2080) \r\n Capacitive Reactance (Xc) \r\n Resistance R (\u03a9) \n Capacitance C (\u00b5F) \n Supply / Initial Voltage (V) \n Time t (seconds) or Frequency (Hz for Xc) \n Calculate \r\n -\n -\n Where Capacitors Are Used: 6 Key Applications\n Power Supply Filtering\n Large electrolytic capacitors smooth the ripple voltage after a rectifier. They charge on voltage peaks and discharge between peaks, keeping the output voltage stable. See capacitor bank sizing for the reactive power version of this concept.\n Signal Coupling and Decoupling\n A series capacitor passes the AC component of a signal while blocking DC bias. A shunt capacitor bypasses high frequency noise to ground while leaving the DC supply undisturbed. See the decoupling capacitor guide .\n RC Timing Circuits\n The predictable \u03c4 = RC time constant makes capacitors the basis of timing in oscillators, monostable circuits, and PWM generators. Changing R or C changes the timing without redesigning the circuit.\n Power Factor Correction\n Capacitor banks supply reactive power locally to inductive loads, reducing apparent power demand. See the full capacitor bank sizing guide for the kVAR calculation method.\n Sensor Signal Conditioning\n Capacitors in signal conditioning circuits filter noise from sensor outputs. A low pass RC filter passes slow process signals and attenuates high frequency electrical interference from cables and motor drives.\n Energy Storage and Flash\n Large capacitor banks store energy for pulsed applications -- camera flash units, defibrillators, and laser pulse generators. They charge slowly through a high value resistor and discharge rapidly through a low resistance path. The formula E = \u00bdCV\u00b2 governs the stored energy.\n Capacitor Types and Where to Use Each\n Type\n Typical Range\n Key Characteristics\n Best Use\n Electrolytic (aluminium)\n 1 \u00b5F to 100,000 \u00b5F\n Polarised, high capacitance, high ESR. Fails if reverse biased or voltage exceeded.\n Power supply filtering, bulk decoupling\n Ceramic (MLCC)\n 1 pF to 100 \u00b5F\n Non polarised, very low ESR, tiny SMD sizes. Capacitance varies with voltage and temperature.\n High frequency decoupling, bypass caps on PCBs\n Tantalum\n 0.1 \u00b5F to 1000 \u00b5F\n Polarised, very stable, low leakage, can fail explosively if reverse biased or overcurrent.\n Precision timing, portable devices\n Film (polyester, polypropylene)\n 1 nF to 100 \u00b5F\n Non polarised, excellent stability, low loss, low temperature coefficient.\n Audio circuits, RF filters, motor capacitors\n Supercapacitor (EDLC)\n 1 F to thousands of F\n Very high capacitance, low voltage (2.7V max per cell), very high cycle life.\n Energy harvesting, UPS bridging, backup power\n For a detailed comparison of all capacitor types and construction materials, see the capacitor types guide and the PCB design rules for placement and derating guidelines.\n Watch: Capacitors Explained -- Charging, Discharging and RC Time Constant\n Advertisement \n Capacitor Working Principle Questions\n Why does a capacitor block DC but pass AC?\n At DC, the capacitor charges to supply voltage and current drops to zero (open circuit). With AC, voltage continuously reverses so the capacitor never fully charges and current always flows.\n What does the RC time constant tell you?\n It tells you how fast the circuit charges or discharges. After 1\u03c4, the capacitor reaches 63.2% of target voltage. After 5\u03c4 it is considered fully charged or discharged (99.3%).\n What happens if you exceed a capacitor's voltage rating?\n The dielectric breaks down and the capacitor fails -- often explosively in electrolytic types. Always derate to 80% of the voltage rating. See the Ohm's Law guide for series voltage sharing.\n How do I discharge a capacitor safely?\n Connect a resistor (not a wire) across the terminals to limit discharge current. Never short a charged capacitor -- discharge current can be thousands of amps.\n Why is energy stored in a capacitor equal to half CV\u00b2?\n Charging starts at zero volts and rises to V. The average voltage during charging is V/2, so energy = CV \u00d7 V/2 = \u00bdCV\u00b2.\n You May Also Like\n Capacitor Types Explained: Electrolytic, Ceramic, Tantalum and Film\n Now that you understand how a capacitor charges and discharges, this companion article covers every major capacitor construction type and which to choose for your application.\n Read Full Article \u2192 \r\n External References\n RC Charging Circuit and Time Constant -- Electronics Tutorials \n Discharging a Capacitor: Formula and Graphs -- Electrical4U \n Advertisement \n What We Learn Today\n Charging: V(t) = Vs \u00d7 (1 \u2212 e^(\u2212t/\u03c4)) -- voltage rises exponentially, current falls\n Discharging: V(t) = V\u2080 \u00d7 e^(\u2212t/\u03c4) -- both voltage and current decay exponentially\n Time constant \u03c4 = RC -- at 1\u03c4 the capacitor reaches 63.2%; at 5\u03c4 it is practically fully charged\n Energy stored: E = \u00bdCV\u00b2 -- doubles with voltage, so voltage rating matters critically\n Capacitive reactance Xc = 1/(2\u03c0fC) -- falls as frequency rises; capacitors pass AC, block DC\n A fully charged capacitor is an open circuit to DC -- current only flows during the charging transient\n Advertisement \n \u201cA capacitor does not store charge -- it stores energy in the electric field. The charge on the plates is the means; the field between them is the end.\u201d\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

@@ -1,0 +1,68 @@
+{
+ "id": 15805,
+ "slug": "internet-protocols-explained",
+ "mode": "elementor",
+ "title": "Internet Protocols Explained: HTTP, HTTPS, TCP, UDP, WebSocket, SMTP, and FTP",
+ "focus": "Internet Protocols",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "Where Each Protocol Fits: Application vs Transport Layer",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "1. HTTP (Hypertext Transfer Protocol)",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "2. HTTPS (Hypertext Transfer Protocol Secure)",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "3. WebSocket",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "4. TCP (Transmission Control Protocol)",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "5. UDP (User Datagram Protocol)",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "6. SMTP (Simple Mail Transfer Protocol)",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "7. FTP (File Transfer Protocol)",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Watch: Every Network Protocol Simply Explained",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "FAQs on Internet Protocols",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 6,
+ "text": "Communication\n Internet Protocols Explained: HTTP, HTTPS, TCP, UDP, WebSocket, SMTP, and FTP\n Every website load, email, video call, and file upload runs on a small set of internet protocols quietly agreeing on how data should move. Understanding what each one actually does, and where it fits, makes the rest of networking click into place.\n 7 Core Protocols \r\n Port Numbers \r\n TCP Handshake \r\n Internet protocols are the agreed rules that let a browser in one country and a server in another understand each other perfectly, every single time, without either side ever meeting.\n From browsing websites to sending emails and streaming video, countless daily activities depend on internet protocols working correctly in the background. These protocols are what actually ensure data travels efficiently and securely across networks.\n This guide covers all seven of the most common internet protocols, HTTP, HTTPS, WebSocket, TCP, UDP, SMTP, and FTP, explaining what each one does, the port numbers and handshakes behind them, and how they differ from each other.\n Quick Answer\n What Are the Main Internet Protocols and Their Ports?\n Internet protocols are the agreed rules that move data across networks. Application protocols define what data means, while TCP and UDP at the transport layer move it.\n Protocol\n Default port\n Transport\n HTTP\n 80\n TCP\n HTTPS\n 443\n TCP\n SMTP\n 25, 587\n TCP\n FTP\n 21 control, 20 data\n TCP\n WebSocket\n 80 ws, 443 wss\n TCP\n Where Each Protocol Fits: Application vs Transport Layer\n Internet protocols split across two main layers of the TCP/IP model. HTTP, HTTPS, WebSocket, SMTP, and FTP all operate at the application layer, defining what the data means. TCP and UDP operate at the transport layer underneath them, defining how that data actually gets moved. Seeing where each of these internet protocols sits in the stack makes the rest of this guide much easier to follow.\n Protocol\n Layer\n Default Port(s)\n Transport Used\n HTTP\n Application\n 80\n TCP\n HTTPS\n Application\n 443\n TCP\n WebSocket\n Application\n 80 (ws), 443 (wss)\n TCP\n SMTP\n Application\n 25, 587 (submission)\n TCP\n FTP\n Application\n 21 (control), 20 (data)\n TCP\n TCP\n Transport\n N/A, carries other protocols\n N/A\n UDP\n Transport\n N/A, carries other protocols\n N/A\n Advertisement \r\n Advertisement \r\n 1. HTTP (Hypertext Transfer Protocol)\n HTTP is a foundational protocol for data communication on the World Wide Web. It operates as a simple request response protocol, typically running over TCP.\n HTTP defines how clients, like web browsers, send messages to servers and how servers respond. Both request and response headers are in ASCII format, while the message body often follows a MIME like structure.\n A typical HTTP request includes a method such as GET, POST, PUT, or DELETE, a target URL, and a set of headers. The server replies with a status code, such as 200 for success, 404 for not found, or 500 for a server error, along with its own headers and the requested content.\n This straightforward request and response model was a key factor in the early success of the web, making development and deployment remarkably simple and direct.\n 2. HTTPS (Hypertext Transfer Protocol Secure)\n HTTPS is the secure version of HTTP. It provides a secure channel over an insecure network by adding a layer of encryption and authentication on top of HTTP.\n This security is primarily achieved through SSL (Secure Sockets Layer) or its modern successor, TLS (Transport Layer Security). HTTPS operates on a different default port than HTTP, port 443 instead of port 80, and includes an encryption and authentication layer between HTTP and TCP.\n Before any HTTP data flows, the client and server perform a TLS handshake: the client sends supported cipher suites, the server responds with its certificate and chosen cipher, and both sides derive a shared session key used to encrypt everything that follows.\n This system ensures data integrity and confidentiality, making HTTPS the standard for sensitive communications such as online banking and online retail transactions.\n 3. WebSocket\n WebSocket is an independent protocol built on top of TCP, designed for full duplex communication over a single TCP connection.\n It establishes a connection through an HTTP/1.1 101 Switching Protocols handshake. The browser initiates this handshake and the server responds, upgrading the ordinary HTTP connection into a persistent WebSocket connection.\n Once established, the WebSocket connection allows for continuous, bidirectional communication between a client and a server without the overhead of repeated HTTP requests. This makes it ideal for real time applications like chat applications, online gaming, and live data feeds, where continuous data exchange is crucial.\n Advertisement \r\n Advertisement \r\n 4. TCP (Transmission Control Protocol)\n TCP is a core protocol of the internet protocol suite, designed to provide reliable, ordered, and error checked delivery of a stream of bytes between applications running on hosts across an unreliable network.\n TCP achieves this reliability through sequence numbers, acknowledgments, retransmission of lost packets, and flow control. It is connection oriented, meaning a connection must be established between sender and receiver before any data can be exchanged.\n 1\n SYN\n The client sends a SYN (synchronize) packet to the server, proposing to start a connection and announcing its initial sequence number.\n 2\n SYN-ACK\n The server responds with a SYN ACK packet, acknowledging the client's sequence number and proposing its own.\n 3\n ACK\n The client sends a final ACK packet back, and the connection is now fully established in both directions, ready to carry data.\n This three way handshake is what makes TCP suitable for applications where data integrity and guaranteed delivery are paramount, such as web browsing over HTTP and HTTPS, email over SMTP, and file transfers over FTP.\n 5. UDP (User Datagram Protocol)\n UDP is a connectionless, unreliable, datagram based transport protocol. Unlike TCP, UDP prioritizes speed and efficiency over reliability.\n It does not establish a connection before sending data, and it does not guarantee delivery, order, or error checking of packets. There is no handshake, no acknowledgment, and no retransmission of lost data.\n TCP is a phone call where both sides confirm every sentence was heard. UDP is a radio broadcast, sent once, with no confirmation anyone caught it. Which one you want depends entirely on whether a missed word matters more than a delayed one.\n Key Insight\n This tradeoff makes UDP suitable for applications where real time performance is critical and occasional data loss is acceptable, such as streaming video, online gaming, and Voice over IP (VoIP).\n TCP\n Connection oriented, reliable, ordered delivery with retransmission. Slower due to overhead, but nothing gets lost silently.\n Reliability first\n UDP\n Connectionless, no delivery guarantee, no retransmission. Faster and lighter, but packets can arrive out of order or not at all.\n Speed first\n Advertisement \r\n Advertisement \r\n 6. SMTP (Simple Mail Transfer Protocol)\n SMTP is the standard protocol used for sending email messages between servers. It defines the format and transmission method for emails during the sending process.\n When an email is sent, the email client typically hands it to an SMTP server, which then relays it onward to the recipient's SMTP server, commonly using port 25 between servers or port 587 for client submission with authentication.\n SMTP is primarily a push protocol, meaning it is used only for sending mail. Retrieving mail from a mailbox is handled by separate protocols, POP3 or IMAP, rather than SMTP itself.\n 7. FTP (File Transfer Protocol)\n FTP is a standard network protocol used for transferring computer files between a client and server on a network. It operates at the application layer, running over TCP for reliable, connection oriented data transfer.\n FTP actually uses two separate channels: a control channel, typically port 21, for commands and responses, and a data channel, typically port 20, for the actual file transfer itself.\n Before a client and server exchange files, they establish a connection through a three way handshake, the same underlying TCP mechanism covered earlier, guaranteeing a reliable connection. FTP is widely used for uploading and downloading files, maintaining websites, and transferring large datasets.\n Watch: Every Network Protocol Simply Explained\n This video breaks down HTTP, HTTPS, TCP, UDP, SMTP, and FTP alongside DNS and DHCP, useful for seeing how these internet protocols fit together in practice.\n Video: \"Every Network Protocol Simply Explained\", via YouTube .\n FAQs on Internet Protocols\n What is the main difference between HTTP and HTTPS?\n HTTPS adds an encryption and authentication layer, via TLS or SSL, on top of ordinary HTTP, protecting data in transit and running on a different default port, 443 instead of 80.\n Why does WebSocket need an HTTP handshake to start?\n Starting as an HTTP request lets a WebSocket connection pass through existing web infrastructure and firewalls before upgrading to a persistent, bidirectional connection.\n Why do some applications use UDP instead of TCP?\n Applications like video streaming, gaming, and VoIP value low latency more than perfect delivery, and UDP's lack of handshakes and retransmission keeps data moving faster, even if a packet is occasionally lost.\n Is SMTP used to both send and receive email?\n No. SMTP only pushes mail from sender to recipient server. Retrieving mail from an inbox is handled separately by POP3 or IMAP.\n Why does FTP use two separate ports?\n FTP separates control commands, like login and file listing, from the actual file data transfer, historically running these over two distinct channels, port 21 and port 20.\n Do internet protocols like HTTP and FTP run directly on the network, or on top of something else?\n Almost every application layer protocol in this list of internet protocols runs on top of a transport protocol, almost always TCP, which handles the actual reliable delivery of the bytes.\n You May Also Like\n Network Switches in SCADA and DCS Architecture: Key Requirements Explained\n Internet protocols do not move data on their own, they need physical infrastructure underneath them. This guide covers the specific requirements industrial network switches must meet to carry protocols like these reliably inside SCADA and DCS architectures.\n Read Full Article \u2192 \r\n Related articles on this site\n These related reads pair well with a deeper look at internet protocols and how they carry data across a real network.\n How Do SCADA Systems Work? Data, Sensors, Networks, and RTUs Explained \n SCADA Communication Protocols Explained \n IO Modules in Industrial Automation Explained: Types, Features, and Applications \n IEC 62443 Explained: Security Zones and Conduits for OT Networks \n What is Electromagnetic Interference (EMI)? \n External References\n These are the official IETF standards documents defining the protocols covered in this guide.\n RFC 9110, HTTP Semantics, IETF \n RFC 9293, Transmission Control Protocol (TCP), IETF \n RFC 6455, The WebSocket Protocol, IETF \n Advertisement \r\n Advertisement \r\n What we learn today\n HTTP handles the basic request and response model of the web, while HTTPS adds TLS encryption on top of it for secure communication.\n WebSocket upgrades an HTTP connection into a persistent, bidirectional channel for real time applications.\n TCP guarantees reliable, ordered delivery through a three way handshake, while UDP trades that reliability for speed.\n SMTP only pushes email outward, while FTP splits file transfer into separate control and data channels.\n Nearly every one of these internet protocols ultimately depends on TCP underneath it to actually move the bytes reliably.\n \"I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\"\n WhatsApp \r\n Telegram \r\n Buy Me a Coffee"
+}

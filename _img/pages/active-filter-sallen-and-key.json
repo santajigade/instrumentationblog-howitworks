@@ -1,0 +1,73 @@
+{
+ "id": 18488,
+ "slug": "active-filter-sallen-and-key",
+ "mode": "elementor",
+ "title": "Active Filter Design: 5 Proven Steps With Sallen and Key",
+ "focus": "active filter",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is an Active Filter?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Sallen and Key Formulas",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "5 Proven Active Filter Design Steps",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How the Filter Shapes the Signal",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Filter Types and Topologies",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Response Types Compared",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Active Filter Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "TI Sallen and Key Analysis PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Order Filter Tutorial Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Active Filter FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Analog Electronics\n Active Filter Design: 5 Proven Steps With Sallen and Key\n An op amp, two resistors and two capacitors give a sharp second order filter without bulky inductors.\n Sallen and Key \r\n Butterworth \r\n Cutoff Frequency \r\n Q Factor \r\n An active filter uses an op amp together with resistors and capacitors to shape the frequency response of a signal. The Sallen and Key circuit is the most popular way to build a second order low pass or high pass stage.\n Hello everyone, today we are going to learn how an active filter works, how the Sallen and Key circuit sets cutoff and Q, and how to design a Butterworth low pass filter step by step.\r\n Quick Answer\n How Do You Design a Sallen and Key Active Filter?\n A Sallen and Key active filter uses an op amp buffer, two resistors and two capacitors to make a second order stage rolling off at 40 dB per decade.\n fc = 1 \u00f7 (2\u03c0 \u00d7 \u221a(R1 \u00d7 R2 \u00d7 C1 \u00d7 C2)) , and with R1 = R2, Q = \u221a(C1 \u00f7 C2) \u00f7 2.\n Example: C1 = 20 nF, C2 = 10 nF and R1 = R2 = 1.1 k\u03a9 give a Butterworth Q of 0.707 and fc of about 10.2 kHz.\n What Is an Active Filter?\n An active filter is a filter circuit that combines an amplifying element, usually an op amp, with resistors and capacitors. Compared with the passive RC low pass and high pass filters , it can provide gain, buffering and sharper roll off without inductors.\n A single RC stage rolls off at 20 dB per decade. A second order stage rolls off at 40 dB per decade, which removes noise and aliasing far more effectively.\n Image credit: Circuit Cellar \r\n The op amp output has low impedance, so the next stage does not load the filter. That is why an active filter is common just before an ADC in signal conditioning circuits.\n The Sallen and Key topology, published in 1955, uses the op amp as a unity gain buffer with positive feedback through one capacitor. It is simple, stable and easy to tune.\n Advertisement\n Sallen and Key Formulas\n fc = 1 \u00f7 (2\u03c0 \u00d7 \u221a(R1 \u00d7 R2 \u00d7 C1 \u00d7 C2)) \n Unity gain, R1 = R2: Q = \u221a(C1 \u00f7 C2) \u00f7 2 \nWorked Butterworth example, Q = 0.707:\nC1 = 20 nF, C2 = 10 nF, R1 = R2 = 1.1 k\u03a9\nQ = \u221a(20 \u00f7 10) \u00f7 2 = 0.707\nfc = 1 \u00f7 (2\u03c0 \u00d7 1100 \u00d7 \u221a(20 nF \u00d7 10 nF))\n fc \u2248 10.2 kHz \r\n Circuit Cellar shows that equal component values give a Q of only 0.5, which rolls off gently. A 2 to 1 capacitor ratio gives the Butterworth Q of 0.707 with the flattest passband.\n C1 is the capacitor from the midpoint to the output, and C2 goes from the op amp input to ground. Swapping resistors and capacitors turns the circuit into a high pass filter.\n 5 Proven Active Filter Design Steps\n 1\n Pick the Response\n Butterworth for flat passband, Bessel for clean step response, Chebyshev for sharp cutoff.\n 2\n Set the Cutoff\n Choose fc from the signal and noise frequencies.\n 3\n Choose the C Ratio\n Set Q, for example C1 = 2 \u00d7 C2 for Butterworth.\n 4\n Calculate R\n Solve the fc formula for R1 = R2.\n 5\n Choose the Op Amp\n Gain bandwidth well above fc, often 10 to 100 times.\n Step 5 is often skipped, and the filter then peaks or drifts. Circuit Cellar notes about 4 percent overshoot for the Butterworth step response, which a slow op amp can make worse.\n Use stable capacitors such as C0G or film, explained in capacitor types . Ceramic types with high voltage coefficients shift the cutoff.\n How the Filter Shapes the Signal\n Passband Signals below fc pass with little change\n Cutoff Output is 3 dB down at fc\n Transition Response falls steeply\n Stopband 40 dB per decade attenuation\n Clean Output Noise and aliases removed\n Before an ADC, the active filter removes frequencies above half the sampling rate, preventing aliasing. Our ADC working principle guide explains why this matters.\n Cascading two second order stages gives a fourth order filter with 80 dB per decade roll off. Each stage then uses a different Q to achieve the overall Butterworth shape.\n Filtering also improves the signal to noise ratio by cutting noise outside the useful band.\n Advertisement\n Filter Types and Topologies\n Low Pass\n Passes low frequencies, blocks noise above fc.\n Best for: anti aliasing and sensor smoothing\n LPF \n High Pass\n Blocks DC and low frequency drift.\n Best for: AC coupling and hum removal\n HPF \n Band Pass\n Passes a band around a centre frequency.\n Best for: tone detection and vibration bands\n BPF \n Multiple Feedback\n Alternative inverting topology with good high frequency behaviour.\n Best for: higher Q designs\n MFB \n Sallen and Key is ideal for low Q low pass and high pass stages. Multiple feedback designs suit band pass filters and higher Q values.\n Notch filters remove one frequency, such as 50 Hz mains hum, using twin T or state variable designs.\n Response Types Compared\n Response\n Passband\n Roll Off\n Step Response\n Butterworth\n Maximally flat\n Moderate\n Small overshoot\n Bessel\n Gentle droop\n Slow\n Almost no overshoot\n Chebyshev\n Ripple\n Sharp\n Large overshoot\n Butterworth is the default choice for most instrumentation. Bessel suits pulse and timing signals, where preserving the waveform shape matters.\n For very small sensor signals, filter after amplification so the op amp noise does not dominate. Buffer high impedance sources first with a voltage follower .\n Advertisement\n Active Filter Calculator\n Unity Gain Sallen and Key Low Pass\n R1 = R2, k\u03a9 \n C1 feedback, nF \n C2 to ground, nF \n Calculate \r\n Result\n fc 10.23 kHz, Q 0.707\n Try equal capacitors to see Q fall to 0.5. Increase the C1 to C2 ratio to raise Q, but values above about 1 start to peak.\n Advantages\n No inductors needed.\n Low output impedance.\n Easy to cascade.\n Can add gain.\n Limitations\n Needs a power supply.\n Limited by op amp bandwidth.\n Component tolerance shifts fc and Q.\n Signal swing limited by rails.\n TI Sallen and Key Analysis PDF\n PDF\n Analysis of the Sallen Key Architecture\n Texas Instruments application report with design equations and examples\n Second Order Filter Tutorial Video\n Advertisement\n Active Filter FAQ\n What is an active filter?\n A filter that uses an op amp with resistors and capacitors to shape frequency response.\n What does Sallen and Key mean?\n A popular second order topology using an op amp buffer and positive feedback.\n What Q gives a Butterworth response?\n About 0.707.\n How steep is a second order filter?\n 40 dB per decade.\n Why use an active filter before an ADC?\n To remove frequencies that would cause aliasing.\n How fast must the op amp be?\n Gain bandwidth should be well above the cutoff frequency.\n Can it be a high pass filter?\n Yes, by swapping the resistors and capacitors.\n Related Articles\n RC Low Pass and High Pass Filter \n Op Amp Basics \n Signal Conditioning in Instrumentation \n Analog to Digital Conversion \n Capacitor Types Explained \n External References\n Analysis of the Sallen Key Architecture, Texas Instruments \n Sallen and Key Filter, Circuit Cellar \n Sallen and Key Filter Design, Electronics Tutorials \n Electronic Filter, Wikipedia \n What We Learn Today\n Op amps let RC networks form sharp filters without inductors.\n Cutoff depends on RC values, and the capacitor ratio sets Q.\n Pick a fast op amp and stable capacitors for accurate results.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

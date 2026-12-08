@@ -1,0 +1,68 @@
+{
+ "id": 17970,
+ "slug": "voltage-sag-swell-and-flicker-explained",
+ "mode": "elementor",
+ "title": "Voltage Sag, Swell, and Flicker Explained",
+ "focus": "Voltage Sag",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "Defining the Three Events",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Common Causes of Each Event",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Impact on Plant Equipment",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Mitigation Approaches",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Setting Up Effective Monitoring",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Sag and Swell vs Long Duration Outage",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Standards and Contractual Limits",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Common Mistakes to Avoid",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where This Shows Up on a Plant Floor",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Watch: Voltage Sag and Swell Simulated Results",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Voltage Sag, Swell, and Flicker FAQs",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 1,
+ "text": "Power Quality and Protection\n Voltage Sag, Swell, and Flicker Explained\n Lights that dim for a second, a drive that trips without warning, or a bulb that visibly flickers all trace back to the same family of short duration power quality disturbances.\n Voltage Sag Swell Flicker \r\n Power Quality \r\n IEEE 1159 \r\n RMS Disturbance \r\n Voltage sag, swell, and flicker are three distinct short duration power quality events, a sag is a brief drop in voltage, a swell is a brief rise, and flicker is a rapid, repeated fluctuation that shows up as visible light flicker.\n Hello everyone, today we are going to walk through voltage sag, swell, and flicker one at a time, how each is measured, what typically causes it, and how it differs from the longer duration harmonics problems covered separately.\n This complements our existing look at power harmonics and power quality issues with VFDs and PLCs .\r\n Quick Answer\n What Is the Difference Between Voltage Sag, Swell and Flicker?\n Voltage sag, swell and flicker are short duration power quality events classified under IEEE 1159: a sag is a brief drop, a swell a brief rise, and flicker a rapid repeated fluctuation.\n Event\n Magnitude\n Duration\n Common cause\n Sag\n 10 to 90% of nominal\n Half cycle to 1 min\n Motor starting, faults\n Swell\n 110 to 180% of nominal\n Half cycle to 1 min\n Load rejection, capacitor switching\n Flicker\n Small, often under 5%\n While the load runs\n Arc furnaces, welders\n Defining the Three Events\n A voltage sag, sometimes called a dip, is a decrease to between 10 and 90 percent of nominal voltage lasting from half a cycle up to one minute, most often caused by a fault or a large motor starting nearby.\n A voltage swell is the opposite, a temporary rise above 110 percent of nominal voltage for the same duration range, often caused by a sudden large load switching off or a single line fault on a nearby feeder.\n Flicker is different from both, a rapid, repeated variation in voltage magnitude, usually caused by loads like arc furnaces or large motors that draw fluctuating current, perceived by the human eye as visible light flicker rather than a single dip or rise.\n Reading a Recorded Waveform\n A power quality recorder captures the RMS voltage on a per cycle basis, plotting it as a trend line that dips or spikes clearly whenever one of these events occurs, making them easy to spot after the fact.\n Reviewing the raw waveform alongside the RMS trend often reveals the underlying cause, a fault shows a sharp asymmetric dip, while a load switching event tends to produce a cleaner step change.\n Why These Are Grouped Together\n All three fall under the IEEE 1159 standard's classification of short duration RMS variations, distinguishing them from the longer term harmonic distortion problems that persist continuously rather than appearing briefly.\n Grouping them together makes sense operationally too, since the same power quality monitoring equipment typically captures and reports all three event types from the same recorded waveform data.\n Advertisement \n Common Causes of Each Event\n Sag Causes\n Motor starting, transformer energizing, or a fault elsewhere on the network\n Swell Causes\n Sudden load rejection, capacitor bank switching, or single line to ground faults\n Flicker Causes\n Arc furnaces, welding equipment, and other loads with rapidly varying current draw\n Shared Impact\n Sensitive electronics, VFDs, and PLCs can all misbehave during any of the three\n Event\n Magnitude\n Typical Duration\n Sag\n 10 to 90 percent of nominal voltage\n Half a cycle to 1 minute\n Swell\n 110 to 180 percent of nominal voltage\n Half a cycle to 1 minute\n Flicker\n Small repeated fluctuations, often under 5 percent\n Continuous while the source load runs\n Advertisement \n Impact on Plant Equipment\n 1\n A brief dip can trip a sensitive VFD or PLC power supply that lacks adequate ride through capability.\n 2\n A rise above rated voltage can stress and shorten the life of motors, transformers, and electronic power supplies.\n 3\n Repeated rapid fluctuation is visually distracting and, over time, can indicate a load drawing excessive reactive current.\n 4\n Contactors and relays may chatter or drop out during a deep enough short duration event.\n How Sensitive Equipment Actually Responds\n A typical switch mode power supply can ride through a dip to about 70 percent of nominal voltage for several cycles before its internal capacitors discharge enough to cause a shutdown or reset.\n A contactor coil, by contrast, may drop out at a much shallower dip since it depends on continuous magnetic holding force rather than stored energy, making it one of the more sensitive components in a typical control panel.\n Measuring Flicker Severity\n Flicker severity is quantified using short term and long term indices, commonly written as Pst and Plt, derived from statistical analysis of the voltage fluctuation over a measurement window.\n A Pst value above 1.0 generally indicates flicker severe enough to be noticeable and potentially irritating to people under typical indoor lighting conditions.\n Did You Know\n The flicker measurement method used today was originally developed using a statistical model of human eye sensitivity to a 60 watt incandescent bulb, since that combination proved most sensitive to perceived flicker in early studies.\n Advertisement \n Mitigation Approaches\n A dynamic voltage restorer or an uninterruptible power supply, described in our UPS working principle article, can ride through a dip long enough to keep critical loads running.\n A properly sized surge protector addresses transient spikes but does little for a sustained rise, which instead needs a voltage regulating transformer or an active conditioner.\n Flicker from a fluctuating industrial load is often reduced with a static var compensator or careful sizing of a capacitor bank dedicated to stabilizing that specific load.\n Tip\n Log every dip, rise, and flicker event with a dedicated power quality recorder rather than relying on operator reports, patterns only become clear once enough events are captured over weeks or months.\n Setting Up Effective Monitoring\n A dedicated power quality analyzer installed at the main incoming feed captures every event above a configurable threshold, timestamping each one so it can later be correlated with a specific process upset or equipment trip.\n Placing a second analyzer closer to a suspect load, such as a large VFD or an arc welding station, helps confirm whether that specific equipment is the source of recurring disturbances rather than the incoming utility supply.\n Reviewing the collected data monthly, rather than only after a complaint, often reveals a slow trend, such as gradually worsening flicker, well before it becomes severe enough to cause a visible problem.\n Sag and Swell vs Long Duration Outage\n Short Duration Event\n Lasts under a minute, usually recoverable automatically, but can still trip sensitive equipment.\n Long Duration Outage\n Lasts minutes or longer, typically requires manual restoration or backup power to ride through.\n Distinguishing these matters for equipment specification, ride through capability that handles a brief dip is very different from the backup runtime needed for an extended outage.\n Standards and Contractual Limits\n Beyond IEEE 1159's classification, many utilities publish specific limits on how often a customer connection may experience voltage sag, swell, and flicker events before corrective action is required on either side of the meter.\n Large industrial customers with sensitive processes sometimes negotiate a power quality clause into their supply contract, specifying compensation or required mitigation if event frequency exceeds an agreed threshold.\n Understanding these contractual limits helps a plant decide whether a recurring problem is worth escalating to the utility or is better solved with onsite mitigation equipment instead.\n Common Mistakes to Avoid\n 1\n Confusing a brief dip with a full outage, leading to the wrong mitigation equipment being specified.\n 2\n Ignoring flicker complaints as purely cosmetic when they may signal a developing load problem.\n 3\n Installing surge protection alone and assuming it also solves sustained overvoltage issues.\n 4\n Skipping long term monitoring, missing the seasonal or shift based patterns behind recurring events.\n Where This Shows Up on a Plant Floor\n A rolling mill or crusher motor starting across the yard can produce a visible dip on lighting circuits in a nearby control room, even though the two loads share no direct electrical connection beyond the common feeder.\n An arc welding bay running multiple stations at once is a classic source of visible flicker, since each welder draws a rapidly varying current as the arc strikes and extinguishes throughout the process.\n Documenting which loads correlate with reported disturbances, using timestamped monitoring data rather than operator memory, is usually the fastest path to identifying and addressing the actual root cause.\n Watch: Voltage Sag and Swell Simulated Results\n Voltage Sag, Swell, and Flicker FAQs\n What causes a voltage sag?\n Most often a large motor starting, transformer energizing, or a fault elsewhere on the network.\n Is a swell more damaging than a sag?\n Often yes for equipment insulation, since overvoltage stress can cause lasting component damage.\n Can flicker damage equipment?\n Rarely directly, but it often signals a load problem worth investigating for other reasons.\n How is flicker measured?\n Using short term and long term severity indices called Pst and Plt from statistical analysis.\n What standard classifies these events?\n IEEE 1159 defines the magnitude and duration thresholds for each short duration event type.\n Does a UPS help with all three?\n It helps most with sags and short outages, less so with continuous flicker from a fluctuating load.\n Are these the same as harmonics?\n No, harmonics are continuous waveform distortion, while these are short duration magnitude changes.\n How long can a sag last?\n By definition up to one minute, beyond that it is classified as a longer duration outage.\n You May Also Like\n Power Quality Issues With VFDs and PLCs\n A closer look at how sensitive automation equipment responds to the disturbances covered here.\n Read Full Article \u2192 \r\n Related Articles on This Site\n Power Harmonics Explained \n Power Quality Issues With VFDs and PLCs \n Surge Protector Types and Working \n UPS Working Principle \n Capacitor Bank Sizing for Power Factor Correction \n External References\n Voltage Sag, Wikipedia \n Understanding IEEE 1159 Definitions, Power Monitors \n Advertisement \n What We Learn Today\n A sag is a brief drop, a swell is a brief rise, and flicker is a rapid repeated fluctuation.\n All three are classified as short duration events under IEEE 1159, distinct from continuous harmonics.\n Mitigation ranges from UPS and voltage regulators to static var compensators, matched to the specific event.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

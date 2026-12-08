@@ -1,0 +1,93 @@
+{
+ "id": 19638,
+ "slug": "logic-level-shifter-3v3-5v",
+ "mode": "elementor",
+ "title": "Logic Level Shifter: 5 Proven Methods for Safe 3.3 V Links",
+ "focus": "logic level shifter",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is a Logic Level Shifter?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Understanding VIH, VIL and Noise Margins",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "5 Proven Logic Level Shifter Methods",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How the BSS138 Logic Level Shifter Works on I2C",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Divider Formula and Margin Check",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Voltage Divider Level Shift Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Divider Speed Limit",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "TXS0108E vs TXB0108: Choosing the IC",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Selecting the Right Translator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Troubleshooting a Logic Level Shifter",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where a Logic Level Shifter Is Used",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "NXP AN97055 Bidirectional Level Shifter Note",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Voltage Level Shifting Video Tutorial",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Logic Level Shifter FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Digital Electronics\n Logic Level Shifter: 5 Proven Methods for Safe 3.3 V Links\n A 3.3 V sensor wired straight to a 5 V board can be damaged, while a 3.3 V output may not look high enough to a 5 V input. The right translation method protects both sides and keeps every bit readable.\n 3.3 V to 5 V \r\n BSS138 MOSFET \r\n TXS0108E \r\n TXB0108 \r\n VIH and VIL \r\n Mixed voltage boards are now normal, with 3.3 V microcontrollers talking to 5 V displays, relays and sensors. A logic level shifter chosen for the bus type and speed keeps both sides safe and every bit valid.\n Hello everyone, today we are going to learn what a logic level shifter is, how the BSS138 MOSFET circuit works on I2C, when to choose TXS0108E or TXB0108 and how to check VIH and VIL margins.\r\n Quick Answer\n What Is a Logic Level Shifter for 3.3 V to 5 V?\n A logic level shifter is a circuit that translates digital signals between two supply voltages, such as 3.3 V and 5 V, so a high on one side is read as a valid high on the other without overstressing any pin.\n Method\n Best for\n Resistor divider\n One way, 5 V into 3.3 V\n BSS138 MOSFET\n I2C and open drain buses\n TXB0108 buffer\n Push pull SPI, UART, GPIO\n 74HCT buffer\n 3.3 V into 5 V, one way\n Always check the receiver VIH before choosing.\n What Is a Logic Level Shifter?\n A logic level shifter is a circuit that translates digital signals between two supply voltages, such as 3.3 V and 5 V, so that a high on one side is read as a valid high on the other without overstressing any pin. It is needed whenever a modern microcontroller talks to an older 5 V module.\n The problem has two halves. A 5 V output driving a 3.3 V input pushes current through the input protection diodes, and a 3.3 V output driving a 5 V input may sit below the high threshold described in TTL vs CMOS logic families .\n Image credit: Big Mess o Wires . Photo courtesy of Big Mess o Wires, shown here for educational reference. \r\n A logic level shifter can be one way, such as a sensor output feeding a controller, or two way, such as an I2C data line shared by many devices.\n Do You Know?\n Philips, now NXP, published the two resistor, one MOSFET bidirectional shifter for I2C in application note AN97055. The same circuit is still on most low cost blue level shifter boards sold today.\n Advertisement \n Understanding VIH, VIL and Noise Margins\n Every logic input has a minimum voltage it accepts as high, called VIH, and a maximum voltage it accepts as low, called VIL. Every output has a guaranteed high, VOH, and a guaranteed low, VOL, at a stated load current.\n Family at Supply\n VIH min\n VIL max\n Notes\n 5 V TTL and 74HCT\n 2.0 V\n 0.8 V\n Accepts 3.3 V outputs directly\n 5 V CMOS 74HC\n 3.5 V\n 1.5 V\n 0.7 and 0.3 of VCC, rejects 3.3 V\n ATmega328P at 5 V\n 3.0 V\n 1.5 V\n 0.6 and 0.3 of VCC, thin margin\n 3.3 V LVCMOS\n 2.0 V\n 0.8 V\n Usually not 5 V tolerant\n This table explains the most common surprise. A 3.3 V output easily satisfies a 74HCT or TTL input at 2.0 V, but a 74HC gate at 5 V needs 3.5 V and may read the same signal as undefined, a zone explained in digital logic gates .\n Quick Tip\n Before buying any converter, check the receiver datasheet for VIH and the absolute maximum input voltage. Many 3.3 V to 5 V links need no translator at all, only a 74HCT buffer or a 5 V tolerant input.\n 5 Proven Logic Level Shifter Methods\n Resistor Divider\n Two resistors scale a 5 V output down to about 3.3 V.\n Best for: one way, 5 V into 3.3 V, slow signals\n Cheapest \n BSS138 MOSFET Shifter\n One N channel MOSFET and two pull ups per line, as in NXP AN97055.\n Best for: I2C, SMBus and other open drain buses\n Bidirectional \n TXS0108E Auto Direction\n Pass transistor with one shot edge accelerators and internal pull ups.\n Best for: I2C, MDIO and mixed open drain lines\n 8 channels \n TXB0108 Buffered\n Active buffers with weak 4 k\u03a9 series resistors and edge detection.\n Best for: push pull SPI, UART and GPIO\n Up to 100 Mbps \n Direction Controlled Buffer\n 74LVC245 or 74HCT family gates with a fixed or controlled direction.\n Best for: fast one way buses and data buses\n Robust \n A voltage divider is fine for a 5 V output entering a 3.3 V input at modest speed.\n The MOSFET circuit and the TXS family suit open drain buses, while the TXB family and dedicated buffers suit push pull links such as SPI and UART . Matching the logic level shifter to the bus is the main design rule.\n How the BSS138 Logic Level Shifter Works on I2C\n In the classic logic level shifter, the gate of an N channel MOSFET goes to the low supply, the source goes to the low side line with its own pull up, and the drain goes to the high side line with a pull up to 5 V. NXP AN97055 lists three states that make it bidirectional without any direction pin.\n Both Sides High Gate and source both at 3.3 V, so VGS is zero and the MOSFET is off.\n Low Side Pulls Low Source falls, VGS becomes 3.3 V, MOSFET turns on and pulls the 5 V side low.\n High Side Pulls Low Body diode drags the source to about 0.7 V, VGS rises above threshold and the channel turns on.\n Line Released Pull ups restore each side to its own high level independently.\n NXP states that the gate threshold should be between 0.1 V and 2 V, and that the circuit works down to about 2 V on the lower side and up to 10 V or more on the higher side. The BSS138 has a typical threshold near 1.3 V, which suits a 3.3 V gate drive.\n Because rising edges come only from the pull up resistors, the speed of this logic level shifter is set by resistor value and bus capacitance. It is ideal for 100 kHz and 400 kHz I2C, as compared in SPI vs I2C , but weak for fast SPI clocks.\n Do You Know?\n In the MOSFET shifter, the low supply must stay at or below the high supply. If the 3.3 V rail powers up after the 5 V rail, the bus can see odd levels for a moment, so power sequencing still matters.\n Divider Formula and Margin Check\n Vout = Vin \u00d7 R2 \u00f7 (R1 + R2) \n VIH = 0.7 \u00d7 VDD of receiver \n Margin = Vout minus VIH \nExample:\nVin = 5 V, R1 = 1 k\u03a9, R2 = 2 k\u03a9, VDD = 3.3 V\nVout = 5 \u00d7 2 \u00f7 3 = 3.33 V\nVIH = 0.7 \u00d7 3.3 = 2.31 V\n Margin = 3.33 minus 2.31 = 1.02 V, safe \r\n Vout must also stay below the receiver absolute maximum, usually VDD plus 0.3 V. Here 3.33 V is below 3.6 V, so the input is protected.\n Voltage Divider Level Shift Calculator\n Divider Output and High Level Margin\n Driver high output Vin, volts \n Series resistor R1, k\u03a9 \n Resistor to ground R2, k\u03a9 \n Receiver supply VDD, volts \n vd+0.3?'too high for the receiver':(m Calculate \r\n Result\n Vout 3.33 V, VIH 2.31 V, margin 1.02 V, safe\n Second Worked Example: Divider Speed Limit\n Suppose you use 10 k\u03a9 and 20 k\u03a9 to save current, and the receiving pin plus wiring adds 10 pF. The source sees the two resistors in parallel, 6.67 k\u03a9, so the time constant is 6.67 k\u03a9 \u00d7 10 pF = 66.7 ns.\n The 10 to 90 percent rise time is about 2.2 times that, or 147 ns, which is acceptable for a 115200 baud UART but rounds off a fast SPI clock badly. The same RC behaviour is explained in RC low pass filters .\n Advertisement \n TXS0108E vs TXB0108: Choosing the IC\n Texas Instruments rates the TXS0108E for 1.4 V to 3.6 V on the A port and 1.65 V to 5.5 V on the B port, with VCCA never above VCCB. Its datasheet quotes 110 Mbps push pull and 1.2 Mbps open drain at 3.3 V to 5 V.\n The TXS0108E has dynamic internal pull ups of 40 k\u03a9 while a line is low and 4 k\u03a9 while it is high, plus one shot circuits that speed up edges.\n The TXB0108 uses active buffers behind roughly 4 k\u03a9 series resistors and can reach 100 Mbps. TI states clearly that it should not be used where an open drain driver is connected, such as I2C or 1 Wire.\n TXS0108E Strengths\n Works with open drain I2C and MDIO lines.\n Internal pull ups save parts.\n OE pin gives clean power sequencing.\n B port ESD rated to 8 kV contact.\n TXB0108 Strengths\n Strong push pull edges up to 100 Mbps.\n No pull up current in steady state.\n Good for SPI, UART and parallel GPIO.\n Small footprint for eight lines.\n Big Mess o Wires tested the TXS0108 and found that even a 6 inch wire could trigger oscillation, because its one shot of about 30 ns reacts to reflections. The same author found that the TXB0104 needs drivers able to supply at least 2 mA.\n Quick Tip\n When a TXS0108E board misbehaves on jumper wires, shorten the wires, add a small series resistor of about 22 to 33 \u03a9 near the driver, or move to a MOSFET shifter for slow lines.\n Selecting the Right Translator\n 1\n Identify Bus Type\n Open drain such as I2C, or push pull such as SPI and UART.\n 2\n Check Direction\n One way lines allow simple dividers or buffers.\n 3\n Confirm Speed\n Compare clock rate with RC rise time or IC data rate.\n 4\n Check Supplies\n Keep VCCA at or below VCCB and plan power up order.\n 5\n Verify Margins\n Calculate VOH minus VIH and VIL minus VOL on both sides.\n For a single 5 V HC SR04 ultrasonic sensor echo pin into a 3.3 V board, a divider is enough. For an I2C display shared by several 3.3 V and 5 V devices, the MOSFET logic level shifter is the safer and cheaper choice.\n Myth: Every 3.3 V to 5 V link needs a level shifter.\n Fact: Many 5 V inputs, such as 74HCT and TTL, read 3.3 V as a valid high.\n Myth: A blue MOSFET board works for SPI at any speed.\n Fact: Rising edges depend on pull ups, so fast clocks get rounded and fail.\n Myth: The TXB0108 is an upgraded TXS0108E for I2C.\n Fact: TI says the TXB0108 must not be used on open drain buses such as I2C.\n Myth: A series resistor alone makes a 3.3 V pin 5 V safe.\n Fact: It only limits clamp current, and the injected current can still upset the chip.\n Do You Know?\n A 5 V signal into a 3.3 V pin may appear to work because current flows through the input clamp diode into the 3.3 V rail. That hidden current can raise the rail itself when the board draws little load.\n Troubleshooting a Logic Level Shifter\n Confirm the low supply goes to LV and the high supply to HV.\n Measure both supplies and confirm VCCA is not above VCCB.\n Check that OE is pulled high on TXS and TXB boards.\n Look at rising edges on a scope for slow rounding or ringing.\n Count pull ups on I2C, since modules often add their own.\n Confirm a common ground between both boards.\n Remove external pull ups below 50 k\u03a9 when using a TXB0108.\n If an I2C scan finds nothing, swap SDA and SCL first, then measure the idle level on each side, which should sit at its own supply. A stuck low line usually means a device is holding the bus or a pull up is missing; compare this with how pull ups behave on RS485 biasing resistors .\n For noisy industrial wiring where ground potential differs between panels, use a digital isolator or an optocoupler rather than a plain shifter. A plain logic level shifter has no isolation barrier at all.\n Advertisement \n Where a Logic Level Shifter Is Used\n Raspberry Pi and ESP32 Projects\n 3.3 V boards driving 5 V relays, LCDs and LED strips.\n I2C Sensor Buses\n Mixing 3.3 V and 5 V sensors on one bus.\n SD Cards and Flash\n 3.3 V memories connected to 5 V controllers.\n Industrial Interface Boards\n Translating between FPGA banks and legacy logic.\n Programming Headers\n ISP and JTAG adapters supporting many target voltages.\n NXP AN97055 Bidirectional Level Shifter Note\n PDF\n AN97055 Bi Directional Level Shifter for I2C Bus and Other Systems\n Philips Semiconductors application note on the MOSFET shifter\n Voltage Level Shifting Video Tutorial\n Logic Level Shifter FAQ\n What does a logic level shifter do?\n It translates digital signals between two supply voltages, such as 3.3 volts and 5 volts. A high on one side then appears as a valid high on the other side.\n It also protects lower voltage pins from damaging current. Without it, a 5 volt output can push current into a 3.3 volt input through its clamp diodes.\n Can I connect 3.3 V outputs directly to 5 V inputs?\n Sometimes yes, if the 5 volt input has a TTL style threshold of about 2 volts. Parts in the 74HCT family and many TTL compatible chips accept 3.3 volt highs easily.\n A 74HC gate at 5 volts needs about 3.5 volts for a high, so it may fail. Always compare the driver output high with the receiver input high in the datasheets.\n Why is the BSS138 used for I2C level shifting?\n It is a small N channel MOSFET with a low gate threshold near 1.3 volts. A 3.3 volt gate supply therefore turns it fully on when either side pulls low.\n Its body diode lets the 5 volt side pull the 3.3 volt side down first. That behaviour gives true bidirectional operation without any direction control pin.\n Should I choose TXS0108E or TXB0108?\n Choose the TXS0108E for open drain buses such as I2C, because it has internal pull ups and one shot edge accelerators. It also handles mixed open drain and push pull lines.\n Choose the TXB0108 for push pull links such as SPI and UART that need speed. Texas Instruments warns that the TXB0108 should not be used with open drain drivers.\n Is a resistor divider good enough?\n A divider works well for one way signals from a 5 volt output into a 3.3 volt input. Values such as 1 kilohm and 2 kilohm give about 3.33 volts.\n It cannot raise a 3.3 volt signal to 5 volts or work in both directions. Large resistor values also slow the edges because of input capacitance.\n How fast can a MOSFET shifter run?\n Its rising edges come only from the pull up resistors charging the bus capacitance. That makes it suitable for standard and fast mode I2C at 100 and 400 kilohertz.\n For faster signals, lower the pull up values or move to a buffered translator. Always check the edge shape on an oscilloscope after making the change.\n Do I need a common ground with a level shifter?\n Yes, both boards must share the same ground reference for the voltage levels to mean anything. A missing ground often shows as random bits or no communication at all.\n If the grounds cannot be joined safely, use a digital isolator or optocoupler instead. These devices pass the signal across an insulation barrier without a shared ground.\n Advertisement \n Related Articles\n SPI vs I2C Protocol Comparison \n TTL vs CMOS Logic Families \n What Is a MOSFET and How It Works \n Voltage Divider Rule Explained \n Schmitt Trigger Hysteresis \n External References\n AN97055 Bi Directional Level Shifter for I2C Bus, Philips Semiconductors \n A Tale of Three Bidirectional Level Shifters, Big Mess o Wires \n Logic Level, Wikipedia \n What We Learn Today\n A logic level shifter translates signals between supplies such as 3.3 V and 5 V while keeping VIH and VIL margins positive on both sides of the link.\n The BSS138 MOSFET circuit from NXP AN97055 gives true bidirectional translation for I2C, using only one transistor and two pull up resistors per line.\n Choose the TXS0108E for open drain buses and the TXB0108 for fast push pull SPI or UART, because TI warns the TXB0108 must not drive I2C.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

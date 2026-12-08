@@ -1,0 +1,109 @@
+{
+ "id": 19296,
+ "slug": "pressure-gauge-calibration-procedure",
+ "mode": "elementor",
+ "title": "Pressure Gauge Calibration: 9 Proven Steps for Great Results",
+ "focus": "pressure gauge calibration",
+ "queries": [
+  "differential pressure transmitter calibration",
+  "gauge pressure formula",
+  "pressure gauge calibration",
+  "deadweight pressure gauge",
+  "pressure gauge snubber working principle"
+ ],
+ "h2s": [
+  {
+   "text": "What Is Pressure Gauge Calibration?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why Dial Gauges Drift in Service",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Reference Equipment for the Test Bench",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Accuracy Classes Under EN 837 and ASME B40.100",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "9 Steps of a Practical Pressure Gauge Calibration",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "DKD R 6 1 Calibration Sequences",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Pressure Gauge Calibration Error Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Gauge Error and Hysteresis Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: A Gauge Reading High",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Adjusting Zero and Span on a Bourdon Gauge",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Liquid Head and Other Error Sources",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Pressure Gauge Calibration Troubleshooting Checklist",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Records, Certificates and Calibration Intervals",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Guideline DKD R 6 1 From PTB",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Hand Pump Calibration Demonstration",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Pressure Gauge Calibration FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Calibration\n Pressure Gauge Calibration: 9 Proven Steps for Great Results\n A dial gauge can look perfectly healthy while its pointer quietly reads a few percent high after years of vibration and pressure cycles. A disciplined pressure gauge calibration with the right reference, the right test points and honest records tells you exactly how much you can trust it.\n Comparator Pump \r\n Dead Weight Tester \r\n Up and Down Points \r\n Hysteresis \r\n EN 837 Classes \r\n Mechanical pressure gauges drift with vibration, overpressure and age, so pressure gauge calibration against a better reference is needed at regular intervals. This guide explains the equipment, the test sequence, the error and hysteresis maths and the pass or fail decision.\n Hello everyone, today we are going to learn pressure gauge calibration in a practical way, from choosing the reference and test points to calculating error and hysteresis and deciding pass or fail.\r\n Quick Answer\n How to Do Pressure Gauge Calibration Step by Step?\n Pressure gauge calibration is the documented comparison of a gauge reading against a more accurate, traceable reference at several points across the scale to find its error.\n Pick a reference about 4 times more accurate than the gauge.\n Mount the gauge and reference on a comparator or dead weight tester.\n Record as found readings at points rising and falling across the scale.\n Calculate error and hysteresis against the accuracy class.\n Adjust only if out of tolerance, then record as left readings.\n What Is Pressure Gauge Calibration?\n Pressure gauge calibration is the documented comparison of a gauge reading against a reference standard of known and better accuracy, at several points across the scale, to find its error. Most plant gauges are Bourdon tube pressure gauges , whose curved tube, link and gear sector wear and relax over time.\n Calibration by itself only measures the error. Adjustment is a separate action taken when the error is outside tolerance, and the terms as found, as left and correction are explained in instrument calibration common terms .\n Image credit: Tameson . Photo courtesy of Tameson, shown here for educational reference. \r\n A good result depends on three things: a reference that is traceable to national standards, a sensible sequence of test points, and careful reading of the pointer. The accuracy class printed on the dial, covered in pressure gauge accuracy classes , sets the tolerance you test against.\n Advertisement \n Why Dial Gauges Drift in Service\n Pulsating pumps, compressor discharge and water hammer keep the movement in constant motion, which wears the pinion teeth and loosens the pointer. The damage caused by sudden surges is described in hammer effect in pressure gauges .\n Do You Know?\n A Bourdon tube works because pressure tries to straighten its oval, curved cross section. The tip moves only a few millimetres at full scale, and the gear sector magnifies that tiny travel into a sweep of about 270 degrees.\n Reference Equipment for the Test Bench\n Pneumatic Hand Pump Comparator\n A hand pump with two ports holds the gauge under test and a reference gauge or module side by side.\n Best for: field work up to about 40 bar\n Portable \n Hydraulic Screw Press Comparator\n Oil or water is pressurised with a screw piston, giving fine control at high pressure.\n Best for: workshop checks up to several hundred bar\n Fine control \n Dead Weight Tester\n Known masses on a piston of known area generate a primary pressure, independent of any reference gauge.\n Best for: laboratory and high accuracy gauges\n Primary \n Digital Pressure Calibrator\n A precision sensor with a display, often combined with a pump, logs readings electronically.\n Best for: fast rounds and documenting calibrators\n Documenting \n The dead weight method generates pressure from force divided by area, so its accuracy comes from the masses and piston rather than from another gauge. The working principle and gravity correction are explained in dead weight pressure tester .\n For pressure gauge calibration, Fluke Calibration advises keeping a test accuracy ratio of about 4 to 1 between the reference and the device under test. Near the tolerance limit, a weaker ratio raises the risk of falsely accepting or rejecting a gauge.\n Quick Tip\n For a class 1.0 gauge, choose a reference whose uncertainty is about 0.25 percent of the same span or better. A 0.05 percent digital module comfortably covers classes 1.0 and 0.6.\n Accuracy Classes Under EN 837 and ASME B40.100\n Standard\n Class or Grade\n Permissible Error\n EN 837 1\n 0.1, 0.25, 0.6\n Test and reference gauges, percent of span\n EN 837 1\n 1.0, 1.6\n Common process gauges, percent of span\n EN 837 1\n 2.5, 4.0\n Utility and general service gauges\n ASME B40.100\n Grade 4A, 3A, 2A\n 0.1, 0.25 and 0.5 percent of span\n ASME B40.100\n Grade 1A\n 1 percent of span over the full scale\n ASME B40.100\n Grade A\n 2 percent, 1 percent in the middle half, 2 percent\n Under EN 837 the class number is the maximum permissible error as a percentage of the span, so a class 1.6 gauge of 0 to 10 bar may be off by 0.16 bar anywhere on the scale. The pressure gauge selection factors guide shows how class, range and size are chosen together.\n 9 Steps of a Practical Pressure Gauge Calibration\n 1\n Inspect\n Check the dial, pointer, window, case and threads for damage, and record the tag, range and class.\n 2\n Clean and Isolate\n Remove process fluid residue and never mix oil and oxygen service equipment.\n 3\n Mount Correctly\n Fit the gauge in its service position, usually vertical, level with the reference.\n 4\n Leak Test\n Pressurise to about full scale and confirm the reading stays steady.\n 5\n Exercise\n Take the gauge to full scale and back to zero two or three times.\n 6\n Set Zero Reading\n Record the pointer at zero pressure without tapping first, then with a light tap.\n 7\n Rising Points\n Apply 0, 25, 50, 75 and 100 percent in order, approaching each from below.\n 8\n Falling Points\n Return through 75, 50, 25 and 0 percent, approaching each from above.\n 9\n Record and Decide\n Calculate errors and hysteresis, compare with the class, then adjust or label.\n Tameson recommends exercising the gauge at pressure for about one minute and releasing it, repeated two or three times before readings are taken. This settles friction in the movement and gives more repeatable results.\n Never overshoot a test point and then come back to it, because that mixes the rising and falling curves and hides hysteresis. Pointer reading technique, parallax and resolution are part of the difference between accuracy and precision that a careful technician respects.\n DKD R 6 1 Calibration Sequences\n Sequence\n Gauge Accuracy\n Points\n Series\n Preloads\n A\n Better than 0.1 percent\n 9 minimum\n 2 up, 2 down\n 3\n B\n 0.1 to 0.6 percent\n 9 minimum\n 2 up, 1 down\n 2\n C\n Worse than 0.6 percent\n 5 minimum\n 1 up, 1 down\n 1\n The guideline also asks for a waiting time of at least 30 seconds after each load change and a hold at the upper limit of 2 minutes, or 5 minutes for Bourdon tube gauges. Most class 1.0 and 1.6 plant gauges fall under sequence C, the usual pressure gauge calibration routine in process plants.\n Pressure Gauge Calibration Error Formula\n For each point, the error is the gauge reading minus the reference value, and it is normally expressed as a percentage of span. The same thinking about zero and span error appears in offset, zero point and span error .\n Error % = (Gauge reading minus Reference) \u00f7 Span \u00d7 100 \n Hysteresis % = |Falling reading minus Rising reading| \u00f7 Span \u00d7 100 \nExample, gauge 0 to 10 bar, class 1.0:\nReference 6.00 bar, rising reading 6.04 bar, falling reading 6.09 bar\nRising error = 0.04 \u00f7 10 \u00d7 100 = 0.40 %\nFalling error = 0.09 \u00f7 10 \u00d7 100 = 0.90 %\nHysteresis = 0.05 \u00f7 10 \u00d7 100 = 0.50 %\n Largest value 0.90 % is within the 1.00 % limit, so PASS \r\n Gauge Error and Hysteresis Calculator\n Error, Hysteresis and Pass or Fail at One Test Point\n Gauge span, bar \n Accuracy class, percent of span \n Reference pressure, bar \n Rising reading, bar \n Falling reading, bar \n Calculate \r\n Result\n Rising error 0.40 %, falling error 0.90 %, hysteresis 0.50 %, limit 1.00 %, PASS\n Advertisement \n Second Worked Example: A Gauge Reading High\n A 0 to 25 bar class 1.6 gauge on a boiler feed pump has a permissible error of 0.016 \u00d7 25 = 0.40 bar. At the 20 bar test point it reads 20.50 bar rising and 20.60 bar falling, giving errors of 2.0 and 2.4 percent.\n Both values exceed 1.6 percent, so the as found result is FAIL and the gauge must be adjusted or replaced. If the zero is correct and the error grows with pressure, the span is at fault and the link position on the sector needs correcting.\n Adjusting Zero and Span on a Bourdon Gauge\n Zero error, where every point is off by the same amount, is corrected by resetting the pointer or turning the micro zero screw found on many gauges. Span error, where the error grows with pressure, is corrected by moving the link along the slotted sector arm.\n Quick Tip\n Always correct span first and zero second, then repeat both until they stop interacting. Mark the pointer position before removing it so that you never lose the original setting.\n Myth: A gauge that returns to zero is accurate.\n Fact: A good zero says nothing about span error, which can be several percent at the top of the scale.\n Myth: One rising run is enough.\n Fact: Without falling points you cannot see hysteresis, which is often the largest error in a worn gauge.\n Myth: Any digital gauge is a valid reference.\n Fact: The reference must be traceable and roughly four times better than the gauge under test.\n Liquid Head and Other Error Sources\n When a hydraulic comparator is used, any height difference between the gauge and the reference adds a liquid column pressure of density \u00d7 g \u00d7 height. With water and a 0.5 m difference this is 1000 \u00d7 9.81 \u00d7 0.5 = 4905 Pa, about 0.05 bar.\n Do You Know?\n Pressurising air quickly heats it and then it slowly cools, so the reading drifts down for a short time after each step. This adiabatic effect is one reason DKD R 6 1 asks for at least 30 seconds before a reading.\n Pressure Gauge Calibration Troubleshooting Checklist\n Reading drifts at a steady point: check for leaks at fittings and the pump.\n Large tapped versus untapped difference: suspect worn gears or a dry pivot.\n Error same at every point: correct zero by resetting the pointer.\n Error grows with pressure: adjust the span link on the sector.\n Pointer sticks or jumps: inspect for bent pointer or glass contact.\n Readings differ by position: calibrate in the same orientation as in service.\n Liquid filled gauge reads high when warm: vent the case to release trapped pressure.\n Advantages of Regular Calibration\n Confirms readings used for safety and quality decisions.\n Detects overpressure damage and worn movements early.\n Gives traceable evidence for audits and ISO 9001.\n Builds a history that sets smarter calibration intervals.\n Limitations and Practical Issues\n Takes the gauge out of service during the check.\n Comparators add their own uncertainty to the result.\n Low cost gauges may cost more to repair than to replace.\n A pass today does not prevent tomorrow's overpressure.\n Advertisement \n Records, Certificates and Calibration Intervals\n Receive Log tag, range, class and condition\n As Found Run the full up and down sequence\n Adjust Correct zero and span if outside class\n As Left Repeat the sequence and record\n Certify Issue certificate and calibration label\n A pressure gauge calibration certificate should state the reference used, its traceability, the ambient conditions, the as found and as left data and the uncertainty of the result. Laboratories accredited to ISO 17025 follow the rules in ISO 17025 calibration laboratory requirements .\n Tameson suggests at least annual pressure gauge calibration, with shorter intervals for gauges in harsh service. A history based method for setting the period is described in calibration interval determination .\n The uncertainty statement combines the reference uncertainty, reading resolution, repeatability and hysteresis. The method is explained in measurement uncertainty in calibration .\n Guideline DKD R 6 1 From PTB\n PDF\n Guideline DKD R 6 1, Calibration of Pressure Gauges\n PTB guideline for pressure gauge calibration, sequences A, B and C with points and waiting times\n Hand Pump Calibration Demonstration\n Pressure Gauge Calibration FAQ\n What is pressure gauge calibration?\n It is a documented comparison of a gauge against a traceable reference at several points across the scale. The result shows the error at each point and whether the gauge meets its class.\n Adjustment is a separate step taken only when the error is too large. The as found and as left readings are both recorded for the history file.\n How many test points should I use?\n Most process gauges are checked at 0, 25, 50, 75 and 100 percent of the scale, both rising and falling. This matches the minimum of 5 points in DKD R 6 1 sequence C of the guideline.\n High accuracy test gauges need at least 9 points and more cycles. Sequences A and B cover gauges of 0.6 percent class and better.\n Why test both upscale and downscale?\n A mechanical movement has friction and elastic lag, so readings approached from below and from above differ. That difference, measured at the same test point, is the hysteresis of the gauge.\n A rising run alone hides this error completely, however carefully it is performed. Worn gauges with loose gears often pass on the way up yet fail on the way down.\n Which reference should I use?\n The reference should be traceable and roughly four times more accurate than the gauge under test. Fluke Calibration notes that this ratio limits false accept and false reject decisions.\n A dead weight tester suits laboratory work and precision gauges. A hand pump with a digital module suits routine field checks of class 1.0 and 1.6 gauges.\n How do I calculate the error?\n Subtract the reference value from the gauge reading, divide by the span and multiply by 100. The largest value at any point is compared with the class.\n For a 0 to 10 bar class 1.0 gauge, a reading of 6.09 bar at 6.00 bar is 0.90 percent. That is inside the 1.00 percent limit, so it passes.\n Why do we tap the gauge?\n A light tap frees the gear train from small static friction before each reading. It gives the value the gauge would show on a normally vibrating process line.\n Record both tapped and untapped readings whenever your written procedure requires it. A large difference between them signals a worn, dry or dirty movement that needs service.\n How often is calibration needed?\n Tameson suggests at least once a year, with shorter intervals for harsh, pulsating or safety related service. The right interval really depends on the as found history of each tag.\n If a gauge is repeatedly found in tolerance, the interval can be extended with recorded evidence. Repeated failures call for a shorter interval, better protection or a better gauge.\n Advertisement \n Related Articles\n Dead Weight Pressure Tester \n Pressure Gauge Accuracy Classes \n Bourdon Tube Pressure Gauges \n Measurement Uncertainty in Calibration \n How to Calibrate a Pressure Sensor \n External References\n Guideline DKD R 6 1, Calibration of Pressure Gauges, PTB \n Pressure Gauge Calibration, Tameson \n Deadweight Tester, Wikipedia \n What We Learn Today\n Pressure gauge calibration compares the gauge with a traceable reference at rising and falling points, usually 0, 25, 50, 75 and 100 percent of span.\n Error is the reading minus the reference divided by span, and hysteresis is the gap between falling and rising readings at the same point.\n Use a reference about four times better than the gauge, exercise it before testing, tap lightly, and keep both gauges at the same height.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

@@ -1,0 +1,106 @@
+{
+ "id": 20126,
+ "slug": "gas-pressure-switch-burner",
+ "mode": "elementor",
+ "title": "Gas Pressure Switch: 6 Essential Checks for Safe Burners",
+ "focus": "gas pressure switch",
+ "queries": [
+  "differential pressure switch",
+  "pressure switch calibrator"
+ ],
+ "h2s": [
+  {
+   "text": "What Is a Gas Pressure Switch?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Inside a Diaphragm Gas Pressure Switch",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Three Duties of a Gas Pressure Switch on a Burner",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Each Switch Sits in the Gas Train",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Standards and Approvals",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Trip and Reset Point Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Gas Pressure Switch Setpoint Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Allowing for Dial Tolerance",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Setting a Gas Pressure Switch Step by Step",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Choosing the Right Gas Pressure Switch Range",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "6 Essential Gas Pressure Switch Checks",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Applications Beyond Boilers",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Troubleshooting Nuisance Trips",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Elster DG Pressure Switch Operating Instructions",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Pressure Switch Overview Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Gas Pressure Switch FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 3,
+ "text": "Switches\n Gas Pressure Switch: 6 Essential Checks for Safe Burners\n A burner that lights on too little gas can lift its flame, and one that fires on too much can overheat or puff back. Small diaphragm switches on the gas train watch both limits and the combustion air, and stop the burner before trouble starts.\n Low Gas Switch \r\n High Gas Switch \r\n Air Proving \r\n EN 1854 \r\n Setpoint Testing \r\n Every boiler, furnace and thermic fluid heater fired on natural gas or LPG relies on pressure switches as safety interlocks. A correctly set and tested gas pressure switch stops the burner before low or high fuel pressure turns into an unsafe flame.\n Hello everyone, today we are going to learn how a gas pressure switch works on a burner gas train, where the low gas, high gas and air proving switches sit, and how to set and test them.\r\n Quick Answer\n How Does a Gas Pressure Switch Work on a Burner?\n A gas pressure switch on a burner is a safety interlock where gas pressure acts on a diaphragm against an adjustable spring; when the gas force beats the spring, the diaphragm snaps a microswitch over.\n A gas train carries a low gas switch, a high gas switch and an air proving switch for combustion air. The burner management system checks all of them before purge, and low and high switches should lock out and need a manual reset. Ranges can be as low as a few millibar.\n What Is a Gas Pressure Switch?\n A gas pressure switch is a safety device that opens or closes an electrical contact when fuel gas or combustion air pressure crosses a set value. On industrial burners it acts as an interlock in the burner management system , which will not start or keep running the burner unless every switch reports a safe condition.\n Image credit: Rockford Systems . Photo courtesy of Rockford Systems, shown here for educational reference. \r\n Rockford Systems explains that a typical valve train carries both a low gas switch and a high gas switch. At each call for heat, the burner management system checks both before it starts the purge cycle.\n The device is a close cousin of the general purpose pressure switch , but it is built and approved for flammable gases and very low pressures, often just a few millibar. That is why it uses a large, soft diaphragm instead of a Bourdon tube or piston.\n Advertisement \n Inside a Diaphragm Gas Pressure Switch\n Gas pressure acts on one side of a rubber diaphragm, while an adjustable spring pushes from the other side. When the gas force beats the spring force, the diaphragm moves and snaps a microswitch over.\n Turning the hand wheel changes the spring preload and so the switching point. The Honeywell Kromschroeder DG range covers about 0.4 to 500 mbar across its models, with an NBR diaphragm as standard.\n Most units have a changeover contact. The Elster operating instructions state that contacts 3 and 2 close on rising pressure and contacts 1 and 3 close on falling pressure, so one model can serve as either a low or a high switch, a choice explained in pressure switch vs pressure transmitter .\n Do You Know?\n A difference of only a few millibar matters on a gas burner. 10 mbar is roughly 100 mm of water column, about the height of a coffee cup.\n Three Duties of a Gas Pressure Switch on a Burner\n Low Gas Switch\n Trips when gas pressure falls below the level at which the burner can fire properly.\n Best for: downstream of the regulator\n Manual Reset \n High Gas Switch\n Trips when pressure rises too far, usually after a regulator failure.\n Best for: between the last valve and the burner\n Manual Reset \n Air Pressure Proving Switch\n Proves that the combustion air fan is running and delivering pressure before purge and ignition.\n Best for: fan outlet or across the fan\n Auto Reset \n The National Board of Boiler and Pressure Vessel Inspectors describes the low gas switch as sensing pressure in the range where the burner cannot properly operate. Both low and high switches should lock out and need a manual reset, which forces the operator to look for the cause.\n High gas pressure is most often caused by a failed regulator. The air switch is a differential type in many burners, connected to both sides of the fan, so it proves real air flow rather than just a static pressure.\n A fourth use is valve proving, where a gas pressure switch between two safety shut off valves checks that the space between them holds or loses pressure as expected. This leak test is closely related to leak testing practice in the field.\n Where Each Switch Sits in the Gas Train\n Manual Isolation Valve Closes the supply for maintenance\n Filter and Regulator Clean gas at a steady pressure\n Low Gas Switch Proves enough pressure after the regulator\n Safety Shut Off Valves Two automatic valves in series\n High Gas Switch Watches pressure just before the burner\n Burner Fires only when all interlocks are healthy\n Heating Help notes that the low gas switch comes after the gas pressure regulator, while the high gas switch sits between the last manual gas valve and the burner. The safety shut off valves are usually solenoid valves that close on loss of power.\n The same guide adds that these switches are typically fitted when the burner rating exceeds 2,500,000 Btu per hour.\n Quick Tip\n Fit a small test cock or test nipple next to every gas pressure switch. It lets you connect a gauge and bleed or apply pressure without breaking the main pipework.\n Standards and Approvals\n 0.4 to 500 mbar DG adjusting range across models \n \u00b115 % Adjusting tolerance of scale value \n 600 mbar Max inlet pressure, DG..B and DG..U \n 1 per year Minimum function and tightness check \n In Europe, switches for gas and air are tested to EN 1854, and Honeywell lists CE marking under the Gas Appliances Regulation (EU) 2016/426. The same DG family is certified for SIL 3 to EN 61508 and PL e to ISO 13849.\n The Elster instructions add that one switch suits SIL 2 or PL d, while two redundant switches are needed for SIL 3 or PL e at system level. This fits the wider SIF design rule that the whole loop, not one device, sets the achieved integrity.\n Trip and Reset Point Formula\n Every switch has a switching differential, the band between where it trips and where it resets. This works like the deadband described in deadband in pressure switches , and it decides how far pressure must recover before the burner can restart.\n Low gas switch: trips at S low on falling pressure, resets at S low + differential \n High gas switch: trips at S high on rising pressure, resets at S high minus differential \n Margin below normal = (P normal minus S low) \u00f7 P normal \u00d7 100 \nExample:\nP normal = 20 mbar, S low = 15 mbar, S high = 30 mbar, differential = 0.9 mbar\nLow resets at 15 + 0.9 = 15.9 mbar, high resets at 30 minus 0.9 = 29.1 mbar\n Margins = 25.0 % below and 50.0 % above normal \r\n Some dials show the rising and others the falling switching point, so read the datasheet first. The calculator below assumes you set the trip value directly.\n Gas Pressure Switch Setpoint Calculator\n Trip, Reset and Margin Check\n Normal gas pressure, mbar \n Low switch setpoint, mbar \n High switch setpoint, mbar \n Switching differential, mbar \n =(h-l)/2){o.innerText='Please enter positive values with low setpoint below normal, high setpoint above normal and a small differential';}else{var lm=(n-l)/n*100,hm=(h-n)/n*100;o.innerText='Low trips '+l.toFixed(1)+', resets '+(l+d).toFixed(1)+' mbar; high trips '+h.toFixed(1)+', resets '+(h-d).toFixed(1)+' mbar; margins '+lm.toFixed(1)+' % below and '+hm.toFixed(1)+' % above normal';}document.getElementById('gps-res').style.display='block';\">Calculate \r\n Result\n Low trips 15.0, resets 15.9 mbar; high trips 30.0, resets 29.1 mbar; margins 25.0 % below and 50.0 % above normal\n Second Worked Example: Allowing for Dial Tolerance\n The Elster data gives an adjusting tolerance of \u00b115 percent of the scale value. If the dial of a DG 30 is set at 15 mbar, the real switching point may lie anywhere from 15 \u00d7 0.85 = 12.75 mbar to 15 \u00d7 1.15 = 17.25 mbar.\n That is why the dial is only a starting point and every gas pressure switch must be set against a test gauge. For imperial gauges, remember that 1 mbar is about 0.40 inch of water column, so 15 mbar reads close to 6 inch WC.\n Advertisement \n Setting a Gas Pressure Switch Step by Step\n 1\n Isolate\n Switch off power and remove the housing cover.\n 2\n Connect Meters\n Ohmmeter across the contacts, test gauge on the test point.\n 3\n Set the Dial\n Turn the hand wheel to the required switching value.\n 4\n Apply Pressure\n Raise or lower pressure slowly while watching both meters.\n 5\n Fine Tune\n Adjust and repeat until it trips at the target value.\n 6\n Record and Seal\n Note trip and reset values and refit the cover.\n This follows the procedure in the Elster operating instructions. A hand pump with a fine vernier, or a multifunction process calibrator with a low pressure module, makes the slow ramp much easier.\n Quick Tip\n Mount the switch with the diaphragm vertical whenever possible. Elster warns that other positions shift the switching point, so recheck the setting if the unit has to be mounted differently.\n Choosing the Right Gas Pressure Switch Range\n Model\n Adjusting Range, mbar\n Switching Differential, mbar\n Typical Use\n DG 6\n 0.4 to 6\n 0.2 to 0.3\n Air proving, low draft\n DG 10\n 1 to 10\n 0.25 to 0.4\n Combustion air\n DG 30\n 2.5 to 30\n 0.35 to 0.9\n Low pressure natural gas\n DG 50\n 2.5 to 50\n 0.8 to 1.5\n Gas after the regulator\n DG 150\n 30 to 150\n 3 to 5\n Medium pressure gas\n DG 500\n 100 to 500\n 8 to 17\n Upstream of regulators\n Choose a range so the setpoint falls in the middle third of the scale, where the dial is easiest to read and adjust. Check the gas group and area classification as well, using gas groups IIA, IIB and IIC , because Ex zones need suitably certified switches or isolating amplifiers.\n 6 Essential Gas Pressure Switch Checks\n Trip point verified against a test gauge, rising and falling.\n Manual reset works and the burner cannot restart without it.\n Tightness of all pressure ports confirmed with a leak test.\n Wiring fails safe, so a broken wire stops the burner.\n Vent or breather port clean and protected from water.\n Settings, test results and seals recorded in the log.\n Honeywell recommends checking these switches at least once a year, or twice a year for biogas. The Elster instructions repeat the tightness test after any maintenance work on the train.\n Myth: A switch that never trips is a good switch.\n Fact: It may be stuck or wrongly set, so only a real test proves it works.\n Myth: The dial value is the exact trip point.\n Fact: The adjusting tolerance can be \u00b115 percent, so always verify with a gauge.\n Myth: Auto reset is fine on a low gas switch.\n Fact: Codes expect lockout and manual reset so the cause is found first.\n Myth: Mounting position does not matter.\n Fact: Diaphragm switches shift their switching point when turned.\n Advertisement \n Applications Beyond Boilers\n Steam Boilers\n Low and high gas interlocks on packaged burners.\n Thermic Fluid Heaters\n Fuel and air proving on process heaters.\n Furnaces and Kilns\n Ceramic, glass and heat treatment burners.\n Gensets and Engines\n Fuel gas supply monitoring.\n Air Filters\n Differential pressure for filter monitoring.\n Valve Proving\n Leak tightness checks between shut off valves.\n In a plant DCS or PLC, each switch trip should appear as a separate alarm so the operator sees which interlock acted first. A first out alarm scheme is the standard way to capture that order.\n Troubleshooting Nuisance Trips\n Low gas trips during light up often come from a slow regulator or an undersized supply line that dips when the valves open. Log the pressure at the switch test point during start up, and compare it with the setpoint tips in pressure switch setpoint and deadband .\n Air switch trips usually point to blocked inlet filters, a slipping fan belt, water in the sensing tubes or a cracked hose. Check the tube routing first, because condensate in a low point can hold the diaphragm in the wrong position.\n Do You Know?\n The National Board notes that a burner prepurge provides at least four air changes of the combustion chamber and gas passes. The air proving switch is what confirms the fan really delivered that air.\n Advantages of a Diaphragm Gas Pressure Switch\n Simple, robust and needs no power to sense pressure.\n Very sensitive at a few millibar.\n Approved designs available up to SIL 3 with redundancy.\n Easy to test with a gauge and ohmmeter.\n Limitations to Remember\n Dial setting has a wide tolerance.\n No live reading of the actual pressure.\n Diaphragm ages and needs periodic replacement.\n Mounting position affects the switching point.\n Elster DG Pressure Switch Operating Instructions\n PDF\n Pressure Switches for Gas DG..B and DG..U, Operating Instructions\n Elster Kromschroeder manual, ranges, setting and testing\n Pressure Switch Overview Video\n Gas Pressure Switch FAQ\n What does a gas pressure switch do on a burner?\n It opens or closes a contact when gas or air pressure crosses a set value. The burner management system uses that contact as a safety interlock before and during firing.\n If the pressure goes out of limits, the burner is shut down or prevented from starting. Low gas, high gas and air proving duties all use the same basic design.\n Where is the low gas switch installed?\n It is fitted downstream of the gas pressure regulator and before the two safety shut off valves. That position proves the regulated pressure that the burner will actually receive.\n A test point beside it lets a technician connect a gauge for routine checks. The switch should lock out and need a manual reset after every trip.\n Why does a high gas switch trip?\n The most common cause is a regulator that has failed open or is creeping under no flow. A blocked regulator vent line or a wrong spring can have the same effect.\n Never just reset and restart after a high gas trip. Check the regulator, lock up pressure and settings before the burner is allowed to fire again.\n What is an air pressure proving switch?\n It is a pressure or differential switch that proves the combustion air fan is running. It must make before purge timing starts and must stay made during firing.\n Many burners connect it across the fan inlet and outlet to sense real air flow. A blocked tube or a slipping belt is a common cause of a trip.\n How accurate is the dial on a gas pressure switch?\n Elster gives an adjusting tolerance of \u00b115 percent of the scale value for its DG switches. A dial set at 15 mbar may therefore trip anywhere between 12.75 and 17.25 mbar.\n This is why the dial is only a starting point for the setting. Always confirm the real trip value with a test gauge and record it.\n Which standards apply to these switches?\n In Europe, gas and air pressure switches are tested to EN 1854 and carry CE marking under the Gas Appliances Regulation. Many approved switches are also certified to EN 61508 and ISO 13849.\n In the USA, ASME CSD 1 and NFPA codes cover fuel pressure supervision. Indian plants usually follow the burner maker and insurer requirements.\n How often should the switches be tested?\n Honeywell recommends a function and tightness check at least once a year. Plants burning biogas should check twice a year because of the harsher gas.\n Many plants also test every trip point during the annual boiler shutdown. Record the trip value, the reset value and the condition of the seal each time in the log.\n Advertisement \n Related Articles\n What Is a Burner Management System \n What Is a Pressure Switch \n Deadband in Pressure Switches \n Solenoid Valve Working Principle \n First Out Alarm PLC Logic \n External References\n Pressure Switches for Gas DG..B and DG..U Operating Instructions, Elster \n Kromschroeder DG Pressure Switches for Gas, Honeywell \n Pressure Switch, Wikipedia \n What We Learn Today\n A gas pressure switch uses a diaphragm against an adjustable spring to trip a contact at a set pressure, often only a few millibar.\n Low gas switches sit aft"
+}

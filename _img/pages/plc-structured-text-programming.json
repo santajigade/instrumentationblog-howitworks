@@ -1,0 +1,84 @@
+{
+ "id": 18684,
+ "slug": "plc-structured-text-programming",
+ "mode": "elementor",
+ "title": "Structured Text PLC Programming: 7 Essential Coding Rules",
+ "focus": "structured text",
+ "queries": [
+  "plc programming software",
+  "data types in plc programming",
+  "free plc programming software",
+  "structured text plc programming",
+  "plc structured text programming"
+ ],
+ "h2s": [
+  {
+   "text": "What Is Structured Text?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Core Syntax and Statements",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Data Types and Variables",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Timers and Counters in Text Code",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "7 Essential Structured Text Coding Rules",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Worked Example: Analog Scaling",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Structured Text vs Ladder Logic",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Scaling Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "PDH Online Structured Text Course PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Studio 5000 ST Tutorial Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Structured Text FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 1,
+ "text": "PLC\n Structured Text PLC Programming: 7 Essential Coding Rules\n Ladder logic is great for interlocks, but maths, loops and recipes quickly turn into pages of rungs. A few lines of text based code can do the same job with far better clarity and reuse.\n IEC 61131 3 \r\n IF and CASE \r\n FOR Loops \r\n Function Blocks \r\n This language is the high level, Pascal like language of IEC 61131 3. It suits calculations, data handling and state machines that are awkward to draw in ladder logic.\n Hello everyone, today we are going to learn structured text PLC programming, its syntax, statements and data types, and the coding rules that keep text based PLC programs easy to read and maintain.\r\n Quick Answer\n What Is Structured Text PLC Programming?\n Structured text PLC programming is a high level, Pascal like textual language defined in IEC 61131 3 and one of its five standard PLC languages. It suits maths, loops, recipes and state machines that are awkward in ladder logic.\n Each statement ends with a semicolon and assignments use := , for example Motor := Start AND NOT Stop; . It offers IF, CASE, FOR and WHILE statements, and the code still runs top to bottom every scan, like ladder rungs. Rockwell, Siemens SCL, Codesys, Beckhoff and Schneider all support it.\n What Is Structured Text?\n Structured text is a high level textual PLC language defined in IEC 61131 3, with a syntax similar to Pascal. It is one of the five standard PLC programming languages , alongside ladder diagram, function block diagram, instruction list and sequential function chart.\n PLC Academy notes that PLCopen maintains the language inside IEC 61131 3. Code runs top to bottom every scan, just like rungs in ladder.\n Image credit: PLC Academy \r\n Each statement ends with a semicolon, and assignments use the := operator. Execution still follows the PLC scan cycle , so outputs update after the program finishes.\n Rockwell, Siemens SCL, Codesys, Beckhoff and Schneider all support the language with small dialect differences. Code written carefully can move between platforms with little rework.\n Advertisement\n Core Syntax and Statements\n Element\n Example\n Purpose\n Assignment\n Motor := Start AND NOT Stop;\n Set a value\n IF\n IF Level > 80.0 THEN Pump := TRUE; END_IF;\n Conditional logic\n CASE\n CASE Step OF 1: Fill := TRUE; END_CASE;\n State machines\n FOR\n FOR i := 1 TO 10 DO Sum := Sum + A[i]; END_FOR;\n Loops over arrays\n WHILE\n WHILE x Conditional loop\n Comment\n (* Tank fill logic *)\n Documentation\n Comparison and maths operators replace separate instructions such as those in PLC compare instructions and PLC math instructions . One line can hold what needs several rungs.\n CASE statements are ideal for sequences, because each step becomes a numbered branch. That makes a batch or machine sequence very easy to follow.\n Data Types and Variables\n PLC Academy lists 8 integer types from SINT to ULINT and 2 floating types, REAL and LREAL. See PLC data types for their ranges and memory use.\n Declare variables with clear names and types in the variable table. Mixing INT and REAL without conversion is a common compile error.\n Timers and Counters in Text Code\n Timers are called as function block instances, for example TON_1(IN := Start, PT := T#5S);. The behaviour matches the TON, TOF and RTO timers used in ladder.\n Counters work the same way, with CU, R and PV inputs, as explained in CTU and CTD counters . Call each instance only once per scan to avoid confusing results.\n Advertisement\n 7 Essential Structured Text Coding Rules\n 1\n Name Clearly\n Use names like TankLevel, not N7_12.\n 2\n One Job per Routine\n Split code into functions and function blocks.\n 3\n Comment Intent\n Explain why, not just what.\n 4\n Avoid Endless Loops\n Bound every WHILE loop to protect the watchdog.\n 5\n Use CASE for Sequences\n Keep step logic visible and numbered.\n 6\n Handle Bad Inputs\n Check ranges before dividing or scaling.\n 7\n Keep Ladder for Interlocks\n Maintenance staff read simple ladder faster.\n A long WHILE loop can exceed the scan time and fault the controller, explained in PLC watchdog timer . Always add an exit counter.\n Many plants mix languages, with interlocks in ladder and calculations in text. Choose the language that makes each piece easiest to troubleshoot.\n Worked Example: Analog Scaling\n EU := (Raw minus RawMin) \u00d7 (EUMax minus EUMin) \u00f7 (RawMax minus RawMin) + EUMin; \nExample, 4 to 20 mA input on a 16 bit card:\nRawMin = 6242, RawMax = 31208, Raw = 18725\nEUMin = 0 bar, EUMax = 10 bar\n EU = 12483 \u00d7 10 \u00f7 24966 = 5.0 bar \r\n The same formula is described in PLC analog scaling . In text form it fits on one readable line, and it can be wrapped in a reusable function.\n Add a check for RawMax equal to RawMin, or the division will fault the processor.\n Structured Text vs Ladder Logic\n Text Language Strengths\n Compact maths and data handling.\n Easy loops and arrays.\n Clean state machines with CASE.\n Portable between vendors.\n Ladder Strengths\n Visual power flow for electricians.\n Easy online monitoring of contacts.\n Simple interlocks.\n Familiar to maintenance teams.\n Beginners usually start with ladder logic , then add text routines for calculations. Function block diagrams sit between the two, see function block programming .\n Advertisement\n Scaling Calculator\n Raw Count to Engineering Units\n Raw value \n Raw minimum \n Raw maximum \n EU minimum \n EU maximum \n Calculate \r\n Result\n EU = 5.000\n Use the result to check your code during simulation before downloading. Compare it with the value shown on the HMI.\n PDH Online Structured Text Course PDF\n PDF\n Structured Text Programming, Course E334\n PDH Online course by Anthony K. Ho covering syntax and examples\n Studio 5000 ST Tutorial Video\n Advertisement\n Structured Text FAQ\n What is structured text in a PLC?\n It is the high level textual language of IEC 61131 3, similar to Pascal. It handles maths, loops and state machines more compactly than ladder rungs.\n Which PLCs support it?\n Rockwell, Siemens, Codesys based controllers, Beckhoff and Schneider all support it. Siemens calls its version SCL, and small dialect differences exist between vendors.\n How does a CASE statement help?\n It turns each step of a sequence into a numbered branch. Operators and engineers can then follow the machine state without reading dozens of rungs.\n Can loops fault the PLC?\n Yes, an unbounded WHILE or long FOR loop can exceed the watchdog time. Always limit loop counts and keep heavy work out of fast tasks.\n How are timers used?\n Timers are function block instances called with inputs such as IN and PT. They behave exactly like TON, TOF and RTO blocks in ladder logic.\n Is it harder to troubleshoot?\n It can be for technicians used to ladder, because contacts are not drawn. Good comments, clear names and online watch tables make fault finding much easier.\n Should I replace ladder completely?\n Usually not, since mixed programs work best. Keep interlocks in ladder and move calculations, data handling and sequences into text routines.\n Related Articles\n PLC Programming Languages \n Ladder Logic for Beginners \n 9 PLC Data Types Explained \n PLC Analog Scaling \n Free PLC Programming Software \n External References\n ST Programming Course, PDH Online \n ST Tutorial, PLC Academy \n Structured Text, Wikipedia \n What We Learn Today\n Structured text is the Pascal like language of IEC 61131 3.\n IF, CASE and loops make maths and sequences compact.\n Clear names, bounded loops and comments keep code maintainable.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

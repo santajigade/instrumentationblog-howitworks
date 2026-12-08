@@ -1,0 +1,101 @@
+{
+ "id": 19253,
+ "slug": "paramagnetic-oxygen-analyzer-working",
+ "mode": "elementor",
+ "title": "Paramagnetic Oxygen Analyzer: 3 Proven Types and Best Uses",
+ "focus": "paramagnetic oxygen analyzer",
+ "queries": [
+  "zirconia oxygen analyzer working principle",
+  "cems analyzer working principle"
+ ],
+ "h2s": [
+  {
+   "text": "What Is a Paramagnetic Oxygen Analyzer?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How Magnetic Force Reveals Oxygen",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "3 Types of Paramagnetic Oxygen Analyzer",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Dumbbell Type Paramagnetic Oxygen Analyzer",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Thermomagnetic and Magneto Pneumatic Types",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Comparing the Three Detector Styles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Excess Air Calculator From Dry Oxygen",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Barometric Pressure Correction",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Paramagnetic Oxygen Analyzer vs Zirconia Probe",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Sample System and Installation",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Calibration and Commissioning Checklist",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where the Paramagnetic Oxygen Analyzer Is Used",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Yokogawa MG8 Technical Information",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Dumbbell Analyzer Working Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Paramagnetic Oxygen Analyzer FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Analytical\n Paramagnetic Oxygen Analyzer: 3 Proven Types and Best Uses\n Oxygen is one of the very few common gases that is strongly attracted into a magnetic field. Paramagnetic analyzers turn that unusual property into a fast, selective and non consumptive oxygen measurement for combustion, purity and safety duties.\n Magnetic Susceptibility \r\n Dumbbell Cell \r\n Magneto Pneumatic \r\n Vs Zirconia \r\n A paramagnetic oxygen analyzer measures oxygen by the force it feels in a magnetic field, without consuming the gas. This guide explains the three sensor types, sample handling, calibration and how it compares with zirconia.\n Hello everyone, today we are going to learn how a paramagnetic oxygen analyzer works, the three main sensor types, how to calibrate and install it, and when to choose it over a zirconia oxygen probe.\r\n Quick Answer\n How Does a Paramagnetic Oxygen Analyzer Work?\n A paramagnetic oxygen analyzer measures oxygen by detecting how strongly the sample gas is pulled into a non uniform magnetic field. Oxygen is strongly paramagnetic while most other flue gas components are not, so the reading is highly selective.\n Type\n Best for\n Dumbbell\n High accuracy and purity work\n Thermomagnetic\n Simple, rugged combustion duty\n Magneto pneumatic\n Corrosive or dirty samples\n The cell is held at constant temperature and needs pressure compensation.\n What Is a Paramagnetic Oxygen Analyzer?\n A paramagnetic oxygen analyzer is an extractive gas analyzer that measures oxygen concentration by detecting how strongly the sample gas is pulled into a non uniform magnetic field. Because oxygen is strongly paramagnetic and most other gases are not, the reading is highly selective for oxygen.\n It is one of several oxygen technologies used in plants, alongside the in situ zirconia oxygen analyzer and electrochemical cells. For an overview of where it fits among other methods, see gas analyzers explained .\n Image credit: Process Sensing Technologies . Illustration courtesy of Process Sensing Technologies, shown here for educational reference. \r\n Oxygen molecules have two unpaired electrons, which give each molecule a small permanent magnetic moment. In a magnetic field these moments align and the gas is drawn toward the strongest part of the field.\n Do You Know?\n Yokogawa lists the relative magnetic susceptibility of oxygen as 100, while most common flue gas components are close to zero. That huge contrast is why the measurement needs no chemical reaction at all.\n Advertisement \n How Magnetic Force Reveals Oxygen\n HORIBA explains the dumbbell principle with a simple force equation. The force on the test body depends on the difference between the susceptibility of the sample gas and that of the body, its volume and the magnetic field.\n F = (X\u2081 minus X\u2082) \u00d7 V \u00d7 H \nF = force on the dumbbell\nX\u2081 = magnetic susceptibility of the sample gas\nX\u2082 = magnetic susceptibility of the dumbbell\nV = dumbbell volume\nH = magnetic field strength (HORIBA notation)\n Since X\u2081 rises with oxygen partial pressure, F is proportional to O\u2082 % \r\n Susceptibility of oxygen falls as temperature rises, following the Curie law, so the measuring cell is held at a constant temperature. Yokogawa, for example, keeps its MG8 sensor housing at a constant 55 \u00b0C.\n Susceptibility also rises with gas pressure, because more oxygen molecules sit in the same volume. For this reason every paramagnetic oxygen analyzer reads partial pressure and needs pressure compensation for accurate percent readings.\n 3 Types of Paramagnetic Oxygen Analyzer\n Dumbbell (Magnetodynamic)\n Nitrogen filled glass spheres on a torsion suspension rotate as oxygen pushes them out of the field.\n Best for: high accuracy and purity work\n Most common \n Thermomagnetic (Magnetic Wind)\n Heated oxygen loses susceptibility, creating a gas flow that cools a hot wire bridge.\n Best for: simple, rugged combustion duty\n Low cost \n Magneto Pneumatic (Pressure)\n A pulsed field creates a pressure difference sensed by a microflow sensor on a reference gas line.\n Best for: corrosive or dirty samples\n Robust \n All three types rely on the same physics but detect it in different ways. The choice depends on accuracy, sample cleanliness, background gas and budget.\n Dumbbell Type Paramagnetic Oxygen Analyzer\n In the dumbbell cell, two small glass spheres filled with nitrogen hang on a thin fibre between shaped magnet poles. HORIBA describes a cell volume of about 2 cm\u00b3 with a mirror on the dumbbell and a light source aimed at two photocells.\n When oxygen enters, it crowds into the strong field and pushes the spheres aside, rotating the dumbbell. The photocells sense the rotation and a feedback coil drives a current that pulls the dumbbell back to its null position.\n The feedback current needed to hold the null is proportional to oxygen concentration. This null balance design gives excellent linearity and a stable zero, which suits both trace ranges and high purity oxygen measurement.\n Quick Tip\n Never apply compressed air or a sudden pressure pulse to a dumbbell cell. The suspension is delicate, and a shock can shift the zero or break the fibre.\n Thermomagnetic and Magneto Pneumatic Types\n In the thermomagnetic cell, a heated filament sits in the magnetic field. Oxygen is drawn in, warms up, loses susceptibility and is displaced by cooler oxygen, creating a steady magnetic wind that cools the filament.\n The cooling changes filament resistance and unbalances a bridge. Because the effect also depends on the thermal conductivity of the background gas, this type needs correction when hydrogen, carbon dioxide or hydrocarbons vary.\n The magneto pneumatic type keeps the sample away from the detector. Yokogawa describes an auxiliary nitrogen flow of 35 to 55 ml per minute, where the pressure difference created by oxygen in a pulsed magnetic field is sensed on the nitrogen side.\n 3 s Sensor 90 % response, Yokogawa MG8 \n 0 to 1 % Smallest MG8 range \n 55 \u00b0C Constant sensor temperature \n 300 to 900 Sample flow, ml per minute \n Yokogawa states that the MG8 reaches 90 percent response within 3 seconds at the sensor and within 6 seconds for the system. Fast response makes the analyzer useful for continuous emissions monitoring and combustion trim.\n Comparing the Three Detector Styles\n Feature\n Dumbbell\n Thermomagnetic\n Magneto Pneumatic\n Detection\n Torque on glass body\n Hot wire cooling\n Pressure on reference gas\n Sample touches detector\n Yes\n Yes\n No\n Background gas effect\n Very small\n Thermal conductivity effect\n Very small\n Shock sensitivity\n High\n Low\n Low\n Typical use\n Purity, trace, lab\n Boilers, simple combustion\n Corrosive flue, process gas\n Excess Air Calculator From Dry Oxygen\n In combustion control, the oxygen reading is used to estimate excess air. On a dry basis, excess air equals the oxygen percentage divided by 20.9 minus that percentage, multiplied by 100.\n Excess air (%) = O\u2082 \u00f7 (20.9 minus O\u2082) \u00d7 100 \n Air ratio \u03bb = 20.9 \u00f7 (20.9 minus O\u2082) \nExample:\nDry O\u2082 = 3.0 %\n20.9 minus 3.0 = 17.9\nExcess air = 3.0 \u00f7 17.9 \u00d7 100 = 16.76 %\n \u03bb = 20.9 \u00f7 17.9 = 1.168 \r\n Excess Air From a Dry Oxygen Reading\n Dry oxygen reading, % \n Oxygen in combustion air, % \n =a){o.innerText='Please enter an oxygen value of zero or more and lower than the air oxygen value';}else{var ea=o2/(a-o2)*100;var l=a/(a-o2);o.innerText='Excess air '+ea.toFixed(2)+' %, air ratio '+l.toFixed(3);}document.getElementById('pmo-res').style.display='block';\">Calculate \r\n Result\n Excess air 16.76 %, air ratio 1.168\n This formula assumes complete combustion and a dry sample, which is exactly what an extractive paramagnetic oxygen analyzer delivers after the sample cooler. A zirconia probe reads on a wet basis, so its value is slightly lower for the same flue gas.\n Advertisement \n Second Worked Example: Barometric Pressure Correction\n Suppose an analyzer was calibrated at 1013 hPa and now vents to a room at 990 hPa during monsoon weather, while it shows 4.20 percent. Since the reading follows partial pressure, the corrected value is 4.20 \u00d7 1013 \u00f7 990 = 4.30 percent.\n Yokogawa reports a measured atmospheric pressure effect of about 0.12 percent of span per 10 hPa on the MG8 with compensation. Without compensation, the error in the example above would be a full 0.1 percent oxygen, which matters for tight measurement uncertainty budgets.\n Do You Know?\n Yokogawa notes that nitric oxide is also paramagnetic. In typical exhaust gas it is present at only about 100 ppm, so its effect on the oxygen reading can be ignored.\n Paramagnetic Oxygen Analyzer vs Zirconia Probe\n A zirconia probe works in situ at high temperature and responds to the net oxygen after any combustibles burn on its hot electrodes. A paramagnetic oxygen analyzer works cool and extractive, so it reads the true oxygen even in flammable gas mixtures.\n Yokogawa highlights this ability to measure oxygen in flammable gas, which a zirconia analyzer cannot do. For flue gas trim, zirconia is usually cheaper and faster to install, while paramagnetic wins for process gas, purity and inerting duties that need dry basis readings.\n Advantages of Paramagnetic Measurement\n Highly selective for oxygen.\n Non consumptive, no cell to replace.\n Linear from trace to 100 percent oxygen.\n Works in flammable or inert process gas.\n Fast response of a few seconds.\n Limitations to Plan For\n Needs an extractive sample system.\n Reads partial pressure, so needs compensation.\n Dumbbell cells dislike shock and vibration.\n Condensate and dust can damage the cell.\n Higher cost than a simple zirconia probe.\n Sample System and Installation\n Probe and Filter Heated probe with filter at the stack or process tap\n Heated Line Keeps gas above dew point to the cooler\n Sample Cooler Removes water to give a dry basis reading\n Pump and Flow Sets flow in the maker range with a rotameter\n Analyzer and Vent Cell at constant temperature, vent to atmosphere\n The sample system is where most problems begin, so design it as carefully as the analyzer. Where the gas is flammable, choose a suitable certified housing, as explained in explosion proof vs intrinsically safe instruments , and follow the hazardous area zone drawing.\n Yokogawa offers its MG8E version with Ex d IIB T4X certification, so check the gas group before specifying any unit for hydrogen service. Analyzer houses are often pressurised with instrument air, following the ideas in nitrogen purging .\n Quick Tip\n Keep the analyzer vent line short, open and free of back pressure. A long or blocked vent raises cell pressure and makes the paramagnetic oxygen analyzer read high.\n Calibration and Commissioning Checklist\n Confirm sample flow is within the maker range and steady.\n Check the cell temperature has stabilised before calibrating.\n Zero with pure nitrogen of known low oxygen content.\n Span with instrument air at 20.9 percent or a certified gas.\n Verify barometric compensation is active and correct.\n Leak test the sample line, since air ingress reads high.\n Record as found and as left values in the calibration sheet.\n General procedures for zero and span gases are covered in oxygen analyzer calibration . Always calibrate at the same flow and vent condition used in normal operation, or the pressure effect will offset the result.\n Myth: Paramagnetic cells wear out like fuel cells.\n Fact: They do not consume oxygen, so there is no electrolyte to deplete.\n Myth: Air is always a perfect span gas.\n Fact: Humid air holds less oxygen, so dry the air or correct the value.\n Myth: Any gas can interfere strongly.\n Fact: Only a few gases such as nitric oxide are paramagnetic, and usually at trace levels.\n Myth: It reads the same as a zirconia probe.\n Fact: Paramagnetic reads dry basis, zirconia reads wet basis and net oxygen.\n Advertisement \n Where the Paramagnetic Oxygen Analyzer Is Used\n Combustion Control\n Boilers, heaters and furnaces in refineries, steel and ceramic plants.\n Oxygen and Nitrogen Purity\n Air separation units, PSA generators and cylinder filling.\n Inerting and Blanketing\n Reactors, silos and tanks kept below a safe oxygen limit.\n Process Gas Streams\n Ethylene, hydrogen and hydrocarbon lines with flammable gas.\n Emissions Reference\n Oxygen correction of stack readings in CEMS.\n In emissions work, the oxygen value is used to correct other pollutant readings to a reference oxygen level, often alongside an NDIR gas analyzer for CO and CO2. Complex hydrocarbon streams may need a gas chromatograph as well.\n Do not confuse gas phase oxygen analysis with dissolved oxygen in water, which uses different sensors described in optical dissolved oxygen sensors . Oxygen deficiency alarms for personnel are part of the fire and gas system , not the process analyzer.\n Yokogawa MG8 Technical Information\n PDF\n MG8G and MG8E Paramagnetic Oxygen Analyzers, Technical Information\n Yokogawa document on principle, response, interference and pressure effects\n Dumbbell Analyzer Working Video\n The video explains the dumbbell cell step by step in Hindi. Watch it alongside the HORIBA force equation above to connect the physics with the hardware.\n Paramagnetic Oxygen Analyzer FAQ\n What is a paramagnetic oxygen analyzer?\n It is an extractive analyzer that measures oxygen from the force oxygen feels in a magnetic field. Oxygen is strongly paramagnetic while most other gases are not.\n The measurement is selective, fast and does not consume the sample. It is widely used for combustion control, oxygen purity checks and safe inerting in refineries, steel plants and chemical plants.\n Why is oxygen attracted to a magnet?\n Each oxygen molecule has two unpaired electrons that give it a permanent magnetic moment. In a magnetic field these moments align, and the gas is drawn toward the strongest region.\n Most gases such as nitrogen and carbon dioxide are weakly diamagnetic instead. Yokogawa rates oxygen at 100 on a relative scale where these gases are near zero.\n How does the dumbbell type work?\n Two nitrogen filled glass spheres hang on a fine fibre between magnet poles. Oxygen pushes them out of the strong field, and the dumbbell rotates slightly.\n A light, mirror and photocells detect the rotation, and a feedback coil pulls it back to null. The feedback current is proportional to the oxygen concentration in the sample.\n How is it different from a zirconia analyzer?\n A zirconia probe works hot and in situ on a wet basis and burns any combustibles at its electrodes. It therefore reports net oxygen after that burning.\n A paramagnetic unit is extractive and reads dry basis oxygen at a cool cell. It can also measure oxygen in flammable gas mixtures where zirconia cannot be used.\n Why does pressure affect the reading?\n The analyzer responds to oxygen partial pressure, which rises when total pressure rises. A change in barometric pressure or vent back pressure therefore changes the displayed oxygen value.\n Most modern units include an internal barometric pressure sensor and compensation to correct this effect. Keep the vent short and free, and calibrate at the normal operating flow and vent condition.\n How do I calibrate a paramagnetic oxygen analyzer?\n Zero it with high purity nitrogen and span it with dry instrument air or a certified gas. Allow the cell temperature and sample flow to stabilise fully before any adjustment.\n Check that barometric compensation is working and that the sample line has no air leaks. Record the as found and as left values for every calibration in the maintenance system.\n Which gases can interfere?\n Nitric oxide and nitrogen dioxide have measurable magnetic susceptibility. In normal boiler and furnace flue gas their concentration is so low that the effect is usually negligible.\n Thermomagnetic types are also affected by the thermal conductivity of the background gas. Dumbbell and magneto pneumatic designs of paramagnetic oxygen analyzer are much less sensitive to that effect.\n Advertisement \n Related Articles\n Zirconia Oxygen Analyzer Working Principle \n Oxygen Analyzer Calibration \n Gas Analyzers Explained \n CE"
+}

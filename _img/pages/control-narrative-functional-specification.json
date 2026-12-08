@@ -1,0 +1,98 @@
+{
+ "id": 20060,
+ "slug": "control-narrative-functional-specification",
+ "mode": "elementor",
+ "title": "Control Narrative: 9 Essential Sections for Smooth Projects",
+ "focus": "control narrative",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is a Control Narrative?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why Every DCS Project Needs One",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "9 Essential Sections of a Control Narrative",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Writing a Good Loop Description",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Interlocks, Permissives and Sequences",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Control Narrative Versus Related Documents",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Review With Process and Operations",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Effort Formula for a Control Narrative",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Control Narrative Effort Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: A Small Dosing Skid",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "From Narrative to FAT and Commissioning",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Control Narrative Quality Checklist",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Real Water Treatment Plant Control Narrative",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How Control Systems Are Tested at FAT",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Control Narrative FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 3,
+ "text": "DCS\n Control Narrative: 9 Essential Sections for Smooth Projects\n P&IDs show what is installed, but they do not say how the plant should behave when a pump trips or a level climbs too high. A clear written description of the control intent fills that gap before a single line of logic is written.\n Loop Descriptions \r\n Interlocks and Permissives \r\n Sequences and Modes \r\n Review and FAT \r\n Every DCS and PLC project needs one document that says, in plain language, how the plant must be controlled. A well written control narrative aligns process, operations and programmers, and later becomes the yardstick for testing.\n Hello everyone, today we are going to learn what a control narrative is, which sections it must contain, how it is reviewed with process and operations teams, and how it drives the factory acceptance test.\r\n Quick Answer\n What Is a Control Narrative in a DCS Project?\n A control narrative is a plain language document describing how a process unit must be monitored and controlled, covering each loop, interlock, sequence, operating mode and alarm.\n It turns the static P&ID into behaviour a programmer can configure and an operator can understand, and is also called a functional description or part of the functional design specification.\n It should be written before programming begins and later becomes the yardstick for the factory acceptance test.\n What Is a Control Narrative?\n A control narrative is a written description, in plain engineering language, of how a process unit must be monitored and controlled, covering each loop, interlock, sequence, operating mode and alarm. It turns the static picture of a piping and instrumentation diagram into behaviour that a programmer can configure and an operator can understand.\n The document is also called a functional description, a loop description or, in larger projects, part of the functional design specification. The names vary between companies, but the purpose is the same: agree what the system must do before anyone decides how to program it.\n Image credit: Cross Company . Image courtesy of Cross Company, shown here for educational reference. \r\n Cross Company, a US system integrator, says a typical control narrative defines all control loops, including range, description, alarms, graphic depiction, interlocks and automated logic. It also lists the equipment, the software items such as totalizers and calculations, and the concurrent tasks that run outside sequences.\n Advertisement \n Why Every DCS Project Needs One\n Tetra Tech states that a functional specification defines how an automation or control system must operate, including its response during normal operation, edge cases and fault conditions. It advises developing the document before programming begins and keeping it as a living document as the system evolves.\n Without a control narrative, programmers guess the intent from P&IDs and old logic, and the guesses surface as arguments during commissioning. With one, the process engineer, the operations team and the DCS function block programmer all work from the same words.\n 9 Essential sections in this guide \n 3 Parts in the Vegas documentation approach \n 2007 Year of ANSI/ISA 5.06.01 \n Rev F Hudson\u2019s Hope narrative revision \n Do You Know?\n In an ISA Mentor Program discussion on Emerson Exchange 365, Hiten Dalal describes a functional specification as a progressive elaboration of a simple process description written by the process engineer. Once finalised, it can be developed into a DCS or SCADA operations manual.\n 9 Essential Sections of a Control Narrative\n 1\n Purpose, Scope and References\n Unit covered, battery limits, P&ID numbers and related documents.\n 2\n Process Overview\n What the unit does, main flows and how units interact.\n 3\n Equipment and Instrument List\n Pumps, valves, motors and transmitters with tag numbers.\n 4\n Operating Modes\n Manual, auto, cascade, local and remote, with who may switch.\n 5\n Loop Descriptions\n Each loop with measurement, range, action, output and setpoint source.\n 6\n Interlocks and Permissives\n Trip causes, actions, resets, bypasses and start conditions.\n 7\n Sequences\n Startup, shutdown and batch steps with transitions and timeouts.\n 8\n Alarms and HMI Needs\n Non default alarms, priorities and key graphics or trends.\n 9\n Failure Responses\n Bad signal, power loss, communication loss and fail positions.\n Section four should match how the system really switches modes, as explained in DCS control modes, manual, auto and cascade . State clearly whether a loop returns to auto by itself after a trip or waits for the operator.\n Sections five to seven carry most of the value and most of the effort. Write them unit by unit, in the order the plant actually operates, so reviewers can follow the process from feed to product.\n Quick Tip\n Give every control narrative paragraph a number such as 5.3.2 and quote the tag numbers it describes. Test sheets and punch list items can then point to an exact clause instead of a vague page.\n Writing a Good Loop Description\n A good loop description names the measured variable, the transmitter range, the controller action, the final element and its fail position. For a level loop on a feed tank, it would say that LIC 101 controls level between 0 and 100 percent by throttling LV 101, which fails closed, with a normal setpoint of 60 percent.\n Advanced strategies need extra detail. A cascade control loop must say which controller is master, how setpoint tracking works and what happens when the slave goes to manual, and a split range loop must give the split points.\n Item\n Example Entry\n Why It Matters\n Tag and service\n FIC 205, reflux flow to column\n Ties text to the P&ID\n Range and units\n 0 to 40 m\u00b3/h\n Sets scaling and alarms\n Action\n Reverse acting\n Prevents runaway on start\n Final element\n FV 205, fail open\n Defines safe position\n Setpoint source\n Cascade from TIC 210\n Shows strategy links\n Alarms\n High 36, low 4 m\u00b3/h\n Agrees limits early\n Keep each description short and factual. Hunter Vegas, writing in the same ISA Mentor Program thread, describes logic notes of a couple of paragraphs each for complex interlocks, ratio or cascade logic, linked from a tag list, a method that suits DCS control strategies of any size.\n Interlocks, Permissives and Sequences\n Interlocks need the most precise wording, because a vague sentence becomes a dangerous assumption. Many projects summarise them in a cause and effect matrix and keep the reasons, resets and bypass rules in the control narrative text.\n Cause Low suction pressure PSLL 120 for 3 seconds\n Effect Trip pump P 120 and close XV 121\n Indication First out alarm on the pump graphic\n Reset Operator reset after pressure is normal\n Restart Permissives checked before a new start\n Showing which trip came first saves hours after a shutdown, so specify first out alarm logic wherever several causes can trip the same equipment. Safety instrumented functions belong in the safety requirements specification, defined in the SIS safety lifecycle , and the narrative should only reference them.\n Sequences are easier to review as numbered steps with transitions and timeouts. For batch plants, organise them by phase as described in ISA 88 batch control , and programmers can convert them directly into a sequential function chart .\n Do You Know?\n Emerson Exchange 365 notes that API RP 554 Part 1 covers process control system functions and functional specification development. ANSI/ISA 5.06.01, by contrast, focuses on user requirement, functional and detailed design documents.\n Control Narrative Versus Related Documents\n Control Narrative\n Plain language description of loops, interlocks, modes and sequences.\n Best for: process and operations review\n Intent \n Functional Design Specification\n Formal document covering the whole system, hardware, software and interfaces.\n Best for: contract and validation\n Scope \n Cause and Effect Matrix\n Table of initiating causes against resulting actions.\n Best for: interlock and trip review\n Grid \n Safety Requirements Specification\n Requirements for each safety instrumented function and its SIL.\n Best for: IEC 61511 safety systems\n Safety \n The overall rules for redundancy, naming and alarm philosophy usually sit one level higher, in a control system philosophy document. The narrative then applies those rules to each unit without repeating them.\n Review With Process and Operations\n The best review is a table top walk through with the process engineer, an experienced shift operator, the maintenance lead and the programmer. Read each clause aloud against the P&ID and ask what happens if this signal fails or this pump trips.\n Operators catch practical gaps that designers miss, such as a restart that needs a manual valve opened first. Record every comment, the agreed answer and the new revision number before the programmer starts the configuration.\n Quick Tip\n Freeze an approved revision before coding and route every later change through a formal change request. A control narrative that keeps changing without control turns the FAT into a negotiation.\n Effort Formula for a Control Narrative\n Writing time grows with the number of loops, interlocks and sequences. A simple estimate uses your own company norms for hours per item, so the numbers below are planning assumptions, not industry statistics.\n Hours = loops \u00d7 hours per loop + interlocks \u00d7 hours per interlock + sequences \u00d7 hours per sequence \n Working days = Hours \u00f7 8, rounded up \nExample:\n40 loops \u00d7 1.5 h = 60 h\n25 interlocks \u00d7 1 h = 25 h\n4 sequences \u00d7 8 h = 32 h\n Hours = 60 + 25 + 32 = 117 h, about 15 working days \r\n Control Narrative Effort Calculator\n Estimated Writing Effort\n Number of loops \n Hours per loop \n Number of interlocks \n Hours per interlock \n Number of sequences \n Hours per sequence \n Calculate \r\n Result\n Estimated effort 117.0 hours, about 15 working days\n Advertisement \n Second Worked Example: A Small Dosing Skid\n A chemical dosing skid for a water plant in Maharashtra has 12 loops, 8 interlocks and 2 sequences, using the same hours per item. Hours = 12 \u00d7 1.5 + 8 \u00d7 1 + 2 \u00d7 8 = 18 + 8 + 16 = 42 hours.\n Dividing by 8 gives 5.25, which rounds up to 6 working days. Add time for the review meeting and one revision cycle, which often take as long as the first draft.\n From Narrative to FAT and Commissioning\n Each numbered clause becomes one or more test steps in the factory acceptance test . The tester simulates inputs, watches the logic and graphics, and signs the clause only when the behaviour matches the text.\n After site installation, the same clauses guide the site acceptance test and the cold loop and hot loop testing . Any change found on site goes back into the control narrative so the as built document matches the running plant.\n McElhanney prepared the Hudson\u2019s Hope water treatment plant narrative linked below, which is a real public example. Its sections cover the process overview by unit, start up and normal operation, emergency plant shutdown, manual operation and functional programming.\n Advertisement \n Control Narrative Quality Checklist\n Every tag in the narrative exists on the P&ID and instrument index.\n Each loop states range, action, fail position and setpoint source.\n Every interlock lists cause, delay, effect, reset and bypass rules.\n Sequences have numbered steps, transitions and timeouts.\n Mode changes and bumpless transfer behaviour are described.\n Failure responses for bad signals and communication loss are defined.\n Process, operations and maintenance have signed the review.\n Revision history shows what changed and why.\n Myth: The P&ID already contains the control intent.\n Fact: A P&ID shows connections, not timing, resets, modes or failure responses.\n Myth: Programmers can write the narrative after coding.\n Fact: Writing it afterwards only documents guesses that nobody reviewed.\n Myth: Longer documents are always better.\n Fact: Short, numbered and testable clauses are easier to review and to test.\n Myth: The narrative is finished at handover.\n Fact: It must be updated with every change, or it becomes misleading.\n Alarm limits named in the narrative should follow the site alarm philosophy, as explained in alarm management to ISA 18.2 . Good narratives also mention the key graphics and trends that operators need for each unit.\n Benefits of a Good Control Narrative\n Shared understanding before programming starts.\n Fewer surprises and disputes at FAT and SAT.\n Clear basis for test sheets and training.\n Faster troubleshooting years after handover.\n Limitations and Effort\n Takes time from busy process engineers.\n Plain language can still be ambiguous.\n Must be maintained after every change.\n Does not replace the safety requirements specification.\n Real Water Treatment Plant Control Narrative\n PDF\n Hudson\u2019s Hope WTP Control Narrative, Revision F\n McElhanney document for the District of Hudson\u2019s Hope water treatment plant upgrade\n How Control Systems Are Tested at FAT\n Control Narrative FAQ\n What is a control narrative?\n It is a plain language description of how a process unit must be monitored and controlled. It covers loops, interlocks, sequences, operating modes, alarms and failure responses for every unit of the plant.\n The document turns the static P&ID into behaviour that programmers can configure. Operators and process engineers can review a control narrative without reading any logic diagrams.\n Who writes the document?\n The process engineer usually provides the operating intent, and the control systems engineer turns it into structured clauses. On turnkey projects the system integrator often prepares the first draft.\n Operations and maintenance staff then review it in a walk through meeting. Their practical field comments are essential before the revision is frozen for coding work.\n What should a loop description include?\n It should name the tag, service, measured variable, range and units. It should also give the controller action, the final element, its fail position and the setpoint source.\n For cascade, ratio or split range loops, add the links between controllers. Alarm limits and any special tuning or setpoint tracking needs belong in the control narrative as well.\n How is it different from a functional design specification?\n A functional design specification is usually a broader formal document covering hardware, software, interfaces and testing. The narrative focuses on the control behaviour of each unit in plain, everyday engineering words.\n On many projects the narrative forms one chapter of the larger specification. Smaller projects often use the control narrative alone as the agreed functional basis.\n Should interlocks be in the narrative or a cause and effect matrix?\n Use both together for the clearest result. The matrix gives a quick grid of causes and actions that is easy to check line by line during testing.\n The narrative explains the reasons, delays, resets and bypass rules behind each line. Safety instrumented functions should only be referenced, with details kept in the safety requirements specification.\n How does the narrative support the FAT?\n Each numbered clause becomes one or more test steps on the test sheets. Testers simulate inputs and sign each clause only when the behaviour matches the text exactly.\n Any deviation is recorded as a punch item with the clause number. This makes the test objective and avoids long arguments at the end about what was really intended.\n When should the control narrative be updated?\n Update it whenever logic, setpoints, interlocks or sequences change during commissioning or later operation. Each update needs a new revision number and a short note of the change.\n An outdated document misleads the engineers who troubleshoot the plant years later. Treat it as a living record that always matches the running control system on site.\n Advertisement \n Related Articles\n Cause and Effect Matrix \n Factory Acceptance Test for DCS, FAT and SAT \n Control System Philosophy, 30 Key Concerns \n Piping an"
+}
