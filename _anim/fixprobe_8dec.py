@@ -5,9 +5,7 @@ AUTH = 'Basic ' + base64.b64encode(f"{os.environ['U']}:{os.environ['P']}".encode
 def call(p):
     req = urllib.request.Request(B + p, headers={'Authorization': AUTH, 'User-Agent': 'ib-anim/1.0'})
     with urllib.request.urlopen(req, timeout=120) as r: return json.loads(r.read())
-T = {'live-zero-and-dead-zero-in-4-to-20-ma': [r'around 14 mA'],
-     'voltage-drop-calculation': [r'12\.5 V = 3\.0'],
-     '4-20ma-the-best-signal-for-industrial-automation': [r'below 3\.8 mA']}
+T = {'live-zero-and-dead-zero-in-4-to-20-ma': [r'4\.5 bar', r'14\s*mA', r'14 mA']}
 for slug, pats in T.items():
     pid = call('/wp/v2/posts?slug=' + slug + '&_fields=id')[0]['id']
     raw = call(f'/wp/v2/posts/{pid}?context=edit&_fields=content')['content']['raw']
