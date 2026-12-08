@@ -1,0 +1,100 @@
+{
+ "id": 20225,
+ "slug": "directional-overcurrent-relay-67",
+ "mode": "elementor",
+ "title": "Directional Overcurrent Relay: 6 Proven, Easy Setting Steps",
+ "focus": "directional overcurrent relay",
+ "queries": [
+  "directional overcurrent relay"
+ ],
+ "h2s": [
+  {
+   "text": "What Is a Directional Overcurrent Relay?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "ANSI 67 and 67N Elements Explained",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Polarising Quantity: The Reference for Direction",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Maximum Torque Angle and the Operating Zone",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Directional Overcurrent Relay Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: A Reverse Fault",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Direction Sensing Is Needed",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "6 Proven Steps to Set a Directional Overcurrent Relay",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Coordinating Rings and Parallel Feeders",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Commissioning and Testing a 67 Element",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Common Mistakes With Directional Overcurrent Relay Settings",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Troubleshooting Wrong Direction Trips",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Basler Technical Paper on 67 Relaying",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Video Lesson on 67 Protection",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Directional Overcurrent Relay FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Power Quality & Protection\n Directional Overcurrent Relay: 6 Proven, Easy Setting Steps\n On a ring main or two parallel feeders, fault current can reach a breaker from either side, and a plain overcurrent element cannot tell which side is faulty. Adding direction sensing lets only the breakers nearest the fault trip, so healthy feeders stay in service.\n ANSI 67 and 67N \r\n Polarising Quantity \r\n Maximum Torque Angle \r\n Ring Main Grading \r\n A plain overcurrent relay measures only how much current flows, not which way it flows. The directional overcurrent relay adds a phase angle check against a polarising quantity, which keeps ring mains, parallel feeders and generator incomers selective.\n Hello everyone, today we are going to learn how a directional overcurrent relay decides fault direction, how polarising quantities and the maximum torque angle work, and how to set and coordinate 67 and 67N elements.\r\n Quick Answer\n What Is a Directional Overcurrent Relay (ANSI 67)?\n A directional overcurrent relay , ANSI 67, trips only when current exceeds its pickup setting and also flows in a chosen direction. It compares the current phase angle with a polarising quantity, usually a voltage from a voltage transformer.\n The 67 element covers phase faults, and 67N uses residual current for earth faults.\n It keeps ring mains and parallel feeders selective, because fault current can arrive from either end.\n What Is a Directional Overcurrent Relay?\n A directional overcurrent relay is a protection device, ANSI number 67, that trips only when current exceeds its pickup setting and also flows in a chosen direction. It combines a normal overcurrent element from the family of protective relays with a direction element that compares the phase angle of the current with a reference called the polarising quantity.\n In a simple radial feeder, current always flows from the source towards the load, so ordinary 50 and 51 elements are enough. In a ring main or with parallel feeders, explained in radial and ring power distribution , fault current can arrive from both ends and a non directional relay may trip a healthy section.\n PT and CT waveforms showing forward and reverse current shifted by 180 degrees relative to voltage. \r\n Control.com explains that in an AC system a reverse current is shifted by 180 degrees from the forward current, so direction can be judged only by comparing the current waveform with a reference waveform. That reference is usually a voltage taken from a voltage transformer.\n Advertisement \n ANSI 67 and 67N Elements Explained\n In a directional overcurrent relay, the phase element, ANSI 67, uses phase currents and is meant for phase to phase and three phase faults. The earth element, ANSI 67N, uses residual or zero sequence current and detects earth faults in the selected direction.\n 67 Phase Element\n Compares each phase current with a quadrature line voltage.\n Best for: phase faults on rings and parallel lines\n Phase \n 67N Earth Element\n Compares residual current with zero sequence voltage or a neutral current.\n Best for: earth faults on resistance earthed systems\n Earth \n 67Q Negative Sequence\n Uses negative sequence voltage and current for unbalanced faults.\n Best for: long lines and weak sources\n Sequence \n Control.com notes that negative sequence quantities appear only during asymmetrical faults, which are far more common than balanced three phase faults. Modern numerical relays therefore offer a negative sequence direction element as well as the zero sequence one.\n Do You Know?\n The direction element inside a directional overcurrent relay never trips a breaker on its own. It only gives permission, and the overcurrent element with its pickup and time delay still decides when the trip happens.\n Polarising Quantity: The Reference for Direction\n Control.com lists three choices of polarising quantity: a line voltage, another current in the system, or a combination where one backs up the other. The relay needs this reference because a current on its own has no direction, only a phase angle relative to something else.\n The difficulty is that voltage can collapse during a close in fault, exactly when the relay must work. Numerical relays solve this with voltage memory, holding the prefault voltage phasor for a few cycles, and by using the healthy phase voltages in a quadrature connection.\n Element\n Operating Quantity\n Polarising Quantity\n Typical MTA\n 67 phase A\n IA\n VBC quadrature voltage\n 30 to 45 degrees\n 67 phase B\n IB\n VCA quadrature voltage\n 30 to 45 degrees\n 67 phase C\n IC\n VAB quadrature voltage\n 30 to 45 degrees\n 67N voltage polarised\n 3I0 residual\n 3V0 from open delta VT\n Usually 90 degrees leading\n 67N current polarised\n 3I0 residual\n Transformer neutral CT current\n 0 degrees\n For earth faults, John Horak of Basler Electric describes five combinations of zero sequence voltage and current sources, from fully calculated values to a broken delta VT input and a neutral CT input. The neutral CT is usually a separate current transformer in the star point of a transformer or generator.\n Quick Tip\n Before energising, confirm the VT star point is earthed and the open delta winding is wired to the correct relay terminals. A reversed open delta gives a 67N element that trips for reverse faults and sleeps for forward ones.\n Maximum Torque Angle and the Operating Zone\n In a directional overcurrent relay, the maximum torque angle, MTA, also called the relay characteristic angle, is the angle at which the direction element is most sensitive. Basler Electric states that the MTA is typically between 30 and 90 degrees, skewed to favour lagging fault current.\n For quadrature voltage phase elements, Horak suggests an MTA of about 30 to 75 degrees as a compromise between source and line impedance angles. For zero sequence elements, the MTA is usually 90 degrees leading, and may be moved towards 30 degrees when fault resistance is a concern.\n Direction factor = cos(\u03c6 minus MTA) \n Forward fault if factor is positive, reverse if negative \n IDMT time t = TMS \u00d7 0.14 \u00f7 (PSM^0.02 minus 1) \nExample, forward phase fault:\n\u03c6 = 60 degrees, MTA = 45 degrees\ncos(60 minus 45) = cos 15 = 0.966, so the fault is forward\nFault current 5 A secondary, pickup 1 A, PSM = 5\n t = 0.1 \u00d7 0.14 \u00f7 (5^0.02 minus 1) = 0.43 s \r\n Here \u03c6 is the angle by which the operating current lags its polarising voltage as the relay sees it. The forward zone spans 90 degrees on either side of the MTA line, so any current inside that half plane gives a positive factor.\n The time part uses the IEC standard inverse curve, covered in detail in IDMT relay characteristics, TMS and PSM . The direction element simply blocks or permits that timer.\n Directional Overcurrent Relay Calculator\n Direction Check and IDMT Trip Time\n Current lag angle \u03c6, degrees \n Maximum torque angle, degrees \n Fault current, A secondary \n Pickup current, A secondary \n Time multiplier setting TMS \n Calculate \r\n Result\n Direction factor 0.966, forward fault, PSM 5.00, trip in 0.43 s\n Second Worked Example: A Reverse Fault\n Now let the fault sit behind the directional overcurrent relay, so the current reverses and its angle becomes 60 plus 180, or 240 degrees. The direction factor is cos(240 minus 45) = cos 195 = minus 0.966, so the element restrains even though the current magnitude is the same 5 A.\n Type 240 into the calculator to see the reverse result. This is exactly why the incomer relays on two parallel transformers must be directional, otherwise both would trip for a fault on one transformer, as discussed in transformer differential protection .\n Advertisement \n Where Direction Sensing Is Needed\n Ring Main Feeders\n Closed rings where fault current flows from both ends.\n Parallel Feeders\n Two cables or lines feeding one bus from the same source.\n Parallel Transformer Incomers\n LV incomers of two transformers sharing a bus.\n Generator Incomers\n Detecting reverse current into a captive generator.\n Solar and Wind Plants\n Feeders where power can flow both ways.\n In Indian process plants, a captive generator running in parallel with the grid is a common case, and the synchronising steps are explained in generator synchronizing procedure . Control.com points out that reverse current makes a generator behave as a load, which the 67 element can detect.\n Advantages of a Directional Overcurrent Relay\n Keeps rings and parallel feeders selective.\n Allows faster settings on looped networks.\n 67N gives sensitive earth fault direction.\n Numerical relays add memory and sequence elements.\n Limitations to Remember\n Needs a reliable VT supply and fuse monitoring.\n Wrong CT or VT polarity reverses the decision.\n Close in three phase faults need voltage memory.\n Grading rings takes more study than radial feeders.\n 6 Proven Steps to Set a Directional Overcurrent Relay\n 1\n Study the Network\n Draw the single line and mark every possible fault current path.\n 2\n Calculate Fault Levels\n Find maximum and minimum fault current at each bus.\n 3\n Choose Direction\n Set each 67 element to look away from its own bus into the protected line.\n 4\n Pick MTA and Polarising\n Use 30 to 45 degrees for quadrature phase elements and suit 67N to the earthing.\n 5\n Set Pickup and TMS\n Pickup above load, TMS graded with a margin of about 0.3 s.\n 6\n Test Both Directions\n Inject forward and reverse vectors and confirm trip and restrain.\n Fault levels come from the method in short circuit fault current calculation , and the per unit approach in per unit system keeps the arithmetic simple when several voltage levels are involved.\n Coordinating Rings and Parallel Feeders\n In a ring fed from one source, the relays are graded twice, once for the clockwise direction and once for the anticlockwise direction. Relays at the source end on both legs can be non directional, because current there always flows away from the source.\n Open the Ring Imagine the ring opened at the source, giving two radial paths.\n Grade Clockwise Grade relays facing clockwise like a radial feeder.\n Grade Anticlockwise Repeat for relays facing the other way.\n Check Margins Confirm about 0.3 s between successive breakers.\n Verify Fault Flow Check both minimum and maximum fault cases.\n The grading margin and curve plotting follow the same rules as in circuit breaker coordination and selectivity . For two parallel feeders, the receiving end relays are directional and set to look back into their own feeder, with a short time delay.\n Do You Know?\n Electromechanical directional relays were induction cup units, where the voltage and current coils produced a torque proportional to V \u00d7 I \u00d7 cos(\u03c6 minus MTA). Numerical relays still describe their direction element with the same torque equation.\n Advertisement \n Commissioning and Testing a 67 Element\n Verify CT star point direction and VT phasing against drawings.\n Confirm the VT MCB or fuse failure supervision blocks or alarms correctly.\n Read load phasors on the relay display and compare with expected power flow.\n Inject a forward fault vector and confirm trip at the set time.\n Inject a reverse fault vector and confirm the element restrains.\n Sweep the angle to find both zone boundaries around the MTA.\n Record as left settings and the final event log.\n A load check with the feeder in service is the most valuable test of any directional overcurrent relay, because it confirms polarity with real primary current. Never open a CT secondary while doing it, for the reasons in CT secondary open circuit risks .\n Quick Tip\n When the feeder exports active power to the bus, the measured load angle should sit near the reverse side of the characteristic. If it does not, stop and recheck CT polarity before you trust the relay.\n Common Mistakes With Directional Overcurrent Relay Settings\n Myth: A directional relay works without a voltage supply.\n Fact: Most 67 elements need a VT signal or a polarising current to decide direction.\n Myth: MTA should always be 90 degrees.\n Fact: Phase elements usually use 30 to 45 degrees, and 67N settings depend on the earthing method.\n Myth: Every relay in a ring must be directional.\n Fact: Source end relays can be non directional because current flows only one way there.\n Myth: Direction is fixed once wired.\n Fact: Many numerical relays let you select forward or reverse in settings, so mistakes can hide in software.\n On resistance earthed systems, earth fault current is limited, so 67N pickup must sit well below the resistor current. Where IEC 61850 is used, direction decisions can also be shared over GOOSE for blocking schemes, as explained in IEC 61850 substation automation .\n Troubleshooting Wrong Direction Trips\n The most common fault after a retrofit is a directional overcurrent relay that trips for an external fault, which almost always traces back to reversed CT polarity or swapped VT phases. Compare the relay phasor display with a portable phase angle meter reading at the same moment.\n A blown VT fuse can also leave the element without a reference, so check that fuse failure logic blocks the 67 trip or switches it to non directional backup. Motor feeders rarely need direction sensing, as shown in motor protection relay types , except where large motors feed fault current back.\n Basler Technical Paper on 67 Relaying\n PDF\n Directional Overcurrent Relaying (67) Concepts\n Basler Electric technical paper by John Horak\n Video Lesson on 67 Protection\n Directional Overcurrent Relay FAQ\n What is a directional overcurrent relay?\n It is a protection relay, ANSI 67, that trips only when current is above pickup and flows in a set direction. It compares the current phase angle with a polarising voltage or current.\n This makes it suitable for ring mains and parallel feeders. A plain overcurrent relay there could trip a healthy section and cause a wider outage than needed.\n What is the difference between 67 and 67N?\n The 67 element uses phase currents and protects against phase faults in the selected direction. It is usually polarised by the quadrature line voltage of the other two phases.\n The earth fault element uses residual current and zero sequence voltage or a neutral current. It is the right choice on resistance earthed and solidly earthed networks.\n What is the maximum torque angle?\n It is the angle at which the direction element has its highest sensitivity. Basler Electric gives a typical range of 30 to 90 degrees, favouring lagging fault current.\n The operating zone extends 90 degrees on each side of this line. Currents inside the zone are taken as forward, while currents outside it are taken as reverse.\n Why is a polarising quantity needed?\n A current alone has no direction, only a phase angle relative to some reference. The polarising quantity provides that stable reference so the relay can reliably tell forward faults from reverse faults.\n Voltage polarising is most common, using a quadrature voltage for phase elements. Current polarising from a transformer neutral is often used for earth fault elements.\n What happens during a close in three phase fault?\n All three voltages may fall nearly to zero, so the relay loses its normal reference. Electromechanical relays could fail to operate in this situation.\n Numerical relays store the prefault voltage in memory for a few cycles and use it for the decision. Some relays also add a non directional high set element for such faults.\n Do all relays in a ring main need direction?\n No, the relays at the source end of each leg of the ring can safely be non directional. Current at those points always flows away from the source bus.\n The remaining relays are graded in two directions, clockwise and anticlockwise. Each direction is treated like a radial feeder with a margin of about 0.3 seconds.\n How do I test a directional overcurrent relay?\n Inject a forward fault vector with a secondary test set and confirm a trip at the expected time. Then inject a reverse vector of the same size and confirm that the element restrains.\n Sweep the current angle to find both zone boundaries a"
+}

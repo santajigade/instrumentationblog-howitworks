@@ -1,0 +1,103 @@
+{
+ "id": 19459,
+ "slug": "steam-flow-measurement-methods",
+ "mode": "elementor",
+ "title": "Steam Flow Measurement: 5 Proven Methods for Reliable Data",
+ "focus": "steam flow measurement",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is Steam Flow Measurement?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Saturated vs Superheated Steam",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "5 Proven Steam Flow Measurement Methods",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Vortex Meters for Steam Flow Measurement",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Orifice Plates, DP Transmitters and Condensate Pots",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Density Compensation Formula for Steam",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Steam Flow Compensation Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Vortex Meter on Saturated Steam",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Energy Metering With Steam Flow",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Steam Flow Measurement Error Sources",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Selecting a Steam Meter",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Installation and Commissioning Tips",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Applications of Steam Flow Measurement",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Yokogawa Steam Mass Flow Calculation Note",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Vortex Flow Meter Technology Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Steam Flow Measurement FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Flow\n Steam Flow Measurement: 5 Proven Methods for Reliable Data\n Steam is a compressible vapour whose density changes with every swing in boiler pressure, so a meter that ignores density can be wrong by ten percent or more. This guide shows how plants measure steam correctly, from vortex and orifice meters to full mass and energy compensation.\n Saturated and Superheated \r\n Vortex and Orifice \r\n Density Compensation \r\n Mass and Energy \r\n Steam carries most of the energy in a process plant, yet it is one of the hardest fluids to meter well. Good steam flow measurement combines the right primary element, careful installation and live density compensation.\n Hello everyone, today we are going to learn how steam flow measurement works, which meters suit saturated and superheated steam, and how pressure and temperature compensation turn a raw signal into true mass flow.\r\n Quick Answer\n What Are the Methods of Steam Flow Measurement?\n Steam flow measurement finds the mass of steam per hour in a pipe using a primary element plus density compensation, because steam density changes with pressure and temperature.\n Method\n Best for\n Vortex meter\n Saturated and superheated utility steam\n Orifice plate with DP transmitter\n Large lines and boiler outlets\n Averaging pitot (Annubar)\n Big headers with low pressure loss\n Spring loaded variable area\n Wide turndown, up to 100:1\n Insertion turbine\n Large mains where cost matters\n What Is Steam Flow Measurement?\n Steam flow measurement is the practice of finding how many kilograms of steam per hour pass through a pipe, using a primary element such as a vortex meter or orifice plate plus a density correction. Plants use the result for boiler efficiency, energy billing between units and boiler drum level control .\n Most flow sensors see velocity or volume, while the plant pays for mass and energy. That gap is the heart of the subject, and it is the same idea explained in mass flow versus volumetric flow .\n Image credit: Just Measure it . Image courtesy of Just Measure it, shown here for educational reference. \r\n ICS Schneider Messtechnik notes that the same volumetric flow can represent a very different mass, and therefore a very different amount of energy, depending on the operating condition.\n Advertisement \n Saturated vs Superheated Steam\n Saturated steam sits exactly at its boiling temperature, so either pressure or temperature fixes its density. Superheated steam is heated above that point, so you need both.\n Saturated Steam\n Pressure and temperature are linked\n One pressure or temperature input is enough\n Common in process heating and tracing\n May carry water droplets (wet steam)\n Superheated Steam\n Temperature above saturation point\n Needs both pressure and temperature\n Common in turbines and long headers\n Dry, so fewer droplet errors\n ICS Schneider warns that a common setup error is to configure a meter for saturated steam when the line actually runs superheated, so the computed mass flow drifts quietly away from reality.\n Do You Know?\n At 10 bar gauge, saturated steam has a specific volume of about 0.177 cubic metres per kilogram, so its density is only about 5.65 kg per cubic metre. Water at room temperature is roughly 175 times denser.\n 5 Proven Steam Flow Measurement Methods\n Vortex Meter\n A bluff body sheds vortices at a frequency proportional to velocity; multivariable models add a temperature sensor for density.\n Best for: saturated and superheated utility steam\n Popular \n Orifice Plate with DP Transmitter\n A plate creates a pressure drop that varies with the square of flow, read by a DP transmitter.\n Best for: large lines, custody and boiler outlets\n Standard \n Averaging Pitot or Annubar\n A probe senses impact and static pressure across the pipe diameter.\n Best for: big headers with low pressure loss\n Low loss \n Spring Loaded Variable Area\n A cone moves against a spring and the DP across it is measured.\n Best for: wide turndown on plant steam\n Wide range \n Insertion Turbine\n A small rotor on a probe spins with the steam velocity.\n Best for: large mains where cost matters\n Economical \n The vortex principle is covered in detail in vortex flow meter working principle , and the differential pressure route in orifice plate flow measurement . An Annubar flow meter is a useful middle choice when pressure loss must stay low.\n Spirax Sarco notes that orifice plate turndown is limited to between 4:1 and 5:1 because flow follows the square root of differential pressure. The same guide quotes up to 100:1 turndown for spring loaded variable area meters and plus or minus 2 percent of reading for insertion turbines on steam.\n 4:1 to 5:1 Orifice plate turndown \n 80 to 100 m/s Vortex upper velocity \n 100:1 Spring loaded variable area \n 5.65 kg/m\u00b3 Saturated steam at 10 bar g \n Quick Tip\n Size steam meters on the minimum flow you must see, not only the maximum. Many boilers spend nights and weekends at 10 to 20 percent load, where an oversized orifice gives almost no usable signal.\n Vortex Meters for Steam Flow Measurement\n A vortex meter has no moving parts, tolerates high temperature and gives a frequency output that is linear with velocity. Spirax Sarco notes that vortex meters reach their maximum flow at velocities of 80 or 100 metres per second, while normal steam lines run much slower, which limits usable capacity at the low end.\n Multivariable vortex meters carry a temperature sensor in the shedder bar and compute saturated steam density for steam flow measurement inside the transmitter. For superheated steam a pressure input is also required, either built in or wired from a separate gauge pressure transmitter .\n Low velocity is the classic weakness, because shedding becomes unstable below a minimum Reynolds number at night time load.\n Orifice Plates, DP Transmitters and Condensate Pots\n For DP steam flow measurement, the impulse lines must stay full of water, never steam, so both legs read the same water head. Condensate pots at the tapping level provide that liquid seal, as described in condensate pot in steam applications .\n 1\n Mount Taps Horizontally\n Use side tappings on horizontal lines so condensate fills both legs equally.\n 2\n Fit Condensate Pots\n Install both pots at the same elevation as the tapping centre.\n 3\n Slope Impulse Lines\n Run lines down to the transmitter at least 1 in 12 so water fills them.\n 4\n Fill Before Start\n Fill legs with water through the pot tees before opening to steam.\n 5\n Zero at Line Pressure\n Zero the transmitter with the equalising valve open and legs full.\n The transmitter sits below the line so its electronics never see live steam temperature. Correct tapping positions are summarised in pressure tappings in orifice plate , and the root extraction step is in square root extraction for DP flow .\n Density Compensation Formula for Steam\n Every DP meter is designed at one reference density, but boiler pressure moves all day. True mass flow through an orifice is proportional to the square root of differential pressure times density, so the controller or flow computer corrects the reading with live values, the method shown in temperature and pressure compensation .\n Mass flow, DP meter: Qm = Qmax \u00d7 \u221a(\u0394P \u00f7 \u0394Pmax) \u00d7 \u221a(\u03c1 actual \u00f7 \u03c1 design) \n Mass flow, vortex meter: Qm = Qv \u00d7 \u03c1 actual \nExample, orifice designed for 10 bar g saturated steam:\nQmax = 10000 kg/h, \u03c1 design = 5.65 kg/m\u00b3\nDP reading = 64 percent of span, so \u221a0.64 = 0.8\nLine pressure falls to 7 bar g, \u03c1 actual = 4.16 kg/m\u00b3\n\u221a(4.16 \u00f7 5.65) = 0.85807\n Qm = 10000 \u00d7 0.8 \u00d7 0.8581 = 6864.6 kg/h \nUncompensated reading = 8000 kg/h, an over read of 16.54 percent\r\n For steam flow measurement, density values come from IAPWS IF97 steam tables, which Yokogawa uses inside its digitalYEWFLO vortex meters. Never use the ideal gas law for steam near saturation.\n Steam Flow Compensation Calculator\n Compensated Mass Flow of a DP Steam Meter\n Design full scale flow, kg/h \n DP reading, percent of span \n Design density, kg/m\u00b3 \n Actual density, kg/m\u00b3 \n 100||r 0?(raw-m)/m*100:0;var t=e>=0?'over read '+e.toFixed(2):'under read '+Math.abs(e).toFixed(2);o.innerText='Compensated flow '+m.toFixed(1)+' kg/h, uncompensated '+raw.toFixed(1)+' kg/h, '+t+' percent';}document.getElementById('stm-res').style.display='block';\">Calculate \r\n Result\n Compensated flow 6864.6 kg/h, uncompensated 8000.0 kg/h, over read 16.54 percent\n Advertisement \n Second Worked Example: Vortex Meter on Saturated Steam\n A vortex meter on a DN100 header shows a volumetric flow of 1000 cubic metres per hour at 10 bar gauge saturated steam. Mass flow is 1000 \u00d7 5.65 = 5650 kg per hour.\n If the transmitter was wrongly configured for 7 bar gauge density of 4.16, it would report 4160 kg per hour. That 26 percent shortfall shows why steam flow measurement settings must match the line.\n Energy Metering With Steam Flow\n Energy flow equals mass flow times specific enthalpy, which also comes from steam tables for the measured pressure and temperature. A flow computer or a multivariable transmitter usually performs this calculation and totalises it in kWh or GJ.\n At 10 bar gauge, saturated steam carries about 2781 kJ per kilogram, so 5650 kg per hour delivers roughly 15.7 GJ per hour. This is why steam flow measurement errors become money errors.\n Quick Tip\n When a PLC receives steam flow in kg/h but the tag is scaled in cubic metres per hour, the numbers look plausible yet are wrong. ICS Schneider lists this unit mismatch as a frequent error that has nothing to do with the sensor.\n Steam Flow Measurement Error Sources\n Real saturated steam often carries 2 to 5 percent water as droplets, especially during start up or on poorly insulated lines. Droplets upset the reading and erode the bluff body, so fit a separator and steam traps ahead of the meter.\n Error Source\n Effect on Reading\n Practical Fix\n No density compensation\n Large error when pressure moves\n Live pressure and temperature input\n Wrong steam state configured\n Drifting mass flow\n Match saturated or superheated mode\n Wet steam droplets\n Unstable or low reading\n Separator and trap upstream\n Disturbed flow profile\n Unstable vortex shedding\n Respect straight run lengths\n Empty impulse leg\n Zero shift on DP meter\n Refill legs, check condensate pots\n Oversized meter\n Lost low flow signal\n Size on minimum flow\n ICS Schneider points out that measuring points just after control valves, pressure reducing stations or several bends disturb the flow profile and destabilise vortex formation. Follow the manufacturer straight run rules, and read common mistakes in DP flow measurement before commissioning.\n Myth: A vortex meter measures steam mass directly.\n Fact: It measures velocity, and mass needs a density from temperature, pressure or both.\n Myth: Saturated steam compensation works on any line.\n Fact: Superheated steam needs both pressure and temperature inputs.\n Myth: Bigger meters are always safer.\n Fact: Oversizing kills the low flow signal, especially with an orifice plate.\n Myth: Condensate pots are optional on steam DP meters.\n Fact: Without a stable water seal, both legs read different heads and the zero shifts.\n Selecting a Steam Meter\n Confirm saturated or superheated service and the full pressure range.\n Find minimum, normal and maximum flow, including night loads.\n Check the turndown each meter type really offers on steam.\n Allow for straight runs after valves, reducers and bends.\n Plan pressure and temperature inputs for density compensation.\n Decide whether energy totals in GJ or kWh are needed.\n Plan separators and traps to keep steam dry at the meter.\n Wide range header steam flow measurement often favours a vortex or spring loaded variable area meter, while large boiler outlets still use orifice plates. Rangeability is discussed further in turndown ratio of flow meters , and hot service tips in selecting a flow meter for high temperature fluids .\n Installation and Commissioning Tips\n Insulate the meter body so steam stays dry, but keep vortex electronics away from radiant heat. Allow for pipe growth with proper supports, since long hot headers move, as explained in pipe expansion loops in steam piping .\n At commissioning, compare the meter total with boiler feedwater flow over a shift, and if the gap is large, check density, scaling and a 5 point DP transmitter calibration .\n Primary Element Vortex, orifice or other sensor\n Pressure and Temperature Live state of the steam\n Density from Steam Tables IAPWS IF97 calculation\n Mass Flow Corrected kg/h\n Energy Total Mass times enthalpy in GJ\n Do You Know?\n The vortex street behind a bluff body was described mathematically by Theodore von K\u00e1rm\u00e1n in 1912. The same physics now drives every vortex meter on a steam header.\n Applications of Steam Flow Measurement\n Boiler Output\n Steam generation and boiler efficiency tracking.\n Unit Energy Billing\n Cost allocation between process units and tenants.\n Turbine Inlet\n Heat rate and performance monitoring.\n Process Heaters\n Steam to reboilers, jackets and heat exchangers.\n Leak and Loss Audits\n Balance between generation and consumption.\n Advertisement \n Yokogawa Steam Mass Flow Calculation Note\n PDF\n Mass Flow Calculation in digitalYEWFLO Vortex Flow Meter\n Yokogawa technical note, saturated and superheated steam density using IAPWS IF97\n Vortex Flow Meter Technology Video\n Steam Flow Measurement FAQ\n What is steam flow measurement?\n It is the measurement of steam passing through a pipe, usually expressed as mass flow in kilograms per hour. A primary element senses velocity or differential pressure, and a density correction converts that into mass.\n Plants use the result for boiler efficiency, energy billing and process control. Without density correction, steam flow measurement can be wrong by many percent whenever line pressure changes.\n Why does steam need pressure and temperature compensation?\n Steam is compressible, so its density changes strongly with pressure and temperature. A meter scaled at one density gives a wrong mass reading whenever conditions move away from the design point.\n Live compensation recalculates density from steam tables on every scan of the controller. Saturated steam needs one input, while superheated steam needs both pressure and temperature.\n Which meter is best for saturated steam?\n Multivariable vortex meters are a popular choice because they have no moving parts and compute density internally. Orifice plates remain common on large lines with steady loads and good straight runs.\n For very wide load swings, spring loaded variable area meters give much higher turndown. The best choice depends on minimum flow, line size, budget and the required accuracy.\n What is the turndown of an orifice plate on steam?\n Spirax Sarco states that orifice plate turndown is limited to about 4:1 to 5:1. The square root relation means a small flow gives a very small differential pressure.\n At 20 percent flow, the DP is only 4 percent of span, which is close to noise. Using two DP transmitters with stacked ranges is one common way to extend the range.\n Why are condensate pots used on steam DP meters?\n They create a stable water seal at the tapping level so both impulse legs hold equal columns of water. This keeps hot steam away from the transmitter diaphragm.\n Without pots the water levels in the legs can differ and the zero shifts. Fill the legs with water before the first start up to avoid a long settling period.\n How does wet steam affect a vortex meter?\n Water droplets carry mass that the vortex sensor does not register correctly, so the reading becomes low and unstable. Droplets moving at high velocity can also erode the shedder bar over time.\n Install a separator with a trap ahead of the meter and insulate the line well. Dry steam improves both measurement and the life of the equipment downstream.\n How is steam energy calculated from mass flow?\n Energy flow equals mass flow multiplied by the specific enthalpy of the steam at its pressure and temperature. Enthalpy is taken from IAPWS IF"
+}

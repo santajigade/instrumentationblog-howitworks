@@ -1,0 +1,103 @@
+{
+ "id": 19350,
+ "slug": "restricted-earth-fault-protection-ref",
+ "mode": "elementor",
+ "title": "Restricted Earth Fault: 5 Essential Steps to Safe Settings",
+ "focus": "restricted earth fault",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is Restricted Earth Fault Protection?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why Differential Protection Misses Faults Near the Neutral",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How the 64REF Scheme Works Step by Step",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "High Impedance vs Low Impedance Restricted Earth Fault",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Stabilising Voltage and Resistor Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "REF Stabilising Resistor Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Primary Operating Current",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "CT Requirements for Restricted Earth Fault Schemes",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Metrosil Voltage Limiter and Its Purpose",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "5 Essential Steps to Set Restricted Earth Fault Protection",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Restricted Earth Fault on Generators",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Testing a Restricted Earth Fault Relay",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Applications in Plants and Substations",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "High Impedance Differential Technical Guide",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "REF Protection Explained Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Restricted Earth Fault FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Power Quality & Protection\n Restricted Earth Fault: 5 Essential Steps to Safe Settings\n An earth fault close to the neutral end of a star winding draws so little line current that ordinary differential protection may never see it. A small, sensitive and fast zone scheme around that winding catches it before the damage spreads through the core and tank.\n 64REF \r\n High Impedance \r\n Stabilising Resistor \r\n Class PS CT \r\n Metrosil \r\n Winding earth faults near the neutral point are weak on the line side but very destructive inside the tank. REF protection watches only the zone between the line CTs and the neutral CT, so it can be set sensitive and still stay stable for outside faults.\n Hello everyone, today we are going to learn how restricted earth fault protection works, how high and low impedance schemes differ, and how to calculate the stabilising voltage, resistor and CT knee point.\r\n Quick Answer\n What Is Restricted Earth Fault Protection (64REF)?\n Restricted earth fault protection, ANSI code 64REF, is a unit protection that trips only for earth faults inside a defined zone, usually one star connected transformer or generator winding. It compares the residual current of the three phase CTs with the neutral CT current.\n For an external fault the two currents balance and the relay stays stable; for an internal fault they do not, and the relay trips. Its typical setting of 5 to 10 percent is more sensitive than the about 20 percent used for 87T differential protection.\n What Is Restricted Earth Fault Protection?\n Restricted earth fault protection, ANSI code 64REF, is a unit protection that operates only for earth faults inside a defined zone, usually one star connected winding of a transformer or generator. It compares the residual current of the phase CTs with the current in the neutral CT, as a special case of the protective relays family called differential protection.\n For any fault outside the zone, the two currents are equal and the relay sees nothing. For a fault on the winding, the currents no longer balance and the relay trips within a few cycles, independent of the IDMT overcurrent grading of the rest of the network.\n Image credit: Electrical Engineering Materials . Diagram courtesy of Electrical Engineering Materials, shown here for educational reference. \r\n The word restricted means the protected zone is bounded strictly by the CT locations. Anything beyond the CTs, such as a feeder cable fault, is simply a through fault for this scheme.\n Advertisement \n Why Differential Protection Misses Faults Near the Neutral\n On a solidly earthed star winding, the voltage driving an earth fault is proportional to its distance from the neutral. A fault at 10 percent of the winding from the star point has only 10 percent of phase voltage behind it, and the transferred line current is small, which is the gap discussed in transformer differential protection 87T .\n When the neutral is earthed through a resistor, fault current is limited to the resistor rating, sometimes only a few hundred amperes. The sizing logic in neutral grounding resistor sizing explains why such low currents are chosen and why sensitive earth fault detection becomes essential.\n 5 to 10 % Typical REF setting \n About 20 % Typical 87T initial setting \n Class PS Neutral CT class \n 2 \u00d7 Vs Usual minimum knee point \n Electrical Engineering Materials notes that transformer differential protection usually starts with a setting of around 20 percent, while restricted earth fault protection uses a lower setting of about 5 to 10 percent. That extra sensitivity covers a much larger part of the winding.\n Do You Know?\n Restricted earth fault protection does not see phase to phase faults at all, because such faults produce no residual current. It is always used together with differential or overcurrent protection, never alone.\n How the 64REF Scheme Works Step by Step\n Normal Load Three phase currents sum to zero, neutral CT reads zero\n External Earth Fault Residual current equals neutral current, relay stays stable\n Internal Earth Fault Neutral CT current has no matching residual current\n Voltage Rises Spill current develops voltage across the relay branch\n Trip Relay operates and opens breakers on both sides\n The three line CTs are connected in parallel to produce residual current, and the neutral CT is connected across them with opposite polarity. Correct polarity is vital, so every CT must follow the rules in current transformer working principle .\n On a delta winding, a zero sequence path does not exist, so the three line CTs alone form a balanced group. The winding connection is read from the transformer vector group before designing the scheme.\n High Impedance vs Low Impedance Restricted Earth Fault\n High Impedance REF\n A voltage operated relay with a series stabilising resistor sits across the paralleled CTs. A saturated CT behaves like a low resistance, so spill current bypasses the relay.\n Best for: dedicated CTs, generators and transformers\n Very stable \n Low Impedance REF\n A numerical relay reads each CT separately, calculates residual and neutral currents and applies a biased characteristic.\n Best for: shared CTs, different CT ratios, digital substations\n Flexible \n Feature\n High Impedance\n Low Impedance\n CT requirement\n Identical ratio, Class PS, low Rct\n Can differ, ratio matched in software\n Extra hardware\n Stabilising resistor and Metrosil\n None\n CT sharing\n Needs dedicated cores\n Can share with other functions\n Stability method\n High relay branch impedance\n Bias or directional check\n Low impedance schemes are standard in modern numerical transformer relays and fit neatly into IEC 61850 substation automation projects. High impedance schemes remain popular in India for generators and large power transformers because they are simple and extremely stable.\n Stabilising Voltage and Resistor Formula\n The design assumes the worst case, where one line CT saturates fully during the maximum external earth fault. A saturated CT has no magnetising impedance, so the healthy CTs drive current through its winding resistance and the lead resistance.\n Stabilising voltage: Vs = If \u00d7 (Rct + 2 \u00d7 RL) \n Stabilising resistor: Rs = Vs \u00f7 Is \n CT knee point: Vk \u2265 2 \u00d7 Vs \nIf = maximum through fault current, CT secondary amperes\nRct = CT secondary winding resistance, RL = one way lead resistance\nExample:\nThrough fault 6600 A, CT 600/1, so If = 11 A\nRct = 3 \u03a9, RL = 1.5 \u03a9, loop = 3 + 3 = 6 \u03a9\nVs = 11 \u00d7 6 = 66 V\nRs = 66 \u00f7 0.1 = 660 \u03a9\n Vk \u2265 2 \u00d7 66 = 132 V \r\n Is is the relay current setting, often 0.1 A for a 1 A relay, and the small relay burden is ignored here. Real designs add a margin factor to Vs, as the Protecta guide recommends, and then pick the nearest higher resistor tap.\n REF Stabilising Resistor Calculator\n High Impedance REF Settings\n Max through fault current, primary A \n CT primary rating, A \n CT secondary rating, A \n CT secondary resistance Rct, \u03a9 \n One way lead resistance RL, \u03a9 \n Relay current setting Is, A \n Calculate \r\n Result\n Vs = 66.0 V, Rs = 660 \u03a9, minimum Vk = 132 V\n Advertisement \n Second Worked Example: Primary Operating Current\n A high impedance scheme draws magnetising current from every paralleled CT at the setting voltage, so the actual primary sensitivity is poorer than the relay setting alone suggests. The primary operating current is POC = CT ratio \u00d7 (Is + n \u00d7 Ie), where n is the number of CTs and Ie is the magnetising current of one CT at Vs.\n With four CTs of 600/1, Is = 0.1 A and Ie = 0.02 A at 66 V, POC = 600 \u00d7 (0.1 + 4 \u00d7 0.02) = 600 \u00d7 0.18 = 108 A. If the earthing resistor limits the fault to 300 A, the scheme covers faults down to about 36 percent of that value, which is a healthy margin.\n Quick Tip\n Ask the CT maker for the magnetising curve and the Ie value at your calculated Vs, not only the knee point. A CT with high magnetising current can quietly spoil the sensitivity of a well designed scheme.\n CT Requirements for Restricted Earth Fault Schemes\n High impedance restricted earth fault protection needs all CTs of identical ratio, low secondary resistance and a knee point well above the stabilising voltage. In India these are specified as Class PS to IS 2705, and Electrical Engineering Materials also states that the neutral CT must be Class PS.\n All line and neutral CTs have the same ratio and Class PS rating.\n Knee point voltage is at least twice the calculated Vs.\n Rct and magnetising current at Vs are stated on the test report.\n Lead resistance is measured, not estimated, on the actual route.\n CT polarities are marked and checked with a battery flick test.\n CT star point is earthed at one place only, at the relay panel.\n Metrosil and resistor ratings match the calculated fault voltage.\n An open CT secondary in this circuit can create dangerous voltage, especially on the neutral CT during a fault. Review CT secondary open circuit risks before any work on live panels.\n Metrosil Voltage Limiter and Its Purpose\n During an internal fault, the high impedance relay branch forces the CTs toward the full fault voltage, which can reach several kilovolts in peak. A Metrosil, a non linear resistor, is connected across the relay branch to clamp this voltage and protect the CT wiring and relay.\n The Protecta guide applies a voltage limiter when the expected peak exceeds about 2 kV, and many relay makers use a similar threshold between 2 and 3 kV. It works much like a surge arrester , drawing little current at setting voltage and large current at high voltage.\n 5 Essential Steps to Set Restricted Earth Fault Protection\n 1\n Find Fault Levels\n Calculate the maximum through fault and the minimum internal fault current.\n 2\n Calculate Vs\n Use If \u00d7 (Rct + 2 RL) with measured lead resistance and a safety margin.\n 3\n Choose Rs\n Divide Vs by the relay setting and select the next higher resistor tap.\n 4\n Check Knee Point\n Confirm Vk of every CT is at least twice Vs.\n 5\n Verify Sensitivity\n Calculate primary operating current and add a Metrosil if peak voltage is high.\n The first step relies on a proper fault study, as shown in short circuit fault current calculation . Use the transformer percentage impedance and source fault level together, not the transformer alone.\n Restricted Earth Fault on Generators\n On a generator, restricted earth fault protection covers the stator winding between the terminal CTs and the neutral CT, and works alongside stator earth fault and differential relays. The same careful CT work applies during generator synchronizing and commissioning checks.\n Myth: REF duplicates transformer differential protection.\n Fact: It covers winding earth faults close to the neutral that a differential relay set at 20 percent often cannot see.\n Myth: Any protection CT will work for a high impedance scheme.\n Fact: It needs matched ratio Class PS cores with known knee point and low winding resistance.\n Myth: The Metrosil is optional decoration.\n Fact: Without it, internal faults can drive kilovolts across the CT wiring and relay.\n Advertisement \n Testing a Restricted Earth Fault Relay\n Commissioning begins with CT ratio, polarity, magnetisation curve and loop resistance tests, followed by secondary injection of the relay and resistor. A primary injection through one line CT and the neutral CT then proves stability, while injection through the neutral CT alone proves operation.\n Transformer energisation is the final practical test, because heavy transformer inrush current can saturate CTs unevenly. A stable scheme should also pass routine checks listed under transformer routine and type tests .\n Quick Tip\n If a REF relay trips on energisation or through faults, measure lead resistance again and compare CT magnetising curves. Unequal CT cores or a wrongly earthed star point cause most false trips.\n Do You Know?\n A healthy high impedance scheme reads almost zero spill voltage during normal load. A steady voltage of a few volts at full load often points to a reversed CT or a ratio mismatch.\n Advantages of REF Protection\n Detects earth faults very close to the neutral point.\n Very fast and fully stable for external faults.\n Simple and low cost high impedance hardware.\n Works alongside differential and backup overcurrent relays.\n Limitations\n Sees only earth faults, never phase faults.\n High impedance version needs dedicated matched CTs.\n Needs careful lead resistance and knee point data.\n Metrosil and resistor add panel space and heat.\n Applications in Plants and Substations\n Power Transformers\n Star windings of 33 kV and 11 kV distribution and generator transformers.\n Generators\n Stator winding protection on captive and utility units.\n Earthing Transformers\n Zig zag units that create system neutrals.\n Large Motors\n Some star connected HV motors with accessible neutral.\n Shunt Reactors\n Star connected reactors with neutral CTs.\n High Impedance Differential Technical Guide\n PDF\n Technical Guide to the High Impedance Differential Protection\n Protecta guide covering stabilising voltage, resistor, knee point and MOV selection\n REF Protection Explained Video\n Restricted Earth Fault FAQ\n What is restricted earth fault protection?\n It is a unit protection that trips only for earth faults inside the zone bounded by the line CTs and the neutral current transformer. It compares residual current with neutral current and stays silent for outside faults.\n It is used mainly on star windings of transformers and generators. Its low setting lets restricted earth fault protection detect faults close to the neutral point.\n Why is REF needed if a transformer has differential protection?\n A fault near the neutral of a star winding produces very little line current. A differential relay with a setting of around 20 percent may not operate for such a fault.\n REF compares currents on the same winding only, so it can be set around 5 to 10 percent. That higher sensitivity protects a much larger portion of the winding.\n What is the difference between high and low impedance REF?\n A high impedance scheme uses a voltage operated relay with a stabilising resistor across the paralleled current transformers. It needs identical Class PS cores but is extremely stable for external faults.\n A low impedance scheme is a numerical function that reads each CT input separately. It allows different ratios and shared cores, with stability coming from a biased characteristic.\n How is the stabilising resistor calculated?\n First find the stabilising voltage using the maximum through fault current times the CT resistance plus twice the one way lead resistance. Then divide that voltage by the relay current setting.\n For example, 11 amperes secondary through a 6 ohm loop gives 66 volts. With a relay setting of 0.1 amperes, the stabilising resistor becomes 660 ohms.\n What knee point voltage do REF CTs need?\n A common rule is a knee point of at least twice the stabilising voltage. This ensures the CTs can drive enough voltage to operate the relay quickly for internal faults.\n For a stabilising voltage of 66 volts, the minimum knee point is 132 volts. The magnetising current at that voltage must also be known to calculate the real sensitivity.\n Why is a Metrosil used in a restricted earth fault scheme?\n During an internal fault, the high impedance branch can push the CT voltage to several kilovolts in peak. That voltage can damage wiring insulation, terminals and the relay itself.\n The Metrosil is a non linear resistor connected across the relay branch to clamp this voltage. It draws very little current at the setting voltage, so sensitivity is hardly affected.\n Does magnetising inrush trip REF protection?\n Inrush current flows in the line terminals but produces no current in the neutral CT circuit. A correctly designed and connected scheme therefore remains stable during every energisation.\n False trips on inrush usually point to unequal CT saturation or wrong polarity in the wiring. Check the lead resistance, the CT magnetising curves and the single earthing point of the star.\n Advertisement"
+}

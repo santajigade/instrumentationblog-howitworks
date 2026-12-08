@@ -1,0 +1,108 @@
+{
+ "id": 20017,
+ "slug": "trace-moisture-analyzer-natural-gas",
+ "mode": "elementor",
+ "title": "Trace Moisture Analyzer: 5 Proven Methods for Reliable Gas",
+ "focus": "trace moisture analyzer",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is a Trace Moisture Analyzer?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why Water Matters in Natural Gas",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Units Used for Trace Moisture",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "5 Proven Trace Moisture Analyzer Methods",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Aluminium Oxide Sensors in Practice",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Quartz Crystal and Laser Analyzers",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Chilled Mirror and Electrolytic Methods",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Sample System Design Rules",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Moisture Conversion Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "lb/MMscf to ppmv Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Checking a Reading",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How to Install and Commission the Analyzer",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Commissioning and Maintenance Checklist",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Troubleshooting a Trace Moisture Analyzer",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Panametrics HygroPro XP Datasheet",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Aluminium Oxide Moisture Measurement Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Trace Moisture Analyzer FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 3,
+ "text": "Analytical\n Trace Moisture Analyzer: 5 Proven Methods for Reliable Gas\n A few hundred parts per million of water can freeze a regulator, corrode a pipeline or lower the heating value of natural gas. Measuring that water quickly and correctly is the job of the analyzer and, just as much, of its sample system.\n ppmv and lb/MMscf \r\n Aluminium Oxide \r\n Quartz Crystal \r\n TDLAS \r\n Chilled Mirror \r\n Water is the impurity every gas processor fights, from dehydration units to custody transfer points. This guide explains the units, the five main sensing methods, sample system rules and a quick lb/MMscf to ppmv calculator.\n Hello everyone, today we are going to learn how a trace moisture analyzer measures ppmv water in natural gas and process gases, which sensing methods are used, and how to design and maintain its sample system.\r\n Quick Answer\n What Is a Trace Moisture Analyzer for Natural Gas?\n A trace moisture analyzer measures very small amounts of water vapour in gas, in ppmv, lb/MMscf or dew point. A common US pipeline limit is 7 lb/MMscf, about 147 ppmv.\n Method\n Principle\n Aluminium oxide\n Capacitance changes as water adsorbs\n Quartz crystal\n Crystal frequency drops with water\n TDLAS\n Laser absorption, no gas contact\n Chilled mirror\n Mirror cooled until dew forms\n Electrolytic P2O5\n Absorbed water is electrolysed\n What Is a Trace Moisture Analyzer?\n A trace moisture analyzer is an online or portable instrument that measures very small amounts of water vapour in a gas, usually in parts per million by volume (ppmv), lb/MMscf or dew point. It is one of the most important gas analyzers in natural gas processing, transmission and industrial gas plants.\n Ordinary relative humidity sensors, described in capacitive RH sensors , work well in room air but lose resolution in very dry gas. Trace levels need sensors and sample systems designed for single or double digit ppmv values.\n Image credit: AMETEK Process Instruments . Image courtesy of AMETEK Process Instruments, shown here for educational reference. \r\n Water enters natural gas at the well and is removed in glycol or molecular sieve dehydration units. The trace moisture analyzer at the outlet confirms that the gas is dry enough before it enters the pipeline or a custody transfer station.\n Advertisement \n Why Water Matters in Natural Gas\n AMETEK Process Instruments explains that water lowers the heating value of natural gas and dissolves H2S and CO2 to form corrosive acids. Under certain pressure and temperature conditions, water and methane also form solid hydrates that can block lines and force costly shutdowns.\n Pipeline and Gas Journal reports that the common US tariff limit is 7 lb of water per MMscf. The same article gives a typical European limit as a dew point of minus 8 \u00b0C at 70 bar absolute, and notes that suppliers who exceed limits can be shut in.\n 7 lb/MMscf Common US pipeline tariff limit \n 147 ppmv Same limit expressed by volume \n minus 8 \u00b0C Typical European limit at 70 bar(a) \n 0 to 525 ppmv Typical US analyzer range, 0 to 25 lb \n Do You Know?\n Joule Thomson cooling across a pressure regulator can drop the gas temperature sharply. Wet gas can then form ice or hydrates right inside the regulator, even when the pipeline itself is warm.\n Units Used for Trace Moisture\n A trace moisture analyzer can report water in several ways, and engineers must convert between them every day. Gas volumes in lb/MMscf relate to flow units explained in MMSCFD natural gas flow rate .\n Unit\n Meaning\n Typical User\n ppmv\n Volume of water per million volumes of gas\n Analyzer output, labs\n lb/MMscf\n Pounds of water per million standard cubic feet\n US pipelines, tariffs\n mg/Sm\u00b3\n Milligrams per standard cubic metre\n European and Indian contracts\n Dew point at pressure\n Temperature where water condenses at line pressure\n Hydrate and condensation checks\n The dew point depends on pressure, so a value without a stated pressure is incomplete. The same idea is explained for compressed air in dew point in instrument air .\n 5 Proven Trace Moisture Analyzer Methods\n Aluminium Oxide\n Porous oxide layer changes capacitance as it adsorbs water.\n Best for: low cost online points and dehydration outlets\n Economical \n Quartz Crystal Microbalance\n Coated crystal frequency drops as water is adsorbed.\n Best for: fast response at ppmv levels\n Sensitive \n TDLAS\n Laser absorption at a water line, no contact with the gas stream.\n Best for: dirty or sour gas, minimal upkeep\n Non contact \n Chilled Mirror\n Mirror is cooled until dew or frost forms on it.\n Best for: reference and lab checks\n Fundamental \n Electrolytic P2O5\n Water absorbed in a film is electrolysed, current gives content.\n Best for: clean dry gases\n Absolute \n Each trace moisture analyzer method has a place, and many plants combine an online analyzer with a portable chilled mirror or second technology for spot checks. The comparison below helps match the method to the service.\n Method\n Strength\n Watch Out For\n Aluminium oxide\n Low cost, wide range\n Drift, periodic recalibration\n QCM\n Fast, sensitive\n Contamination of the coating\n TDLAS\n No field calibration claimed, fast\n Higher price, background gas effects\n Chilled mirror\n Direct physical reading\n Hydrocarbon dew point interference\n Electrolytic\n Absolute principle\n Damage from liquids and high water\n Aluminium Oxide Sensors in Practice\n An aluminium oxide sensor is a tiny capacitor whose porous oxide dielectric adsorbs water in proportion to its partial pressure. The capacitance or impedance is converted to dew point using a factory calibration curve.\n The Panametrics HygroPro XP datasheet gives a standard calibration from plus 10 to minus 80 \u00b0C dew point, with accuracy of plus or minus 2 \u00b0C above minus 100 \u00b0C. It is loop powered at 12 to 28 V dc with a 4 to 20 mA HART output.\n The same datasheet recommends sensor recalibration every 6 to 12 months, depending on the application.\n Quick Tip\n Keep a calibrated spare probe for every critical aluminium oxide point. Swapping probes takes minutes and avoids running the dehydration unit blind during recalibration.\n Quartz Crystal and Laser Analyzers\n A quartz crystal microbalance uses a vibrating crystal, similar to a crystal oscillator , coated with a hygroscopic film. AMETEK states that the frequency changes as water is adsorbed, with accuracy of up to 10 percent of reading at levels from tens to hundreds of ppm.\n A tunable diode laser analyzer sends light at a wavelength absorbed by water and measures how much is lost along the path. AMETEK notes that the same approach can also measure CO2 and H2S, and Pipeline and Gas Journal describes TDLAS as the fastest responding trace moisture technology.\n Laser analyzers suit sour and glycol carrying gas because the optics, not a sensing film, touch the sample. The absorption idea is similar to the infrared method in NDIR gas analyzers , but with a much narrower laser line.\n Chilled Mirror and Electrolytic Methods\n A chilled mirror hygrometer cools a polished mirror until a stable film of dew or frost forms, and an optical detector holds the mirror at that point. Its reading is a direct dew point, which is why ASTM D1142 bases gaseous fuel water content measurement on dew point observation.\n In natural gas, heavier hydrocarbons can condense on the mirror before water does, so an operator must judge which film is forming. ISO 18453 then provides a correlation between water content and water dew point for natural gas.\n An electrolytic analyzer passes the gas over a phosphorus pentoxide film that absorbs water, and the current needed to electrolyse it follows Faraday law. It is an absolute method, but liquid water, glycol or high moisture slugs can damage the cell.\n Do You Know?\n A chilled mirror instrument measures dew point as a physical event rather than inferring it from a material property. That is why many labs keep one as a reference to check online sensors.\n Sample System Design Rules\n AMETEK lists clear sample system practices for any trace moisture analyzer: short sample lines, small diameters, heated lines, no dead legs and a bypass flow at the analyzer inlet. The bypass raises the flow through the line, which speeds up response.\n Probe Sample from the pipe centre, away from liquids\n Pressure Reduction Regulator with heat to avoid condensation\n Filtration Coalescing and particulate filters\n Fast Loop Bypass flow keeps the sample fresh\n Analyzer Sensor or cell at controlled flow and pressure\n Use electropolished stainless steel tubing, because plastic tubing lets atmospheric water diffuse in and gives false high readings. Heat the lines with heat tracing where gas could cool below its dew point.\n Liquids must never reach the sensor, so good filtration is essential, as compared in strainer and filter difference . During maintenance, plug wetted ports and purge the sample system before reconnecting, using dry gas or the method in nitrogen purging .\n Advertisement \n Moisture Conversion Formula\n At 60 \u00b0F and 14.696 psia, one pound mole of ideal gas occupies about 379.3 standard cubic feet. Water has a molar mass of 18.015, so one pound of water vapour occupies about 21.05 standard cubic feet.\n ppmv = W \u00d7 379.3 \u00f7 18.015 = W \u00d7 21.05 \n mg/Sm\u00b3 = W \u00d7 453592 \u00f7 28316.85 = W \u00d7 16.02 \nW = water content in lb/MMscf\nExample:\nW = 7 lb/MMscf\nppmv = 7 \u00d7 379.3 \u00f7 18.015 = 2655.1 \u00f7 18.015\n ppmv = 147.4 \nmg/Sm\u00b3 = 7 \u00d7 16.02\n mg/Sm\u00b3 = 112.1, at 60 \u00b0F reference \r\n lb/MMscf to ppmv Calculator\n Convert Water Content of Natural Gas\n Water content W, lb/MMscf \n Calculate \r\n Result\n 147.4 ppmv, about 112.1 mg per standard cubic metre at 60 \u00b0F\n Second Worked Example: Checking a Reading\n Suppose the trace moisture analyzer at a dehydration outlet reads 60 ppmv. Dividing by 21.05 gives 60 \u00f7 21.05 = 2.85 lb/MMscf, comfortably below the 7 lb tariff limit.\n If the contract states a dew point at line pressure instead, do not use a simple ideal gas estimate. Use the ISO 18453 correlation or the analyzer software, because natural gas at high pressure behaves far from ideal.\n How to Install and Commission the Analyzer\n 1\n Choose the Tap\n Top or side of a horizontal pipe, away from low points.\n 2\n Fit the Probe\n Insertion probe reaching the middle third of the pipe.\n 3\n Build the Panel\n Regulator, filters, flowmeter and bypass in stainless steel.\n 4\n Leak Test\n Check every fitting with the panel pressurised.\n 5\n Dry Down\n Purge with dry gas until the reading stabilises.\n 6\n Verify\n Compare with a portable reference on the same sample.\n Mount the trace moisture analyzer panel close to the tap and inside a shelter or sunshade, since heat and rain affect both electronics and tubing. In hazardous areas, the analyzer must be certified as described in explosion proof vs intrinsically safe instruments .\n Quick Tip\n Expect a new dry system to take hours to dry down after first exposure to air. Do not adjust anything until the trace moisture analyzer reading has been stable for a long period.\n Myth: A higher reading always means wet gas.\n Fact: Leaks, plastic tubing and dead legs often add water that was never in the pipeline.\n Myth: Dew point is the same at any pressure.\n Fact: Dew point rises with pressure, so always state the pressure with the value.\n Myth: Laser analyzers never need checking.\n Fact: They need fewer field calibrations, but validation against a reference remains good practice.\n Advantages of Online Moisture Analysis\n Protects pipelines from corrosion and hydrates.\n Confirms dehydration unit performance in real time.\n Supports tariff and contract compliance.\n Gives early warning of glycol or sieve problems.\n Limitations and Challenges\n Sample system errors can exceed sensor errors.\n Some sensors drift and need regular recalibration.\n Liquids or glycol carryover can damage sensors.\n Higher cost for laser and multichannel systems.\n Commissioning and Maintenance Checklist\n Sample tap location away from low points and liquids.\n All tubing stainless steel, no plastic sections.\n Bypass flow set and confirmed on the rotameter.\n Filters clean and coalescer drains working.\n Heat tracing on where the gas can cool.\n Probe calibration certificate valid for the period.\n Alarm set at the contract limit, for example 7 lb/MMscf.\n Send the trace moisture analyzer value to the DCS as a 4 to 20 mA signal with HART where available, and trend it beside the dehydration unit variables. A slow rise often shows saturated sieve beds or poor glycol regeneration before an alarm occurs.\n Advertisement \n Troubleshooting a Trace Moisture Analyzer\n A reading that is slowly rising after maintenance usually means that air entered the sample system, so purge longer before blaming the process. A reading that jumps when the panel heats in the afternoon sun points to permeation or a leaking fitting.\n If two technologies disagree, check the sample path of each, since they rarely see exactly the same gas. Other online instruments such as a gas chromatograph share the same sample handling lessons.\n Panametrics HygroPro XP Datasheet\n PDF\n Panametrics HygroPro XP Moisture Transmitter Datasheet\n Baker Hughes datasheet with aluminium oxide sensor range, accuracy and approvals\n Aluminium Oxide Moisture Measurement Video\n Trace Moisture Analyzer FAQ\n What does a trace moisture analyzer measure?\n It measures very small amounts of water vapour in a gas, usually in ppmv, lb/MMscf or dew point. Typical natural gas readings range from a few ppmv to a few hundred ppmv.\n The value confirms that dehydration is working and that gas meets its contract. It also warns of hydrate and corrosion risk long before liquid water appears.\n What is the US limit for water in pipeline gas?\n Pipeline and Gas Journal reports a common tariff limit of 7 lb of water per MMscf. Using the ideal gas conversion, that equals about 147 ppmv by volume.\n Some contracts use different limits or a dew point instead. Always read the actual gas sales agreement before setting the alarm point on the trace moisture analyzer.\n How do I convert lb/MMscf to ppmv?\n Multiply the lb/MMscf value by 379.3 and divide by 18.015, which is the same as multiplying by about 21.05. So 7 lb/MMscf becomes roughly 147.4 ppmv on the trace moisture analyzer display.\n This assumes ideal gas behaviour at 60 \u00b0F and 14.696 psia. Converting to a dew point at line pressure needs a proper correlation such as ISO 18453.\n Which technology is best for sour gas?\n Tunable diode laser analyzers suit sour gas well because only the optics meet the sample. AMETEK also notes that the same laser approach can measure CO2 and H2S in the stream.\n Aluminium oxide and quartz crystal sensors can work too with good filtration. They may need more frequent checks when contaminants are present in the gas.\n Why does the sample system matter so much?\n Water sticks to tubing walls and leaks in through fittings and plastic lines. A poor sample system can therefore add far more error than the sensor itself ever does.\n AMETEK recommends short, small bore, heated lines with no dead legs and a bypass flow. These steps give a faster response and much more trustworthy readings.\n How often should an aluminium oxide probe be calibrated?\n Panametrics recommends recalibrating the HygroPro XP moisture sensor every 6 to 12 months, depending on the application. Dirty or wet services usually need the shorter interval of the two.\n Keep a spare calibrated probe so that the point stays online during the work. Verify readings in between using a portable reference instrument on the same sample.\n What is a chilled mirror hygrometer used for?\n It cools a mirror until dew or frost forms and reads that temperature directly as the dew point. Many labs keep one as a reference for checking online sensors in the field.\n In natural gas, hydrocarbons may condense on the mirror before water does. The operator must therefore judge carefully which film is actually forming on the surface.\n Advertisement \n Related Articles\n Gas Analyzers Explained \n Dew Point in Instrument Air Risks"
+}

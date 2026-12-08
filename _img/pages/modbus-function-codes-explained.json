@@ -1,0 +1,103 @@
+{
+ "id": 19560,
+ "slug": "modbus-function-codes-explained",
+ "mode": "elementor",
+ "title": "Modbus Function Codes: 8 Essential Codes Made Easy",
+ "focus": "Modbus function codes",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Are Modbus Function Codes?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How a Modbus Request and Response Works",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "8 Essential Modbus Function Codes at a Glance",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Read Modbus Function Codes 01, 02, 03 and 04",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Write Modbus Function Codes 05, 06, 15 and 16",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Register Addressing: 40001 Versus Offset",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Register Offset and Reply Length Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Worked Frame Example: FC 03 Read",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Writing a Float Setpoint",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Modbus Exception Codes and Their Meaning",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Troubleshooting Modbus Function Codes in the Field",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Advantages and Limitations of Modbus Function Codes",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Modbus Function Codes Are Used Every Day",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Modbus Application Protocol Specification PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Video Guide to Modbus Function Codes",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Modbus Function Codes FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Communication\n Modbus Function Codes: 8 Essential Codes Made Easy\n Every Modbus message carries one small number that tells the slave exactly what to do, read or write, bits or registers. Learn those few numbers and you can read any Modbus map, build any request and decode almost any communication fault.\n FC 01 to 06 \r\n FC 15 and 16 \r\n 40001 Addressing \r\n Exception Codes \r\n Frame Examples \r\n A Modbus master and slave talk using a short list of numbered commands. Once you understand what each of the main Modbus function codes reads or writes, register maps, gateway settings and error messages start to make sense.\n Hello everyone, today we are going to learn the main Modbus function codes, how each request and response frame is built, how 40001 addressing maps to offsets and how to read exception codes.\r\n Quick Answer\n What Are the Main Modbus Function Codes?\n Modbus function codes are one byte numbers in every request that tell the slave which action to perform. The same codes work on Modbus RTU and Modbus TCP.\n Code\n Action\n 01\n Read coils (up to 2000 bits)\n 02\n Read discrete inputs\n 03\n Read holding registers (up to 125)\n 04\n Read input registers\n 05 / 06\n Write single coil / single register\n 15 / 16\n Write multiple coils / registers\n An exception reply returns the function code plus 0x80.\n What Are Modbus Function Codes?\n Modbus function codes are one byte numbers inside every Modbus request that tell the slave device which action to perform, such as reading coils, reading holding registers or writing a value. The same codes are used on serial Modbus RTU and on Modbus TCP, as compared in Modbus RTU vs Modbus TCP .\n The protocol itself is explained in Modbus protocol explained , but day to day field work depends mostly on eight public codes. They read and write four data tables, coils, discrete inputs, input registers and holding registers.\n Image credit: Simply Modbus . Diagram courtesy of Simply Modbus, shown here for educational reference. \r\n On a serial network, one master polls up to 247 slaves over a twisted pair, so correct wiring and RS485 termination and biasing come first. After that, every successful poll depends on choosing the right code and address.\n Advertisement \n How a Modbus Request and Response Works\n Master Builds Request Slave address, function code, data, check\n Slave Checks Frame Verifies address and CRC or MBAP header\n Slave Executes Reads or writes its data table\n Normal Reply Echoes function code with data\n Or Exception Function code plus 0x80 with error code\n The protocol data unit, or PDU, is the function code followed by its data. The Modbus Application Protocol Specification V1.1b3 limits the serial PDU to 253 bytes, since a 256 byte RTU frame also carries a 1 byte address and a 2 byte CRC.\n In RTU mode, frames are separated by a silent gap of at least 3.5 character times, which depends on the baud rate covered in UART frame and baud rate . Modbus TCP replaces the address and CRC with a 7 byte MBAP header and normally uses port 502.\n Do You Know?\n The Modbus specification reserves function codes 65 to 72 and 100 to 110 for user defined functions. Vendors can add private commands there without clashing with the public codes.\n 8 Essential Modbus Function Codes at a Glance\n Code\n Hex\n Name\n Data Table\n Max per Request\n 01\n 0x01\n Read Coils\n Coils, read and write bits\n 2000 bits\n 02\n 0x02\n Read Discrete Inputs\n Discrete inputs, read only bits\n 2000 bits\n 03\n 0x03\n Read Holding Registers\n Holding registers, 16 bit\n 125 registers\n 04\n 0x04\n Read Input Registers\n Input registers, read only 16 bit\n 125 registers\n 05\n 0x05\n Write Single Coil\n One coil\n 1 bit\n 06\n 0x06\n Write Single Register\n One holding register\n 1 register\n 15\n 0x0F\n Write Multiple Coils\n Several coils\n 1968 bits\n 16\n 0x10\n Write Multiple Registers\n Several holding registers\n 123 registers\n The limits in the last column come from the Modbus Application Protocol Specification and keep every frame within 253 bytes of PDU.\n 2000 Max coils per FC 01 read \n 125 Max registers per FC 03 read \n 123 Max registers per FC 16 write \n 253 bytes Max serial PDU size \n Read Modbus Function Codes 01, 02, 03 and 04\n FC 01 Read Coils\n Reads the on or off state of output bits that can also be written.\n Best for: pump run commands, valve open bits\n Bits \n FC 02 Read Discrete Inputs\n Reads input bits that only the slave can change.\n Best for: limit switches, alarm contacts\n Read only \n FC 03 Read Holding Registers\n Reads 16 bit registers that can also be written.\n Best for: setpoints, measured values in many meters\n Most used \n FC 04 Read Input Registers\n Reads 16 bit registers that only the slave can change.\n Best for: raw analog values, status words\n Read only \n Bit replies are packed eight to a byte, starting from the lowest address in the least significant bit. Register replies return two bytes per register, high byte first, and their meaning depends on the PLC data types defined in the slave register map.\n Quick Tip\n If a meter manual lists a value at 30001, use FC 04, and if it lists 40001, use FC 03. When the manual gives only an offset, check which Modbus function codes it names before guessing.\n Write Modbus Function Codes 05, 06, 15 and 16\n FC 05 writes one coil, where the value FF00 hex means ON and 0000 hex means OFF, as stated in the specification. Any other value is rejected, which is a common trap when a SCADA driver sends 0001 for ON.\n FC 06 writes one 16 bit holding register, and a normal reply simply echoes the request. FC 15 writes a block of coils and FC 16 writes a block of registers, and both replies return only the start address and quantity written.\n A 32 bit float or long value needs two registers, so it must be written with FC 16 in one frame rather than two FC 06 frames. Writing the halves separately can briefly leave a wrong value, which is risky for a setpoint read by a PLC MSG instruction or a drive.\n Do You Know?\n Modbus function codes are not limited to data access, since FC 08 runs serial line diagnostics and FC 43 with MEI type 14 reads the device identification. Most field engineers still use only the eight codes in this guide.\n Register Addressing: 40001 Versus Offset\n Documentation often shows register numbers such as 40001, while the frame carries a zero based offset. The leading digit names the table, so 0xxxx means coils, 1xxxx discrete inputs, 3xxxx input registers and 4xxxx holding registers, much like the address areas in PLC memory addressing .\n Offset = Register number minus table base \nCoils base = 1, Discrete inputs base = 10001\nInput registers base = 30001, Holding registers base = 40001\n Reply data bytes = 2 \u00d7 quantity for registers, or quantity \u00f7 8 rounded up for bits \nRTU reply length = address + function + byte count + data + 2 byte CRC\nExample:\nRegister 40108, quantity 3\nOffset = 40108 minus 40001 = 107 = 006B hex\nData bytes = 2 \u00d7 3 = 6\n RTU reply = 1 + 1 + 1 + 6 + 2 = 11 bytes \r\n Some devices use six digit numbers such as 400001 to reach offsets above 9999, and some manuals are already zero based. If every value you read looks like the neighbour of the expected one, the map is probably off by one.\n Register Offset and Reply Length Calculator\n Modbus Offset From Register Number\n Register number, for example 40108 \n Quantity to read \n =40001&&n =30001&&n =10001&&n =1&&n mx){o.innerText='Quantity too large, FC '+fc+' allows up to '+mx+' items';}else{var h=('0000'+off.toString(16).toUpperCase()).slice(-4);o.innerText='FC '+fc+', offset '+off+' (hex '+h+'), data '+b+' bytes, RTU reply '+(b+5)+' bytes';}}document.getElementById('mfc-res').style.display='block';\">Calculate \r\n Result\n FC 03, offset 107 (hex 006B), data 6 bytes, RTU reply 11 bytes\n Advertisement \n Worked Frame Example: FC 03 Read\n Simply Modbus shows the request 11 03 006B 0003 7687 for reading three holding registers from slave 17. Here 11 hex is slave address 17, 03 is the function code, 006B is the start offset, 0003 is the quantity and 7687 is the CRC.\n The same source explains that 006B hex equals 107, and 107 plus the 40001 base gives register 40108. The reply 11 03 06 AE41 5652 4340 49AD returns a byte count of 6, three register values and the CRC, exactly the 11 bytes our calculator predicts.\n Second Worked Example: Writing a Float Setpoint\n Suppose a flow computer needs a setpoint of 25.0 at holding registers 40201 and 40202 as an IEEE 754 float. The offset is 200, or 00C8 hex, the quantity is 2 and the byte count is 4, so the PDU is 10 00C8 0002 04 41C8 0000.\n The float 25.0 is 41C80000 hex, split into high word 41C8 and low word 0000. If the device expects swapped word order, send 0000 41C8 instead, a choice usually set in the protocol gateway or driver.\n Modbus Exception Codes and Their Meaning\n When a slave understands a request but cannot carry it out, it replies with the function code plus 0x80 and a one byte exception code. A failed FC 03 read therefore comes back as 83 hex followed by the reason.\n Code\n Name\n Usual Field Cause\n 01\n Illegal Function\n Device does not support that function code\n 02\n Illegal Data Address\n Offset or quantity outside the register map\n 03\n Illegal Data Value\n Value out of range or bad quantity field\n 04\n Server Device Failure\n Internal fault while processing\n 05\n Acknowledge\n Long task accepted, poll again later\n 06\n Server Device Busy\n Slave busy with a long command\n 0A hex\n Gateway Path Unavailable\n Gateway cannot route to the serial port\n 0B hex\n Gateway Target Failed to Respond\n Serial slave behind gateway is silent\n No reply at all is different from an exception, because it points to wiring, baud rate, parity or slave address problems. These physical layer faults are covered in SCADA communication problems .\n Myth: All Modbus function codes work on every device.\n Fact: Each slave supports only the codes listed in its manual, and others return exception 01.\n Myth: Register 40001 is sent as 40001 in the frame.\n Fact: The frame carries offset 0, and the 4 only tells you to use FC 03 or FC 16.\n Myth: A timeout means the register does not exist.\n Fact: A missing register gives exception 02, while a timeout points to the link or address.\n Myth: Two FC 06 writes equal one FC 16 write.\n Fact: FC 16 writes both halves of a 32 bit value in one frame and avoids a wrong intermediate value.\n Troubleshooting Modbus Function Codes in the Field\n Confirm slave address, baud rate, parity and stop bits match on both ends.\n Check that the device supports the function code you are using.\n Convert the register number to a zero based offset and test one register first.\n Keep the quantity within the device limit, not just the protocol limit.\n Check byte and word order for 32 bit floats and long values.\n Use a Modbus test tool to compare raw hex frames with the manual.\n For Modbus TCP, verify the unit identifier and port 502 on the gateway.\n Quick Tip\n Before blaming the PLC program, read one register with a laptop test tool connected directly at the device. If that works, the problem lies in the master configuration, not in the field device.\n For long serial lines, compare RS232 and RS485 limits in differences between RS232 and RS485 . Most panel faults in Indian plants turn out to be swapped A and B wires, a missing common or a wrong parity setting.\n Advantages and Limitations of Modbus Function Codes\n Advantages\n Small, open and well documented code set.\n Same codes on serial RTU and Modbus TCP.\n Supported by almost every PLC, meter and drive.\n Easy to decode by eye in a hex frame.\n Limitations\n Only 16 bit registers, so floats need two registers.\n No standard data type or word order.\n Numbering differs between vendors, offset or 40001.\n No built in security in classic Modbus.\n Advertisement \n Where Modbus Function Codes Are Used Every Day\n Energy Meters\n FC 03 or FC 04 reads kWh, voltage and current.\n VFDs\n FC 06 and FC 16 write speed references and commands.\n Flow Computers\n FC 03 reads totals and FC 16 writes setpoints.\n Remote I/O\n FC 01, 02 and 05 handle digital points.\n RTUs and SCADA\n Polling cycles built from FC 03 blocks.\n In a SCADA system, group neighbouring registers into one FC 03 block of up to 125 registers instead of many small polls. Good grouping starts with a clean SCADA tag database design and saves bandwidth on slow links to an RTU .\n Modbus Application Protocol Specification PDF\n PDF\n MODBUS Application Protocol Specification V1.1b3\n Modbus Organization, official function code and exception code reference\n Video Guide to Modbus Function Codes\n Modbus Function Codes FAQ\n What are Modbus function codes?\n They are one byte numbers in each Modbus request that tell the slave which action to perform. Typical actions are reading bits, reading registers or writing new values.\n The eight common public codes are 01, 02, 03, 04, 05, 06, 15 and 16. Together they cover almost all routine reading and writing in plant automation work.\n What is the difference between FC 03 and FC 04?\n FC 03 reads holding registers, which a master can also write with FC 06 or FC 16. FC 04 reads input registers, which only the slave itself can change.\n Many meters still place read only values in holding registers for convenience. Always follow the device register map rather than assuming the table from the value type.\n Why does register 40001 become offset 0?\n The number 40001 is a documentation convention where the first digit names the holding register table. The frame itself carries only a zero based offset from the start of that table.\n So register 40001 is sent as offset 0 and register 40108 as offset 107. Mixing these two styles is the most common cause of reading the wrong value.\n How many registers can one request read?\n The specification allows up to 125 registers in one FC 03 or FC 04 read. Writes with FC 16 allow up to 123 registers in one request.\n Many field devices support much smaller blocks, sometimes only 32 or 64 registers. Check the device manual and reduce the block size whenever you receive exception 03 replies from the slave.\n What does exception code 02 mean?\n Exception 02 is Illegal Data Address, meaning the requested offset or range is outside the slave register map. It often appears when the master is off by one or reads past the last register.\n Test a single known register first, then grow the block size step by step. Also confirm whether the manual numbers registers from 0 or from 1.\n How is a 32 bit float sent over Modbus?\n A float uses two consecutive 16 bit registers that together hold the IEEE 754 value. Read them with FC 03 and write them with FC 16 in one frame.\n Devices differ in word order, so a value may appear as a huge or tiny number. Swap the two words in the driver setting until the reading matches the local display.\n Do Modbus function codes change between RTU and TCP?\n No, the function codes and data fields are identical in both versions of the protocol. Only the wrapping around the PDU changes from one transport to the other.\n RTU adds a slave address and a CRC, while TCP adds a 7 byte MBAP header. A gateway therefore converts frames without altering the function code or the data.\n Advertisement \n Related Articles\n Modbus Protocol Explained \n Modbus RTU vs Modbus TCP \n RS485 Termination and Biasing Resistors \n Industrial Protocol Gateway \n SCADA Communication Problems \n External References\n MODBUS Application Protocol Specification V1.1b3, Modbus Organization \n Read Holding Registers FC 03, Simply Modbus \n Modbus, Wikipedia \n What We Learn Today\n Modbus function codes 01 to 04 read coils, discrete inputs, holding registers and input registers, while 05, 06, 15 and 16 write coils and registers.\n Register numbers such as 40108 are documentation labels, and the frame carries a zero based offset, so 40108 is sent as 107 or 006B hex.\n A slave that cannot execute a request replies with the function code plus 0x80 and an exception code, such as 02 for an illegal data address.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the "
+}

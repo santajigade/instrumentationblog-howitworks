@@ -1,0 +1,59 @@
+{
+ "id": 16984,
+ "slug": "inductor-working-principle",
+ "mode": "elementor",
+ "title": "Inductor Working Principle: Magnetic Field and Energy Storage",
+ "focus": "Inductor Working Principle",
+ "queries": [
+  "igbt working principle",
+  "rtd working principle",
+  "rtd working principle in hindi",
+  "potentiometer working principle",
+  "differential pressure transmitter working principle"
+ ],
+ "h2s": [
+  {
+   "text": "The Physics: Faraday's Law and Lenz's Law",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Key Inductor Formulas",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "RL Time Constant: Current Rise and Fall",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Inductor Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Inductor vs Capacitor: Key Differences",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Industrial Applications",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Watch: Energy Stored in a Magnetic Field and Inductors Explained",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Inductor Working Principle Questions",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 1,
+ "text": "Electronics\n Inductor Working Principle: Magnetic Field and Energy Storage\n An inductor stores energy in a magnetic field, not in an electric field like a capacitor.\n When current flows through a coil, it builds a magnetic field around each turn. That field stores energy and opposes any change in current, creating the back EMF that makes inductors both useful and dangerous.\n This guide covers Faraday's Law, Lenz's Law, the RL time constant, energy storage, inductive reactance, and key industrial applications.\n Faraday's Law \r\n Back EMF \r\n RL Time Constant \r\n E = \u00bdLI\u00b2 \r\n An inductor resists any change in current. Increasing current makes the field expand and the inductor opposes it.\n Decreasing current makes the field collapse and the inductor tries to maintain the flow -- releasing its stored energy back, sometimes at a much higher voltage than the supply.\n Quick Answer\n What Is the Working Principle of an Inductor?\n An inductor works by storing energy in a magnetic field when current flows through its coil. By Faraday's and Lenz's laws, any change in current induces a back EMF that opposes the change, V = L \u00d7 dI/dt .\n Stored energy is E = \u00bd \u00d7 L \u00d7 I\u00b2 . Example: 50 mH at 10 A stores 0.5 \u00d7 0.05 \u00d7 100 = 2.5 J. An inductor passes DC freely, and its reactance XL = 2\u03c0fL rises with frequency.\n The Physics: Faraday's Law and Lenz's Law\n Faraday's Law states that a changing magnetic flux induces a voltage (EMF) in a conductor. In an inductor, the changing magnetic field from changing current induces a voltage in the same coil that produced it.\n Lenz's Law tells us that the induced voltage always opposes the change that caused it.\n Increase current and the induced EMF opposes the increase. Decrease current and the EMF reverses, trying to sustain it. This opposing voltage is called back EMF.\n The result is electrical inertia -- an inductor resists changes in current the same way a flywheel resists changes in rotation speed. The greater the inductance, the more it resists change. See the inductor working principle guide for core types and inductance calculation.\n V = L \u00d7 dI/dt\n Back EMF equals inductance times rate of current change\n E = \u00bdLI\u00b2\n Energy stored in the magnetic field\n \u03c4 = L/R\n RL time constant in seconds\n XL = 2\u03c0fL\n Inductive reactance -- rises with frequency\n Advertisement \n Key Inductor Formulas\n Back EMF and Energy Storage\n V_L = L \u00d7 dI/dt\n V_L = induced back EMF (V) -- opposes the change in current\n L = inductance (henries, H)\n dI/dt = rate of change of current (A/s)\n Example: 100 mH inductor with current changing at 500 A/s:\n V_L = 0.1 \u00d7 500 = 50 V back EMF -- even from a 24V supply\r\n Energy Stored and Inductive Reactance\n E = \u00bd \u00d7 L \u00d7 I\u00b2\n E = energy stored in the magnetic field (joules)\n L = inductance (H)\n I = steady-state current through the inductor (A)\n Example: 50 mH at 10 A: E = 0.5 \u00d7 0.05 \u00d7 100 = 2.5 J \n Inductive reactance: XL = 2\u03c0 \u00d7 f \u00d7 L \n XL rises with frequency -- opposite to capacitors (XC falls with frequency).\n An inductor passes DC freely (XL = 0 at DC) and blocks high frequency AC.\r\n When a circuit with an inductor is switched off suddenly, dI/dt becomes very large. The back EMF can spike to hundreds of volts even in low voltage circuits. This spike can destroy transistors, MOSFETs, and relay driver ICs. A flyback diode (freewheeling diode) placed across the inductor clamps this spike to one diode drop above supply voltage, protecting the switching device. This is essential on every relay coil, solenoid valve, and motor winding driver circuit.\n RL Time Constant: Current Rise and Fall\n In a series RL circuit, current rises exponentially when voltage is applied, limited by \u03c4 = L/R.\n The same applies when current falls -- it decays exponentially through the same time constant.\n RL Circuit Current Equations\n I(t) = I_max \u00d7 (1 \u2212 e \u2212t/\u03c4 )\n Rising current (switch just closed):\n I_max = Vs / R = final steady-state current\n \u03c4 = L / R (seconds)\n Falling current (supply disconnected, current decays through R):\n I(t) = I\u2080 \u00d7 e \u2212t/\u03c4 \n I\u2080 = initial current at the moment of switch-off\n At DC steady state: dI/dt = 0, so V_L = 0. The inductor looks like a short circuit to DC.\r\n Time\n Current rise toward I_max\n % of I_max\n 0\u03c4\n 0%\n 1\u03c4\n 63.2%\n 2\u03c4\n 86.5%\n 3\u03c4\n 95.0%\n 5\u03c4\n 99.3%\n Unlike an RC circuit where \u03c4 = RC, the RL time constant \u03c4 = L/R. A larger inductance gives a longer time constant (slower current rise). A larger resistance gives a shorter time constant (faster rise). This means adding resistance in series with an inductor makes it respond faster -- opposite to what most people expect from a component that \"resists\" current change.\n Advertisement \n Inductor Calculator\n RL Time Constant, Energy and Reactance Calculator\n Three modes -- RL transient, energy stored, inductive reactance\n Mode \r\n RL Current Rise (switch on) \r\n Energy Stored (E = \u00bdLI\u00b2) \r\n Inductive Reactance (XL) \r\n Inductance L (mH) \n Resistance R (\u03a9) \n Supply Voltage / Current (V or A) \n Time t (ms) or Frequency (Hz for XL) \n Calculate \r\n -\n -\n Inductor vs Capacitor: Key Differences\n Property\n Inductor\n Capacitor\n Energy storage\n Magnetic field (E = \u00bdLI\u00b2)\n Electric field (E = \u00bdCV\u00b2)\n Resists change in\n Current\n Voltage\n DC steady state\n Short circuit (V_L = 0)\n Open circuit (I = 0)\n At switch on\n Open circuit (opposes current rise)\n Short circuit (accepts voltage instantly)\n Time constant\n \u03c4 = L/R -- larger R gives faster response\n \u03c4 = RC -- larger R gives slower response\n Reactance\n XL = 2\u03c0fL -- rises with frequency\n XC = 1/(2\u03c0fC) -- falls with frequency\n Passes freely\n DC and low frequency\n AC and high frequency\n Blocks\n High frequency AC (choke)\n DC\n Voltage spike risk\n Yes -- sudden current interruption creates high back EMF spike\n No -- but charged capacitors store lethal energy at high voltage\n Industrial Applications\n Power Supply Chokes and Filters\n Inductors in series with a DC supply smooth current ripple. They resist rapid current changes, flattening the output current waveform. Combined with capacitors in an LC filter, they reject switching noise in signal conditioning power rails and in switch mode power supplies.\n Transformer Action (Mutual Inductance)\n Two coupled inductors share a magnetic core. Changing current in the primary induces a voltage in the secondary through mutual inductance. This is the operating principle of the power transformer and isolation transformers used in instrumentation loops.\n Solenoid Valves and Relay Coils\n A solenoid coil converts current to magnetic force. See the solenoid valve working principle for the full detail.\n Always fit a flyback diode across the coil to suppress back EMF when the coil is switched off.\n Power Factor Correction (Reactors)\n Inductors (reactors) are fitted in series with capacitor banks in power factor correction panels to detune the bank away from harmonic resonance frequencies. Without a detuning reactor, the capacitors can resonate with supply harmonics and overheat. See the power factor correction guide for reactor sizing.\n RF and EMI Filtering\n Small inductors (ferrite beads) in series with signal and power lines block high frequency interference. They present low impedance at DC but high impedance at radio frequencies.\n See noise reduction techniques for PCB level filter design.\n Buck and Boost Converters (DC to DC)\n The inductor is the energy storage element in all switch mode DC to DC converters. In a buck converter it smooths pulsed current; in a boost converter it stores energy on the on-time and releases it at higher voltage on the off time.\n See PCB design fundamentals for inductor placement guidance.\n Watch: Energy Stored in a Magnetic Field and Inductors Explained\n Advertisement \n Inductor Working Principle Questions\n Why does an inductor oppose changes in current?\n By Lenz's Law, the induced back EMF always opposes the change that caused it. Increasing current causes back EMF opposing the increase; decreasing current causes back EMF trying to sustain it.\n What is the difference between XL and R for an inductor?\n R is the DC winding resistance -- real power lost as heat. XL opposes AC current but stores and returns energy, not dissipates it. At DC steady state, XL = 0 and only R limits current.\n Why is a flyback diode needed across a relay coil?\n When the driver switches off, coil current collapses rapidly, generating a large back EMF spike that can destroy the transistor. The diode clamps it to one diode drop. See the noise reduction guide .\n What happens to an inductor at DC steady state?\n At DC steady state, dI/dt = 0 and back EMF is zero. The inductor is a short circuit -- only winding resistance remains.\n How does an inductor differ from a capacitor in energy storage?\n An inductor stores energy in a magnetic field (needs current flowing). A capacitor stores energy in an electric field (needs voltage across it). An inductor blocks current change; a capacitor blocks voltage change.\n You May Also Like\n Inductor Working Principle Explained: 5 Essential Facts Every Engineer Must Know\n Core types, inductance formula L = \u03bcN\u00b2A/l, saturation limits, and an inductance calculator -- the companion reference article for this guide.\n Read Full Article \u2192 \r\n External References\n Inductors in Circuits -- Electronics Tutorials \n Energy Stored in an Inductor -- Electrical Academia \n Advertisement \n What We Learn Today\n Back EMF = L \u00d7 dI/dt -- opposes every change in current by Lenz's Law\n Energy stored: E = \u00bdLI\u00b2 -- in the magnetic field, requires current to be flowing\n RL time constant: \u03c4 = L/R -- at 1\u03c4 current reaches 63.2% of final value\n XL = 2\u03c0fL -- rises with frequency (opposite to capacitor XC which falls)\n At DC steady state: XL = 0, inductor is a short circuit -- only winding resistance remains\n Always fit a flyback diode across any inductive load switched by a transistor or driver IC\n Advertisement \n \u201cAn inductor does not resist current -- it resists the change in current. At steady state, it offers no opposition at all. That distinction is everything.\u201d\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

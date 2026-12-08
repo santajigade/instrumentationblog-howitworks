@@ -1,0 +1,105 @@
+{
+ "id": 19833,
+ "slug": "valve-positioner-calibration-procedure",
+ "mode": "elementor",
+ "title": "Positioner Calibration: 8 Proven Steps for Reliable Valves",
+ "focus": "positioner calibration",
+ "queries": [
+  "level transmitter calibration procedure pdf"
+ ],
+ "h2s": [
+  {
+   "text": "What Is Positioner Calibration?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "When Positioner Calibration Is Needed",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Tools and Preparation for Positioner Calibration",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "8 Proven Positioner Calibration Steps",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Auto Positioner Calibration Versus Manual Zero and Span",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Five Point Stroke Test and Error Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Positioner Calibration Error Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Split Range Valve",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Checking Fail Action and Direct or Reverse Settings",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "I/P Converter and Analog Positioner Checks",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Using HART Tools for Smart Positioners",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Troubleshooting Positioner Calibration Problems",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Careful Calibration Matters Most",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Fisher DVC6200 Instruction Manual",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Auto Calibration Demonstration Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Positioner Calibration FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 3,
+ "text": "Calibration\n Positioner Calibration: 8 Proven Steps for Reliable Valves\n A control valve is only as accurate as the positioner that drives it, and a small zero or span error can leave a valve passing when the DCS thinks it is shut. A careful calibration routine makes every milliamp give the travel the loop expects.\n Zero and Span \r\n Auto Calibration \r\n 5 Point Stroke \r\n Split Range \r\n HART Tools \r\n Positioners drift as linkages wear, springs relax and feedback parts loosen. A structured positioner calibration with a five point stroke test restores the link between the 4 to 20 mA signal and real valve travel.\n Hello everyone, today we are going to learn the complete positioner calibration procedure, from preparation and auto calibration to the five point stroke test, split range setup and HART checks.\r\n Quick Answer\n How to Do Valve Positioner Calibration?\n Positioner calibration matches the 4 to 20 mA input to actual valve travel, so 4 mA gives closed, 20 mA gives full open and every point between is linear.\n Get a permit and put the loop in manual or bypass the valve.\n Check clean, dry air at nameplate supply pressure.\n Record as found travel readings.\n Run auto calibration or set zero and span.\n Do a five point stroke test and check fail action, then record as left readings.\n What Is Positioner Calibration?\n Positioner calibration is the procedure that matches the input signal, usually 4 to 20 mA, to the actual travel of the control valve, so that 4 mA gives the closed position, 20 mA gives full open and every point between follows a straight line. How the positioner compares signal and feedback is explained in control valve positioner working , so this article focuses on the calibration itself.\n The job covers zero and span setting, a stroke test at fixed points, checks of fail action and, for smart devices, a review of tuning and alerts. The signal side follows the basics of the 4 to 20 mA current loop .\n Image credit: Automation Forum . Report sample courtesy of Automation Forum, shown here for educational reference. \r\n The sample report above shows the usual format, with input signal, expected travel, measured travel and error at each test point. Keeping both as found and as left readings is what turns a routine job into traceable maintenance.\n Advertisement \n When Positioner Calibration Is Needed\n Fluke points out that a valve may be stroked from hundreds to tens of thousands of times in one year. That constant motion wears feedback linkages, cams and pins, and every bit of play shows up as a zero or span error.\n Plan a positioner calibration after installation, after any actuator or linkage work, after replacing the positioner and at the interval set by your plant, as discussed in calibration interval determination .\n Do You Know?\n A digital positioner does not just record two end points during auto calibration. Emerson states that the DVC6200 also seeks its minor loop feedback and output bias, which tune the internal pressure control.\n Tools and Preparation for Positioner Calibration\n Work permit and agreement from operations to stroke the valve\n Loop in manual or valve bypassed and isolated\n Clean, dry instrument air at the nameplate supply pressure\n Calibrated mA source or multifunction calibrator\n HART communicator or asset software with the correct device description\n Dial gauge or travel scale fixed to the yoke\n Datasheet showing fail action, travel and signal range\n Blank calibration sheet for as found and as left readings\n Air quality matters because moisture and oil block the tiny nozzles and spool valves inside the positioner, as explained in dew point risks in instrument air . A multifunction process calibrator can source mA and read pressure at the same time.\n Quick Tip\n Record the as found readings before positioner calibration begins. Without them you cannot judge drift, set a sensible interval or prove that the valve was in tolerance before the work.\n 8 Proven Positioner Calibration Steps\n 1\n Inspect the Assembly\n Check mounting, linkage, feedback arm, tubing and gauges for damage or play.\n 2\n Verify Air Supply\n Set the regulator to the supply pressure on the positioner nameplate.\n 3\n Record As Found\n Apply 4, 8, 12, 16 and 20 mA and note travel in both directions.\n 4\n Check Configuration\n Confirm signal range, action, travel and characterisation settings.\n 5\n Run Auto Calibration\n Let the positioner find its end points and tune itself.\n 6\n Fine Tune Zero and Span\n Adjust manually if shutoff or full travel needs trimming.\n 7\n Record As Left\n Repeat the five point stroke test up and down.\n 8\n Return to Service\n Restore the loop, check the DCS feedback and close the permit.\n The as found and as left terms are explained in instrument calibration common terms . During a smart positioner calibration, steps 4 to 6 are done through the local menu or a HART tool, while older pneumatic units use zero and span screws.\n Auto Positioner Calibration Versus Manual Zero and Span\n In auto calibration the positioner drives the valve to both mechanical stops, stores the end points and then runs a short tuning routine. The Emerson DVC6200 manual notes that if auto calibration does not finish within its time limit, the selected tuning set may not suit the valve response.\n Manual positioner calibration is used when auto calibration fails or when the valve must stop short of a hard stop. The same manual describes analog adjust, used when the mA source can be changed by hand, and digital adjust, used when it cannot, with the valve set to 0, 100, 5 and 95 percent travel in turn.\n Pneumatic Positioner\n A 3 to 15 psi signal moves a beam and flapper nozzle, with zero and span screws.\n Best for: old plants and hazardous areas\n Mechanical \n Analog Electro Pneumatic\n An I/P stage plus a mechanical beam, set with zero and span adjusters.\n Best for: simple 4 to 20 mA loops\n Analog \n Digital HART Positioner\n A microprocessor with travel sensor, auto calibration and diagnostics.\n Best for: most new projects\n Smart \n Fieldbus Positioner\n Digital setpoint over Foundation Fieldbus or PROFIBUS PA.\n Best for: fieldbus plants\n Digital \n Fluke suggests that the start of valve opening can be set between 4.1 and 4.2 mA so that there is no counter pressure at 4 mA. Many digital positioners do the same job with a tight shutoff or cutoff setting that drives the actuator fully to the seat below a chosen signal.\n Five Point Stroke Test and Error Formula\n The stroke test applies 0, 25, 50, 75 and 100 percent signal, first rising and then falling, and compares measured travel with expected travel. Approaching each point from one direction only hides hysteresis, so always record both directions.\n Expected travel % = (I minus I low) \u00f7 (I high minus I low) \u00d7 100 \n Measured travel % = Measured stroke \u00f7 Rated stroke \u00d7 100 \n Error % of span = Measured % minus Expected % \nI in mA; I low and I high are the signal range of this valve\nExample:\nRange 4 to 20 mA, input 12 mA, rated stroke 50 mm, measured 24.6 mm\nExpected = (12 minus 4) \u00f7 16 \u00d7 100 = 50.00 percent\nMeasured = 24.6 \u00f7 50 \u00d7 100 = 49.20 percent\n Error = minus 0.80 percent of span, within a 1 percent tolerance \r\n Positioner calibration tolerance comes from the plant procedure or the loop requirement, and 1 percent of span is a common choice for control valves. Accuracy and error terms are covered in instrument accuracy and error .\n Positioner Calibration Error Calculator\n Travel Error at a Test Point\n Signal at 0 percent travel, mA \n Signal at 100 percent travel, mA \n Applied signal, mA \n Rated stroke, mm \n Measured stroke, mm \n Tolerance, percent of span \n Calculate \r\n Result\n Expected 50.00 percent, measured 49.20 percent, error minus 0.80 percent of span, PASS\n Advertisement \n Second Worked Example: Split Range Valve\n In split range control , one controller output drives two valves, for example valve A over 4 to 12 mA and valve B over 12 to 20 mA. For valve B, enter 12 and 20 mA as the signal range in the calculator above.\n At 16 mA, valve B should be at (16 minus 12) \u00f7 8 \u00d7 100 = 50 percent travel. If its 40 mm stroke reads 21.0 mm, measured travel is 52.5 percent and the error is plus 2.5 percent, which fails a 1 percent tolerance and needs a span correction.\n Quick Tip\n On split range valves, write the signal range on the calibration sheet header. Technicians who assume 4 to 20 mA by habit are the most common cause of split range errors after a turnaround.\n Checking Fail Action and Direct or Reverse Settings\n Fail action must match the datasheet and the process safety need, as explained in fail safe valve positions . During positioner calibration, cut the air supply and then the signal separately, and confirm that the valve moves to its safe position each time.\n The positioner action decides whether rising signal raises or lowers output pressure, and it must suit both the actuator type and the control requirement. A reverse acting actuator with a wrongly set direct positioner will move the valve the wrong way, which the five point test reveals at once.\n I/P Converter and Analog Positioner Checks\n On analog electro pneumatic positioners, the I/P stage converts 4 to 20 mA into a pneumatic signal, often 3 to 15 psi. Check its output with a test gauge at 4, 12 and 20 mA before adjusting the positioner, since a faulty I/P will make any mechanical adjustment pointless.\n Do You Know?\n In many analog positioners, zero and span adjustments interact with each other. Changing the span shifts the zero slightly, so technicians repeat zero then span two or three times until both settle.\n Using HART Tools for Smart Positioners\n A HART communicator connects across the loop and lets you run auto calibration, adjust travel cutoffs, change tuning and read alerts, all using the HART protocol . The loop needs at least 250 ohms of resistance for HART communication to work, as explained in the HART loop resistor article .\n Before positioner calibration, read and save the existing configuration so you can restore it if needed. The Emerson DVC6200 manual lists a default travel deviation alert at 5 percent for 9.99 seconds, a setting worth reviewing for critical valves.\n Myth: Auto calibration means no checks are needed.\n Fact: Always run the five point stroke test afterwards, because auto calibration trusts whatever stops the valve has.\n Myth: A valve closed at 4 mA is surely tight.\n Fact: Without a cutoff setting, it may sit just off the seat and pass fluid.\n Myth: Testing in one direction is enough.\n Fact: Only up and down readings expose hysteresis and dead band.\n Myth: Positioner calibration fixes a sticking valve.\n Fact: High friction is a mechanical problem that calibration only hides.\n Troubleshooting Positioner Calibration Problems\n Symptom\n Likely Cause\n Remedy\n Auto calibration fails or times out\n Wrong tuning set, low supply, loose linkage\n Check air and linkage, choose a suitable tuning set\n Valve does not reach 100 percent\n Low supply pressure, travel stop, wrong span\n Raise supply to nameplate, check stops, recalibrate span\n Valve hunts at a fixed signal\n High friction, excessive gain, leaking tubing\n Check packing and tubing, lower tuning gain\n Large up and down difference\n Linkage play or sticky packing\n Tighten linkage, inspect packing\n If the valve passes positioner calibration on the bench but behaves badly in the loop, check the signal path with the instrument loop checking procedure . Wider valve problems are covered in control valve troubleshooting .\n Quick Tip\n Fluke advises a slow ramp check after positioner calibration, and the valve should not oscillate or hunt at any step. If it does, look at tuning and friction before blaming the positioner.\n Benefits of Regular Calibration\n Accurate valve position for every controller output\n Tight shutoff and full capacity when needed\n Early detection of linkage and air problems\n Traceable records for audits\n Limitations and Cautions\n Valve must be taken off line or bypassed\n Auto routines trust mechanical stops as given\n Cannot correct high friction or trim wear\n Needs skilled staff and correct tools\n Advertisement \n Where Careful Calibration Matters Most\n Tight Shutoff Valves\n Valves that must hold class V or class VI leakage.\n Split Range Loops\n Heating and cooling or pressure control with two valves.\n Safety Related Valves\n Valves also tested by partial stroke routines.\n Steam and Feedwater\n Boiler drum level and desuperheater valves.\n Batch Dosing\n Valves where small travel errors change product quality.\n For emergency shutdown valves, the stroke check links naturally with partial stroke testing of ESD valves .\n Fisher DVC6200 Instruction Manual\n PDF\n Fisher FIELDVUE DVC6200 Digital Valve Controller Instruction Manual\n Emerson manual with auto and manual travel calibration\n Auto Calibration Demonstration Video\n Positioner Calibration FAQ\n What is positioner calibration?\n It is the procedure that matches the input signal to actual valve travel, so 4 mA closes and 20 mA fully opens the valve. Every point between should follow a straight line within tolerance.\n The job includes zero and span setting, a five point stroke test and checks of fail action. Smart devices also need a review of tuning and alert settings.\n Which test points are used in a stroke test?\n Most procedures use 0, 25, 50, 75 and 100 percent of the signal range. For a 4 to 20 mA valve these are 4, 8, 12, 16 and 20 milliamps.\n Readings are taken while the signal is rising and again while it is falling. The difference between the two directions shows hysteresis and dead band in the valve.\n What does auto calibration actually do?\n The positioner drives the valve to both ends of its travel and stores those positions as zero and full open. Many digital units then run a short tuning routine.\n Emerson states that the DVC6200 also finds its minor loop feedback and output bias. Afterwards a manual stroke test still confirms the result against real travel.\n How is a split range valve calibrated?\n Each valve is calibrated over its own part of the signal, for example valve A from 4 to 12 milliamps and valve B from 12 to 20 milliamps. The span of each positioner is then set to that smaller range.\n The expected travel formula uses the valve range instead of the full 4 to 20 milliamp signal. Always confirm the ranges from the control narrative before starting the positioner calibration.\n What tolerance is acceptable for positioner calibration?\n Many plants accept 1 percent of span for normal control valves at each test point. Critical loops may use a tighter limit set by the process engineer.\n The tolerance should be written in the positioner calibration procedure before any work begins. That way every technician on the team judges pass or fail in exactly the same way.\n Why does a valve hunt after calibration?\n Hunting usually comes from high friction, very high tuning gain or a leak in the actuator tubing. Positioner calibration only sets the end points and does not cure any of these causes.\n Check the packing load and tubing joints first, then reduce gain if needed. A valve signature or step test helps confirm the real reason.\n Which tools are needed for a smart positioner?\n You need a calibrated milliamp source, a HART communicator or asset software and a reliable way to measure stem travel. A test gauge for checking supply pressure is also very useful.\n The communicator must carry the correct device description for the exact positioner model. Save the existing configuration before you change any setting during positioner calibration.\n Advertisement \n Related Articles\n Control Valve Positioner Working \n Split Range Control Working Principle \n Fail Safe Valve Positions \n HART Protocol: How It Works \n Multifunction Process Calibrator Uses \n External References\n Fisher FIELDVUE DVC6200 Instruction Manual, Emerson \n How to Keep Control Valve Positioners on Target, Fluke \n Highway Addressable Remote Transducer Protocol, Wikipedia \n What We Learn Today\n Positioner calibration "
+}

@@ -1,0 +1,78 @@
+{
+ "id": 18253,
+ "slug": "dcs-control-modes-manual-auto-cascade",
+ "mode": "elementor",
+ "title": "DCS Control Modes: 6 Types With Surprising Transfer Rules",
+ "focus": "DCS control modes",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Are DCS Control Modes?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "6 Main DCS Control Modes",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Who Owns the Setpoint and Output",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Bumpless Transfer and Setpoint Tracking",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Mode Change Bump Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "5 Steps to Close a Cascade Safely",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where DCS Control Modes Are Used",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Mode Change Bump Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "FOUNDATION Fieldbus Tutorial PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Cascade Mode Transfer Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "DCS Control Modes FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "DCS\n DCS Control Modes: 6 Types With Surprising Transfer Rules\n The mode of a control block decides who owns the setpoint and the output, the operator, the algorithm or another block.\n Manual and Auto \r\n Cascade \r\n Bumpless Transfer \r\n Function Blocks \r\n DCS control modes decide who writes the setpoint and who writes the output of a control loop. Knowing them well prevents process bumps, broken cascades and confused operators.\n Hello everyone, today we are going to understand DCS control modes, how manual, auto and cascade differ, and how bumpless transfer keeps the process steady when modes change.\r\n Quick Answer\n What Are the Control Modes in a DCS?\n DCS control modes are the operating states of a PID block that decide who writes its setpoint and who writes its output:\n Mode\n Setpoint From\n Output From\n MAN\n Operator, often tracking PV\n Operator\n AUTO\n Operator\n PID algorithm\n CAS\n Upstream block\n PID algorithm\n RCAS\n External host\n PID algorithm\n ROUT\n Not used\n External program\n OOS\n Not used\n Holds last value\n Bumpless transfer and PV tracking stop the output jumping when modes change.\n What Are DCS Control Modes?\n DCS control modes are the operating states of a control function block, usually a PID block, that define where its setpoint and output come from. They are part of every distributed control system and every FOUNDATION fieldbus device.\n An operator changes modes from the faceplate, while the block reports its actual mode back. The difference between the requested and actual mode tells you when something below is not ready.\n Image credit: Casual Process Engineer \r\n FOUNDATION fieldbus defines a mode parameter with four parts, target, actual, permitted and normal. Most DCS vendors follow the same model even for their own blocks.\n Modes connect closely to DCS function block programming , because blocks pass status and back calculation values to each other to manage mode changes.\n Advertisement\n 6 Main DCS Control Modes\n MAN, Manual\n Operator writes the output directly and the PID algorithm does not move it.\n Best for: startup and troubleshooting\n Operator Output \n AUTO, Automatic\n Operator writes the setpoint and PID calculates the output.\n Best for: normal single loop control\n Operator Setpoint \n CAS, Cascade\n Setpoint comes from an upstream block such as a primary controller.\n Best for: cascade and ratio schemes\n Block Setpoint \n RCAS, Remote Cascade\n Setpoint is written by an external host or supervisory program.\n Best for: advanced process control\n Remote Setpoint \n ROUT, Remote Output\n Output is written directly by an external program.\n Best for: optimizers and sequences\n Remote Output \n OOS, Out of Service\n Block is not executing and its output holds or goes to a safe value.\n Best for: maintenance and configuration\n Inactive \n Two more states appear as actual modes only. IMAN, or initialization manual, shows the downstream path is not ready, and LO, or local override, shows an interlock or local action has taken the output.\n Operators cannot choose IMAN or LO. The block enters them by itself and returns to the target mode when the condition clears.\n Who Owns the Setpoint and Output\n Mode\n Setpoint Written By\n Output Written By\n PID Active\n MAN\n Operator, often tracking PV\n Operator\n No\n AUTO\n Operator\n PID algorithm\n Yes\n CAS\n Upstream block\n PID algorithm\n Yes\n RCAS\n External host\n PID algorithm\n Yes\n ROUT\n Not used\n External program\n No\n OOS\n Not used\n Holds last value\n No\n In a cascade control loop, the secondary controller runs in CAS so it follows the primary controller output. The primary runs in AUTO with a setpoint from the operator.\n If the secondary is put in MAN, the primary sees the cascade broken and goes to IMAN. This prevents the primary output from winding up while it has no effect.\n Bumpless Transfer and Setpoint Tracking\n Operator in MAN Adjusts output by hand\n PV Tracking Setpoint follows PV while in MAN\n Switch to AUTO Error is zero at the moment of change\n Integral Starts Output moves smoothly from its last value\n Stable Control No kick in the valve position\n Bumpless transfer means the output does not jump when the mode changes. The block initializes its internal integral term to the current output before the algorithm takes over.\n Setpoint tracking helps further by keeping the setpoint equal to PV while in manual. When the loop enters AUTO, the error is zero and the proportional term adds no sudden kick.\n In cascade, the secondary sends a back calculation value to the primary. The primary uses it to line up its output so the cascade can close without a bump, a detail often missed during PID tuning .\n Advertisement\n Mode Change Bump Formula\n Output bump = Kc \u00d7 (SP minus PV) \nApplies when switching MAN to AUTO without setpoint tracking,\nfor a PID with proportional action on error.\nWorked example:\nKc = 2.0\nSP = 60 percent, PV = 55 percent\nError = 60 minus 55 = 5 percent\n Output bump = 2.0 \u00d7 5 = 10 percent valve jump \r\n A 10 percent step on a large steam or fuel valve can upset the whole unit. With PV tracking enabled, the error at switchover is zero and the bump disappears.\n Some DCS blocks also offer proportional on PV instead of error. That option removes setpoint kicks during normal operation as well.\n 5 Steps to Close a Cascade Safely\n 1\n Stabilize Secondary\n Put the secondary in AUTO and tune it first.\n 2\n Enable Tracking\n Turn on setpoint and back calculation tracking.\n 3\n Switch Secondary to CAS\n The secondary now waits for the primary.\n 4\n Place Primary in AUTO\n Primary initializes its output to the secondary setpoint.\n 5\n Watch the Transfer\n Confirm valve and PV move smoothly.\n The same order applies to split range and ratio loops that feed a secondary block.\n Always close the inner loop first and open the outer loop first. This single rule prevents most cascade upsets during commissioning.\n Where DCS Control Modes Are Used\n Plant Startup\n MAN lets operators bring the process up gently.\n Steady Operation\n AUTO and CAS keep variables at target.\n Advanced Control\n RCAS lets an APC layer adjust setpoints.\n Sequencing\n ROUT lets a batch sequence drive valves directly.\n Maintenance\n OOS allows safe configuration changes.\n Interlocks\n LO shows a safety action has taken the output.\n Local override is linked to interlock design. Our article on force vs override explains how these actions should be controlled and logged.\n Alarm systems should report unexpected mode changes. Guidance in ISA 18.2 alarm management helps decide which ones deserve an alarm.\n Advertisement\n Mode Change Bump Calculator\n Output Jump Without Tracking\n Controller gain Kc \n Setpoint, percent \n Process value, percent \n Calculate \r\n Expected output bump\n 10.00 percent output step\n A negative result means the output steps down instead of up. Either way, tracking removes the step completely.\n Good Mode Practice\n Setpoint tracking in manual.\n Back calculation in every cascade.\n Normal mode defined for each block.\n Mode changes logged for review.\n Surprising Traps\n Primary winds up when cascade is broken.\n OOS blocks hold outputs unexpectedly.\n ROUT left active after a sequence ends.\n Operators misread IMAN as a fault.\n FOUNDATION Fieldbus Tutorial PDF\n PDF\n FOUNDATION fieldbus Book, A Tutorial\n Yokogawa technical information explaining block modes and parameters\n Cascade Mode Transfer Video\n Advertisement\n DCS Control Modes FAQ\n What are DCS control modes?\n They are block states that define who writes the setpoint and output of a control loop.\n What is the difference between MAN and AUTO?\n In MAN the operator sets the output, while in AUTO the PID calculates it from the setpoint.\n What does CAS mean?\n The setpoint comes from another block, usually a primary controller.\n What is IMAN?\n Initialization manual, which shows the downstream path is not ready to accept control.\n What is bumpless transfer?\n It is a mode change that does not cause a sudden output jump.\n Can operators select LO?\n No, local override is entered automatically by interlocks or local action.\n Which loop closes first in a cascade?\n Always the inner, secondary loop.\n Related Articles\n What Is Cascade Control \n DCS Control Strategies \n DCS Function Block Programming \n PID Controller Tuning Guide \n FOUNDATION Fieldbus Explained \n External References\n DCS Controller Modes, Casual Process Engineer \n FOUNDATION Fieldbus Operational Modes, NI \n FOUNDATION fieldbus Book, Yokogawa \n FF Function Blocks, Control.com Textbook \n PID Controller, Wikipedia \n What We Learn Today\n Each mode defines who owns the setpoint and who owns the output.\n Tracking and back calculation make mode changes bumpless.\n In a cascade, close the inner loop first and open the outer loop first.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

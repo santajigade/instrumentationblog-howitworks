@@ -1,0 +1,93 @@
+{
+ "id": 20248,
+ "slug": "tri-state-buffer-high-impedance",
+ "mode": "elementor",
+ "title": "Tri State Buffer: 7 Essential Rules for Safe Bus Sharing",
+ "focus": "tri state buffer",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is a Tri State Buffer?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How the High Impedance State Works",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Active Low and Active High Enable Types",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Sharing a Bus Without Collisions",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Bus Contention and Why It Damages Chips",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Floating Bus Lines and Pull Resistors",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Tri State Buffer Pull Resistor Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: A Slow Pull Up",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Bidirectional Buses With the 74HC245",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "7 Essential Rules for Using a Tri State Buffer",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Troubleshooting Shared Bus Faults",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Nexperia 74HC125 Datasheet",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Tri State Buffer Video Lesson",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Tri State Buffer FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 3,
+ "text": "Digital Electronics\n Tri State Buffer: 7 Essential Rules for Safe Bus Sharing\n A normal logic output always drives the wire high or low, so two outputs on one wire will fight. A third, disconnected state lets many chips take turns on the same bus line without damage or corrupted data.\n High Z Output \r\n Enable Pin \r\n 74HC125 \r\n 74HC245 \r\n Bus Contention \r\n Data buses, memory chips and SPI devices all depend on outputs that can step aside. This guide explains how a tri state buffer creates the high impedance state, how to avoid bus contention and how to size pull resistors.\n Hello everyone, today we are going to learn how a tri state buffer works, what the high impedance state really means and how to use enable pins, transceivers and pull resistors on a shared bus.\r\n Quick Answer\n What Is a Tri State Buffer?\n A tri state buffer is a logic buffer whose output can be high, low or high impedance (Z). When enabled it copies the input, and when disabled it disconnects from the line so other chips can share the bus.\n Enable (active low)\n Input\n Output\n L\n L\n L, drives low\n L\n H\n H, drives high\n H\n X\n Z, high impedance\n Only one buffer on a bus may be enabled at a time to avoid contention.\n What Is a Tri State Buffer?\n A tri state buffer is a logic buffer whose output can be high, low or high impedance, also called Z or the off state. When its enable input is active it copies the input to the output, and when disabled it electrically disconnects from the wire, as if it were not there at all.\n An ordinary logic gate has only two output states, and it always drives one of them. That is fine for point to point wiring, but a shared data line needs a way for each chip to stop driving when another chip is talking.\n Image credit: Build Electronic Circuits . Pinout courtesy of Build Electronic Circuits, shown here for educational reference. \r\n The pinout above is the 74HC125, a quad buffer with one enable per gate. Build Electronic Circuits shows the four output enable pins on pins 1, 4, 10 and 13, and notes that the HC version runs from 2 V to 6 V while the older 74LS125 needs 5 V.\n Advertisement \n How the High Impedance State Works\n Inside a CMOS output there is a P channel MOSFET to the supply and an N channel MOSFET to ground. For a high output the top transistor is on, for a low output the bottom one is on, and in the Z state both are switched off together.\n With both transistors off, the pin only shows a tiny leakage current and a few picofarads of capacitance. Nexperia specifies an off state output current of plus or minus 0.5 \u00b5A at 25 \u00b0C for the 74HC125, rising to plus or minus 5 \u00b5A over the industrial range up to 85 \u00b0C.\n Enable nOE\n Input nA\n Output nY\n Meaning\n L\n L\n L\n Buffer active, drives low\n L\n H\n H\n Buffer active, drives high\n H\n X\n Z\n Disabled, high impedance\n This function table comes from the Nexperia 74HC125 datasheet, where X means the input does not matter. The small circle on the enable pin in the symbol shows that the enable is active low.\n Do You Know?\n TRI STATE was originally a registered trademark of National Semiconductor for its three state logic products. Engineers now use the generic names three state, tri state and high Z for the same function.\n Active Low and Active High Enable Types\n 74HC125 Quad Buffer\n Four buffers, each with its own active low enable.\n Best for: single line control and level isolation\n Active Low \n 74HC126 Quad Buffer\n Same pinout idea, but each enable is active high.\n Best for: logic where a high signal means talk\n Active High \n 74HC244 Octal Buffer\n Eight buffers in two groups of four, each group with one enable.\n Best for: driving 8 bit address or data buses\n Bus Driver \n 74HC245 Transceiver\n Eight bidirectional channels with a direction pin and an enable.\n Best for: two way data buses\n Bidirectional \n The choice between active low and active high usually depends on the chip select logic. Many decoders produce active low outputs, which suit the 74HC125 and 74HC244 directly without extra inverters.\n Every tri state buffer in these families has the same input logic levels as other HC parts. If you mix supply voltages, check the levels described in TTL vs CMOS logic families before connecting the bus.\n Sharing a Bus Without Collisions\n On a shared bus, every device output goes through a tri state buffer, and a control circuit makes sure only one enable is active at a time. This is how a microcontroller reads memory, input ports and peripherals over the same 8 data lines.\n Address Decoded Logic selects one device\n One Enable Active Only that buffer drives\n Others in Z All other outputs float\n Data Read Receiver latches the value\n Enable Removed Bus is released for the next device\n The receiving device normally captures the bus value with a clock edge in a latch or register. The data must be stable before that edge, so the enable time of the buffer is part of the timing budget.\n Quick Tip\n Draw a simple timing chart of every enable signal before building a bus. If two enables overlap even for a few nanoseconds, add a small gap between one device releasing the bus and the next device driving it.\n Bus Contention and Why It Damages Chips\n Bus contention happens when two outputs drive the same line at the same time with opposite levels. One output tries to pull the line high while the other pulls it low, so a large current flows straight from the supply to ground through both output stages.\n The line sits at some middle voltage that neither receiver can read reliably, and the output transistors heat up. Short events cause supply noise and ground bounce , while long events can permanently damage the drivers.\n Common causes are overlapping chip selects and firmware that drives a pin while an external tri state buffer is also enabled. Nexperia lists about 15 ns typical enable and disable time for the 74HC125 at 4.5 V.\n Advertisement \n Floating Bus Lines and Pull Resistors\n When every tri state buffer on a line is disabled, nothing drives the wire and it floats. A floating CMOS input can drift into the middle region, where both input transistors conduct partly, current rises and noise causes random switching.\n The usual fix is a pull up or pull down resistor that holds the line at a known level when idle. The same idea is used on RS 485 networks, where biasing resistors keep the receiver in a known state when no node is transmitting.\n Largest pull resistor: R max = \u0394V \u00f7 (n \u00d7 I leak) \n Rise time 10 to 90 percent: t = 2.2 \u00d7 R \u00d7 C bus \n\u0394V = allowed voltage drop at the receiver\nn = number of devices on the line, I leak = off state leakage each\nExample:\nn = 8, I leak = 5 \u00b5A, \u0394V = 1.0 V\nR max = 1.0 \u00f7 (8 \u00d7 5 \u00b5A) = 25 k\u03a9\nWith R = 10 k\u03a9 and C bus = 50 pF:\n t = 2.2 \u00d7 10 k\u03a9 \u00d7 50 pF = 1100 ns \r\n The resistor must be small enough that leakage cannot pull the line out of the valid logic range. The rise time matters only when the bus is idle, since an enabled driver is far faster.\n Tri State Buffer Pull Resistor Calculator\n Pull Resistor Limit and Idle Rise Time\n Devices on the bus line \n Off state leakage each, \u00b5A \n Allowed voltage drop, volts \n Bus capacitance, pF \n Chosen pull resistor, k\u03a9 \n Calculate \r\n Result\n Maximum pull resistor 25.0 k\u03a9, idle rise time 1100 ns with 10.0 k\u03a9, value OK\n The default leakage of 5 \u00b5A is the 85 \u00b0C maximum from the Nexperia datasheet. Add receiver input leakage to the total for extra margin.\n Second Worked Example: A Slow Pull Up\n Suppose an engineer picks 100 k\u03a9 to save power on the same 8 device bus with 50 pF of capacitance. The calculator shows the maximum allowed value is 25 k\u03a9, so 100 k\u03a9 could let leakage drag the idle level down by up to 4 V in the worst case.\n The idle rise time also grows to 2.2 \u00d7 100 k\u03a9 \u00d7 50 pF, which is 11000 ns or 11 \u00b5s. Firmware reading the bus soon after release may see a false low, so 10 k\u03a9 is safer.\n Do You Know?\n Some logic families offer bus hold inputs, such as the 74LVCH series, which weakly keep the last valid level on a floating line. They remove the need for many pull resistors but must not be used where a defined idle level is required.\n Bidirectional Buses With the 74HC245\n A one way buffer cannot pass data back, so two way buses use a transceiver, which is two tri state buffer paths back to back. The 74HC245 has a direction pin DIR that chooses A to B or B to A, and an active low output enable that disables both directions.\n The direction must change only while the outputs are disabled, otherwise both sides can briefly drive each other. A processor with an ALU usually drives DIR from its read signal and the enable from the address decoder.\n Microprocessor Data Buses\n Memory, ROM and input ports sharing 8 or 16 data lines.\n SPI Slave Outputs\n The data out pin goes to Z when chip select is not active.\n RS 485 Drivers\n Driver enable puts the transmitter in Z between messages.\n Logic Analyser and Test Fixtures\n Isolate a circuit from the tester when not in use.\n Multiplexed Displays\n Several sources share one set of segment lines.\n The SPI case is very common on PLC and instrument boards, where several chips share one MISO line, as explained in SPI vs I2C protocol comparison . I2C is different, because it uses open drain outputs with pull ups instead of a tri state buffer.\n 7 Essential Rules for Using a Tri State Buffer\n 1\n One Driver at a Time\n Make sure the enable logic never activates two outputs together.\n 2\n Respect Timing\n Allow the disable time of one device before the next enables.\n 3\n Never Leave Floating\n Hold idle lines with a pull resistor or bus hold.\n 4\n Size the Resistor\n Use leakage and voltage margin to find the largest value.\n 5\n Change Direction Safely\n Switch a transceiver DIR pin only when outputs are disabled.\n 6\n Match Logic Levels\n Check input thresholds when supplies differ.\n 7\n Decouple the Supply\n Place a 100 nF capacitor close to every bus driver.\n The last rule matters because several outputs switching together draw sharp current pulses. Good layout practice from signal integrity in high speed PCB design keeps those pulses from upsetting nearby logic.\n Myth: High impedance means the output is at 0 V.\n Fact: In the Z state the output is disconnected, and the line voltage depends on the other devices and resistors.\n Myth: A disabled output draws no current at all.\n Fact: A small leakage of up to a few microamps still flows and must be counted.\n Myth: Bus contention is harmless if it is short.\n Fact: Repeated short fights create supply noise and stress the output stages.\n Myth: I2C uses tri state outputs.\n Fact: I2C uses open drain outputs with pull up resistors.\n Quick Tip\n When a microcontroller pin shares a line with an external buffer, configure it as an input by default at reset. Change it to an output only after the external tri state buffer has been disabled.\n Advantages of Tri State Outputs\n Many devices can share one set of bus wires.\n Saves pins, traces and connector contacts.\n Fast switching with full CMOS output drive.\n Easy isolation of a circuit for testing.\n Limitations and Cautions\n Risk of bus contention if enables overlap.\n Idle lines float without a pull resistor.\n Enable timing adds to the bus timing budget.\n Leakage limits how large pull resistors can be.\n Advertisement \n Troubleshooting Shared Bus Faults\n Probe each enable line together with the data line on an oscilloscope.\n Look for middle level voltages that show two drivers fighting.\n Check for hot buffer packages after a few minutes of running.\n Confirm a pull resistor is fitted on every line that can float.\n Verify the transceiver DIR signal changes only while disabled.\n Measure supply ripple close to the bus drivers during transfers.\n A line that reads random values when idle is almost always floating, while a line stuck near half the supply usually means contention. Noise problems that look similar are covered in noise reduction techniques for digital ICs , and the 74HC595 shift register is another familiar part with a tri state output enable pin.\n Nexperia 74HC125 Datasheet\n PDF\n 74HC125 and 74HCT125 Quad Buffer and Line Driver, 3 State\n Nexperia datasheet with function table and timing\n Tri State Buffer Video Lesson\n Tri State Buffer FAQ\n What is a tri state buffer?\n It is a buffer whose output can be high, low or high impedance. An enable input decides whether it drives the line or fully disconnects from it.\n This lets several devices share the same bus wire safely and in turn. Only the enabled device drives the line, while every other output stays quietly in the high impedance state.\n What does high impedance mean?\n High impedance means both output transistors are switched off, so the pin neither sources nor sinks current. Only a tiny leakage and a few picofarads of capacitance remain.\n The line voltage is then set by other drivers or by a pull resistor. Without either of them, the line simply floats at an undefined and noisy voltage.\n Is the 74HC125 enable active low?\n Yes, each of its four buffers is enabled when its output enable pin is low. A high level on that pin puts the output in the high impedance state.\n The 74HC126 offers the same function with active high enables. Choose between the two based on the polarity of the chip select signals on your board.\n What is bus contention?\n It is the condition where two outputs drive the same line at once with opposite levels. A large current then flows from the supply to ground through both drivers.\n The line sits at a middle voltage and the chips heat up. Repeated contention can create supply noise, corrupt data and eventually damage the output stages.\n Why do floating lines need pull resistors?\n A floating CMOS input can drift to a middle voltage where it draws extra current and switches randomly. A pull resistor holds the line at a clear logic level when idle.\n Choose the value from the total leakage and the allowed voltage drop. For eight devices with 5 \u00b5A leakage each, 25 k\u03a9 is the largest safe value.\n How is a transceiver different from a buffer?\n A buffer passes data in one direction only. A transceiver such as the 74HC245 has two paths with a direction pin that selects which way data flows.\n Its output enable disables both paths at once. Change the direction only while the outputs are disabled to avoid a brief fight between the two sides of the bus.\n Does I2C use a tri state output?\n No, the I2C bus uses open drain outputs that can only pull the line low. Pull up resistors bring the line high when every device releases it.\n SPI is different, since a slave data output enters the high impedance state when its chip select is inactive. That behaviour is a classic example of tri state use.\n Advertisement \n Related Articles\n Digital Logic Gates Explained \n TTL vs CMOS Logic Families \n Multiplexer vs Demultiplexer \n 74HC595 Shift Register \n SPI vs I2C Protocol Comparison \n External References\n 74HC125 and 74HCT125 Quad Buffer, 3 State, Nexperia Datasheet \n 74HC125 and 74LS125 Explained, Build Electronic Circuits \n Three State Logic, Wikipedia \n What We Learn Today\n A tri state buffer can drive high, drive low or disconnect into a high impedance state, which lets many chips share one bus line safely.\n Only one driver may be enabled at a time, because two outputs fighting over the same line create bus contention, heat and supply noise.\n Idle lines need a pull resistor, sized from total leakage and allowed voltage drop, or a bus hold input to avoid floating.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n Author \u00b7 instrumentationblog.in \r\n Sunayana Gadepatil \n Ms. Sunayana Gadepatil is an instrumentation professional, technical writer, and the author behind Instrumentation Blog. With a strong interest in industrial instrumentation, process measurement, and automation, she specializes in simplifying complex technical concepts into clear, practical, and easy to understand insights. Through her articles, Ms. Sunayana shares valuable knowledge on flo"
+}
