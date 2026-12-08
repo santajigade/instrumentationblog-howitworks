@@ -1,0 +1,10 @@
+{
+ "slug": "live-zero-and-dead-zero-in-4-to-20-ma",
+ "reason": "the dead zero example said 4.5 bar should give around 14 mA, but the article's own 0 to 6 bar scale (4 mA = 0 bar, 20 mA = 6 bar) gives 4 + 16 x 4.5 / 6 = 16 mA",
+ "pairs": [
+  [
+   "which should normally produce around <strong data-start=\"123\" data-end=\"132\">14 mA</strong>",
+   "which should normally produce <strong data-start=\"123\" data-end=\"132\">16 mA</strong>"
+  ]
+ ]
+}
