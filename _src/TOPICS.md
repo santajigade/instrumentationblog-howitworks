@@ -86,9 +86,9 @@ Add new topics anywhere; keep slugs unique and blog slugs from _src/blog_slugs.t
 - [x] bimetallic-thermometer | Bimetallic Thermometer | Temperature | bimetallic-thermometer-working-principle
 - [x] parshall-flume | Parshall Flume | Flow | parshall-flume-open-channel-flow
 - [x] servo-level-gauge | Servo Level Gauge | Level | servo-level-gauge-working-principle
-- [ ] butterfly-valve | Butterfly Control Valve | Control Valve | butterfly-valve-vs-ball-valve-control
-- [ ] catalytic-gas-detector | Catalytic Bead Gas Detector | Analytical | gas-analyzers-explained
-- [ ] dead-weight-tester | Dead Weight Tester | Pressure | dead-weight-pressure-tester
+- [x] butterfly-valve | Butterfly Control Valve | Control Valve | butterfly-valve-vs-ball-valve-control
+- [x] catalytic-gas-detector | Catalytic Bead Gas Detector | Analytical | gas-analyzers-explained
+- [x] dead-weight-tester | Dead Weight Tester | Pressure | dead-weight-pressure-tester
 - [ ] infrared-thermometer | Infrared Thermometer | Temperature | infrared-thermometer-emissivity-guide
 - [ ] flow-nozzle | Flow Nozzle | Flow | flow-nozzle-working-principle
 - [ ] load-cell | Load Cell Tank Weighing | Level | load-cell-working-principle
