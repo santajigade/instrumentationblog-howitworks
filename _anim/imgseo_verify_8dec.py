@@ -4,11 +4,9 @@ AUTH = 'Basic ' + base64.b64encode(f"{os.environ['U']}:{os.environ['P']}".encode
 def call(p):
     req = urllib.request.Request(B + p, headers={'Authorization': AUTH, 'User-Agent': 'ib-anim/1.0'})
     with urllib.request.urlopen(req, timeout=120) as r: return json.loads(r.read())
-for slug in ['2-wire-and-4-wire-transmitters', '100-essential-engineering-formulas']:
-    c = call('/wp/v2/posts?slug=' + slug + '&_fields=id,content')[0]['content']['rendered']
-    figs = re.findall(r'(<script type="application/ld\+json">\{"@context": "https://schema.org", "@type": "ImageObject"[\s\S]*?</script>)?<figure class="ib-img"[\s\S]*?</figure>', c)
-    print(slug, 'ld blocks', c.count('"ImageObject"'), 'srcset in ib-img', len(re.findall(r'class="ib-img"[^>]*><img[^>]*srcset=', c)))
-    m = re.search(r'<script type="application/ld\+json">\{"@context": "https://schema.org", "@type": "ImageObject"[\s\S]*?</figure>', c)
-    print(m.group(0)[:1800] if m else 'NO MATCH')
-    for x in call('/wp/v2/media?parent=' + str(call('/wp/v2/posts?slug=' + slug + '&_fields=id')[0]['id']) + '&_fields=id,slug,post,description&context=edit'):
-        print('MEDIA', x['id'], x['slug'], x['post'], x['description']['raw'][:160])
+pid = 8945
+w = call(f'/ib/v1/widgets/{pid}').get('widgets', [])
+print('widgets', len(w), 'json ImageObject', json.dumps(w).count('ImageObject'))
+raw = call(f'/wp/v2/posts/{pid}?context=edit&_fields=content')['content']
+print('raw ImageObject', raw['raw'].count('ImageObject'), 'rendered ImageObject', raw['rendered'].count('ImageObject'))
+for m in re.finditer(r'class="ib-img"', raw['rendered']): print('FIG', raw['rendered'][max(0,m.start()-120):m.start()+400].replace('\n',' '))
