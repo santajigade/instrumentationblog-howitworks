@@ -102,10 +102,10 @@ HUB_OF = {
 }
 
 POSTS = [
-    ('engineering-workstation-security-mistakes', 'Engineering Workstation Security', '7 Mistakes That Expose PLCs', 'Cybersecurity', ['EWS', 'IEC 62443', 'PLC'], 'shield', None),
-    ('modbus-crc-calculation', 'Modbus CRC Calculation', 'Solved Example & Free Calculator', 'Communication', ['CRC16', 'RS485', 'Modbus RTU'], 'binary', None),
-    ('process-safety-time-sif-response-time', 'Process Safety Time', 'Calculation, Formula & Solved Example', 'Safety Systems', ['PST', 'SIF', 'IEC 61511'], 'valve', None),
-    ('normally-open-normally-closed-contacts-plc', 'Normally Open and Normally Closed Contacts PLC', 'NO & NC Contacts Truth Table', 'PLC Tutorials', ['NO contact', 'NC contact', 'OpenPLC'], 'ladder', None),
+    ('predictive-maintenance-false-alarms', 'Predictive Maintenance False Alarms', 'Why Your AI Cries Wolf', 'Industrial AI', ['Anomaly', 'Vibration', 'Alarms'], 'ai', None),
+    ('kg-hr-to-m3-hr-conversion', 'kg/hr to m3/hr', 'Formula, Calculator & Solved Example', 'Flow Measurement', ['mass flow', 'density', 'Nm3/hr'], 'orifice', None),
+    ('compound-pressure-gauge', 'Compound Pressure Gauge', 'Range Chart & Comparison Table', 'Pressure Measurement', ['vacuum', 'EN 837', 'range'], 'gauge', None),
+    ('start-stop-plc-program-with-seal-in', 'Start Stop PLC Program with Seal In', 'Ladder Diagram & OpenPLC Test', 'PLC Tutorials', ['Seal In', 'Ladder', 'OpenPLC'], 'ladder', None),
 ]
 
 if __name__ == '__main__':
