@@ -1,0 +1,73 @@
+{
+ "id": 19117,
+ "slug": "remaining-useful-life-prediction",
+ "mode": "elementor",
+ "title": "Remaining Useful Life: 3 Proven Methods to Avoid Breakdowns",
+ "focus": "remaining useful life",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is Remaining Useful Life?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "3 Proven Estimation Methods",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Choosing by Available Data",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "From Sensor Data to a Forecast",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "The NASA CMAPSS Benchmark",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Linear Degradation Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "RUL Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "CMAPSS Prognostics Review PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Prognostics Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Remaining Useful Life FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Industrial AI\n Remaining Useful Life: 3 Proven Methods to Avoid Breakdowns\n Knowing a bearing is wearing out is useful, but knowing it has about sixty days left is far more valuable. Prognostic models turn condition data into a time estimate that planners can put straight into the maintenance schedule.\n Prognostics \r\n Degradation Models \r\n CMAPSS \r\n Confidence Bounds \r\n Predictive maintenance moves from spotting faults to forecasting when they will stop a machine. This guide explains the three main estimation approaches and shows a simple linear degradation calculation.\n Hello everyone, today we are going to learn how remaining useful life is estimated for industrial equipment, which models suit which data and how to calculate a simple estimate.\r\n Quick Answer\n How Do You Calculate Remaining Useful Life?\n Remaining useful life (RUL) is the estimated time or number of cycles a component can keep running before it reaches a failure threshold. Survival, similarity and degradation models suit different data.\n RUL days = (Threshold \u2212 Current value) \u00f7 Degradation rate per day \n Example: a pump bearing at 4.1 mm/s with a 7.1 mm/s alarm limit and a trend of 0.05 mm/s per day gives RUL = 3.0 \u00f7 0.05 = 60 days, about 8.6 weeks.\n What Is Remaining Useful Life?\n Remaining useful life, or RUL, is the estimated time or number of cycles a component can keep operating before it reaches a failure threshold or needs replacement. It is the forecasting step of predictive maintenance , going beyond simply detecting that a fault exists.\n An RUL estimate is never a single exact number. Good models give a most likely value plus a confidence range that narrows as more data arrives.\n Image credit: MathWorks \r\n MathWorks explains that RUL estimates help schedule maintenance, order spare parts and avoid unplanned downtime. The model choice depends on what data you actually have.\n Advertisement\n 3 Proven Estimation Methods\n Survival Models\n Use lifetime data from many similar units.\n Best for: fleets with failure time records only\n Lifetime Data \n Similarity Models\n Match a unit against run to failure histories.\n Best for: complete degradation histories available\n History \n Degradation Models\n Extrapolate a condition indicator to a known threshold.\n Best for: known failure threshold, few failures\n Threshold \n MathWorks notes that degradation models predict when the indicator will cross the threshold, with confidence bounds on that time. Survival models suit cases where only failure times are recorded.\n Similarity models need many complete run to failure records, which are rare in plants. They work well for large fleets such as engines or pumps.\n Choosing by Available Data\n Data You Have\n Suitable Model\n Example\n Only failure times\n Survival model\n Pump seal lives from work orders\n Full run to failure histories\n Similarity model\n Aircraft engine fleet data\n Trend plus known limit\n Degradation model\n Vibration against ISO limit\n Live sensor streams\n Machine learning on features\n Motor current and temperature\n Condition indicators often come from vibration analysis with AI . Long histories are stored in a process historian , which is the natural data source.\n From Sensor Data to a Forecast\n Collect Data Sensors, historian and work orders\n Extract Indicators RMS, kurtosis, temperature rise\n Fit Model Survival, similarity or degradation\n Predict RUL Time to threshold with bounds\n Plan Action Schedule repair before the limit\n Updating the model with each new reading narrows the bounds. A digital twin can add physics knowledge when data is thin.\n Where the model runs affects response time and cost, see edge AI vs cloud AI . Simple trend models can run on an edge gateway.\n Advertisement\n The NASA CMAPSS Benchmark\n A benchmark matters because prognostic methods are hard to compare on private plant data. Shared data lets researchers test ideas on the same engines, sensors and failure modes.\n NASA released the CMAPSS turbofan engine simulation data, which became the standard benchmark for prognostics research. Ramasso and Saxena reviewed the many algorithmic approaches developed on it.\n Their review is useful for students because it compares methods on the same data. It also shows how results depend on data preparation and scoring choices.\n Linear Degradation Formula\n RUL days = (Threshold minus Current value) \u00f7 Degradation rate per day \nExample, pump bearing vibration:\nAlarm threshold 7.1 mm/s\nCurrent value 4.1 mm/s\nTrend rate 0.05 mm/s per day\nRUL = 3.0 \u00f7 0.05 = 60 days\n About 8.6 weeks from today \r\n Real degradation often accelerates near the end, so a linear fit can be optimistic. Recalculate the rate weekly and watch for curvature.\n Advertisement\n RUL Calculator\n Linear Degradation RUL\n Failure threshold \n Current value \n Degradation rate per day \n =t){o.innerText='Threshold already reached, plan maintenance now';}else{var d=(t-c)/r;o.innerText='RUL '+d.toFixed(1)+' days, about '+(d/7).toFixed(1)+' weeks from today';}document.getElementById('rul-res').style.display='block';\">Calculate \r\n Result\n RUL 60.0 days, about 8.6 weeks from today\n Add a safety margin to the result when parts have long lead times. Use it to book the repair during a planned stop.\n Advantages\n Plans maintenance before failure.\n Orders spares at the right time.\n Avoids unplanned downtime.\n Extends use of healthy parts.\n Limitations\n Needs good quality history data.\n Uncertainty can be wide early on.\n Linear trends miss sudden faults.\n Thresholds must be well defined.\n Sudden failures such as those in battery failures or servo motor failures may give little warning. Watch for early signs listed in temperature sensor warning signs .\n The broader methods behind these models are covered in AI and machine learning and AI in PLC, SCADA and DCS .\n CMAPSS Prognostics Review PDF\n PDF\n Review and Analysis of Algorithmic Approaches Developed for Prognostics on CMAPSS Dataset\n Ramasso and Saxena, NASA\n Prognostics Video\n Advertisement\n Remaining Useful Life FAQ\n What does RUL mean?\n RUL is the estimated time or cycles left before a component reaches its failure threshold. It helps plan maintenance before a breakdown happens.\n Which methods estimate it?\n MathWorks describes survival, similarity and degradation models. The right choice depends on whether you have lifetime data, full histories or a known threshold.\n What is a degradation model?\n It fits a trend to a condition indicator and projects when it will cross a threshold. It gives a time estimate with confidence bounds.\n What is the CMAPSS dataset?\n It is NASA simulated turbofan engine run to failure data used worldwide for prognostics research. Ramasso and Saxena reviewed the approaches built on it.\n Why is the estimate uncertain?\n Operating conditions, load changes and sensor noise all affect wear. The bounds narrow as more condition data is collected.\n Is a linear model good enough?\n It is a useful first estimate when the trend is steady. Many faults accelerate near the end, so recheck the rate often.\n How does it cut downtime?\n Forecasting remaining useful life lets planners book repairs and spares in advance. Failures are replaced by scheduled work during planned stops.\n Related Articles\n Predictive vs Preventive Maintenance \n Vibration Analysis With AI \n What Is a Process Historian \n Digital Twin in Industrial Automation \n Edge AI vs Cloud AI \n External References\n Prognostics on CMAPSS Dataset, NASA \n Three Ways to Estimate Remaining Useful Life, MathWorks \n Prognostics, Wikipedia \n What We Learn Today\n Remaining useful life forecasts time left before a failure threshold.\n Survival, similarity and degradation models suit different data.\n Linear trends give quick estimates but need frequent updates.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

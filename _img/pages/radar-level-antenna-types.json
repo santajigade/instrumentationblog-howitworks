@@ -1,0 +1,87 @@
+{
+ "id": 19492,
+ "slug": "radar-level-antenna-types",
+ "mode": "elementor",
+ "title": "Radar Level Antenna Types: 6 Essential Choices for Accurate Level",
+ "focus": "Radar Level Antenna",
+ "queries": [
+  "level transmitter types",
+  "types of level transmitter",
+  "types of level transmitter in instrumentation"
+ ],
+ "h2s": [
+  {
+   "text": "What Is a Radar Antenna in Level Measurement?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Frequency, Radar Antenna Size and Beam Angle",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Beam Angle and Footprint Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Radar Antenna Beam Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "6 Essential Radar Antenna Types",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Lens and Encapsulated Designs at 80 GHz",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Nozzle and Mounting Rules for Each Radar Antenna",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Condensation, Buildup and Still Pipes",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Radar Antenna Selection Checklist",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Rosemount 5408 Antenna Data Sheet",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Radar Beam Angles Explained Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Radar Antenna FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Level\n Radar Antenna Types: 6 Essential Choices for Accurate Level\n The electronics of a non contact radar level transmitter set its accuracy, but the antenna decides where the energy goes and how much returns. Picking the right shape, size and frequency often turns a troublesome tank into an easy one.\n Horn and Cone \r\n Rod and Drop \r\n Parabolic and Lens \r\n 26 vs 80 GHz \r\n Horn, rod, parabolic, lens and drop antennas each focus microwaves differently. This guide explains every radar antenna type, beam angle rules, nozzle limits and how to beat condensation and buildup.\n Hello everyone, today we are going to learn how a radar antenna shapes the microwave beam, which antenna types suit which tanks, and how frequency and nozzle design affect level measurement.\r\n Quick Answer\n What Are the Types of Radar Level Antennas?\n Radar level antenna types are horn, cone, rod, parabolic, lens and drop antennas, and their shape and diameter set the beam angle, gain and near zone of a non contact radar level transmitter.\n A narrow beam puts more energy on the surface and fewer false echoes from walls and agitators. Beam angle \u03b8 \u2248 70 \u00d7 \u03bb \u00f7 D , with \u03bb (mm) = 299.79 \u00f7 f (GHz). An 80 mm horn at 80 GHz gives \u03bb = 3.747 mm and \u03b8 \u2248 3.28\u00b0, against about 10\u00b0 at 26 GHz.\n What Is a Radar Antenna in Level Measurement?\n A radar antenna is the part of a non contact level transmitter that launches microwaves toward the product and collects the echo that comes back. The electronics measure the time or frequency difference, and the radar level transmitter turns it into distance and level.\n The antenna shape and diameter set the beam angle, the gain and the near zone where readings are unreliable. A focused beam puts more energy on the surface and less on walls, ladders and agitators, which reduces the false echoes discussed in radar false echo handling .\n Image credit: VEGA . Image courtesy of VEGA, shown here for educational reference. \r\n Guided wave radar uses a probe instead of a free space beam, so it does not need any of the antennas described here. The choice between the two families is compared in guided wave radar vs non contact radar .\n Advertisement \n Frequency, Radar Antenna Size and Beam Angle\n The beam angle of a radar antenna depends on the ratio of wavelength to antenna diameter. Higher frequency means a shorter wavelength, so the same antenna gives a narrower beam, or a smaller antenna gives the same beam.\n VEGA reports that its 80 GHz VEGAPULS 64 reaches a beam angle of about 3 degrees with an antenna of about 80 mm, compared with about 10 degrees for a traditional 26 GHz sensor. Control Global adds that the narrower beam is about one fourth as wide as a 10 degree beam.\n 3\u00b0 80 GHz beam, 80 mm antenna \n 10\u00b0 26 GHz beam, 80 mm antenna \n 120 dB 80 GHz dynamic range \n 96 dB Older 26 GHz dynamic range \n Control Global also notes a jump in dynamic range from 96 dB for a 26 GHz sensor to 120 dB at 80 GHz. KROHNE states that at 10 m the beam of its 80 GHz radar is only 30 % as wide as that of a 24 GHz device.\n Do You Know?\n At 80 GHz the wavelength in air is only about 3.75 mm, compared with about 11.5 mm at 26 GHz. That threefold shorter wavelength is the whole reason the radar antenna can be so much smaller for the same focus.\n Beam Angle and Footprint Formula\n A useful rule of thumb gives the half power beam angle of a circular aperture from the wavelength and antenna diameter. Real antennas differ slightly, so always confirm with the data sheet value.\n Wavelength \u03bb (mm) = 299.79 \u00f7 f (GHz) \n Beam angle \u03b8 (degrees) \u2248 70 \u00d7 \u03bb \u00f7 D \n Footprint width W = 2 \u00d7 L \u00d7 tan(\u03b8 \u00f7 2) \nExample: f = 80 GHz, D = 80 mm, L = 10 m\n\u03bb = 299.79 \u00f7 80 = 3.747 mm\n\u03b8 = 70 \u00d7 3.747 \u00f7 80 = 3.28\u00b0\n W = 2 \u00d7 10 \u00d7 tan(1.64\u00b0) = 0.57 m \r\n The same 80 mm horn at 26 GHz gives about 10.09 degrees and a footprint of about 1.77 m at 10 m. That wider spot is far more likely to touch a wall, a ladder or a heating coil.\n Radar Antenna Beam Calculator\n Beam Angle and Footprint\n Frequency, GHz \n Antenna diameter, mm \n Distance to product, m \n =90){o.innerText='Antenna too small for this frequency, the beam is too wide to estimate';}else{var fp=2*l*Math.tan(t/2*Math.PI/180);o.innerText='Beam angle '+t.toFixed(2)+' degrees, footprint '+fp.toFixed(2)+' m wide at '+l+' m';}}document.getElementById('rla-res').style.display='block';\">Calculate \r\n Result\n Beam angle 3.28 degrees, footprint 0.57 m wide at 10 m\n Advertisement \n 6 Essential Radar Antenna Types\n Horn or Cone Antenna\n Metal cone flares out from a waveguide to focus the beam.\n Best for: most liquids, closed vessels and still pipes\n General purpose \n Rod Antenna\n PTFE or PP rod radiates from its full length.\n Best for: corrosive media and small nozzles\n Chemical proof \n Parabolic Antenna\n A dish reflects energy into a very narrow beam.\n Best for: tall silos, long range, low reflective media\n Long range \n Lens Antenna\n A PEEK or PTFE lens focuses the beam, often flush.\n Best for: 80 GHz liquids and solids, hygienic duty\n Flush, compact \n Drop or Process Seal Antenna\n Encapsulated PTFE or PP cover protects the horn.\n Best for: condensing, sticky and hygienic service\n Self draining \n Planar Array Antenna\n Flat array of radiating elements, used in custody tank gauging.\n Best for: still pipes in tank farms\n High accuracy \n The horn is the workhorse radar antenna, and Emerson lists cone sizes with beam angles of 22 degrees at 1.5 inch, 18 at 2 inch, 14 at 3 inch and 10 at 4 inch for its 26 GHz Rosemount 5408. Bigger horns give narrower beams but need bigger nozzles.\n A rod radar antenna sacrifices focus for corrosion resistance and fit small threaded connections, which helps in level measurement in corrosive chemicals . Its wide beam makes it a poor choice in tall, cluttered vessels.\n The parabolic radar antenna gives the narrowest 26 GHz beam, which Emerson states as 4.5 degrees for an 8 inch dish, and suits dusty solids such as those in slurry and solids service . Many dish versions add air purge connections to clear dust.\n Quick Tip\n Before ordering, compare the antenna diameter with the actual nozzle bore, not the nominal size. A 4 inch horn will not pass through a schedule 160 nozzle with a reduced inside diameter.\n Lens and Encapsulated Designs at 80 GHz\n KROHNE explains that 80 GHz focusing is so effective that a flush mounted PEEK lens antenna is enough for most duties, without a large horn. A flush lens leaves no cavity for product or condensate to collect.\n Drop and process seal versions cover the metal parts with PTFE or PP, so condensate runs off instead of hanging in the horn. Control Global mentions such drop antennas for condensing atmospheres, and they also help in high viscosity liquids that splash and coat.\n Do You Know?\n A narrow 80 GHz beam can measure through a ball valve in some designs, letting the transmitter be isolated from the tank for service. Control Global lists this as one of the practical gains of the higher frequency.\n Nozzle and Mounting Rules for Each Radar Antenna\n 1\n Avoid the Centre\n Mount away from the tank centre to avoid focused echoes from domed roofs.\n 2\n Keep Off the Wall\n Leave space so the beam does not graze the shell or welds.\n 3\n Clear the Fill Stream\n Never aim through the inlet curtain of falling product.\n 4\n Respect Nozzle Limits\n Let a horn extend at least 10 mm below the nozzle end unless the data sheet allows recess.\n 5\n Keep It Vertical\n Align to the liquid surface, or aim at the outlet for solids cones.\n 6\n Map False Echoes\n Record a false echo map once the instrument is installed.\n Emerson states that its cone antenna should extend at least 0.4 inch below the nozzle and may be recessed up to 4 ft in smooth nozzles. VEGA notes that a focused 80 GHz beam reduces the effect of long mounting sockets that once caused strong interference.\n Nozzle length matters because the inner wall reflects energy back as a ring down echo near the top of the range. Agitated tanks add another layer of difficulty, discussed in level measurement in agitated vessels .\n Situation\n Preferred Antenna\n Reason\n Clean liquid, 2 inch nozzle\n 80 GHz lens\n Narrow beam from a small opening\n Corrosive acid tank\n Rod or PTFE drop\n All PTFE wetted parts\n Tall cement silo\n Parabolic with purge\n Narrow 26 GHz beam, dust cleaning\n Hygienic food vessel\n Flush lens or process seal\n No cavities, CIP friendly\n Still pipe in tank farm\n Horn or planar array\n Matched to pipe diameter\n Condensing reactor\n Drop or flush lens\n Condensate runs off\n Condensation, Buildup and Still Pipes\n Water droplets inside a horn absorb and scatter microwaves, so the echo weakens or a fixed false echo appears near the antenna. Insulating the nozzle, using a flush lens and choosing an encapsulated radar antenna all help, and foam problems are covered in why foam affects level sensors .\n A still pipe, also called a stilling well, guides the microwaves and calms a turbulent surface. The horn diameter must match the pipe, the pipe must be smooth inside, and slots should be on one side only, as with bypass level chambers .\n Still pipes are standard in custody transfer, where an automatic tank gauging system needs millimetre accuracy. Planar array and large horn antennas are common in these installations.\n Myth: A bigger antenna is always better.\n Fact: A bigger antenna narrows the beam but may not fit the nozzle and costs more.\n Myth: 80 GHz solves every application.\n Fact: Heavy condensate, dense foam and thick buildup still weaken any radar signal.\n Myth: Antenna type does not affect false echoes.\n Fact: A wide beam hits more internals and creates more false echoes.\n Myth: Any pipe works as a still pipe.\n Fact: Rough welds, wrong diameter and badly placed slots distort the echo.\n Quick Tip\n On solids silos, aim the antenna toward the outlet cone so the beam meets the sloping surface more squarely. Many manufacturers supply swivel flanges for exactly this adjustment.\n Advantages of a Well Chosen Antenna\n Strong echo even on weak reflectors\n Fewer false echoes from internals\n Fits the existing nozzle without changes\n Tolerates condensate and buildup\n Longer range and better accuracy\n Limitations and Trade Offs\n Larger horns and dishes need large nozzles\n Rod antennas have wide beams\n Plastic lenses have temperature limits\n Purge air adds utility cost\n Still pipes need careful fabrication\n Advertisement \n Radar Antenna Selection Checklist\n Process temperature and pressure within antenna material limits\n Chemical compatibility of PTFE, PP, PEEK or stainless steel\n Nozzle bore, height and position checked against the data sheet\n Beam footprint at maximum distance clears walls and internals\n Condensation, coating or dust risk identified\n Frequency chosen, 26 GHz or 80 GHz\n Still pipe diameter and finish confirmed if used\n Hazardous area certification matched to the zone\n Hazardous area marking applies to the whole transmitter, not just the electronics, so check the zone rules in hazardous area classification . For an overview of all level technologies, see how to select the right level sensor and types of level transmitters .\n After commissioning, verify the reading at several levels, following the approach in level transmitter 5 point calibration . A product with a very low reflection may still need a larger antenna or a still pipe even at 80 GHz.\n Storage Tanks\n Horn or lens on fixed roof tanks.\n Reactors\n Drop or flush lens for condensing vapours.\n Cement and Grain Silos\n Parabolic or 80 GHz lens with purge.\n Effluent Sumps\n Rod or encapsulated antenna for open channels.\n Tank Farms\n Horn or planar array in still pipes.\n Rosemount 5408 Antenna Data Sheet\n PDF\n Rosemount 5408 Non Contacting Radar Product Data Sheet\n Emerson, antenna types, beam angles and nozzle rules\n Radar Beam Angles Explained Video\n Radar Antenna FAQ\n What does a radar antenna do in a level transmitter?\n It sends microwaves toward the product and collects the echo that returns. The shape and size of the radar antenna decide the beam angle and the signal strength.\n A well focused antenna puts energy on the surface and avoids walls and internals. That gives a stronger echo and far fewer false readings over the full measuring range.\n Why does 80 GHz give a narrower beam?\n The wavelength at 80 GHz is about one third of that at 26 GHz. Beam angle is roughly proportional to wavelength divided by antenna diameter.\n So the same size radar antenna gives a beam about three times narrower. VEGA reports a beam of about 3 degrees at 80 GHz against about 10 degrees at 26 GHz.\n When should I use a rod antenna?\n Use a rod radar antenna for aggressive chemicals and for small threaded process connections. Its PTFE or PP body resists most acids, alkalis and solvents very well.\n The beam is wide, so it suits short ranges and small tanks without many internals. For tall or cluttered vessels, a lens or horn usually performs much better.\n Is a parabolic antenna still useful today?\n Yes, it gives the narrowest beam of the 26 GHz radar antenna family and works well in tall silos. Emerson lists 4.5 degrees for its 8 inch dish.\n Many versions include an air purge connection to remove dust from the reflector. The large diameter, however, needs a big nozzle or a manway on the vessel roof.\n How should a horn sit in its nozzle?\n The horn should usually extend slightly below the lower end of the nozzle. Emerson asks for at least 0.4 inch below the nozzle for its cone antenna.\n Some designs allow recess in smooth nozzles up to a stated length. Always follow the radar antenna data sheet, since rough or long nozzles create strong near zone echoes.\n How do I stop condensation problems?\n Insulate or heat trace the nozzle and choose a flush lens or an encapsulated drop radar antenna. These shapes let droplets run off instead of collecting.\n Run a fresh false echo map after cleaning or changing the radar antenna. Check the echo curve again during the cold season, when condensation is usually at its worst.\n Do I need a still pipe?\n A still pipe helps with turbulent surfaces, foam and very low reflection products. It is also normal practice for custody transfer tank gauging in large tank farms.\n The pipe must be smooth inside and match the radar antenna diameter closely. Slots should be in one straight line, and any welds inside should be ground flush.\n Advertisement \n Related Articles\n Radar Type Level Transmitter \n Radar Level Transmitter False Echo Handling \n Guided Wave Radar vs Non Contact Radar \n Radar Sensor VEGAPULS 42 \n Automatic Tank Gauging Explained \n External References\n Rosemount 5408 Non Contacting Radar Product Data Sheet, Emerson \n Reliable Level Measurement With Radar Under Difficult Conditions, VEGA \n Horn Antenna, Wikipedia \n What We Learn Today\n A radar antenna sets the beam angle, roughly 70 times wavelength divided by diameter, so an 80 mm antenna at 80 GHz gives about 3 degrees.\n Horn, rod, parabolic, lens, drop and planar array antennas each suit different tanks, from corrosive acid service to tall dusty silos and custody tank farms.\n Nozzle length, condensation and still pipe quality matter as much as antenna type, so follow the data sheet and record a false echo map.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

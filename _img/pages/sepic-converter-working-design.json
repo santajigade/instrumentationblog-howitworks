@@ -1,0 +1,90 @@
+{
+ "id": 19668,
+ "slug": "sepic-converter-working-design",
+ "mode": "elementor",
+ "title": "SEPIC Converter Design: 5 Practical Steps for Best Results",
+ "focus": "SEPIC converter",
+ "queries": [
+  "buck converter working"
+ ],
+ "h2s": [
+  {
+   "text": "What Is a SEPIC Converter?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How the SEPIC Topology Works",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "SEPIC Converter Duty Cycle and Formulas",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "SEPIC Converter Design Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "5 Practical SEPIC Converter Design Steps",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Coupled Inductor or Two Separate Inductors",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "The Coupling Capacitor in Detail",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "SEPIC vs Other Buck Boost Options",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where SEPIC Converters Are Used",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Commissioning and Troubleshooting Checklist",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "TI SEPIC Design Application Note",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "SEPIC Topology Video Explanation",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "SEPIC Converter FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Power Electronics & Protection\n SEPIC Converter Design: 5 Practical Steps for Best Results\n A battery that starts above your output voltage and ends below it needs a converter that can both step up and step down without flipping polarity. The SEPIC topology does exactly that with one switch, two inductors and a coupling capacitor in a simple layout.\n Buck Boost Range \r\n Non Inverting \r\n Coupled Inductor \r\n Coupling Capacitor \r\n Duty Cycle \r\n Many battery and automotive circuits must hold a steady output while the input wanders above and below it. A SEPIC converter solves that with a positive output, a grounded switch and true shutdown isolation.\n Hello everyone, today we are going to learn how a SEPIC converter works, how to calculate its duty cycle and inductance, and how to choose the coupled inductor, coupling capacitor, MOSFET and diode.\r\n Quick Answer\n How Does a SEPIC Converter Work and How to Calculate Duty Cycle?\n A SEPIC converter is a DC to DC converter whose positive output can be above, below or equal to its input. It adds a second inductor and a series coupling capacitor to a boost stage.\n D = (Vout + Vf) \u00f7 (Vin + Vout + Vf) \n Example: Vin = 9 V, Vout = 12 V and Vf = 0.5 V give D = 12.5 \u00f7 21.5 = 0.581, so 58.1 percent. Ignoring Vf, D = 0.5 gives Vout equal to Vin.\n What Is a SEPIC Converter?\n A SEPIC converter, short for single ended primary inductor converter, is a DC to DC switching converter whose output can be higher than, lower than or equal to its input, with the same polarity. It builds on the boost converter by adding a second inductor and a series coupling capacitor.\n Unlike the classic inverting buck boost, the output is positive with respect to the common ground. Unlike a buck converter , it can keep running when the input falls below the output, which makes it ideal for single cell lithium and car battery circuits.\n Image credit: Circuit Digest . Circuit diagram courtesy of Circuit Digest, shown here for educational reference. \r\n The SEPIC converter circuit has a low side switch, an input inductor L1, a coupling capacitor Cp, a second inductor L2 to ground, an output diode and an output capacitor. Because Cp sits in series, the input and output are isolated in DC terms, so the output falls to zero when the switch stops.\n Do You Know?\n The coupling capacitor in a SEPIC converter charges to the input voltage in steady state. That is why its voltage rating must exceed the maximum input, not the output voltage.\n Advertisement \n How the SEPIC Topology Works\n When the SEPIC converter switch turns on, L1 stores energy from the input, and at the same time Cp discharges into L2, so both inductor currents rise. The diode is reverse biased, so the output capacitor alone feeds the load.\n When the switch turns off, the L1 current flows through Cp and the diode to the output, and the L2 current also flows through the diode to the load. Both inductors release energy together, and Cp is recharged by the input inductor current.\n Switch On L1 charges from input, Cp drives L2\n Diode Off Output capacitor supplies the load\n Switch Off L1 and L2 currents flow into the diode\n Energy Delivered Both inductors feed the output\n Cp Recharged Input current restores the coupling capacitor\n In a SEPIC converter running in steady state, the average voltage across each inductor is zero, so Cp settles at Vin and the voltage across L1 and L2 is identical in both phases. This equal voltage is what lets designers wind both inductors on one core, as explained in inductor working principle .\n SEPIC Converter Duty Cycle and Formulas\n Texas Instruments engineer Jeff Falin gives the continuous conduction duty cycle as D = (Vout + Vf) \u00f7 (Vin + Vout + Vf), where Vf is the diode forward drop. Ignoring Vf, this reduces to D = Vo \u00f7 (Vin + Vo), so D = 0.5 gives Vout equal to Vin.\n D = (Vout + Vf) \u00f7 (Vin + Vout + Vf) \n Iin = Iout \u00d7 (Vout + Vf) \u00f7 Vin, ripple \u0394IL = 40 percent of Iin \n L separate = Vin \u00d7 D \u00f7 (\u0394IL \u00d7 fsw), coupled = half of that \nExample: Vin = 9 V, Vout = 12 V, Vf = 0.5 V, Iout = 1 A, fsw = 500 kHz\nD = 12.5 \u00f7 21.5 = 0.581, so 58.1 percent\nIin = 1 \u00d7 12.5 \u00f7 9 = 1.39 A, \u0394IL = 0.56 A\nL = 9 \u00d7 0.581 \u00f7 (0.556 \u00d7 500000) = 18.84 \u00b5H\n Each separate inductor 18.84 \u00b5H, or 9.42 \u00b5H per winding when coupled \r\n The switch sees Vin + Vout + Vf when off, so a 9 V to 12 V design stresses the MOSFET to about 21.5 V. The duty cycle idea is the same as in pulse width modulation duty cycle , only the transfer ratio differs.\n D = 0.5 Output equals input \n Vin + Vout Switch and diode voltage stress \n 20 to 40 percent Typical inductor ripple \n 50 percent Inductance saved with coupled windings \n SEPIC Converter Design Calculator\n Duty Cycle, Input Current and Inductance\n Input voltage Vin, volts \n Output voltage Vout, volts \n Diode drop Vf, volts \n Output current Iout, A \n Switching frequency, kHz \n Ripple, percent of Iin \n 100){o.innerText='Please enter positive values and a ripple between 1 and 100 percent';}else{var d=(vo+vf)/(vi+vo+vf);var ii=io*(vo+vf)/vi;var dl=ii*rp/100;var l=vi*d/(dl*fs*1000)*1e6;o.innerText='Duty '+(d*100).toFixed(1)+' percent, Iin '+ii.toFixed(2)+' A, L '+l.toFixed(2)+' \u00b5H separate or '+(l/2).toFixed(2)+' \u00b5H coupled';}document.getElementById('sep-res').style.display='block';\">Calculate \r\n Result\n Duty 58.1 percent, Iin 1.39 A, L 18.84 \u00b5H separate or 9.42 \u00b5H coupled\n Run the calculator at minimum input voltage, since that gives the highest duty cycle and input current. Then check the inductance at maximum input as well, where ripple current is largest.\n Advertisement \n 5 Practical SEPIC Converter Design Steps\n 1\n Fix the Operating Range\n Note Vin minimum and maximum, Vout, Iout and switching frequency.\n 2\n Calculate Duty Cycle\n Find D at both input extremes and confirm the controller limit.\n 3\n Size the Inductors\n Set ripple near 40 percent of Iin and choose coupled or separate parts.\n 4\n Choose Cp and Output Capacitor\n Pick low ESR ceramics with enough RMS current and voltage rating.\n 5\n Select MOSFET and Diode\n Rate both for Vin plus Vout and the peak switch current.\n TI gives the peak switch current as Iin + Iout + \u0394IL \u00f7 2. In the worked example that is 1.39 + 1 + 0.28 = 2.67 A, so a MOSFET and controller with a 4 A or higher current limit leaves a sensible margin.\n Use a Schottky diode for low forward drop and fast recovery, rated for the full peak current. A suitable MOSFET needs low on resistance and low gate charge, because switching loss grows with frequency.\n Quick Tip\n Choose the controller IC first and read its maximum duty cycle and switch current limit. Many boost controllers work well as a SEPIC converter, but only if their maximum duty covers the lowest input voltage.\n Coupled Inductor or Two Separate Inductors\n Coilcraft explains that if L1 and L2 are closely coupled, the ripple current is divided between them and the required inductance is halved. A single coupled part with a 1 to 1 turns ratio also saves board space and often cost.\n Coilcraft recommends limiting peak to peak ripple to about 40 percent of the full load inductor RMS current. In its example, a 22 \u00b5H coupled inductor rated 0.70 A saturation allows 0.35 A per winding, which shows why each winding must be checked separately.\n Coupled Inductor\n Half the inductance for the same ripple.\n One part, smaller board area.\n Ripple can be steered toward one winding.\n Common in compact battery designs.\n Two Separate Inductors\n Easier to source in many values.\n Better heat spreading for higher power.\n No leakage inductance concerns.\n Allows different parts for L1 and L2.\n The Passive Components Blog, summarising a W\u00fcrth Elektronik note, reports that coupled inductors can reduce ripple current amplitude by up to 50 percent compared with uncoupled parts. Leakage inductance between windings then becomes the parameter that shapes this ripple.\n The Coupling Capacitor in Detail\n Cp carries the full input current one half of the cycle and the full output current the other half, so its RMS current is high. Its equivalent series resistance directly turns that current into heat, so multilayer ceramic or film capacitors are the usual choice.\n Electrolytic parts are poor here because of their ESR and ripple current limits, a topic covered in electrolytic vs ceramic vs tantalum failure modes . Remember also that ceramic capacitance falls with DC bias, so a 25 V rated X7R part at 12 V may give far less than its marked value.\n Do You Know?\n A SEPIC converter offers true output disconnect because the coupling capacitor blocks DC. When the switch stops, the load is isolated from the battery, unlike a plain boost converter where the input leaks through the diode.\n Myth: SEPIC and inverting buck boost are the same.\n Fact: The SEPIC output is positive, while the classic buck boost gives a negative output.\n Myth: Any capacitor works for Cp.\n Fact: Cp carries large RMS current, so it needs low ESR and proper voltage rating.\n Myth: Coupled inductors only save space.\n Fact: They also halve the needed inductance for the same ripple.\n Myth: Efficiency matches a buck converter.\n Fact: Extra components and higher RMS currents usually make SEPIC efficiency somewhat lower.\n SEPIC vs Other Buck Boost Options\n Topology\n Output Polarity\n Switches\n Key Feature\n SEPIC\n Positive\n 1 switch, 1 diode\n Output disconnect, grounded switch\n Inverting buck boost\n Negative\n 1 switch, 1 diode\n Fewest parts, inverted output\n Cuk\n Negative\n 1 switch, 1 diode\n Low input and output ripple\n Zeta\n Positive\n 1 high side switch\n Low output ripple\n 4 switch buck boost\n Positive\n 4 switches\n Highest efficiency, complex control\n For isolated outputs, a flyback converter is preferred, and for fixed step down conversion with small current a linear regulator may be simpler, as compared in linear vs switching voltage regulators . The SEPIC converter wins when the input range crosses the output and parts count must stay low.\n Where SEPIC Converters Are Used\n Lithium Battery Rails\n Single cell 3.0 to 4.2 V supplying a steady 3.3 V.\n Automotive Electronics\n 12 V systems that sag during cranking and rise during charging.\n LED Drivers\n Constant current from a wide input range.\n Solar and USB Chargers\n Inputs that vary above and below the battery voltage.\n Industrial Field Devices\n 24 V loop and battery powered transmitters.\n In Indian two wheelers and cars, the battery may vary widely from cranking dips to charging peaks, so a SEPIC converter keeps sensitive electronics stable. Battery runtime and health still matter, as discussed in battery backup time calculation , and an LED driver benefits from the same wide input range.\n Quick Tip\n Keep the hot loop small: place the MOSFET, Cp, diode and output capacitor tight together with a solid ground return. Most SEPIC noise problems come from long traces in this switching loop.\n Advertisement \n Commissioning and Troubleshooting Checklist\n Confirm duty cycle at minimum input stays below the controller limit.\n Check inductor saturation current against the peak switch current.\n Verify Cp voltage rating exceeds maximum input with margin.\n Measure MOSFET drain ringing and add a snubber if needed.\n Test output ripple at full load and minimum input.\n Check loop stability with a load step test.\n Measure temperature of MOSFET, diode and inductor after one hour.\n Ringing at the switch node usually comes from leakage inductance and layout, and an RC network as in snubber circuit design can tame it. Gate drive problems on larger designs are covered in MOSFET gate driver ICs .\n TI SEPIC Design Application Note\n PDF\n Designing DC/DC Converters Based on SEPIC Topology, SLYT309\n Texas Instruments Analog Applications Journal article by Jeff Falin\n SEPIC Topology Video Explanation\n SEPIC Converter FAQ\n What is a SEPIC converter?\n It is a single ended primary inductor converter that can step voltage up or down. The output keeps the same polarity as the input, unlike the classic inverting buck boost.\n It uses one switch, two inductors, a coupling capacitor and a diode. This makes it a popular choice for battery circuits whose voltage crosses the output level.\n What is the duty cycle formula?\n In continuous conduction, D equals Vout plus Vf divided by Vin plus Vout plus Vf. If the diode drop is ignored, it becomes Vout divided by Vin plus Vout.\n A duty cycle of 0.5 gives an output equal to the input. Values above 0.5 step the voltage up and values below 0.5 step it down.\n Why use a coupled inductor?\n Coilcraft explains that closely coupled windings share the ripple current, so the required inductance is halved. One part also saves board area and often reduces cost in a small SEPIC converter.\n Separate inductors are still common at higher power for easier sourcing and cooling. Both approaches work well when ripple and saturation current are checked carefully.\n What voltage does the coupling capacitor see?\n In a SEPIC converter running in steady state, the coupling capacitor charges to the input voltage. Its rating must therefore exceed the maximum input with a sensible safety margin.\n It also carries high RMS current during every switching cycle of operation. Low ESR ceramic or film capacitors are preferred over electrolytic types for this position.\n What voltage stress do the switch and diode see?\n In a SEPIC converter, both see roughly the input voltage plus the output voltage plus the diode drop. A 9 volt to 12 volt design therefore stresses them to about 21.5 volts.\n Choose parts rated at least 25 to 30 percent above that value. Allow extra margin for ringing at the switch node during each turn off.\n Is a SEPIC converter efficient?\n A typical SEPIC converter reaches good efficiency, though usually a little lower than a simple buck or boost stage. The extra inductor and the coupling capacitor add their own losses.\n TI targeted 90 percent efficiency in its 12 volt reference example. Careful choice of MOSFET, diode, inductor and low ESR capacitors makes a large difference to the final figure.\n Where is a SEPIC converter used?\n It is common in lithium battery products, automotive electronics, LED drivers and solar chargers. All of these have inputs that move above and below the required output.\n Its output disconnect feature also helps battery products that need very low standby drain. The load is fully isolated from the battery whenever the SEPIC converter switch stops.\n Advertisement \n Related Articles\n Boost Converter Working Principle \n Buck Converter Working Principle \n Flyback Converter Working Principle Explained \n Linear vs Switching Voltage Regulators \n Capacitor ESR Equivalent Series Resistance \n External References\n Designing DC/DC Converters Based on SEPIC Topology, Texas Instruments \n Selecting Coupled Inductors for SEPIC Applications, Coilcraft \n Single Ended Primary Inductor Converter, Wikipedia \n ZentaCircuits \u2013 DC-DC converter topologies reference \n What We Learn Today\n A SEPIC converter steps voltage up or down with the same polarity, using one switch, two inductors, a coupling capacitor and an output diode.\n The duty cycle is D = (Vout + Vf) \u00f7 (Vin + Vout + Vf), so a value of 0.5 gives an output equal to the input voltage.\n Coupled windings halve the required inductance, while the coupling capacitor needs low ESR and a voltage rating above the maximum input.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

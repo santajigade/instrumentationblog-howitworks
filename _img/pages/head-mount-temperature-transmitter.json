@@ -1,0 +1,115 @@
+{
+ "id": 20011,
+ "slug": "head-mount-temperature-transmitter",
+ "mode": "elementor",
+ "title": "Head Mount Temperature Transmitter: 7 Smart Steps to Success",
+ "focus": "head mount temperature transmitter",
+ "queries": [
+  "temperature transmitter"
+ ],
+ "h2s": [
+  {
+   "text": "What Is a Head Mount Temperature Transmitter?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How the Transmitter Converts a Sensor Signal",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Head Mount vs DIN Rail and Field Mount Styles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Connection Head Types and Mounting",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Wiring RTD and Thermocouple Inputs",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Isolation, Accuracy and Ambient Effects",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Head Mount Temperature Transmitter Output Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Transmitter mA Output Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Reading Back a Temperature",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "7 Smart Steps to Install a Head Mount Temperature Transmitter",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Configuration With HART and PC Tools",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Sensor Matching and Dual Sensor Features",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Vibration, Heat and Hazardous Area Limits",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Selecting the Right Model",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Troubleshooting a Head Mounted Transmitter",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Rosemount 644 Temperature Transmitter Datasheet",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Temperature Transmitter Connection Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Head Mount Temperature Transmitter FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 3,
+ "text": "Temperature\n Head Mount Temperature Transmitter: 7 Smart Steps to Success\n A small puck inside the sensor head can turn a weak RTD or thermocouple signal into a robust 4 to 20 mA loop right at the thermowell. Choosing, wiring and configuring it well decides whether your temperature reading stays steady for years.\n DIN Form B Head \r\n RTD and Thermocouple \r\n 4 to 20 mA HART \r\n Galvanic Isolation \r\n Sensor Matching \r\n Mounting the transmitter inside the connection head removes long sensor cables and compensating wire from the field. This guide explains wiring, isolation, configuration, vibration limits and a quick mA calculator for daily commissioning work.\n Hello everyone, today we are going to learn how a head mount temperature transmitter works, how it differs from a DIN rail unit, how to wire RTD and thermocouple sensors to it, and how to configure and commission it.\r\n Quick Answer\n What Is a Head Mount Temperature Transmitter?\n A head mount temperature transmitter is a compact, loop powered module inside a sensor's connection head that converts an RTD or thermocouple signal into a 4 to 20 mA output, often with HART.\n Because the conversion happens a few centimetres from the sensing element, the weak millivolt or ohm signal never travels through long field cables. It fits a standard DIN Form B head, removes the need for compensating cable and works as a two wire transmitter.\n What Is a Head Mount Temperature Transmitter?\n A head mount temperature transmitter is a compact, loop powered electronic module that sits inside the connection head of a temperature sensor and converts the RTD or thermocouple signal into a standard 4 to 20 mA output, often with HART. It is the most common form of temperature transmitter on Indian process plants.\n Because the conversion happens a few centimetres from the sensing element, the weak millivolt or ohm signal never travels through long field cables. Only a robust current signal leaves the head, as explained in 4 to 20 mA current loop basics.\n Image credit: Electrical Volt . Image courtesy of Electrical Volt, shown here for educational reference. \r\n The module is usually a round puck that fits the standard DIN Form B head, held by two spring loaded screws. Sensor wires land on one side, and the two loop wires land on the other, so the whole assembly behaves as a two wire transmitter .\n Do You Know?\n Electrical Volt notes that a head mounted unit removes the need for RTD lead wire compensation and thermocouple compensating cable, because the sensor wires end inside the head. Only ordinary instrument cable runs back to the control room.\n Advertisement \n How the Transmitter Converts a Sensor Signal\n Sensor Input RTD resistance or thermocouple millivolts\n Measurement Circuit Excitation current, ADC, lead wire correction\n Linearisation Pt100 curve or thermocouple table applied\n Ranging Value scaled between LRV and URV\n Current Output 4 to 20 mA plus HART signal on the loop\n For a thermocouple, the microprocessor adds cold junction compensation from a sensor beside the terminals, linearises the reading and scales it to the configured range. Cold junction handling is covered further in cold junction compensation in thermocouple circuits.\n Head Mount vs DIN Rail and Field Mount Styles\n Head Mount\n Puck inside the sensor connection head, loop wired from the field.\n Best for: single point measurements on pipes and vessels\n Most common \n DIN Rail Mount\n Module clipped on a 35 mm rail inside a panel or junction box.\n Best for: many sensors grouped in one cabinet\n Panel friendly \n Field Mount\n Own dual compartment housing near the sensor, often with display.\n Best for: high vibration, hot heads or local indication\n Rugged \n Control Engineering described the AutomationDirect ProSense range as a clear example. Its head mounted models fit any DIN Form B head and accept 8 to 35 V dc, while its DIN rail models accept 12 to 35 V dc, and both are reverse polarity protected.\n Quick Tip\n Measure the real ambient temperature at the head on a running line before you order. If it is close to the transmitter datasheet limit, move the electronics to a field mount or DIN rail unit.\n Connection Head Types and Mounting\n The common connection head form for these modules is DIN Form B, defined in the old DIN 43729 and now in EN 50446. Heads come in die cast aluminium, stainless steel or plastic, with screw or hinged covers, and the cable enters through a cable gland .\n A tall cover suits a display unit. The head screws onto the neck tube that connects to the thermowell , so check thread sizes and the insert length before ordering.\n Wiring RTD and Thermocouple Inputs\n A 3 wire Pt100 is the usual choice in Indian plants, because the third wire lets the transmitter cancel lead resistance. The terminal numbering differs by maker, so follow the label on the module and the guide on RTD sensor connections .\n For a thermocouple, the plus and minus legs land directly on the input terminals, and polarity must be correct. Inside the head the legs are short, so no thermocouple extension wire is needed, which removes a common source of error.\n The loop pair is a shielded twisted pair, with the shield earthed at one end only, usually in the control room. This simple rule avoids most ground loop problems on long cable runs.\n Do You Know?\n Emerson states that the Rosemount 644 updates each sensor reading in 0.5 second or less. That speed is fast enough for almost every temperature loop, since the sensor and thermowell respond far more slowly.\n Isolation, Accuracy and Ambient Effects\n 620 V rms Rosemount 644 input to output isolation test \n \u00b10.1 \u00b0C Pt100 digital accuracy, HART standard \n \u00b10.5 \u00b0C Type K digital accuracy, standard \n 0.003 \u00b0C Pt100 ambient effect per 1 \u00b0C change \n Galvanic isolation between sensor and loop stops earth currents from a grounded thermocouple tip flowing into the output circuit. Emerson tests the Rosemount 644 input to output isolation at 620 V rms, and the idea is explained in galvanic isolation .\n The datasheet adds a digital to analog error of 0.03 percent of span for the mA output, on top of the digital accuracy shown above. Remember that the sensor tolerance class often dominates the total error, as shown in Pt100 vs Pt1000 comparisons.\n Head Mount Temperature Transmitter Output Formula\n A head mount temperature transmitter maps its configured range linearly onto 4 to 20 mA, with 4 mA at LRV and 20 mA at URV.\n I = 4 + 16 \u00d7 (T minus LRV) \u00f7 (URV minus LRV) \n Percent of span = (T minus LRV) \u00f7 (URV minus LRV) \u00d7 100 \nExample:\nLRV = 0 \u00b0C, URV = 200 \u00b0C, T = 85 \u00b0C\nSpan = 200 minus 0 = 200 \u00b0C\n(85 minus 0) \u00f7 200 = 0.425\nI = 4 + 16 \u00d7 0.425 = 4 + 6.8\n I = 10.80 mA, 42.50 percent of span \r\n Transmitter mA Output Calculator\n Expected Loop Current for a Temperature\n Lower range value LRV, \u00b0C \n Upper range value URV, \u00b0C \n Process temperature T, \u00b0C \n 1){o.innerText='Temperature is outside the configured range, expect saturation or alarm current';}else{o.innerText='Output '+i.toFixed(2)+' mA, '+(f*100).toFixed(2)+' percent of span';}}document.getElementById('hmt-res').style.display='block';\">Calculate \r\n Result\n Output 10.80 mA, 42.50 percent of span\n Advertisement \n Second Worked Example: Reading Back a Temperature\n Suppose a loop configured for 0 to 200 \u00b0C shows 15.2 mA at the marshalling cabinet. Rearranging the formula gives T = LRV + (I minus 4) \u00f7 16 \u00d7 span.\n So T = 0 + (15.2 minus 4) \u00f7 16 \u00d7 200 = 11.2 \u00f7 16 \u00d7 200 = 140 \u00b0C. If the local indicator shows 160 \u00b0C, the DCS range and the transmitter range probably do not match.\n 7 Smart Steps to Install a Head Mount Temperature Transmitter\n 1\n Check the Datasheet\n Confirm sensor type, range, Ex rating and head size.\n 2\n Inspect the Insert\n Measure the RTD or thermocouple before fitting the module.\n 3\n Mount the Module\n Seat it in the head with both spring screws tight.\n 4\n Land Sensor Wires\n Follow the terminal label and tighten every screw.\n 5\n Land the Loop Pair\n Observe polarity and earth the shield at one end only.\n 6\n Configure and Range\n Set sensor type, wires, units, LRV, URV and damping.\n 7\n Loop Check\n Simulate or heat the sensor and verify mA at the DCS.\n Step six is where most faults start, because a 3 wire RTD configured as 2 wire or a type J configured as type K gives a believable but wrong value. The full procedure is in temperature transmitter configuration and ranging .\n For step seven, follow the site instrument loop checking procedure and record as found values first.\n Configuration With HART and PC Tools\n A smart head mount temperature transmitter is configured with a HART communicator, a PC tool with a USB modem, or in newer models a Bluetooth or NFC app. The way the digital signal shares the wires is covered in HART protocol basics.\n Typical settings are sensor type, number of wires, units, range, damping, alarm direction and tag. Sensor fault behaviour, upscale or downscale, should follow plant philosophy, as described in burnout function in temperature transmitter notes.\n Emerson lists NAMUR alarm levels of 21 mA high and 3.6 mA low, with saturation at 20.5 mA and 3.8 mA. These values follow the NAMUR NE43 standard , which lets the DCS tell a failed sensor from a real process value.\n Quick Tip\n Before leaving the site, read back the full configuration and save it as a file against the tag number. A replacement unit can then be loaded in minutes during a breakdown.\n Sensor Matching and Dual Sensor Features\n A calibrated Pt100 has its own Callendar Van Dusen constants on its certificate. Entering them into the head mount temperature transmitter, called sensor matching, removes most of the interchangeability error.\n Emerson describes a Hot Backup option on the Rosemount 644 where, if the primary sensor fails, a second sensor takes over and prevents a measurement failure, along with a sensor drift alert.\n Vibration, Heat and Hazardous Area Limits\n The Rosemount 644 HART version is rated for 10 to 60 Hz at 0.35 mm displacement and 60 to 1000 Hz at 5 g peak acceleration. Compressor discharge lines and pump casings can exceed such levels, so check vibration before choosing a head mounted unit.\n In hazardous areas, the transmitter and head together must carry a valid Ex certificate, either flameproof Ex d or intrinsically safe Ex i. The difference is explained in explosion proof vs intrinsically safe instruments , and an intrinsically safe loop also needs a barrier or isolator.\n Myth: A head mounted unit always gives better accuracy than a DIN rail unit.\n Fact: The electronics are similar, the gain comes from removing long sensor wiring and its noise.\n Myth: Any transmitter fits any head.\n Fact: It must suit the head form, usually DIN Form B, and the cover height.\n Myth: A thermocouple in the head still needs compensating cable to the panel.\n Fact: The legs end at the transmitter, so normal instrument cable carries the mA signal.\n Advantages of a Head Mount Temperature Transmitter\n Very short sensor wiring, so low noise pickup.\n No compensating cable or lead wire errors.\n Fewer panel modules and less cabinet space.\n HART diagnostics right at the measurement point.\n Limitations to Keep in Mind\n Electronics face process heat and vibration.\n Usually no local display in small heads.\n Access needs a ladder or platform at high points.\n Replacement needs the head cover opened in the field.\n Selecting the Right Model\n Sensor types needed: Pt100, Pt1000, J, K, N, mV or ohm.\n Single or dual sensor input and Hot Backup need.\n Output: 4 to 20 mA, HART, PROFIBUS PA or FOUNDATION Fieldbus.\n Ambient temperature and vibration at the head.\n Ex certification and SIL capability for the loop.\n Head form, cover height and gland entry size.\n Advertisement \n Troubleshooting a Head Mounted Transmitter\n A reading stuck at the upscale or downscale alarm usually means an open sensor or a loose terminal inside the head. Measure the sensor with a multimeter after disconnecting it, and compare it with the Pt100 or thermocouple table.\n An unstable reading often comes from moisture inside the head, a damaged gland or a shield earthed at both ends. A low or noisy current can also be a loop supply problem, so check it with the HART loop voltage budget calculator and the HART resistor value.\n Rosemount 644 Temperature Transmitter Datasheet\n PDF\n Rosemount 644 Temperature Transmitter Product Data Sheet\n Emerson datasheet with accuracy, isolation, alarm levels and vibration ratings\n Temperature Transmitter Connection Video\n Head Mount Temperature Transmitter FAQ\n What is a head mount temperature transmitter?\n It is a small loop powered module fitted inside the connection head of an RTD or thermocouple assembly. It converts the sensor signal into a 4 to 20 mA output, often with a HART signal on top.\n Because the conversion happens at the sensor, weak signals do not travel through long cables. This reduces noise pickup and removes compensating cable from the field wiring.\n How is it different from a DIN rail transmitter?\n A DIN rail unit clips onto a rail inside a panel, so sensor wires must run all the way to that panel. A head mounted unit sits at the sensor and sends only the current signal back.\n The electronics are often very similar in both styles. The choice mainly depends on ambient conditions, vibration, cabinet space and how many points sit close together.\n Which sensors can it accept?\n Most universal models accept Pt100 and Pt1000 RTDs, common thermocouple types such as J, K, N, R, S and T, and plain ohm or millivolt inputs. Simple low cost models may accept only a 3 wire Pt100.\n Always configure the exact sensor type and number of wires. A wrong setting gives a believable reading that is still incorrect.\n Why is galvanic isolation important?\n Isolation separates the sensor circuit from the output loop electrically, with no direct conductive path. Earth currents through a grounded thermocouple tip then cannot disturb the loop current.\n Emerson tests the Rosemount 644 isolation at 620 volts rms. Isolation also improves noise immunity when the plant has large earth potential differences between distant areas of the site.\n What is sensor matching?\n Sensor matching means entering the Callendar Van Dusen constants of a calibrated Pt100 into the head mount temperature transmitter. The electronics then use the real curve of that sensor instead of the standard one.\n This removes most of the sensor interchangeability error. It is worth doing on custody transfer, energy balance and quality critical temperature points.\n How do I check the output during commissioning?\n Calculate the expected current with I = 4 + 16 \u00d7 (T minus LRV) \u00f7 (URV minus LRV). Then compare it with a calibrated milliammeter reading in the loop.\n For a 0 to 200 \u00b0C range at 85 \u00b0C, the expected value is 10.8 milliamps. A larger error usually points to ranging, sensor or wiring problems that need correction.\n When should I avoid a head mounted unit?\n Avoid it where the head is very hot, where vibration exceeds the datasheet rating, or where operators need a local display. A field mount or DIN rail unit is safer in such places.\n Also consider access for maintenance at high points. Grouping many points in one panel can make routine work much easier for the team.\n Advertisement \n Related Articles\n What Is a Temperature Transmitter \n Temperature Transmitter Configuration and Ranging \n RTD Sensor Connections \n Burnout Function in Temperature Transmitter \n How to Calibrate a Temperature Transmitter \n External References\n Rosemount 644 Temperature Transmitter Product Data Sheet, Emerson \n Head and DIN Rail Mounted Temperature Transmitters, Control Engineering \n Resistance Thermometer, Wikipedia \n What We Learn Today\n A head mount temperature transmitter sits inside the sensor connection head and turns RTD or thermocouple signals into a robust 4 to 20 mA HART output.\n Correct sensor type, wire count, range and burnout settings matter more than the hardware, so always read back and save the configuration.\n Chec"
+}

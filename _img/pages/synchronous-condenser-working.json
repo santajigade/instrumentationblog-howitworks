@@ -1,0 +1,95 @@
+{
+ "id": 20196,
+ "slug": "synchronous-condenser-working",
+ "mode": "elementor",
+ "title": "Synchronous Condenser: 6 Essential Benefits for Better Grids",
+ "focus": "synchronous condenser",
+ "queries": [
+  "synchronous motor working principle"
+ ],
+ "h2s": [
+  {
+   "text": "What Is a Synchronous Condenser?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How Excitation Controls Reactive Power",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Reactive Power Formula for a Synchronous Condenser",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Synchronous Condenser Reactive Power Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Reading the V Curves",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "6 Essential Benefits of a Synchronous Condenser",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Inertia and Fault Current",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Real Synchronous Condenser Projects",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Selecting a Condenser for a Weak Grid",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Condenser Versus STATCOM and Capacitor Banks",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Operation, Starting and Maintenance",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "BHEL Synchronous Condenser Brochure PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Grid Stability Machine Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Synchronous Condenser FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Electrical Machines\n Synchronous Condenser: 6 Essential Benefits for Better Grids\n As coal units retire and inverter based solar and wind take over, grids lose the spinning machines that once held voltage and frequency steady. An old idea, a synchronous machine running with no load on its shaft, is now coming back to fill that gap.\n Over and Under Excitation \r\n V Curves \r\n Reactive Power \r\n Inertia \r\n Short Circuit Strength \r\n A synchronous condenser is a synchronous machine that spins freely on the grid and trades only reactive power. It also adds real rotating inertia and fault current, which inverter based plants cannot easily provide.\n Hello everyone, today we are going to learn how a synchronous condenser works, how excitation controls its reactive power, what V curves show and why grids with high renewables are installing them again.\r\n Quick Answer\n How Does a Synchronous Condenser Work?\n A synchronous condenser is a synchronous machine running on the grid with no mechanical load, used only to supply or absorb reactive power. Overexcited it acts like a capacitor, underexcited like a reactor, and it also adds inertia and fault current.\n Q = S \u00d7 V \u00d7 (E \u2212 V) \u00f7 Xs \n Example: S = 100 MVA, V = 1.0, E = 2.2 and Xs = 1.6 per unit give Q = 100 \u00d7 1.2 \u00f7 1.6 = 75 MVAr supplied.\n What Is a Synchronous Condenser?\n A synchronous condenser is a synchronous machine connected to the grid with no mechanical load and no prime mover, used only to generate or absorb reactive power and to support voltage. It is built like the machine in synchronous motor working principle , but its shaft drives nothing.\n Once running at synchronous speed, the machine draws only a small active power to cover its losses. By changing the DC field current, operators make it behave like a variable capacitor or a variable reactor, with smooth control in both directions.\n Image credit: ABB . Image courtesy of ABB, shown here for educational reference. \r\n The word condenser is the old name for a capacitor, because an overexcited machine looks like a capacitor to the network. Utilities used these machines widely before power electronics, and the idea is a close cousin of capacitor bank sizing for power factor correction .\n Advertisement \n How Excitation Controls Reactive Power\n Overexcited\n Field current above the unity level, internal EMF higher than grid voltage.\n Best for: supplying reactive power, raising voltage\n Capacitive \n Normally Excited\n Internal EMF about equal to grid voltage, current at its minimum.\n Best for: floating near unity power factor\n Unity \n Underexcited\n Field current below the unity level, internal EMF lower than grid voltage.\n Best for: absorbing reactive power, lowering voltage\n Inductive \n The field winding is fed by a static or brushless exciter controlled by an automatic voltage regulator, the same arrangement described in generator excitation system and AVR . The AVR raises field current when grid voltage sags and lowers it when voltage rises.\n Reactive power, unlike active power, does no useful work but sets the voltage profile of the network, as explained in active, reactive and apparent power . A synchronous condenser lets a grid operator move that reactive power exactly where it is needed.\n Do You Know?\n Because the machine is a real rotating mass locked to the grid, it responds to a voltage dip within the same cycle, with no control delay. Its stored kinetic energy also slows the fall of frequency after a large unit trips.\n Reactive Power Formula for a Synchronous Condenser\n With no shaft load, the load angle stays close to zero, so the reactive output depends mainly on the difference between internal EMF E and grid voltage V. In per unit, the simplified relation below is a good first estimate.\n Q = S \u00d7 V \u00d7 (E minus V) \u00f7 Xs \nQ = reactive power output, MVAr\nS = machine rating, MVA\nV = grid voltage, per unit\nE = internal EMF set by excitation, per unit\nXs = synchronous reactance, per unit\nExample:\nS = 100 MVA, V = 1.0, E = 2.2, Xs = 1.6\nQ = 100 \u00d7 1.0 \u00d7 (2.2 minus 1.0) \u00f7 1.6\n Q = 100 \u00d7 0.75 = 75.00 MVAr supplied \r\n A positive answer means the machine supplies reactive power, and a negative answer means it absorbs it. Per unit values make such sums easy, as shown in per unit system in power systems .\n Synchronous Condenser Reactive Power Calculator\n Reactive Output From Excitation Level\n Machine rating S, MVA \n Grid voltage V, per unit \n Internal EMF E, per unit \n Synchronous reactance Xs, per unit \n =0){o.innerText='Overexcited, supplying '+q.toFixed(2)+' MVAr';}else{o.innerText='Underexcited, absorbing '+Math.abs(q).toFixed(2)+' MVAr';}}document.getElementById('syc-res').style.display='block';\">Calculate \r\n Result\n Overexcited, supplying 75.00 MVAr\n Quick Tip\n Real machines also have field heating and stator current limits, so check the capability chart before promising full output. The simple formula ignores saturation and losses.\n Advertisement \n Reading the V Curves\n A V curve plots armature current against field current at a fixed active power. For a synchronous condenser the active power is almost zero, so the curve is a sharp V with its lowest point at unity power factor.\n Low Field Current Large lagging current, machine absorbs reactive power\n Rising Field Current Armature current falls toward the minimum\n Unity Point Minimum armature current, almost no reactive power\n Higher Field Current Leading current rises, machine supplies reactive power\n Field Limit Rotor heating sets the maximum supply\n Points to the right of the bottom are overexcited and points to the left are underexcited. The lines joining the bottoms of curves at different loads are called compounding curves, and on a condenser they stay close to the vertical axis.\n 6 Essential Benefits of a Synchronous Condenser\n Dynamic Voltage Support\n Supplies or absorbs reactive power continuously as voltage changes.\n Short Circuit Strength\n Feeds several times rated current into faults, helping protection operate.\n Real Inertia\n Rotating mass resists sudden frequency changes after a trip.\n Short Time Overload\n Can exceed rating for seconds during disturbances.\n Voltage Independent Output\n Reactive current rises when voltage dips, instead of collapsing.\n Reuse of Old Plants\n Retired generator sets can be converted to condensing duty.\n Short circuit strength matters because protection relays need enough fault current to detect a fault, and inverters typically limit their output close to rated current. Fault level studies follow the method in short circuit current calculation .\n BHEL notes that existing power plants can be repurposed, reusing the generator, step up transformer, excitation and protection to save time and cost. Such conversion still needs a fresh generator synchronizing procedure once the turbine is decoupled.\n Do You Know?\n Some converted hydro units can switch between generating and condensing modes. BHEL calls such a combined arrangement a hydrogenator plant.\n Second Worked Example: Inertia and Fault Current\n Inertia is expressed by the constant H, the stored kinetic energy divided by the machine rating. A 100 MVA machine with an assumed H of 1.5 seconds stores 150 MWs, and a flywheel that raises H by 3.5 times lifts it to 525 MWs.\n For fault current, assume a subtransient reactance of 0.15 per unit. The initial fault contribution is about 1 \u00f7 0.15 = 6.7 per unit, or roughly 6.7 times rated current, far more than a typical inverter supplies.\n 67 MVAr Lister Drive condenser rating \n 40 tonne Flywheel at Lister Drive \n 3.5 times Inertia increase, ABB \n 300 MVAr BHEL unit rating, up to \n Real Synchronous Condenser Projects\n ABB reports that Statkraft chose two high inertia synchronous condenser systems for the Lister Drive Greener Grid project in Liverpool, England. ABB states the 67 MVAr machine uses a 40 tonne flywheel and increases instantly available inertia by 3.5 times.\n ABB also describes Lister Drive as the first high inertia configuration in the world, with earlier deployments in Australia, Canada and Scotland. The project supports National Grid in running a zero carbon electricity system.\n In India, BHEL offers units of up to 300 MVAr at a maximum of 21 kV, with static excitation and starting by a static frequency converter. Large solar parks and HVDC terminals are typical places where such machines strengthen weak buses, and load flow analysis helps choose their location.\n Selecting a Condenser for a Weak Grid\n Planners judge grid strength with the short circuit ratio, the fault level at the connection point divided by the rating of the inverter plant or HVDC link. IEEE Std 1204 treats a ratio below 3 as low for HVDC terminals, and such weak buses often suffer voltage swings and control interactions.\n The required machine rating comes from studies of fault level, reactive power range and inertia, not from a rule of thumb. Study engineers model the machine with its subtransient reactance, inertia constant and excitation limits, then test the worst contingency.\n 1\n Find the Gap\n Compare present fault level and inertia with the planned renewable capacity.\n 2\n Set the Range\n Decide the supply and absorb limits from voltage studies.\n 3\n Choose the Inertia\n Add a flywheel if frequency studies demand more stored energy.\n 4\n Pick the Location\n Place the machine at the weakest bus or near the HVDC terminal.\n 5\n Check Protection\n Confirm relay settings with the new fault level.\n Condenser Versus STATCOM and Capacitor Banks\n Feature\n Synchronous Condenser\n STATCOM\n Capacitor Bank\n Reactive control\n Smooth, both directions\n Smooth, both directions\n Steps, supply only\n Output at low voltage\n Rises with dip\n Limited to rated current\n Falls with V squared\n Fault current\n Several times rated\n About rated\n None\n Inertia\n Yes, real rotating mass\n No, unless grid forming\n No\n Losses and maintenance\n Higher, rotating parts\n Lower, static\n Lowest\n Response\n Instant, inherent\n Very fast, controlled\n Switching delay\n For an industrial plant that only needs power factor correction, an APFC panel is far cheaper. The synchronous condenser earns its place on transmission grids, where inertia and fault strength are the real problems.\n Advantages\n Adds inertia and fault current.\n Smooth reactive control in both directions.\n Strong overload capacity for seconds.\n No harmonics injected into the grid.\n Limitations\n Higher capital cost than static devices.\n Rotating parts need regular maintenance.\n Standing losses even at zero output.\n Needs a starting system and synchronising.\n Myth: A synchronous condenser is outdated technology.\n Fact: Grids with high renewables are installing new ones for inertia and fault strength.\n Myth: It produces active power.\n Fact: It only consumes a small active power for losses and trades reactive power.\n Myth: A STATCOM does exactly the same job.\n Fact: A STATCOM gives fast reactive support but not real inertia or high fault current.\n Myth: Bigger field current always helps.\n Fact: Rotor heating and stability limits cap the useful field current.\n Advertisement \n Operation, Starting and Maintenance\n Large units are usually started by a static frequency converter, which runs the machine up to speed before it is synchronised, much like the method in alternator working principle . Smaller machines may start with a pony motor or as an induction motor on damper windings.\n Verify excitation and AVR limits before energising.\n Confirm lube oil and cooling systems are running.\n Check phase sequence and synchroscope before closing.\n Record vibration and bearing temperatures at speed.\n Test overexcited and underexcited capability limits.\n Confirm protection settings for loss of field and overcurrent.\n Quick Tip\n Watch the underexcited limit closely during light load nights, when line charging raises voltage. Too little field current can push the machine toward pole slipping.\n High voltage at night on long lightly loaded lines, described in Ferranti effect in transmission lines , is exactly when the synchronous condenser runs underexcited to absorb reactive power. Coordinate its relay settings with other protective relays on the bus.\n BHEL Synchronous Condenser Brochure PDF\n PDF\n Synchronous Condenser, BHEL\n Ratings up to 300 MVAr, static excitation, SFC starting\n Grid Stability Machine Video\n Synchronous Condenser FAQ\n What is a synchronous condenser?\n It is a synchronous machine running on the grid with no mechanical load and no prime mover. It exists only to supply or absorb reactive power and to support the grid voltage.\n It also adds real rotating inertia and useful fault current to the network. These features have made it popular again in grids with high solar and wind.\n How does excitation change its output?\n Raising the field current makes the machine overexcited, so it supplies reactive power like a capacitor. Lowering the field current makes it underexcited, so it absorbs reactive power like a reactor.\n An automatic voltage regulator adjusts the field current continuously. It keeps the bus voltage close to the operator set point as load and generation conditions change.\n What does a V curve show?\n It plots armature current against field current while the active power is held constant. The lowest point of the V is at unity power factor, where armature current is smallest.\n Moving right of the lowest point means overexcited operation that supplies reactive power with leading current. Moving left means underexcited operation that absorbs reactive power with lagging current.\n Why do renewable grids need a synchronous condenser again?\n Inverter based plants usually provide little inertia and limit their fault current near rated values. Retiring coal units remove the spinning mass that once held frequency and voltage steady.\n A rotating condenser restores both inertia and short circuit strength on such weak buses. ABB reports a 3.5 times inertia boost at the Lister Drive project in Liverpool.\n How is it different from a STATCOM?\n A STATCOM is a static power electronic device that controls reactive power very quickly. Its current is limited close to rating, and it has no real rotating mass to give inertia.\n The rotating machine offers inertia, high fault current and short overloads. It needs more maintenance and has higher standing losses than the static device.\n How large can these machines be?\n BHEL offers units of up to 300 MVAr each, at rated voltages of up to 21 kV for each machine. Both cylindrical rotor and salient pole designs are available from them.\n ABB supplied a 67 MVAr high inertia unit with a 40 tonne flywheel for Lister Drive. Many projects install two or more machines for redundancy.\n How is a synchronous condenser started?\n Large units are usually brought up to speed by a static frequency converter. The machine is then synchronised to the grid exactly like a generator would be.\n Smaller machines may use a pony motor or start as an induction motor on their damper windings. After synchronising, the starting equipment is disconnected and the field takes over control.\n Advertisement \n Related Articles\n Synchronous Motor Working Principle \n Generator Excitation System and AVR \n Active, Reactive and Apparent Power \n Power Factor Correction Explained \n Short Circuit Current Calculation \n External References\n Synchronous Condenser Brochure, BHEL \n Statkraft Lister Drive Project News, ABB \n Synchronous Condenser, Wikipedia \n What We Learn Today\n A synchronous condenser is a synchronous machine with no shaft load that supplies reactive power when overexcited and absorbs it when underexcited.\n The V curve shows armature current against field current, with its lowest point at unity power factor and capacitive operation on the right side.\n Beyond reactive power, the machine adds real inertia and high fault current, which is why grids with large solar and wind shares are installing them.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! H"
+}

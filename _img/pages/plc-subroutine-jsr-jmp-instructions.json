@@ -1,0 +1,78 @@
+{
+ "id": 18238,
+ "slug": "plc-subroutine-jsr-jmp-instructions",
+ "mode": "elementor",
+ "title": "PLC Subroutine Guide: 5 Instructions and Costly Mistakes",
+ "focus": "PLC subroutine",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is a PLC Subroutine?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "5 Program Control Instructions You Must Know",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How JSR, SBR and RET Work Together",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "JMP and LBL Inside One Routine",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Scan Time Formula With a Worked Example",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Subroutine vs Jump Comparison",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Typical Uses in Real Projects",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Scan Time Saving Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Ladder Diagram Programming Manual PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Watch JSR, JMP and LBL in Studio 5000",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "PLC Subroutine FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 3,
+ "text": "PLC\n PLC Subroutine Guide: 5 Instructions and Costly Mistakes to Avoid\n Jump and subroutine instructions let you organize a large PLC program into small, readable and faster routines.\n JSR and SBR \r\n JMP and LBL \r\n Program Control \r\n Scan Time \r\n A PLC subroutine is a separate routine that runs only when the main program calls it with a JSR instruction. Together with JMP and LBL, it gives you control over which logic executes in each scan.\n Hello everyone, today we are going to learn how a PLC subroutine works, how JSR, SBR, RET, JMP and LBL instructions control program flow, and which mistakes cause real trouble on site.\r\n Quick Answer\n What Is a Subroutine in PLC Programming?\n A PLC subroutine is a block of ladder logic in its own routine that executes only when another routine calls it with a JSR instruction.\n Instruction\n Function\n JSR\n Calls a routine and can pass parameters\n SBR\n Receives parameters in the called routine\n RET\n Ends the routine and can return values\n JMP\n Jumps to a label inside the same routine\n LBL\n Marks the rung where a JMP lands\n What Is a PLC Subroutine?\n A PLC subroutine is a block of ladder logic stored in its own routine that executes only when another routine calls it. Instead of one huge program, you split logic into small parts such as motors, valves, alarms and communication, which suits every language listed in IEC 61131 3 .\n In a normal PLC scan cycle , the processor reads inputs, solves logic from top to bottom and then updates outputs. Subroutine calls simply redirect that top to bottom flow into another routine and bring it back.\n Image credit: SolisPLC \r\n In Rockwell Studio 5000, the MainRoutine usually holds only JSR instructions that call every other routine in order. This makes the program easy to read and easy to troubleshoot.\n Siemens uses the same idea with function calls to FC and FB blocks inside OB1. The names differ, but the concept of calling reusable code stays the same.\n Advertisement\n 5 Program Control Instructions You Must Know\n 1\n JSR\n Jump to Subroutine calls a routine and can pass input parameters.\n 2\n SBR\n Subroutine instruction at the start of the called routine receives those parameters.\n 3\n RET\n Return ends the routine early and can send values back to the caller.\n 4\n JMP\n Jump skips forward or backward to a label inside the same routine.\n 5\n LBL\n Label marks the target rung where a JMP lands.\n JSR, SBR and RET work across routines, while JMP and LBL work only inside one routine. Mixing up these two families is the first source of confusion for beginners.\n Parameters in a PLC subroutine call are optional. Many programmers skip them and use global tags instead, which is simpler but less reusable.\n How JSR, SBR and RET Work Together\n Main Routine Evaluates rung conditions\n JSR Called Execution jumps to the subroutine\n SBR Receives Input parameters are copied in\n Logic Runs Subroutine rungs execute top to bottom\n RET Returns Control goes back to the next rung\n When the JSR rung is true, the processor runs the whole PLC subroutine and then returns to the rung after the JSR. When the JSR rung is false, the subroutine is skipped for that scan.\n This behaviour is powerful but dangerous. Outputs inside a skipped PLC subroutine keep their last state, so a motor started in the routine can keep running even though its logic is no longer scanned.\n For deep programs, keep nesting shallow and avoid a subroutine calling itself. Recursive calls can overflow the stack and trigger a major fault, as described in PLC fault handling .\n JMP and LBL Inside One Routine\n Image credit: SolisPLC \r\n A JMP instruction sends execution to the rung that holds the matching LBL. All rungs in between are skipped, and their outputs freeze in whatever state they had.\n Jumping backward creates a loop that repeats within the same scan. If the exit condition never becomes true, the watchdog timer expires and the controller faults.\n Because of these risks, many plant standards ban JMP completely or allow only forward jumps. A PLC subroutine is usually the cleaner way to make logic conditional.\n Advertisement\n Scan Time Formula With a Worked Example\n Scan time = Main time + (Called routines \u00d7 Time per routine) \nWorked example:\nMain routine = 2 ms\n4 subroutines at 3 ms each\nAll called every scan:\nScan = 2 + (4 \u00d7 3) = 14 ms\nOnly 2 called when needed:\nScan = 2 + (2 \u00d7 3) = 8 ms\n Saving = (14 minus 8) \u00f7 14 \u00d7 100 = 42.9 percent \r\n Conditional calls are one of the simplest ways to increase PLC speed . Routines such as recipe download or report generation rarely need to run every scan.\n Be careful not to make safety or critical control logic conditional. Those routines should always run so their outputs never freeze.\n Subroutine vs Jump Comparison\n Feature\n JSR and SBR\n JMP and LBL\n Scope\n Across routines\n Same routine only\n Parameters\n Can pass input and return values\n None\n Reusability\n High, one routine for many uses\n Low\n Readability\n Good when well named\n Poor with many jumps\n Risk\n Frozen outputs when skipped\n Frozen outputs and loops\n Typical use\n Program structure\n Rare special cases\n For most projects, the PLC subroutine approach wins on readability and maintenance. It also pairs well with data move instructions when you pass values in and out.\n JMP still has a place in legacy code and in very tight loops. Document every jump clearly so the next engineer understands why it exists.\n Typical Uses in Real Projects\n Equipment Modules\n One routine per pump, conveyor or valve group.\n Alarm Handling\n Central routine that collects and latches alarms.\n Communication\n Separate routine for MSG and data exchange.\n Recipe Download\n Called only when the operator selects a recipe.\n Simulation Mode\n Test routine called only during commissioning.\n First Scan Setup\n Initialization routine called once at startup.\n The communication routine often holds MSG instructions that talk to other controllers. Keeping them together makes network faults easier to find.\n Name each PLC subroutine by function, such as R01_Pumps or R10_Alarms. A clear naming pattern saves hours during breakdowns.\n Advertisement\n Scan Time Saving Calculator\n Conditional Subroutine Scan Estimate\n Main routine time, ms \n Total subroutines \n Time per subroutine, ms \n Subroutines called per scan \n n){o.innerText='Please enter valid values';}else{var a=m+n*t,b=m+c*t;o.innerText=b.toFixed(1)+' ms instead of '+a.toFixed(1)+' ms, saving '+(a>0?((a-b)/a*100).toFixed(1):'0')+' percent';}document.getElementById('jsr-res').style.display='block';\">Calculate \r\n Estimated scan time\n 8.0 ms instead of 14.0 ms, saving 42.9 percent\n Real scan time also includes I/O update and communication overhead. Use the controller task monitor to confirm the actual value.\n Benefits\n Clean and readable program structure.\n Reusable logic with parameters.\n Lower scan time with conditional calls.\n Easier fault finding by routine.\n Costly Mistakes\n Outputs freeze when a routine is skipped.\n Backward jumps can cause watchdog faults.\n Recursive calls can overflow the stack.\n Missing JSR leaves a routine never scanned.\n Ladder Diagram Programming Manual PDF\n PDF\n Logix 5000 Controllers Ladder Diagram Programming Manual\n Rockwell Automation manual on routines, ladder structure and program control\n Watch JSR, JMP and LBL in Studio 5000\n Advertisement\n PLC Subroutine FAQ\n What is a PLC subroutine?\n It is a separate routine that runs only when another routine calls it with a JSR instruction.\n What does SBR do?\n SBR sits at the start of the called routine and receives input parameters from the JSR.\n Is RET mandatory?\n No, a routine returns automatically at its end, but RET can return early or send values back.\n What happens to outputs in a skipped routine?\n They keep their last state until the routine runs again.\n Can JMP go to another routine?\n No, JMP and LBL work only within the same routine.\n Why do backward jumps cause faults?\n They can loop within one scan until the watchdog timer expires.\n Do Siemens PLCs use JSR?\n Siemens uses calls to FC and FB blocks, which work in a similar way.\n Related Articles\n How PLC Scan Cycle Works \n Ladder Logic for Beginners \n PLC Programming Languages \n PLC Watchdog Timer Explained \n PLC Timer Instructions \n External References\n JSR, JMP and LBL Instructions, SolisPLC \n Program Control Instructions, TW Controls \n Ladder Diagram Programming Manual, Rockwell Automation \n Subroutine Concept, Wikipedia \n What We Learn Today\n A PLC subroutine called by JSR runs only when its rung is true and then returns control.\n JMP and LBL skip rungs inside one routine and can freeze outputs or cause loops.\n Conditional calls cut scan time, but critical logic must run every scan.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

@@ -1,0 +1,98 @@
+{
+ "id": 19566,
+ "slug": "hardware-fault-tolerance-sff-iec-61508",
+ "mode": "elementor",
+ "title": "Hardware Fault Tolerance: 5 Essential Rules for Better SIS",
+ "focus": "hardware fault tolerance",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is Hardware Fault Tolerance?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "MooN Voting and HFT Relationship",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Safe Failure Fraction and How It Is Calculated",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Type A and Type B Elements",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Route 1H Hardware Fault Tolerance Tables",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Route 2H and Proven Field Data",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "IEC 61511 2016 Hardware Fault Tolerance Table",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "5 Essential Rules for HFT Compliance",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Safe Failure Fraction Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Shutdown Valve for SIL 3",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Common Hardware Fault Tolerance Mistakes",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Field Checklist for HFT Verification",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Hardware Fault Tolerance Matters Most",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Architectural Constraints Paper and Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Hardware Fault Tolerance FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Safety Systems\n Hardware Fault Tolerance: 5 Essential Rules for Better SIS\n A safety function can have an excellent PFD on paper and still fail its SIL claim because the architecture is too thin. Learn how HFT and safe failure fraction set the minimum redundancy for every sensor, logic solver and valve.\n HFT and MooN \r\n Safe Failure Fraction \r\n Route 1H and 2H \r\n IEC 61511 Table 6 \r\n Architectural constraints decide how much redundancy a safety instrumented function must have, regardless of how good its PFD calculation looks. This guide explains HFT, SFF, Type A and B elements and both IEC 61508 routes with worked examples.\n Hello everyone, today we are going to learn what hardware fault tolerance means in a safety instrumented system, how safe failure fraction is calculated and how Route 1H, Route 2H and IEC 61511 set the minimum redundancy.\r\n Quick Answer\n What Is Hardware Fault Tolerance in a Safety Instrumented System?\n Hardware fault tolerance (HFT) is the number of dangerous hardware faults a subsystem can suffer while still performing its safety function, so HFT 0 means one dangerous fault can disable it.\n For MooN voting, HFT = N \u2212 M , so 1oo1 is HFT 0 and 1oo2 or 2oo3 is HFT 1. HFT and safe failure fraction set the minimum redundancy under IEC 61508 and IEC 61511. Example: \u03bbS 300, \u03bbDD 450 and \u03bbDU 50 FIT give SFF = 750 \u00f7 800 = 93.75 percent.\n What Is Hardware Fault Tolerance?\n Hardware fault tolerance is the number of dangerous hardware faults a subsystem can suffer while still performing its safety function, so HFT 0 means one dangerous fault can disable it. It is one of the three pillars of SIL verification , alongside random failure probability and systematic capability.\n PR electronics puts it simply: 1oo1 equals HFT 0 and 1oo2 equals HFT 1. In other words, HFT counts redundant channels, and the voting arrangements covered in voting architectures in safety systems are how engineers build it in practice.\n Image credit: PR electronics . Table courtesy of PR electronics, shown here for educational reference. \r\n The requirement is called an architectural constraint because it limits the SIL you may claim for a given architecture. Even if your PFD average meets the target band in the SIL table , a single channel valve cannot be claimed for SIL 3 under IEC 61511 without the redundancy the table demands.\n Advertisement \n Do You Know?\n Before the 2010 second edition of IEC 61508, there were no separate Route 1H and Route 2H options. exida notes that the revision also removed no effect failures from the SFF calculation, so manufacturers could no longer inflate SFF by adding extra components.\n MooN Voting and HFT Relationship\n For any M out of N voting group, HFT equals N minus M. The group trips when M channels demand a trip, so N minus M channels can fail dangerously and the function still works.\n Voting\n Channels\n HFT\n Main Benefit\n Main Weakness\n 1oo1\n 1\n 0\n Simple, low cost\n One dangerous fault defeats it\n 1oo2\n 2\n 1\n High safety\n Spurious trip if either channel fails safe\n 2oo2\n 2\n 0\n Few spurious trips\n One dangerous fault defeats it\n 2oo3\n 3\n 1\n Safety plus availability\n More hardware and wiring\n 1oo3\n 3\n 2\n Highest safety\n Highest spurious trip tendency\n Notice that 2oo2 has two transmitters but still an HFT of 0, because a single dangerous failure blocks the trip. The popular 2oo3 voting logic gives HFT 1 and also tolerates one safe failure without tripping the plant.\n Quick Tip\n When you write the safety requirements, state the HFT for each subsystem separately: sensors, logic solver and final elements. A SIF is only as fault tolerant as its weakest subsystem.\n Safe Failure Fraction and How It Is Calculated\n Safe failure fraction, or SFF, is the share of all failures that are either safe or dangerous but detected by diagnostics. PR electronics describes it as the percentage of safe and dangerous detected failures versus total failures, and our article on safe failure fraction covers it in more depth. If you want to skip the manual math, use this safe failure fraction calculator .\n SFF = (\u03bbS + \u03bbDD) \u00f7 (\u03bbS + \u03bbDD + \u03bbDU) \u00d7 100 \n DC = \u03bbDD \u00f7 (\u03bbDD + \u03bbDU) \u00d7 100 \n\u03bb values in FIT, where 1 FIT = 1 failure per 10\u2079 hours\nExample, smart transmitter:\n\u03bbS = 300 FIT, \u03bbDD = 450 FIT, \u03bbDU = 50 FIT\nTotal = 300 + 450 + 50 = 800 FIT\n SFF = 750 \u00f7 800 \u00d7 100 = 93.75 percent \nDC = 450 \u00f7 500 \u00d7 100 = 90 percent\nType B, SFF 90 to 99 percent, HFT 1 gives up to SIL 3\r\n The \u03bb values come from the FMEDA report or certificate of the device. A high SFF tells you that most dangerous faults will be caught by diagnostics and turned into an alarm or safe action, leaving few undetected dangerous failures.\n Type A and Type B Elements\n Type A Element\n Simple device with well defined failure modes and behaviour under fault, with solid field data.\n Best for: relays, solenoid valves, mechanical valves, simple switches\n Simple \n Type B Element\n Complex device, usually with a microprocessor or software, where some failure modes are not fully known.\n Best for: smart transmitters, safety PLCs, digital positioners\n Complex \n The type matters because Route 1H allows a Type A element a higher SIL than a Type B element at the same SFF and HFT. A SIS final element made of a valve, actuator and solenoid is usually Type A, while a smart positioner added to it is Type B.\n Route 1H Hardware Fault Tolerance Tables\n Route 1H, from IEC 61508 Part 2, uses the device type and its SFF to find the maximum SIL allowed for each HFT. The two tables below are the heart of hardware fault tolerance under Route 1H.\n SFF\n Type A HFT 0\n Type A HFT 1\n Type A HFT 2\n Type B HFT 0\n Type B HFT 1\n Type B HFT 2\n Below 60 %\n SIL 1\n SIL 2\n SIL 3\n Not allowed\n SIL 1\n SIL 2\n 60 to 90 %\n SIL 2\n SIL 3\n SIL 4\n SIL 1\n SIL 2\n SIL 3\n 90 to 99 %\n SIL 3\n SIL 4\n SIL 4\n SIL 2\n SIL 3\n SIL 4\n 99 % and above\n SIL 3\n SIL 4\n SIL 4\n SIL 3\n SIL 4\n SIL 4\n Read the table as a ceiling. If a Type B transmitter has an SFF of 85 percent, one transmitter can support at most SIL 1, and a 1oo2 pair can support at most SIL 2.\n HFT 0 1oo1 or 2oo2 \n HFT 1 1oo2 or 2oo3 \n 60 % SFF limit for single Type B \n 90 % Route 2H data confidence \n Advertisement \n Route 2H and Proven Field Data\n Route 2H replaces the SFF tables with a fixed HFT per SIL, but only when failure rate data is collected from similar applications and environments. exida stresses that the data must reach a 90 percent statistical confidence level, which needs a disciplined field feedback system.\n Under Route 2H, SIL 4 needs HFT 2, SIL 3 needs HFT 1, SIL 2 needs HFT 1 in high demand mode and HFT 0 in low demand mode, and SIL 1 needs HFT 0. Mirek Generowicz of T\u00dcV Rheinland notes that this route lets SIL 3 be met with two valves instead of three.\n His paper also points out that failure rates stated at 90 percent confidence are typically about 1.6 times higher than those at 70 percent confidence. The price of the simpler architecture is therefore a more conservative PFD calculation.\n Do You Know?\n PR electronics notes that IEC 61511 clause 11.4.9 accepts reliability data at a 70 percent upper confidence limit for its own prior use route. That is lower than the 90 percent confidence demanded by Route 2H in IEC 61508.\n IEC 61511 2016 Hardware Fault Tolerance Table\n The 2016 edition of IEC 61511 Part 1 simplified the process sector rules into a single table, similar to Route 2H. It applies to the whole subsystem, whether the elements are Type A or Type B.\n SIL\n Demand Mode\n Minimum HFT\n Typical Architecture\n SIL 1\n Any mode\n 0\n 1oo1 sensor and valve\n SIL 2\n Low demand\n 0\n 1oo1 with good data\n SIL 2\n High or continuous\n 1\n 1oo2 or 2oo3\n SIL 3\n Any mode\n 1\n 1oo2 or 2oo3\n SIL 4\n Any mode\n 2\n 1oo3, rarely used in process\n The standard also allows the required HFT to be reduced by one for SIL 1 to SIL 3 where added redundancy would cause more process safety problems, for example extra spurious trips during a dangerous startup. Such a decision must be justified and recorded, and it is reviewed during the functional safety assessment .\n 5 Essential Rules for HFT Compliance\n 1\n Define the Target\n Take the SIL and demand mode from the SRS for each SIF.\n 2\n Split Subsystems\n Treat sensors, logic solver and final elements separately.\n 3\n Pick the Route\n Use IEC 61511 Table 6, Route 1H or Route 2H consistently.\n 4\n Collect Device Data\n Get type, SFF, \u03bb values and certificates from FMEDA reports.\n 5\n Check and Record\n Compare achieved HFT with required HFT and document any reduction.\n These five rules keep hardware fault tolerance checks repeatable from one SIF to the next. Use the same route for every subsystem of a SIF unless your company procedure clearly allows mixing, and keep the risk target from LOPA SIL assessment at the top of the worksheet.\n Safe Failure Fraction Calculator\n SFF and Route 1H Maximum SIL\n Safe failure rate \u03bbS, FIT \n Dangerous detected \u03bbDD, FIT \n Dangerous undetected \u03bbDU, FIT \n Hardware fault tolerance, 0 to 2 \n Element type, A or B \n 0?dd/(dd+du)*100:100;var b=sff 0?' allows up to SIL '+sil:' is not allowed for any SIL');}document.getElementById('hft-res').style.display='block';\">Calculate \r\n Result\n SFF 93.75 percent, DC 90.0 percent, Type B with HFT 1 allows up to SIL 3\n Second Worked Example: Shutdown Valve for SIL 3\n Consider a fail safe shutdown valve assembly treated as a Type A element with \u03bbS = 200 FIT, \u03bbDD = 0 FIT and \u03bbDU = 600 FIT, since a valve has no automatic diagnostics without partial stroke testing. Its SFF is 200 \u00f7 800 \u00d7 100 = 25 percent.\n Under Route 1H, a Type A element below 60 percent SFF needs HFT 2 for SIL 3, which means three valves in series. Under IEC 61511 Table 6 or Route 2H with good field data, two valves in 1oo2 give HFT 1 and meet the requirement, and partial stroke testing can still improve the PFD.\n Advertisement \n Quick Tip\n Before you add a third valve to satisfy Route 1H, check whether your plant procedure allows IEC 61511 Table 6 with prior use data. Fewer valves often mean fewer leak paths, lower spurious trip rates and simpler maintenance.\n Common Hardware Fault Tolerance Mistakes\n Myth: Two transmitters always give HFT 1.\n Fact: A 2oo2 arrangement has HFT 0, because one dangerous fault blocks the trip.\n Myth: A low PFD means the architecture is acceptable.\n Fact: HFT is a separate requirement, and a SIF can pass PFD yet fail its architectural constraint.\n Myth: A SIL 3 certified device can be used alone in a SIL 3 SIF.\n Fact: The certificate usually states the HFT needed, and many SIL 3 claims assume a redundant pair.\n Myth: Redundancy alone guarantees safety.\n Fact: Common cause failures, such as a shared impulse line or plugged tapping, can defeat both channels.\n Common cause is the quiet enemy of redundancy. Two transmitters on one impulse line, or two valves supplied by one air header, behave closer to one channel, so use separate tapping points and review shared utilities as you would in emergency shutdown system design.\n Field Checklist for HFT Verification\n SIL and demand mode confirmed for every SIF in the SRS.\n Voting of each subsystem written as MooN with its hardware fault tolerance.\n Device type A or B taken from the certificate or FMEDA.\n SFF and DC values recorded with the data source.\n Route 1H, Route 2H or IEC 61511 Table 6 stated clearly.\n Common cause sources checked: taps, power, air, cables.\n Any HFT reduction justified and approved.\n Proof test interval and coverage linked to the PFD calculation.\n Advantages of Hardware Fault Tolerance\n Survives one or more dangerous faults.\n Protects against optimistic failure data.\n 2oo3 also cuts spurious trips.\n Allows online repair of one channel.\n Limitations and Trade Offs\n More hardware cost and wiring.\n 1oo2 and 1oo3 raise spurious trip tendency.\n Common cause can defeat redundancy.\n More devices to proof test and maintain.\n Where Hardware Fault Tolerance Matters Most\n Furnace and Boiler Trips\n Flame failure and low drum level SIFs with redundant sensors.\n Compressor Protection\n High discharge pressure and surge related trips.\n Reactor Shutdown\n High temperature and pressure SIFs at SIL 2 or SIL 3.\n Tank Overfill Protection\n Independent high high level switches and valves.\n Pipeline ESD\n Remote shutdown valves on hydrocarbon lines.\n For Indian refineries, fertiliser plants and petrochemical units, HFT reviews usually take place during detailed engineering and again at the FAT. Clear separation of SIS and control hardware, explained in SIS and BPCS differences , makes the HFT argument much easier to defend.\n Architectural Constraints Paper and Video\n PDF\n Achieving Compliance in Hardware Fault Tolerance\n Mirek Generowicz, Safety Control Systems Conference, 61508 Association\n Hardware Fault Tolerance FAQ\n What is hardware fault tolerance?\n It is the number of dangerous hardware faults a subsystem can tolerate while still performing its safety function. An HFT of 1 means the function survives any single dangerous fault.\n It is calculated as N minus M for an M out of N voting group. A 1oo2 pair therefore has HFT 1, while a 2oo2 pair has HFT 0.\n What is safe failure fraction?\n Safe failure fraction is the share of all failures that are safe or dangerous but detected by diagnostics. It is calculated from the \u03bbS, \u03bbDD and \u03bbDU values in the FMEDA report.\n A high SFF means few dangerous failures remain hidden. Under Route 1H, a higher SFF lets the same device support a higher SIL with the same redundancy.\n What is the difference between Route 1H and Route 2H?\n Route 1H finds the allowed SIL from the element type, its SFF and the fault tolerance of the design. It uses two tables in IEC 61508 Part 2, one for Type A and one for Type B elements.\n Route 2H instead sets a fixed HFT for each SIL level and demand mode. It requires field failure data collected from similar applications with 90 percent statistical confidence.\n How much HFT does IEC 61511 require for SIL 3?\n The 2016 edition of IEC 61511 requires a minimum HFT of 1 for SIL 3 in any demand mode. In practice that means a 1oo2 or 2oo3 arrangement for sensors and final elements.\n SIL 1 needs HFT 0, and SIL 2 needs HFT 0 in low demand mode. SIL 2 in high demand mode needs HFT 1, and SIL 4 needs HFT 2.\n Is a Type A element better than a Type B element?\n Not always, because the type only describes how well the failure behaviour is understood. Type A devices are simple, while Type B devices contain software or complex electronics.\n Under Route 1H, Type A gets a higher SIL ceiling at the same safe failure fraction. A Type B smart transmitter with strong diagnostics can still reach a high SFF and a high SIL claim.\n Can hardware fault tolerance requirements be reduced?\n IEC 61511 allows a reduction of one in the required HFT for SIL 1 to SIL 3 in specific cases. The usual reason is that extra redundancy would create more process safety problems than it solves.\n The justification must be documented and approved by competent people. It is checked again during the functional safety assessment before the system is put into service.\n Does redundancy protect against common cause failure?\n No, redundancy only helps if the channels fail independently of each other. A shared impulse line, power supply or instrument air header can disable every redundant channel at once.\n Use separate process taps, diverse routing and independent utilities where possible. The PFD calculation should also include a realistic beta factor for the remaining common cause.\n Advertisement \n Related Articles\n SIL Verification \n Voting Architectures in Safety Systems \n Safe Failure Fraction Explained in Functional Safety \n What Is 2oo3 Voting Logic \n SIS Final Element Reliability \n External References\n Achieving Compliance in Hardware Fault Tolerance, Mirek Generowicz, 61508 Association \n SIL Part 2, Architectural Constraints, PR electronics \n IEC 61508, Wikipedia \n What We Learn Today\n Hardware fault tolerance is the number of dangerous faults a subsystem can survive, and for any MooN voting group it equals N minus M.\n Sa"
+}

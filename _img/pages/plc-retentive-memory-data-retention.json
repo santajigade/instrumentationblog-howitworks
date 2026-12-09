@@ -1,0 +1,98 @@
+{
+ "id": 19880,
+ "slug": "plc-retentive-memory-data-retention",
+ "mode": "elementor",
+ "title": "PLC Retentive Memory: 7 Smart Rules for Safe Data Retention",
+ "focus": "PLC retentive memory",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is PLC Retentive Memory?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Retentive vs Non Retentive Data",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How Each Platform Handles Retain",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Battery, Super Capacitor and Flash Backup",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Warm, Cold and Hot Restart",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "7 Smart Rules for PLC Retentive Memory",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Retain Byte Budget Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "PLC Retentive Memory Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Packaging Line Retain Plan",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Advantages and Limitations of Retentive Storage",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Troubleshooting PLC Retentive Memory Loss",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Field Applications in Indian Plants",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "AutomationDirect DL205 PLC Memory Appendix",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Retentive Timer Video Lesson",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "PLC Retentive Memory FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 3,
+ "text": "PLC\n PLC Retentive Memory: 7 Smart Rules for Safe Data Retention\n A power cut should never wipe out a running total, a recipe setpoint or the step a machine had reached. Retentive storage decides which values survive the outage and which ones start again from zero when the controller restarts.\n Retain Tags \r\n RTO Timers \r\n Battery and Flash \r\n Warm and Cold Restart \r\n Some PLC values must survive a power failure while others must reset for safety. PLC retentive memory, set up with care, keeps counters, totals and setpoints alive without bringing back dangerous commands.\n Hello everyone, today we are going to learn what PLC retentive memory is, how retentive and non retentive tags behave on power up, how Siemens, Rockwell and other platforms retain data and how to budget retain bytes. I have explained in a very simple way to understand.\r\n Quick Answer\n What Is PLC Retentive Memory?\n PLC retentive memory is the part of controller data memory whose values are kept when power is removed or the CPU goes from STOP to RUN, so counters, totals and setpoints resume from their last value. All other tags are non retentive and restart at zero.\n Data\n Setting\n Production counters, running hours\n Retentive\n HMI recipe setpoints\n Retentive\n Motor and valve commands\n Non retentive\n One shots and temporary math\n Non retentive\n Commands must restart in a safe off state.\n What Is PLC Retentive Memory?\n PLC retentive memory is the part of controller data memory whose values are kept when power is removed or the CPU goes from STOP to RUN, so a counter, totaliser or setpoint resumes from its last value. Every other tag is non retentive and returns to zero or its start value, as described in PLC memory addressing .\n A batch counter that resets after a short outage, or a motor command that comes back on by itself, both point to a wrong PLC retentive memory setting inside the PLC block diagram memory area.\n Image credit: Automation Primer . Image courtesy of Automation Primer, shown here for educational reference. \r\n Automation Primer explains that the program and data both live in RAM, which may be volatile or non volatile. Older platforms kept that RAM alive with a battery or super capacitor, while newer ones copy the program to an SD or CompactFlash card and reload it at power up.\n Advertisement \n Retentive vs Non Retentive Data\n Retentive data holds values that must not be lost, such as production counts, running hours, recipe parameters and the active step of a sequence. Non retentive data holds live working values, such as one shots from ONS, OSR and OSF instructions , temporary math results and output commands that must restart in a safe state.\n Item\n Typical Setting\n Reason\n Production and batch counters\n Retentive\n Shift totals must survive an outage\n Running hours and totalisers\n Retentive\n Maintenance and billing data\n Recipe setpoints from HMI\n Retentive\n Operator should not re enter values\n Sequence step number\n Retentive with care\n Resume only after operator confirms\n Motor and valve commands\n Non retentive\n Must restart in a safe off state\n Alarm latches and one shots\n Non retentive\n Fresh evaluation after power up\n Temporary math results\n Non retentive\n Recalculated every scan\n Do You Know?\n According to Automation Primer, Siemens marker memory can be set retentive or not and defaults to 16 retentive bytes, while Omron keeps holding relays and the DM area but clears the CIO and Work areas. Allen Bradley memory is described there as all retentive.\n How Each Platform Handles Retain\n Siemens S7 1200 and S7 1500\n Tick Retain per tag in an optimised data block, or per block in a standard block, and set retentive marker ranges.\n Best for: new projects in TIA Portal\n No battery \n Rockwell Logix 5000\n All controller tags keep their values, but instructions such as OTE and TON reset during prescan.\n Best for: ControlLogix and CompactLogix\n Prescan rules \n IEC 61131 and CODESYS\n Declare VAR RETAIN for power loss and VAR PERSISTENT to survive a program download.\n Best for: multi brand soft PLCs\n Keyword based \n AutomationDirect and Mitsubishi\n Set retentive ranges for V memory, timers, counters and latch relays in the CPU parameters.\n Best for: compact controllers\n Range based \n In TIA Portal, an optimised block lets you tick Retain for individual tags, while a standard block is retentive as a whole. The available retain bytes are fixed by the CPU, so the PLC data types you choose decide how far that budget stretches.\n On Rockwell controllers, every tag value stays in memory, so the important point is the prescan. During the first scan after power up, OTE outputs and TON timers are cleared, while OTL latches, counters and the RTO accumulator keep their values, as covered in PLC timer instructions TON, TOF and RTO .\n In CODESYS style controllers, a VAR RETAIN value survives a power cycle and a warm reset, but a cold reset clears it. VAR PERSISTENT goes one step further and survives a fresh download, which suits calibration constants and lifetime counters.\n Quick Tip\n On every new project, write down a retain list before you start coding and review it with the process engineer. It is far easier than hunting for missing Retain ticks after the first plant shutdown.\n Battery, Super Capacitor and Flash Backup\n Retained values must be stored somewhere while power is off. Older CPUs keep the RAM alive with a lithium battery or a super capacitor, and many newer CPUs copy retentive data into internal flash at power down using energy stored in the power supply.\n 4.5 days DL205 D2 230 capacitor, minimum \n About 15 hours D2 260 capacitor hold up \n About 1.5 hours D2 262 capacitor hold up \n 16 bytes Default retentive markers, per Automation Primer \n The AutomationDirect DL205 user manual gives clear numbers for its CPUs. The super capacitor holds data for 4.5 days minimum on the D2 230 and D2 240, but only about 15 hours on the D2 260 and about 1.5 hours on the D2 262.\n The same manual states that the capacitor on the higher models is not meant to retain memory and mainly gives time to swap the battery. A healthy cell is therefore part of PLC retentive memory design, and causes of battery failure explains why heat inside panels shortens battery life.\n Siemens S7 1200 and S7 1500 CPUs, and Rockwell controllers with an energy storage module, save PLC retentive memory data to non volatile memory instead of relying on a battery. Even so, keep the panel UPS healthy, because brown outs can still corrupt values that are being written.\n Do You Know?\n Automation Primer notes that on older platforms a dead battery meant the whole program was lost, not just the data. That is why many Indian plants still keep printed program backups for very old controllers.\n Warm, Cold and Hot Restart\n Power Returns CPU runs self tests\n Startup Mode Warm, cold or hot as configured\n Retain Restored Retentive values loaded\n Non Retentive Reset Other tags set to start values\n Startup OB or Prescan First scan logic runs\n RUN Normal cyclic scan begins\n A warm restart keeps retentive data and resets everything else to its start value. A cold restart, available on older S7 300 and S7 400 CPUs, resets retentive data too, and a hot restart on S7 400 continues the program from the point of interruption, as you can trace in how the PLC scan cycle works .\n Newer S7 1200 and S7 1500 CPUs support only the warm restart type, so correct Retain ticks matter even more. A memory reset or a download that reinitialises a changed data block clears PLC retentive memory as well.\n 7 Smart Rules for PLC Retentive Memory\n 1\n Make a Retain List\n List every counter, total and setpoint that must survive.\n 2\n Never Retain Commands\n Start and open commands must reset to off.\n 3\n Use a First Scan Routine\n Check retained steps and force safe states.\n 4\n Budget the Bytes\n Compare needed bytes with the CPU limit.\n 5\n Protect the Backup\n Check battery or storage module status.\n 6\n Watch Downloads\n Know which actions reinitialise data blocks.\n 7\n Test a Real Outage\n Pull power during FAT and record results.\n The first scan routine is the safety net. Use the first scan bit from PLC diagnostic status bits to put a retained sequence on hold until an operator confirms that the machine is in the expected position.\n Test the design during the factory acceptance test by switching off the panel supply in the middle of a batch. Record every counter, setpoint and step value before and after, and compare them with the retain list.\n Myth: Retentive means the value can never be lost.\n Fact: A memory reset, a failed battery or a reinitialising download can still clear PLC retentive memory.\n Myth: Making every tag retentive is safest.\n Fact: Retained commands can restart motors or valves without operator action after power returns.\n Myth: Allen Bradley users need not think about retain.\n Fact: Values stay, but prescan clears OTE outputs and TON timers, so logic must expect that.\n Myth: An SD card backup holds live counter values.\n Fact: The card stores the program image, so live counts saved later are not on it unless you save them again.\n Retain Byte Budget Formula\n Each CPU has a fixed PLC retentive memory size, shown in its datasheet. To estimate the need, multiply each data type count by its size and add the Boolean bits divided by eight, rounded up.\n Retain bytes = 4 \u00d7 REAL + 4 \u00d7 DINT + 2 \u00d7 INT + roundup(BOOL \u00f7 8) \n Usage percent = Retain bytes \u00f7 Available bytes \u00d7 100 \nExample:\n150 REAL, 100 DINT, 200 INT, 160 BOOL, available 10240 bytes\n4 \u00d7 150 = 600, 4 \u00d7 100 = 400, 2 \u00d7 200 = 400, 160 \u00f7 8 = 20\nTotal = 600 + 400 + 400 + 20 = 1420 bytes\n Usage = 1420 \u00f7 10240 \u00d7 100 = 13.9 percent \r\n The available figure of 10240 bytes is only an example, so always use the real value for your CPU and firmware. Padding inside structures can add a few bytes, so keep at least 30 percent spare for future changes.\n PLC Retentive Memory Calculator\n Retentive Byte Budget Estimate\n Number of REAL tags, 4 bytes \n Number of DINT or TIME tags, 4 bytes \n Number of INT tags, 2 bytes \n Number of BOOL tags \n Available retentive bytes in CPU \n 70?', reduce retained tags':'');}document.getElementById('prm-res').style.display='block';\">Calculate \r\n Result\n Retentive data 1420 bytes, 13.9 percent of 10240 bytes\n Advertisement \n Second Worked Example: Packaging Line Retain Plan\n A packaging line in Pune needs 40 REAL recipe values, 24 DINT shift counters, 60 INT step numbers and 96 Boolean mode flags to survive a power cut. The estimate is 160 + 96 + 120 + 12 = 388 bytes.\n With a small CPU offering 2048 retain bytes, that is about 19 percent, leaving room for growth. Group these values in one data block so the data move instructions that copy recipes from the HMI write into a single retained area.\n Quick Tip\n Keep retained data in a few clearly named blocks, such as DB_Retain_Recipe and DB_Retain_Counters. Engineers who join the project later can see the PLC retentive memory plan at a glance.\n Advantages and Limitations of Retentive Storage\n Advantages\n Counters and totals survive power cuts.\n Operators need not re enter recipes.\n Sequences can resume after a short outage.\n Running hours support maintenance planning.\n Limitations\n Retain bytes are limited by the CPU.\n Retained commands can create restart hazards.\n Batteries and capacitors age and fail.\n Memory reset or reinitialising downloads clear values.\n For critical totals, also send values to SCADA or a historian, so a copy of PLC retentive memory data exists outside the controller. Hot standby systems in PLC redundancy keep data aligned between two CPUs.\n Advertisement \n Troubleshooting PLC Retentive Memory Loss\n Confirm the Retain tick on the exact tag or data block.\n Check that the block was not reinitialised by the last download.\n Read the battery low or storage module status bit.\n Look for a memory reset entry in the diagnostic buffer.\n Verify retentive ranges in the CPU parameters.\n Check first scan logic that may overwrite retained values.\n Confirm the power supply hold up time during outages.\n A very common cause is first scan code that copies default values over retained ones. Another is a battery alarm ignored for months, which you can spot in PLC fault handling logs and diagnostic buffers.\n Field Applications in Indian Plants\n Batch Plants\n Keep batch number, phase and dosed quantities after a trip.\n Water Treatment\n Retain pump running hours and flow totals for billing.\n Packaging Machines\n Keep recipe sizes and shift counts.\n Boilers and Utilities\n Retain trip counters and maintenance timers.\n Conveyors\n Hold product counts using retained counters.\n Counters for these jobs come from CTU and CTD instructions , and their accumulators must be inside retentive storage to survive frequent grid dips in industrial estates.\n AutomationDirect DL205 PLC Memory Appendix\n PDF\n DL205 User Manual, Appendix E: PLC Memory\n AutomationDirect manual, retentive ranges and backup times\n Retentive Timer Video Lesson\n PLC Retentive Memory FAQ\n What is PLC retentive memory?\n It is the data area whose values survive a power failure or a stop to run change. Counters, totals and setpoints stored there continue from their last value.\n Values outside this area return to zero or their start value at power up. This lets the program restart outputs and commands in a known, safe state.\n Which values should be retentive?\n Keep production counters, running hours, totalisers, recipe setpoints and calibration constants in retained storage. These are records of what has already happened in the plant.\n Start commands, valve open requests and alarm latches should normally reset to off when power returns. The operator then decides when the equipment runs again after the plant supply comes back.\n What is the difference between warm and cold restart?\n A warm restart keeps retained values and resets all other data to its start value. A cold restart, found on older S7 300 and S7 400 CPUs, also resets retained data.\n Newer S7 1200 and S7 1500 controllers support only the warm restart type. A memory reset from the switch or software still clears retained values completely.\n Do Rockwell controllers need retain settings?\n Logix controllers keep all tag values, so there is no Retain tick to set for each tag. The prescan on power up still clears OTE outputs and TON timers.\n Latches, counters and the RTO accumulator keep their values through that prescan. Your logic must therefore expect a cleared output and a retained count at the same time.\n How long does a super capacitor hold data?\n The AutomationDirect DL205 manual gives at least 4.5 days for the D2 230 and D2 240 models. It gives only about 15 hours for the D2 260 and about 1.5 hours for the D2 262 model.\n The manual says the capacitor on higher models is not meant to retain memory for long periods. A fitted and healthy battery is recommended whenever retained data matters.\n Why did my retained counter reset to zero?\n The usual causes are a missing Retain tick, a reinitialising download or a memory reset. A dead battery or first scan code that writes default values can also do it.\n Check the diagnostic buffer and the battery status bit first. Then search the program for any instruction that writes to the counter during the first scan.\n How much retentive memory does my program need?\n Multiply REAL and DINT counts by four bytes and INT counts by two bytes. Add the Boolean count divided by eight and round the result up.\n Compare the total with the retain size given in the CPU datasheet for your firmware. Keep about 30 percent spare so later changes do not run out of space.\n Advertisement \n Related Articles\n PLC Memory Addressing \n PLC Timer Instructions TON, TOF and RTO \n PLC Counter Instructions CTU and CTD \n How the PLC Scan Cycle Works \n PLC Diagnostic Status Bits \n External References\n DL205 User Manual Appendix E, PLC Memory, AutomationDirect \n PLC Memory, Automation Primer \n Non volatile Memory, Wikipedia \n What We Learn Today\n PLC retentive memory keeps counte"
+}

@@ -1,0 +1,73 @@
+{
+ "id": 18804,
+ "slug": "time-sensitive-networking-tsn",
+ "mode": "elementor",
+ "title": "Time Sensitive Networking: 5 Powerful Standards Made Simple",
+ "focus": "time sensitive networking",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is Time Sensitive Networking?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "5 Powerful TSN Standards",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How Scheduled Traffic Works",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "TSN vs Standard Ethernet",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Latency Estimate",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where TSN Is Used",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Latency Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "TSN for Industrial Automation Survey PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Deterministic Communications Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Time Sensitive Networking FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Communication\n Time Sensitive Networking: 5 Powerful Standards Made Simple\n Motion control needs packets that arrive on time every time, while video, file transfers and IT data want to share the same cables. A set of IEEE Ethernet extensions now lets both kinds of traffic coexist without the real time data ever waiting in line.\n IEEE 802.1 \r\n Deterministic Ethernet \r\n Time Aware Shaper \r\n IEC 60802 \r\n Standard Ethernet delivers packets eventually, but not at a guaranteed time. TSN adds shared clocks, scheduled transmission and redundancy so control traffic gets bounded, predictable latency on converged networks.\n Hello everyone, today we are going to learn what time sensitive networking is, which IEEE standards make it deterministic, how it helps PROFINET and EtherNet/IP, and how to estimate network latency.\r\n Quick Answer\n What Is Time Sensitive Networking (TSN)?\n Time sensitive networking (TSN) is a family of IEEE 802.1 standards that add precise time synchronisation, scheduled traffic, frame preemption and redundancy to standard Ethernet, giving bounded latency for control data on shared networks.\n Standard\n Function\n IEEE 802.1AS\n Time synchronisation\n IEEE 802.1Qbv\n Time aware shaper\n IEEE 802.1Qbu and 802.3br\n Frame preemption\n IEEE 802.1CB\n Frame replication\n IEEE 802.1Qcc\n Stream configuration\n What Is Time Sensitive Networking?\n Time sensitive networking, or TSN, is a family of IEEE 802.1 standards that add precise time synchronisation, scheduled traffic, frame preemption and redundancy to standard Ethernet, giving guaranteed low latency for critical data. It lets protocols such as PROFINET share a network with IT traffic.\n IIoT World reports more than 3800 TSN capable products from over 700 vendors. PROFINET, EtherNet/IP and CC Link can run together on one converged network.\n Image credit: IIoT World \r\n Before TSN, hard real time needed special hardware, as in EtherCAT or PROFINET IRT. TSN moves those capabilities into standard switches.\n The CC Link Partner Association has been integrating TSN since 2018, and OPC UA over TSN is aimed at controller to controller communication.\n Advertisement\n 5 Powerful TSN Standards\n 1\n IEEE 802.1AS\n Precise time synchronisation across the network.\n 2\n IEEE 802.1Qbv\n Time aware shaper with scheduled gates.\n 3\n IEEE 802.1Qbu and 802.3br\n Frame preemption for urgent packets.\n 4\n IEEE 802.1CB\n Frame replication for seamless redundancy.\n 5\n IEEE 802.1Qcc\n Central configuration of streams.\n Every switch and device shares one clock through 802.1AS, often to better than a microsecond. The schedule in 802.1Qbv then opens time slots reserved for control traffic.\n Frame preemption lets an urgent frame interrupt a long best effort frame, then resume it. This cuts waiting time on slower links.\n How Scheduled Traffic Works\n Common Clock All nodes synchronised by 802.1AS\n Cycle Defined For example 1 ms network cycle\n Protected Window Gate opens only for control streams\n Best Effort Window IT and video use the rest\n Bounded Latency Control frames never queue behind others\n Switches become central to the design, so choose ones listed for TSN and industrial use, see network switches for SCADA and DCS .\n For higher layers, OPC UA PubSub over TSN gives a vendor neutral way to exchange real time data.\n TSN vs Standard Ethernet\n Feature\n Standard Ethernet\n With TSN\n Latency\n Variable\n Bounded and predictable\n Time sync\n Optional, loose\n Built in, sub microsecond\n Traffic mix\n Best effort\n Scheduled plus best effort\n Redundancy\n Ring protocols with recovery time\n Seamless with 802.1CB\n Vendor lock in\n Low\n Low, based on IEEE standards\n The IEC and IEEE 60802 joint profile selects TSN features for industrial automation. It aims to make devices from different vendors interoperate.\n Seamless redundancy complements ring designs described in DCS network redundancy .\n Advertisement\n Latency Estimate\n Frame time = (Frame bytes + 20) \u00d7 8 \u00f7 Link speed \n Path latency \u2248 Hops \u00d7 (Frame time + Switch latency) \nExample, 128 byte frame at 100 Mbit per s:\nFrame time = 148 \u00d7 8 \u00f7 100 = 11.84 \u00b5s\n5 hops, switch latency 3 \u00b5s\n Latency \u2248 5 \u00d7 14.84 \u2248 74.2 \u00b5s \r\n At 1 Gbit per s the same frame takes only 1.18 \u00b5s per hop. With TSN scheduling, this figure becomes a guaranteed bound instead of a best case.\n Link speed and cabling limits are covered in Ethernet cable types and lengths .\n Where TSN Is Used\n Motion Control\n Synchronised servo axes.\n Converged Plants\n Control, video and IT on one network.\n Automotive Lines\n Robots and PLCs sharing backbones.\n Power Substations\n Deterministic protection messaging.\n Machine to Cloud\n Real time data without extra networks.\n Controller to Controller\n OPC UA PubSub over TSN.\n Most plants adopt time sensitive networking gradually, starting with new machine cells and backbone switches. Legacy devices keep working as best effort traffic while new ones use scheduled streams.\n Advertisement\n Latency Calculator\n Store and Forward Path Latency\n Frame size, bytes \n Link speed, Mbit per s \n Number of hops \n Switch latency per hop, \u00b5s \n Calculate \r\n Result\n Frame time 11.84 \u00b5s, path latency 74.2 \u00b5s\n Compare the path latency with your control cycle time. A good rule is to keep it well under half the cycle.\n Benefits\n One converged network for OT and IT.\n Guaranteed latency for control.\n Standard IEEE technology.\n Seamless redundancy options.\n Challenges\n Needs TSN capable switches.\n Schedules require careful configuration.\n Profiles still maturing.\n Mixed legacy devices.\n Think about TSN at the architecture stage, alongside the layers in the ISA 95 automation pyramid .\n TSN for Industrial Automation Survey PDF\n PDF\n TSN for Industrial Automation: Current Advances and Future Directions\n ACM Computing Surveys paper hosted on NASA NTRS\n Deterministic Communications Video\n Advertisement\n Time Sensitive Networking FAQ\n What is time sensitive networking?\n It is a set of IEEE 802.1 standards that make Ethernet deterministic. Critical frames get bounded latency even on shared networks.\n Which standard handles time sync?\n IEEE 802.1AS synchronises all devices to a common clock. Scheduling and preemption rely on that shared time base.\n What does the time aware shaper do?\n IEEE 802.1Qbv opens and closes transmit gates on a schedule. Control traffic gets protected windows where nothing else can transmit.\n Does TSN replace PROFINET or EtherNet/IP?\n No, those protocols run on top of TSN. TSN provides the transport and they provide the application layer.\n What is IEC 60802?\n It is a joint IEC and IEEE profile that selects TSN features for industrial automation. It aims at multi vendor interoperability.\n Do I need new switches?\n Yes, scheduling and preemption need TSN capable switches in every hop of the path. Ordinary switches cannot guarantee the timing, although they can still carry best effort traffic.\n Is TSN only for motion control?\n No, it also suits converged plant networks carrying control, video and IT data. Motion is simply its most demanding use.\n Related Articles\n PROFINET Communication Guide \n EtherNet/IP vs EtherCAT \n OPC UA Explained \n Network Switches for SCADA and DCS \n Network Speed and Throughput \n External References\n TSN for Industrial Automation, ACM Computing Surveys \n How TSN Transforms Automation, IIoT World \n TSN, Wikipedia \n What We Learn Today\n Time sensitive networking adds sync, scheduling and redundancy to Ethernet.\n 802.1AS, 802.1Qbv and 802.1CB are the core building blocks.\n Converged networks carry control and IT traffic with bounded latency.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

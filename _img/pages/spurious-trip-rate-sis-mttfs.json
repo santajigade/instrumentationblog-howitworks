@@ -1,0 +1,75 @@
+{
+ "id": 19093,
+ "slug": "spurious-trip-rate-sis-mttfs",
+ "mode": "elementor",
+ "title": "Spurious Trip Rate: 4 Smart Voting Choices to Avoid Losses",
+ "focus": "spurious trip rate",
+ "queries": [
+  "spurious trip rate"
+ ],
+ "h2s": [
+  {
+   "text": "What Is Spurious Trip Rate?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why False Trips Matter",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "4 Smart Voting Choices",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Worked Examples from silsafe.net",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "False Trip Formulas and MTTFS",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "MTTFS Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Ways to Lower Nuisance Shutdowns",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Deriving Trip Formulae PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Unit MTTFS Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Spurious Trip Rate FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Safety Systems\n Spurious Trip Rate: 4 Smart Voting Choices to Avoid Losses\n A safety system that trips the plant for no real reason costs production, stresses equipment and teaches operators to distrust alarms. Measuring how often false shutdowns happen lets engineers balance safety against availability with real numbers.\n MTTFS \r\n Safe Failures \r\n 2oo3 Voting \r\n Lost Production \r\n Every safety instrumented function has two faces, protecting against hazards and avoiding needless shutdowns. This guide shows how false trip frequency is calculated and how voting changes it.\n Hello everyone, today we are going to learn what the spurious trip rate of a safety function is, how MTTFS is calculated and how voting architectures raise or lower nuisance shutdowns.\r\n Quick Answer\n What Is Spurious Trip Rate in a Safety Instrumented System?\n Spurious trip rate (STR) is the expected frequency at which a safety instrumented function shuts down the process when no real demand exists. It is driven by safe failures.\n MTTFS = 1 \u00f7 (STR \u00d7 8760) years . For 1oo1, STR \u2248 \u03bbS, so \u03bbS = 0.000002 per hour gives MTTFS of about 57.1 years. 1oo2 doubles false trips (2\u03bbS), while 2oo3 (6\u03bbS\u00b2 \u00d7 MTTR) balances safety and availability.\n What Is Spurious Trip Rate?\n The spurious trip rate, or STR, is the expected frequency at which a safety instrumented function shuts down the process when no real demand exists, usually expressed per hour or per year. It is driven by safe failures of sensors, logic and valves, and it is the availability side of every SIF design .\n Its inverse is the mean time to fail spuriously, MTTFS. A function with MTTFS of 50 years is expected to cause one false shutdown every 50 years on average.\n Image credit: exida \r\n Safety and false trips pull in opposite directions. Adding channels that can each trip lowers the probability of failure on demand but raises nuisance shutdowns, as shown in voting architectures .\n Advertisement\n Why False Trips Matter\n Lost Production\n Hours or days of output lost per shutdown.\n Restart Risk\n Startups are among the most hazardous plant modes.\n Equipment Stress\n Thermal and pressure cycling of vessels and machines.\n Bypass Temptation\n Operators may bypass a function they distrust.\n The last point is serious, since a bypassed function gives no protection at all. That is why IEC 61511 asks for a maximum acceptable false trip frequency in the specification, separate from the SIL target .\n The safety system and control system also differ in this respect, see SIS and BPCS differences . Control faults cause upsets, while safety faults can cause full shutdowns.\n 4 Smart Voting Choices\n 1oo1\n Single channel, STR \u2248 \u03bbS.\n Best for: simple, low cost duty\n Baseline \n 1oo2\n Either channel trips, STR \u2248 2\u03bbS.\n Best for: best safety, double false trips\n Safe \n 2oo2\n Both must agree, STR \u2248 2\u03bbS\u00b2 \u00d7 MTTR.\n Best for: very few false trips, weaker safety\n Available \n 2oo3\n Two of three agree, STR \u2248 6\u03bbS\u00b2 \u00d7 MTTR.\n Best for: good safety and availability\n Balanced \n The 2oo3 scheme tolerates one safe failure without tripping, which is why it is favoured for large continuous units. Its logic is explained in 2oo3 voting logic .\n MTTR in these formulas is the time to detect and repair the first failed channel. Fast repair keeps a second failure from lining up with the first.\n Worked Examples from silsafe.net\n silsafe.net shows a 1oo1 channel with a safe undetected failure rate of 0.000002 per hour, which gives an MTTFS of about 57.1 years. It also notes that 10 to 100 years per channel is typical acceptable guidance.\n For 1oo2 sensors with diagnostics, the same source calculates a false trip rate of 0.0000028 per hour. That equals about one spurious trip every 41 years.\n Advertisement\n False Trip Formulas and MTTFS\n MTTFS = 1 \u00f7 STR, in years = 1 \u00f7 (STR \u00d7 8760) \n 1oo1: STR \u2248 \u03bbS \u00a0 1oo2: STR \u2248 2\u03bbS \n 2oo2: STR \u2248 2\u03bbS\u00b2 \u00d7 MTTR \u00a0 2oo3: STR \u2248 6\u03bbS\u00b2 \u00d7 MTTR \nExample: \u03bbS = 0.000002 per hour, MTTR = 8 h\n1oo1: 1 \u00f7 (0.000002 \u00d7 8760) = 57.1 years\n1oo2: 28.5 years\n2oo2: STR = 0.000000000064 per hour, about 1783676 years\n 2oo3: STR = 0.000000000192 per hour, about 594559 years \r\n These simple forms ignore common cause safe failures, which in practice set a floor on the redundant results. Add a beta factor term before trusting very large MTTFS numbers.\n MTTFS Calculator\n MTTFS by Voting Architecture\n \u03bbS per channel, failures per million hours \n MTTR, hours \n Calculate \r\n Result\n MTTFS 1oo1 57.1 years, 1oo2 28.5 years, 2oo2 1783675.8 years, 2oo3 594558.6 years\n Treat the redundant figures as upper limits, since common cause effects usually dominate them. The single channel figures are most useful for comparing device choices.\n Advertisement\n Ways to Lower Nuisance Shutdowns\n 1\n Pick Reliable Devices\n Use certified field devices with low safe failure rates.\n 2\n Use Diagnostics\n Detected faults can alarm instead of tripping.\n 3\n Choose 2oo3 Where Justified\n Voting cuts false trips without losing safety.\n 4\n Maintain Final Elements\n Solenoids and actuators cause many false closures.\n 5\n Filter Trip Signals\n Short delays reject noise within process safety time.\n Final elements are a frequent source of false trips, see SIS final element reliability . Diagnostics also raise the safe failure fraction .\n Proof testing must be planned so tests themselves do not trip the plant, as discussed in proof test interval and coverage .\n Benefits of Tracking STR\n Quantifies availability alongside safety.\n Justifies voting and device choices.\n Reduces pressure to bypass functions.\n Supports production cost decisions.\n Limitations\n Safe failure data is often less reliable.\n Common cause is easy to overlook.\n Process upsets are not included.\n Simple formulas assume fast repair.\n Both the false trip figure and PFDavg should be checked in SIL verification . The broader picture of hazards and systems is compared in process safety vs functional safety .\n Deriving Trip Formulae PDF\n PDF\n Deriving Spurious Trip Rate Formulae\n Dr Fan Ye, IChemE HAZARDS 30 paper\n Unit MTTFS Video\n Advertisement\n Spurious Trip Rate FAQ\n What is spurious trip rate?\n It is how often a safety function shuts down the process without a real demand. It is usually quoted per hour or converted into years between false trips.\n What is MTTFS?\n MTTFS is the mean time to fail spuriously, equal to one divided by the false trip rate. A larger value means fewer nuisance shutdowns.\n Why does 1oo2 double false trips?\n Either of the two channels can trip the plant on its own. Two channels therefore give roughly twice the safe failure rate of one.\n Why is 2oo3 popular?\n It tolerates one failed channel in either direction without losing safety or tripping. It gives a good balance of protection and plant availability.\n What MTTFS is acceptable?\n silsafe.net cites 10 to 100 years per channel as typical guidance. The final target should come from production loss and restart risk.\n Does IEC 61511 require a false trip target?\n The standard asks for the maximum acceptable spurious trip frequency in the safety requirements. It is set separately from the SIL target.\n How can nuisance trips be reduced?\n Use reliable devices, diagnostics, suitable voting and good maintenance of final elements. Signal filtering can help when the process safety time allows it.\n Related Articles\n Voting Architectures in Safety Systems \n What Is 2oo3 Voting Logic \n SIS Final Element Reliability \n Safe Failure Fraction \n SIL Verification \n External References\n Deriving STR Formulae, Dr Fan Ye, IChemE \n STR Explained, silsafe.net \n Safety Instrumented System, Wikipedia \n What We Learn Today\n Spurious trip rate measures false shutdowns, and MTTFS is its inverse.\n 1oo2 doubles false trips while 2oo2 and 2oo3 reduce them.\n Diagnostics, device choice and maintenance keep nuisance trips low.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

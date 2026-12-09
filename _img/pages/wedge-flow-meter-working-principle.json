@@ -1,0 +1,85 @@
+{
+ "id": 18195,
+ "slug": "wedge-flow-meter-working-principle",
+ "mode": "elementor",
+ "title": "Wedge Flow Meter: 5 Proven Benefits for Slurry Service",
+ "focus": "wedge flow meter",
+ "queries": [
+  "flow nozzle working principle"
+ ],
+ "h2s": [
+  {
+   "text": "What Is a Wedge Flow Meter?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How the Wedge Element Creates Differential Pressure",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "5 Proven Benefits of a Wedge Flow Meter",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Wedge Element Ratios and Their Uses",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Wedge Meter Flow Equation With a Worked Example",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Wedge Flow Meter vs Orifice vs Venturi vs V Cone",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Wedge Meters Are Used",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Installation and Calibration Tips for Wedge Meters",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Wedge Meter Flow Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Wedge Flowmeter Datasheet Download",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Rosemount Wedge Flow Meter Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Wedge Flow Meter Questions Answered",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 3,
+ "text": "Flow\n Wedge Flow Meter: 5 Proven Benefits for Slurry and Viscous Service\n A rugged differential pressure element that keeps measuring where orifice plates plug, erode or lose accuracy.\n Differential Pressure \r\n Slurry Flow \r\n ISO 5167 Part 6 \r\n Low Reynolds Number \r\n A wedge flow meter uses a V shaped restriction at the top of the pipe to create differential pressure while leaving the bottom open for solids. That simple shape makes it a favourite for slurry, sludge and heavy oil lines.\n Hello everyone, today we are going to learn how a wedge flow meter works, why it handles dirty and viscous fluids so well, and how to size and install one correctly.\r\n Quick Answer\n How Does a Wedge Flow Meter Work?\n A wedge flow meter is a differential pressure element with a V shaped restriction at the top of the pipe. Fluid speeds up under the wedge, static pressure drops, and a DP transmitter reads the difference.\n Flow is proportional to the square root of DP. The open bottom passes slurry and solids, it works down to a Reynolds number near 500, and H/D ratios of 0.2 to 0.6 (beta about 0.377 to 0.791) are covered by ISO 5167 Part 6.\n What Is a Wedge Flow Meter?\n A wedge flow meter is a differential pressure primary element with a V shaped restriction welded into the top of a pipe spool. The fluid squeezes under the wedge, and the pressure difference across it tells us the flow rate.\n It belongs to the same family as the orifice plate , venturi and V cone meter covered in our guide on types of flow elements . The key difference is the shape, which leaves the bottom of the pipe open so solids can pass.\n Image credit: Emco Controls \r\n ISO 5167 Part 6 now covers wedge meters, so engineers have a recognised standard for design and uncalibrated uncertainty. Typical element ratios are H/D 0.2, 0.3, 0.4, 0.5 and 0.6, which equals a beta ratio range of about 0.377 to 0.791.\n Here H is the height of the opening under the wedge and D is the pipe inside diameter. Changing the H/D ratio changes how much differential pressure the element produces at a given flow.\n Advertisement\n How the Wedge Element Creates Differential Pressure\n Upstream Tap High side pressure before the restriction\n Wedge Restriction Velocity rises as area reduces\n Downstream Tap Low side pressure after the wedge\n DP Transmitter Measures the pressure difference\n Flow Output Square root extracted flow signal\n As fluid passes under the wedge, velocity rises and static pressure drops, exactly as Bernoulli equation predicts. A differential pressure transmitter reads the difference between the upstream and downstream taps.\n Flow is proportional to the square root of that difference, so the transmitter or control system applies square root extraction . Most installations use flanged diaphragm seals instead of impulse lines, so there are no dead ends to plug.\n The wedge profile is symmetrical, which means flow in both directions can be measured with one element. Its sloped faces also create a scouring action that keeps the restriction clean in dirty service.\n 5 Proven Benefits of a Wedge Flow Meter\n 1\n Handles Solids\n The open bottom lets slurry, pulp and debris pass without plugging the element.\n 2\n Low Reynolds Number\n Works down to a Reynolds number near 500, ideal for thick oils and residues.\n 3\n Short Straight Runs\n Needs fewer straight pipe diameters than many orifice installations.\n 4\n Bidirectional\n The symmetrical profile measures forward and reverse flow with one spool.\n 5\n No Moving Parts\n A rugged welded element survives abrasion, heat and years of service.\n Benefit 2 is often the deciding factor. A standard orifice loses its predictable discharge coefficient at low Reynolds number , while the wedge stays stable in heavy crude and residues.\n Benefit 3 depends on the supplier. One manufacturer asks for about 7 diameters upstream and 6 downstream, while another quotes around 5 upstream, so always follow the specific datasheet.\n Wedge Element Ratios and Their Uses\n H/D 0.2\n Smallest opening and highest differential pressure for a given flow.\n Best for: low flow viscous liquids\n High DP \n H/D 0.3\n A balanced choice with good signal and moderate pressure loss.\n Best for: general process liquids\n Balanced \n H/D 0.4\n Larger opening that passes coarse particles more easily.\n Best for: pulp stock and sludge\n Solids Friendly \n H/D 0.5 and 0.6\n Largest opening, lowest DP and lowest permanent pressure loss.\n Best for: heavy slurry and large lines\n Low Loss \n Selection Tip\n Pick the largest H/D ratio that still gives a readable differential pressure at minimum flow. A larger opening passes solids easily and wastes less pumping energy.\n Very small ratios give strong signals but raise the risk of blockage with large particles. Very large ratios reduce blockage risk but make the low flow signal weak.\n Wedge Meter Flow Equation With a Worked Example\n Q = Qmax \u00d7 \u221a(DP \u00f7 DPmax) \nQ = actual flow rate\nQmax = flow at the calibrated maximum DP\nDP = measured differential pressure\nDPmax = differential pressure at Qmax\nWorked example:\nQmax = 120 m\u00b3/h at DPmax = 250 mbar\nMeasured DP = 90 mbar\nDP \u00f7 DPmax = 90 \u00f7 250 = 0.36\n\u221a0.36 = 0.6\n Q = 120 \u00d7 0.6 = 72 m\u00b3/h \r\n Notice that 36 percent of the DP range gives 60 percent of full flow. At 10 percent flow the DP is only 1 percent of range, which is why turndown is limited.\n Uncalibrated elements typically carry about 2 to 5 percent uncertainty over a 3 to 1 range. A wet flow calibrated wedge flow meter can reach about 0.5 percent when fluid density is constant.\n Advertisement\n Wedge Flow Meter vs Orifice vs Venturi vs V Cone\n Feature\n Wedge\n Orifice\n Venturi\n V Cone\n Solids handling\n Excellent\n Poor\n Good\n Fair\n Low Reynolds number\n Very good\n Poor\n Fair\n Good\n Permanent pressure loss\n Moderate\n High\n Low\n Moderate\n Straight run need\n Short\n Long\n Moderate\n Very short\n Plugging risk\n Very low\n High\n Low\n Moderate\n Relative cost\n Medium\n Low\n High\n High\n For clean water or gas, an orifice is usually the cheapest answer, as explained in our flow nozzle vs orifice plate vs venturi comparison. The wedge earns its place only when solids, viscosity or erosion make the orifice unreliable.\n A venturi also handles dirty liquids but becomes long and expensive in large sizes. The V cone offers very short straight runs but has a central cone that can collect fibres.\n Where Wedge Meters Are Used\n Mineral Slurry\n Iron ore, copper concentrate and tailings lines in mining plants.\n Refinery Residue\n Coker feed, vacuum residue and heavy fuel oil at high temperature.\n Pulp and Paper\n Black liquor, green liquor and stock lines full of fibres.\n Wastewater Sludge\n Thickened and dewatered sludge in treatment plants.\n Power Plants\n Fly ash slurry and coal slurry transport lines.\n Heavy Crude\n Viscous crude oil where low Reynolds number is common.\n In many of these services the alternative is a magnetic flow meter , which needs conductive liquid. The wedge works for non conductive oils as well, which widens its reach.\n High temperature refinery service is another strong area. Suppliers offer wedge elements for process temperatures up to about 500 \u00b0C with suitable seals.\n Installation and Calibration Tips for Wedge Meters\n Install the spool with the wedge at the top of a horizontal line so solids pass along the bottom. For vertical lines, flow upward keeps the element full of liquid.\n Choose seal fill fluid carefully for hot service, using our guide on fill fluid selection for diaphragm seals . Keep both capillaries the same length and at the same temperature to avoid zero shift.\n Calibrate the transmitter at several points, as described in DP flow transmitter calibration . Also confirm the slurry density used in the calculation, because a wrong density directly shifts the reading.\n Advertisement\n Wedge Meter Flow Calculator\n Square Root Flow Estimator\n Qmax, m\u00b3/h \n DP at Qmax, mbar \n Measured DP, mbar \n Calculate \r\n Calculated flow rate\n 72.0 m\u00b3/h (60.0 percent of Qmax)\n Try entering a DP of 2.5 mbar and you will see the flow is still 10 percent of Qmax. This shows how quickly the signal shrinks at low flow.\n Strengths\n Measures slurry and sludge without plugging.\n Stable at low Reynolds number.\n Bidirectional with one element.\n Rugged with no moving parts.\n Weak Points\n Limited turndown because of square root law.\n Uncalibrated uncertainty is several percent.\n Density changes affect accuracy.\n Needs remote seals for most slurry duties.\n Wedge Flowmeter Datasheet Download\n PDF\n Wedge Flowmeter Datasheet\n Sizes, H/D ratios, discharge coefficients and flow equation for wedge elements\n Rosemount Wedge Flow Meter Video\n Wedge Flow Meter Questions Answered\n What is a wedge flow meter used for?\n It measures slurry, sludge, viscous oils and dirty liquids that would plug or erode an orifice plate.\n What does H/D mean?\n H is the opening height under the wedge and D is the pipe inside diameter.\n Can it measure gas?\n Yes, but it is mainly chosen for difficult liquids where its solids handling matters most.\n What is the minimum Reynolds number?\n Wedge elements can work down to a Reynolds number of about 500.\n Does it need straight pipe?\n Yes, but usually less than an orifice, often about 5 to 7 diameters upstream.\n Is it bidirectional?\n Yes, the symmetrical wedge shape allows flow measurement in both directions.\n Which standard covers it?\n ISO 5167 Part 6 covers wedge meters.\n Advertisement\n Related Articles\n Types of Flow Elements \n Orifice Plate Flow Measurement \n V Cone Flow Meter Working Principle \n Square Root Extraction in DP Flow \n Laminar and Turbulent Flow Meter Selection \n External References\n ISO 5167, Wikipedia \n Wedge Flowmeter, KROHNE \n Wedge Meter Specifications, Emco Controls \n Venturi, Flow Nozzle and Segmental Wedge Elements, DwyerOmega \n Wedge Flowmeter Datasheet, BHB \n What We Learn Today\n The wedge creates DP with a top restriction while leaving the pipe bottom open for solids.\n H/D ratio sets the signal strength, pressure loss and blockage risk.\n It shines in slurry, sludge and viscous service where an orifice struggles.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

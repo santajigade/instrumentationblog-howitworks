@@ -1,0 +1,106 @@
+{
+ "id": 19769,
+ "slug": "thermocouple-calibration-procedure",
+ "mode": "elementor",
+ "title": "Thermocouple Calibration: 7 Proven Steps for Reliable Data",
+ "focus": "thermocouple calibration",
+ "queries": [
+  "thermocouple calibration",
+  "level transmitter calibration procedure pdf"
+ ],
+ "h2s": [
+  {
+   "text": "What Is Thermocouple Calibration?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why Thermocouple Calibration Is Needed",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Methods of Thermocouple Calibration",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Thermocouple Calibration Tolerance Classes",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Thermocouple Calibration Equipment Checklist",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Thermocouple Calibration Procedure in 7 Steps",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Cold Junction Compensation During Calibration",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Error Formula and Pass or Fail Logic",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Thermocouple Calibration Error Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Simple Uncertainty Budget",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Inhomogeneity and Immersion in Thermocouple Calibration",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Troubleshooting a Failed Thermocouple Calibration",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Thermocouple Calibration Matters Most",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Fluke Application Note on Thermocouple Calibration",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Thermocouple Calibration Video Demonstration",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Thermocouple Calibration FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Calibration\n Thermocouple Calibration: 7 Proven Steps for Reliable Data\n Every thermocouple slowly changes once it sees heat, and the only way to know how far it has moved is to compare it with a trusted reference. This guide walks you through a practical, audit ready method used in plants and labs.\n Comparison Method \r\n Reference PRT \r\n Cold Junction \r\n Uncertainty \r\n A thermocouple can read several degrees wrong without any alarm in the control room. A planned thermocouple calibration with a reference PRT, correct immersion and a clear uncertainty budget tells you exactly how much to trust each reading.\n Hello everyone, today we are going to learn how thermocouple calibration is done, which equipment and tolerances apply, and how to calculate the error and decide pass or fail.\r\n Quick Answer\n How Is a Thermocouple Calibrated?\n Thermocouple calibration compares the thermocouple reading with a traceable reference PRT in the same dry block zone at known temperatures and records the error. It identifies error but does not adjust the sensor.\n Test at least three points across the range. Under IEC 60584 Class 2 the allowed error is the larger of \u00b12.5 \u00b0C or \u00b10.0075 \u00d7 |t|, so a Type K sensor at 400 \u00b0C may be off by up to 3.0 \u00b0C. Calibration is usually yearly.\n What Is Thermocouple Calibration?\n Thermocouple calibration is the process of comparing the output of a thermocouple, in millivolts or in degrees, with a traceable reference at known temperatures and recording the difference as an error or correction. It does not adjust the sensor itself, it tells you how far the reading is from the true temperature.\n A thermocouple produces a small voltage because two different metals are joined, a principle explained in basics of thermocouples and RTD . The voltage depends on the metal pair, so each type in types of thermocouples and ranges has its own reference table.\n Image credit: Ashcroft . Image courtesy of Ashcroft, shown here for educational reference. \r\n Ashcroft explains that the comparison is made against a traceable working PRT placed in the same isothermal zone of a dry block, at defined temperatures. Ashcroft also stresses that thermocouple calibration only identifies error, because the material changes inside the wires are permanent.\n Advertisement \n Why Thermocouple Calibration Is Needed\n Ashcroft notes that a correctly configured thermocouple in a moderate environment can give useful service for five to ten years or longer. At around 900 \u00b0C and above, drift speeds up as chromium diffuses between the conductors and the millivolt output falls.\n Drift is silent, because the loop still shows a believable number, which is why the errors listed in temperature measurement errors must be checked on a schedule and not only after a complaint.\n Do You Know?\n The voltage of a thermocouple is generated along the length of wire that sits in a temperature gradient, not at the tip. That is why a used thermocouple can read differently when it is inserted to a new depth.\n TC Ltd, a UKAS accredited laboratory, states that thermocouple calibration is usually performed once a year and more often in harsh service. The right interval for your plant should be set from history, as described in calibration interval determination .\n Methods of Thermocouple Calibration\n Comparison in Dry Block\n The thermocouple and a reference PRT sit side by side in a metal block heated to set points.\n Best for: field work and most plant checks\n Most Common \n Comparison in Stirred Bath\n A liquid bath of oil, water or salt gives better uniformity than a block.\n Best for: short or odd shaped probes, lab work\n Best Uniformity \n Fixed Point Cells\n Pure metals freeze or melt at ITS 90 temperatures such as zinc at 419.527 \u00b0C.\n Best for: reference thermocouples, national labs\n Lowest Uncertainty \n In Situ Comparison\n A reference sensor is inserted next to the installed thermocouple in the process.\n Best for: furnaces where removal changes the result\n Real Conditions \n TC Ltd describes fixed point calibration as the most accurate but limited to a few temperatures, while the comparison method in stirred baths or furnaces is the most popular. Most plant technicians use a portable dry block calibrator , and the choices are compared in types of temperature calibrators .\n Quick Tip\n Use a dry block insert with a bore only slightly larger than the probe, and add a few drops of the right heat transfer medium only if the manufacturer allows it. An air gap of even half a millimetre adds lag and error.\n Thermocouple Calibration Tolerance Classes\n Standard and Class\n Type K or N Tolerance\n Type J Tolerance\n Note\n IEC 60584 Class 1\n \u00b11.5 \u00b0C or \u00b10.004 \u00d7 |t|\n \u00b11.5 \u00b0C or \u00b10.004 \u00d7 |t|\n Larger value applies\n IEC 60584 Class 2\n \u00b12.5 \u00b0C or \u00b10.0075 \u00d7 |t|\n \u00b12.5 \u00b0C or \u00b10.0075 \u00d7 |t|\n Most common in plants\n ASTM E230 Special\n \u00b11.1 \u00b0C or \u00b10.4 percent\n \u00b11.1 \u00b0C or \u00b10.4 percent\n Above 0 \u00b0C\n ASTM E230 Standard\n \u00b12.2 \u00b0C or \u00b10.75 percent\n \u00b12.2 \u00b0C or \u00b10.75 percent\n Above 0 \u00b0C\n For each class, the allowed error is the larger of the fixed value and the percentage of the measured temperature. A Type K Class 2 sensor at 400 \u00b0C may therefore be off by up to 3.0 \u00b0C, because 0.0075 \u00d7 400 is larger than 2.5.\n Thermocouple Calibration Equipment Checklist\n Reference PRT with a valid, traceable certificate and its coefficients.\n Dry block or bath with known stability and axial uniformity.\n Readout or calibrator able to measure thermocouple millivolts and the reference resistance.\n Correct thermocouple extension or compensating cable, checked for polarity.\n Ice point or a characterised cold junction method for the reference junction.\n Calibration sheet with test points, acceptance limits and as found columns.\n Insulating gloves, tongs and a safe place to cool hot probes.\n A multifunction process calibrator can read both sensors and document the whole run. Handle the reference PRT gently, as described in the Pt100 RTD calibration guide .\n Thermocouple Calibration Procedure in 7 Steps\n 1\n Inspect and Record\n Note tag, type, sheath, length and as found condition, and check insulation resistance.\n 2\n Choose Test Points\n Pick at least three points across the working range, plus one near the normal operating value.\n 3\n Set Immersion\n Insert both probes to at least 15 diameters plus the element length, reference in the centre.\n 4\n Stabilise\n Wait until block and both readings are steady, often 10 to 20 minutes per point.\n 5\n Read Several Times\n Take at least five paired readings and average them.\n 6\n Calculate Error\n Error equals thermocouple reading minus reference reading at each point.\n 7\n Decide and Label\n Compare with the limit, record as found and as left, and tag the sensor.\n Fluke Calibration recommends that probes be immersed to a depth equal to 15 times the probe diameter plus the length of the sensing element. Fluke also advises placing several probes in a radial pattern with the reference probe in the centre to reduce gradient effects.\n Run the points in rising order and note the time of each reading. The as found and as left results feed the correction factor in calibration that the plant may apply in the DCS or transmitter.\n Quick Tip\n When the thermocouple is used with a head mounted transmitter, calibrate the sensor and the transmitter as a loop, or trim the transmitter with the sensor errors. Checking them separately can hide a combined error that exceeds the limit.\n Cold Junction Compensation During Calibration\n A thermocouple measures the difference between the hot junction and the reference junction, so the reference end must be known. The theory is explained in cold junction compensation in thermocouple , and it is the most common hidden source of error in thermocouple calibration.\n Fluke Calibration notes that internal reference junctions in readouts suit high throughput work, with a typical additional uncertainty of about 0.05 to 0.25 \u00b0C. For the best results, the reference junction is held in an ice point at 0 \u00b0C and the raw millivolts are converted with the standard table.\n Wrong extension cable or reversed polarity gives errors that change with ambient temperature. Confirm the wire colours with thermocouple polarity identification and use the correct grade of thermocouple extension wire up to the readout.\n Error Formula and Pass or Fail Logic\n Error E = T thermocouple minus T reference \n Allowed limit L = larger of a and (b \u00d7 |T reference|) \nPass when |E| is less than or equal to L\nExample, Type K Class 2:\nT reference = 400.0 \u00b0C, T thermocouple = 401.8 \u00b0C\nE = 401.8 minus 400.0 = 1.80 \u00b0C\nb \u00d7 |t| = 0.0075 \u00d7 400 = 3.00 \u00b0C, a = 2.5 \u00b0C\n L = 3.00 \u00b0C, so the sensor passes \r\n The same logic works for any class if you change a and b, for example a = 1.5 and b = 0.004 for Class 1.\n Thermocouple Calibration Error Calculator\n Thermocouple Error and Tolerance Check\n Reference PRT reading, \u00b0C \n Thermocouple reading, \u00b0C \n Fixed tolerance a, \u00b0C \n Proportional tolerance b \n Calculate \r\n Result\n Error 1.80 \u00b0C, limit 3.00 \u00b0C, PASS\n Advertisement \n Second Worked Example: Simple Uncertainty Budget\n Suppose a lab checks a Type N sensor at 600 \u00b0C with an assumed reference PRT uncertainty of 0.05 \u00b0C, block uniformity of 0.15 \u00b0C, readout uncertainty of 0.10 \u00b0C and CJC uncertainty of 0.20 \u00b0C, all as standard uncertainties. The combined value is the square root of the sum of squares, which is about 0.28 \u00b0C.\n Multiplying by a coverage factor of 2 gives an expanded uncertainty of about 0.56 \u00b0C at roughly 95 percent confidence. The method is explained in measurement uncertainty in calibration , and a lab accredited under ISO 17025 must state it on every certificate.\n 15 \u00d7 d Minimum immersion plus element length \n 0.05 to 0.25 \u00b0C Typical internal CJC uncertainty \n 1 year Usual calibration interval \n 900 \u00b0C Drift speeds up above about this \n Inhomogeneity and Immersion in Thermocouple Calibration\n When a thermocouple has been used, the part of the wire that sat in the hot zone changes, while the cooler part stays almost new. If the sensor is calibrated at a different depth than it was installed, the gradient falls on a different section of wire and the result no longer represents the process.\n For this reason many plants limit lab checks to new or reference sensors and simply replace used base metal ones. Practical ways to reduce such errors are shared in improve thermocouple accuracy .\n Myth: A calibrated thermocouple is like new again.\n Fact: Thermocouple calibration only measures the error, it cannot reverse drift in the wire.\n Myth: Checking the transmitter with a simulator checks the sensor.\n Fact: A millivolt simulator tests only the electronics, never the thermocouple wire.\n Myth: Deeper immersion is always unnecessary in a dry block.\n Fact: Short immersion causes stem conduction error that can exceed the whole tolerance.\n Myth: Any extension cable will do for a quick check.\n Fact: Wrong cable type creates a new junction error that changes with ambient temperature.\n Do You Know?\n The ITS 90 scale defines its fixed points with very high accuracy, for example the freezing point of zinc at 419.527 \u00b0C and of aluminium at 660.323 \u00b0C. National labs use these cells to calibrate the reference thermocouples that plants rely on.\n Troubleshooting a Failed Thermocouple Calibration\n Symptom\n Likely Cause\n Action\n Error drifts while reading\n Block not stable or probe not at temperature\n Wait longer, check stability spec\n Error changes with depth\n Inhomogeneity or stem conduction\n Check immersion, replace used sensor\n Same offset at all points\n CJC or wrong cable type\n Check reference junction and wiring\n Error grows with temperature\n Drift of the wire or wrong type selected\n Confirm type, replace if beyond limit\n Low insulation resistance\n Moisture in sheath\n Dry, retest or replace\n If the readings jump or show open circuit, check the junction and the thermocouple burnout detection setting in the receiver. A sensor that passes on the bench but fails in service often points to installation, as explained in thermocouple and RTD installation precautions .\n Advantages of Regular Thermocouple Calibration\n Reveals silent drift before it affects product or safety.\n Gives documented, traceable evidence for audits.\n Supports correction factors in the control system.\n Builds history to optimise calibration intervals.\n Limitations to Keep in Mind\n Cannot restore a drifted sensor to new condition.\n Bench result may not match in situ gradients.\n High temperature points take time and energy.\n Field equipment uncertainty limits accuracy.\n Advertisement \n Where Thermocouple Calibration Matters Most\n Heat Treatment Furnaces\n Uniformity surveys under AMS 2750 need calibrated sensors.\n Pharma Sterilisers\n Validation of autoclaves and dry heat ovens.\n Power Plant Boilers\n Flue gas and steam temperature monitoring.\n Petrochemical Heaters\n Tube skin and fired heater outlet sensors.\n Food Processing\n Ovens, fryers and pasteurisers with tight limits.\n In each case, the sensor check is followed by a loop check, as described in how to calibrate a temperature transmitter .\n Fluke Application Note on Thermocouple Calibration\n PDF\n How to Calibrate a Thermocouple, Application Note\n Fluke Calibration, comparison method, immersion and reference junctions\n Thermocouple Calibration Video Demonstration\n Thermocouple Calibration FAQ\n What is thermocouple calibration?\n It is the comparison of a thermocouple output with a traceable reference at known temperatures. The difference is recorded as an error or a correction value.\n It does not adjust or repair the sensor wire in any way. It simply tells you how far the reading is from the true temperature at each test point.\n Which reference sensor is used for comparison?\n Most plant and lab work uses a working platinum resistance thermometer with a traceable certificate. It is far more stable than a base metal thermocouple at the same temperature.\n Above roughly 660 \u00b0C, a calibrated Type S or Type R thermocouple is often used instead. The reference must always carry a valid certificate and a known uncertainty.\n How many test points should be used?\n Use at least three points that cover the working range of the sensor. Add one point close to the normal operating temperature of the process.\n Fluke Calibration notes that a sensor should be calibrated over the full range in which it is used. Never extrapolate the results far beyond the highest point that was tested.\n How deep should the probe be immersed?\n Fluke Calibration recommends at least 15 times the probe diameter plus the sensing element length. A 6 mm probe with a 10 mm element therefore needs about 100 mm.\n Too little immersion lets heat flow along the sheath and gives a stem conduction error. Check stability by raising the probe slightly and watching for any change.\n Why does a used thermocouple read differently in the lab?\n The wire that sat in the hot zone has changed, while the cooler section is still almost new. This uneven condition is called inhomogeneity, and it grows with time at high temperature.\n During thermocouple calibration in the lab, the gradient falls on a different part of the wire, so the result can differ. Many plants therefore replace used base metal sensors instead of recalibrating them.\n How often should thermocouples be calibrated?\n TC Ltd notes that yearly checks are common, with shorter intervals in harsh service. Above about 900 \u00b0C, drift speeds up and checks should be more frequent.\n Ashcroft points out that there is no universal schedule for every plant. Set the interval from your own as found history, process risk and any quality or regulatory needs.\n What tolerance is used to pass a Type K sensor?\n IEC 60584 Class 2 allows 2.5 \u00b0C or 0.75 percent of the temperature, whichever is larger. Class 1 allows 1.5 \u00b0C or 0.4 percent of the temperature.\n Many plants also set a tighter internal limit for important loops, batch reactors and furnaces. Always write the limit on the thermocouple calibration sheet before the t"
+}

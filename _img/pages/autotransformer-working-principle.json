@@ -1,0 +1,104 @@
+{
+ "id": 19950,
+ "slug": "autotransformer-working-principle",
+ "mode": "elementor",
+ "title": "Autotransformer: 6 Essential Uses and Brilliant Savings",
+ "focus": "autotransformer",
+ "queries": [
+  "igbt working principle",
+  "rtd working principle",
+  "rtd working principle in hindi",
+  "potentiometer working principle",
+  "differential pressure transmitter working principle"
+ ],
+ "h2s": [
+  {
+   "text": "What Is an Autotransformer?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How an Autotransformer Transfers Power",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Copper Saving in an Autotransformer",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Autotransformer Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Autotransformer vs Two Winding Transformer",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "6 Essential Autotransformer Uses",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Autotransformer Starter for Induction Motors",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Tap Selection",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Variac: The Variable Autotransformer",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Grid Interconnecting Autotransformer",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "No Isolation: The Main Safety Risk",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Autotransformer Inspection Checklist",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Reduced Voltage Starter Catalogue PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Autotransformer Power and Control Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Autotransformer FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Electrical Machines\n Autotransformer: 6 Essential Uses and Brilliant Savings\n One winding, one core and a tap in the middle can do the job of a full transformer with far less copper. The price is that input and output are connected, so knowing where the trick works and where it is unsafe matters.\n Single Winding \r\n Copper Saving \r\n Variac \r\n Starter Taps \r\n Grid ICT \r\n An autotransformer uses one winding for both primary and secondary, so part of the power passes straight through by conduction. That makes it smaller, cheaper and more efficient, but it gives no electrical isolation.\n Hello everyone, today we are going to learn how an autotransformer works, how much copper it saves, where it is used in starters, variacs and grid substations, and why it never gives isolation.\r\n Quick Answer\n How Does an Autotransformer Work?\n An autotransformer works with a single winding on one core, where part of the winding is common to input and output, so some power is conducted directly and only the rest is transformed magnetically.\n Transformed power = S \u00d7 (1 \u2212 K), where K = V low \u00f7 V high . For 230 V to 180 V at 2 kVA, K = 0.783 and only 0.43 kVA passes through the core. It saves copper but gives no electrical isolation.\n What Is an Autotransformer?\n An autotransformer is a transformer with a single winding on one core, where a portion of that winding is common to both the input and the output circuits. It works on the same induction principle as any transformer, explained in Faraday law of electromagnetic induction , but it saves material because primary and secondary share turns.\n In a step down autotransformer the supply is connected across the whole winding and the load is taken from a tap and one end. In a step up unit the supply goes to the tap and the load takes the full winding.\n Image credit: EEPower . Diagram courtesy of EEPower, shown here for educational reference. \r\n The voltage ratio still follows the turns ratio, just as in transformer turns ratio and secondary voltage . What changes is how the power travels from input to output.\n Advertisement \n How an Autotransformer Transfers Power\n In a two winding transformer, every watt reaches the load through the magnetic core. In an autotransformer, part of the power flows straight from supply to load through the shared copper, and only the rest is transformed magnetically.\n K = V low \u00f7 V high \n Conducted power = S \u00d7 K \n Transformed power = S \u00d7 (1 minus K) \n Common winding current = I low minus I high \nExample: 230 V to 180 V, load S = 2 kVA\nK = 180 \u00f7 230 = 0.783\nI high = 2000 \u00f7 230 = 8.70 A, I low = 2000 \u00f7 180 = 11.11 A\nCommon winding current = 11.11 minus 8.70 = 2.42 A\n Transformed power = 2 \u00d7 (1 minus 0.783) = 0.43 kVA \r\n This example shows the real advantage. Only 0.43 kVA of the 2 kVA load passes through the core, and the common section of the autotransformer carries just 2.42 A instead of 11.11 A, so it can be wound with much thinner wire.\n The core and series section are sized for the transformed power, which is why an autotransformer is so compact when the two voltages are close. Rating rules for normal units are covered in transformer kVA rating calculation .\n Do You Know?\n When the voltage ratio is close to 1, almost all the power is conducted and very little is transformed. A 230 V to 220 V autotransformer handles about 96 percent of its load by direct conduction.\n Copper Saving in an Autotransformer\n For the same rating and voltage ratio, the copper needed by an autotransformer is (1 minus K) times the copper of a two winding transformer. The saving is therefore K times the copper of the two winding design.\n Copper in autotransformer \u00f7 Copper in two winding = 1 minus K \n Copper saving = K \u00d7 Copper in two winding \nK = 0.783: copper needed = 21.7 percent, saving = 78.3 percent\nK = 0.5: copper needed = 50 percent, saving = 50 percent\nK = 0.1: copper needed = 90 percent, saving = 10 percent\r\n The table makes the rule clear: the closer the two voltages, the bigger the saving. For a ratio like 11 kV to 433 V, K is tiny, the saving disappears and an autotransformer would be both pointless and dangerous.\n 1 minus K Copper needed vs two winding \n 0.783 K for 230 V to 180 V \n 78.3 % Copper saved at that ratio \n 2.42 A Common winding current, 2 kVA example \n Autotransformer Calculator\n Voltage Ratio, Currents and Copper Saving\n Input voltage V1, volts \n Output voltage V2, volts \n Load rating S, kVA \n Calculate \r\n Result\n K 0.783, copper saving 78.26 percent, I high 8.70 A, I low 11.11 A, common winding 2.42 A, transformed 0.43 kVA\n Advertisement \n Autotransformer vs Two Winding Transformer\n Feature\n Autotransformer\n Two winding transformer\n Windings\n One, with a tap\n Separate primary and secondary\n Electrical isolation\n None\n Yes\n Copper for same rating\n 1 minus K times\n Full amount\n Size, losses and cost\n Lower when K is near 1\n Higher\n Impedance and fault level\n Lower impedance, higher fault current\n Higher impedance\n Best ratio range\n Close voltages\n Any ratio\n The lower leakage impedance gives better regulation but lets more fault current through, so check the downstream breaker duty with a short circuit current calculation . Smaller copper and core also mean lower losses, a point you can test with transformer efficiency calculation .\n Core losses still follow the usual split described in eddy current loss and hysteresis loss . An autotransformer simply needs less core for the same throughput power.\n 6 Essential Autotransformer Uses\n Reduced Voltage Motor Starting\n Taps of 50, 65 and 80 percent cut starting current from the line.\n Variac for Testing\n A sliding brush gives a smoothly variable output voltage.\n Grid Interconnecting Transformer\n Links 400 kV and 220 kV networks in substations.\n Voltage Boosting on Long Feeders\n Small boost or buck corrections at the end of a line.\n Equipment Voltage Matching\n Running 230 V machines on 110 V supplies and the reverse.\n Audio and Electronics\n Impedance matching and variable supply in labs.\n The common thread in all six uses is a modest voltage change where isolation is not required. Wherever the ratio is large or user safety needs separation, an isolating transformer is chosen instead.\n Autotransformer Starter for Induction Motors\n An autotransformer starter feeds the motor through taps at reduced voltage, then switches it to full line voltage. EEPower describes taps generally set between 50 and 80 percent of line voltage, and notes that the starting current drawn from the supply falls with the square of the voltage ratio.\n Tap\n Motor voltage\n Line current, percent of DOL\n Starting torque, percent of DOL\n 80 %\n 80 %\n 64 %\n 64 %\n 65 %\n 65 %\n 42 %\n 42 %\n 50 %\n 50 %\n 25 %\n 25 %\n The Sprecher and Schuh reduced voltage starter catalogue lists exactly these figures for its autotransformer starters. Line current falls with the square because the motor current falls with voltage and the autotransformer itself steps that current down again.\n Compared with star delta, the autotransformer starter offers a choice of taps and gives more torque per ampere of line current. The wider comparison is covered in motor starting methods compared and DOL vs star delta starter .\n 1\n Start Contactor Closes\n The star point contactor and start contactor connect the autotransformer at the chosen tap.\n 2\n Motor Accelerates\n The motor runs up on reduced voltage with reduced line current.\n 3\n Star Point Opens\n The star point opens and the winding acts as a series reactor.\n 4\n Run Contactor Closes\n Full voltage is applied without the motor being disconnected.\n 5\n Autotransformer Drops Out\n The start contactor opens and the transformer is out of circuit.\n This five step sequence is the closed transition, or Korndorfer, method. Sprecher and Schuh lists its autotransformer starters as closed transition, which avoids the current and torque surge of an open changeover.\n Quick Tip\n Start with the 65 percent tap and move to 80 percent only if the motor stalls or the run up takes too long. Every step up in tap raises the line current and the voltage dip on the bus.\n Second Worked Example: Tap Selection\n A pump motor with 100 A full load current draws about 600 A when started direct on line. On the 65 percent tap the motor current becomes 0.65 \u00d7 600 = 390 A, and the line current becomes 0.65 \u00d7 390 = 253.5 A, about 42 percent of the direct online value.\n The starting torque falls to the same 42 percent, so check that this exceeds the load torque at all speeds. Use motor full load current data and the motor starting voltage dip calculation to confirm the bus voltage stays acceptable.\n Do You Know?\n Schneider Electric lists a duty of fifteen 15 second starts per hour for NEMA sizes 2 to 5 in its reduced voltage starter catalogue. Frequent starting heats the autotransformer, so it is not meant for jogging duty. If you want to skip the manual math, use this autotransformer calculator .\n Variac: The Variable Autotransformer\n A variac is a toroidal autotransformer with a carbon brush that slides over bare turns on the winding. Moving the brush changes the tap point smoothly, so the output can be set anywhere from zero to slightly above the input voltage.\n Laboratories and repair benches use it to bring up old equipment slowly, test relays at reduced voltage or check how a product behaves at low mains. Remember that a variac is still an autotransformer, so its output is never isolated from the mains.\n Quick Tip\n Always connect the variac neutral terminal to the supply neutral, never to the phase. A reversed connection leaves the output terminals at line potential even when the dial reads zero.\n Grid Interconnecting Autotransformer\n In Indian transmission substations, the interconnecting transformer that links the 400 kV and 220 kV systems is normally a three phase autotransformer bank. The ratio is close to 2, so a large share of power is conducted and the unit is much smaller than a two winding design, a benefit that helps in GIS and AIS substations alike.\n Such units usually carry a delta tertiary winding to provide a path for third harmonic currents and stabilise the neutral. They also carry an on load tap changer for voltage control, and their connection follows the rules in transformer vector groups .\n Step Down Autotransformer\n Supply across full winding, load across part of it.\n Best for: starters, voltage matching\n Common \n Step Up Autotransformer\n Supply across part of winding, load across full winding.\n Best for: feeder boosting\n Booster \n Variable Autotransformer\n Sliding brush gives a continuous tap.\n Best for: labs and test benches\n Adjustable \n Myth: An autotransformer is just a cheaper isolation transformer.\n Fact: It gives no isolation at all, because input and output share one winding.\n Myth: Copper saving is always large.\n Fact: Saving equals K, so it is big only when the voltages are close.\n Myth: A variac at zero volts is safe to touch.\n Fact: The output is still tied to the supply, so it can sit at line potential.\n Myth: Lower impedance is always better.\n Fact: Lower impedance raises fault current, so breakers must be rated for it.\n Advertisement \n No Isolation: The Main Safety Risk\n Because the output is part of the input winding, a fault that opens the common section puts nearly the full input voltage on the load. A step down autotransformer from 415 V can therefore expose low voltage equipment to the full supply.\n The lack of separation also carries any earth fault or neutral shift straight through, so the earthing scheme must suit the TN, TT and IT earthing systems on both sides. Where people touch the output, choose real galvanic isolation instead.\n Advantages of an Autotransformer\n Less copper and core for the same rating.\n Higher efficiency and lower losses.\n Better voltage regulation.\n Smaller size and lower cost.\n Limitations and Risks\n No electrical isolation between circuits.\n Higher fault current from low impedance.\n Savings vanish at large voltage ratios.\n Open common winding exposes load to full voltage.\n Autotransformer Inspection Checklist\n Confirm the voltage ratio suits an autotransformer, ideally below about 2 to 1.\n Check fault level and breaker rating on the output side.\n Verify neutral and earth connections on both circuits.\n Inspect variac brush and track for wear and arcing.\n Check starter tap setting and timer against the motor run up time.\n Record insulation resistance and winding resistance during maintenance.\n Large grid units also go through the full set of transformer routine and type tests before energisation. Winding resistance on each tap and ratio tests confirm that the common and series sections are correct.\n Reduced Voltage Starter Catalogue PDF\n PDF\n Sprecher and Schuh Reduced Voltage Starters\n Autotransformer starter taps, line current and torque comparison\n Autotransformer Power and Control Video\n Autotransformer FAQ\n What is an autotransformer?\n It is a transformer with one winding on one core, where part of the winding is common to both circuits. The output is taken from a tap on that single winding.\n Part of the power flows straight through the shared copper and only the rest is transformed magnetically. This makes the unit smaller and cheaper than a two winding design.\n How much copper does an autotransformer save?\n The copper needed is (1 minus K) times that of a two winding transformer, where K is the low to high voltage ratio. The saving is therefore K times the two winding copper.\n For 230 V to 180 V, K is 0.783 and the saving is about 78 percent. For a ratio of 10 to 1 the saving is only about 10 percent.\n Why does an autotransformer give no isolation?\n The input and output circuits share the same winding, so they are electrically connected. Any fault or high voltage on the input side can reach the connected load directly.\n If the common section of the winding opens, the load can see almost the full input voltage. Use an isolating transformer wherever people or sensitive circuits need separation.\n What taps does an autotransformer starter use?\n Typical taps are 50, 65 and 80 percent of line voltage. Sprecher and Schuh lists line current and torque of 25, 42 and 64 percent of direct online values.\n The line current falls with the square of the tap ratio. Starting torque falls in the same proportion, so pick the lowest tap that still accelerates the load.\n What is a variac?\n A variac is a variable autotransformer built on a toroidal core with a sliding carbon brush. Moving the brush changes the output voltage smoothly from zero upward.\n It is widely used on test benches and in laboratories. Its output is not isolated from the mains, so handle it with the same care as live wiring.\n Why are grid ICTs built as autotransformers?\n The 400 kV to 220 kV ratio is close to 2, so a large share of power can be conducted directly. The unit becomes smaller, lighter and more efficient than a two winding design.\n Both networks are solidly earthed systems, so the lack of isolation is acceptable there. A delta tertiary winding is usually added to handle third harmonic currents.\n When should an autotransformer not be used?\n Avoid it when the voltage ratio is large, because the copper saving almost disappears. Avoid it too wherever user safety depends on proper isolation from the supply.\n Examples include control circuits handled by operators, medical equipment and portable tool supplies on construction sites. In those places a proper double wound isolating transformer is the correct choice.\n Advertisement \n Related Articles\n Transformer Turns Ratio and Secondary Voltage \n Motor Starting Methods Compared \n On Load Tap Changer OLTC \n Transformer Efficiency Calculation \n What Is Galvanic Isolation \n External References\n Reduced Voltage Starters Catalogue, Sprecher and Schuh \n Motor Starters Part 10: Autotransformers, EEPower \n Autotransformer, Wikipedia \n What We Learn Today\n An autotransformer uses one tapped winding for both circuits, so part of the power is conducted directly and only the rest is t"
+}

@@ -1,0 +1,68 @@
+{
+ "id": 17989,
+ "slug": "differential-amplifier-explained-basics-and-cmrr",
+ "mode": "elementor",
+ "title": "Differential Amplifier Explained: Basics and CMRR",
+ "focus": "Differential Amplifier",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is a Differential Amplifier",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Understanding CMRR",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why Real Circuits Fall Short of Ideal",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Common Applications",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why This Matters for Noisy Environments",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Differential vs Single Ended Amplifier",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Building One From an Op Amp",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Common Mistakes to Avoid",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Measuring CMRR on the Bench",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Watch: Differential Amplifier Basics and CMRR",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Differential Amplifier FAQs",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 1,
+ "text": "Analog Electronics\n Differential Amplifier Explained: Basics and CMRR\n Nearly every op amp and instrumentation circuit built for measuring a small signal in a noisy environment relies on a differential amplifier at its core.\n Differential Amplifier \r\n CMRR \r\n Common Mode Rejection \r\n Differential Pair \r\n A differential amplifier amplifies the voltage difference between two input signals while ideally rejecting any voltage the two inputs share in common, a property quantified by its common mode rejection ratio.\n Hello everyone, today we are going to walk through how this fundamental building block works, why common mode rejection matters, and how it differs from a single ended op amp stage.\n This underlying circuit also forms the input stage of nearly every op amp made today, so understanding it here pays off across many other circuits.\r\n Quick Answer\n What Is a Differential Amplifier and CMRR?\n A differential amplifier amplifies the voltage difference between two inputs while ideally rejecting any voltage the two inputs share in common.\n Two matched transistors share a constant current source, so a difference at the inputs steers current to one side and produces an output. CMRR = differential gain \u00f7 common mode gain , usually stated in decibels. It is infinite in the ideal case, and a well designed instrumentation circuit often exceeds 100 dB.\n What Is a Differential Amplifier\n Two transistors, matched as closely as possible, share a common emitter or source connection tied to a constant current source, with each transistor's base or gate receiving one of the two input signals.\n The output is taken as the voltage difference between the two collectors or drains, which swings in proportion to the difference between the two input voltages rather than either input alone.\n Because the pair shares a common current source, any voltage that rises or falls identically on both inputs, called the common mode signal, produces almost no change in that output difference.\n How the Two Halves Share Current\n The shared current source forces the total current through both transistors to stay constant, so when one input rises relative to the other, more current flows through one side and correspondingly less through the other.\n This current steering behavior is what converts a voltage difference at the input into an unbalanced current, and eventually an unbalanced voltage, at the two output terminals.\n Differential Mode vs Common Mode Signals\n A differential mode signal is the part that differs between the two inputs, the actual signal of interest that this circuit is built to amplify with high gain.\n A common mode signal is the part shared identically by both inputs, often noise picked up equally by both wires, which a well designed circuit should reject rather than amplify.\n Advertisement \n Understanding CMRR\n Differential Gain\n How strongly the circuit amplifies the wanted difference signal\n Common Mode Gain\n How much of the unwanted shared signal leaks through to the output\n CMRR\n The ratio of differential gain to common mode gain, usually in decibels\n Practical Range\n A well designed instrumentation circuit often exceeds 100 decibels of rejection\n Term\n Meaning\n Ideal Value\n Differential gain\n Amplification of the wanted signal difference\n High, set by design\n Common mode gain\n Amplification of the unwanted shared signal\n As close to zero as possible\n CMRR\n Differential gain divided by common mode gain\n Infinite in the ideal case\n Advertisement \n Why Real Circuits Fall Short of Ideal\n Perfectly matched transistors and resistors do not exist in practice, and even tiny mismatches between the two halves of the pair let a small fraction of the common mode signal leak into the output.\n Using a well matched pair on a single piece of silicon, rather than two separate discrete transistors, dramatically improves matching and therefore CMRR compared to a hand built discrete version.\n Input Offset Voltage\n Even a well matched pair rarely balances perfectly, leaving a small residual voltage difference at the output when both inputs are tied to exactly the same voltage, known as input offset voltage.\n Precision applications sometimes add a trimming network to null this offset, while less demanding designs simply account for it as a known error term in the overall measurement chain.\n The Role of the Current Source\n Replacing a simple resistor with a proper current source in the shared connection point significantly boosts common mode rejection, since a current source presents very high impedance to any common mode voltage change.\n This is why nearly every practical design uses a dedicated current source rather than a plain resistor, even though a resistor is simpler and cheaper to implement.\n Did You Know\n The very first stage inside almost every operational amplifier ever manufactured is this same matched transistor pair, meaning every time an engineer uses an op amp, they are relying on this circuit whether they realize it or not.\n Advertisement \n Common Applications\n 1\n Forms the input stage of essentially every operational amplifier and comparator manufactured today.\n 2\n Used directly in instrumentation circuits to reject noise picked up equally by both signal wires.\n 3\n Reads the small voltage produced by a Wheatstone bridge sensor while rejecting common mode drift.\n 4\n Serves as the front end of many audio and biomedical signal amplification circuits.\n Tip\n When laying out a printed circuit board for this kind of stage, route both input traces identically in length and proximity to noise sources, physical layout mismatch can undo careful component matching entirely.\n Why This Matters for Noisy Environments\n Long cable runs in an industrial plant pick up electrical noise from nearby motors, VFDs, and switching equipment, and that noise typically couples nearly identically onto both wires of a twisted pair.\n A differential amplifier at the receiving end sees that noise as a common mode signal and rejects most of it, recovering the original small signal far more cleanly than a single wire referenced to ground ever could.\n This is precisely why instrumentation cabling standards favor twisted, shielded pairs feeding a differential input, rather than a single conductor referenced to a remote ground point.\n Differential vs Single Ended Amplifier\n This Design\n Rejects shared noise between two inputs, needs matched components and more careful design.\n Single Ended Stage\n Simpler with one input referenced to ground, but offers no common mode rejection at all.\n Choosing a differential amplifier over a single ended design almost always comes down to how much noise or ground potential difference exists between the signal source and the amplifier.\n Building One From an Op Amp\n A single standard op amp with four precisely matched resistors forms a simple subtractor circuit, taking two inputs and producing an output proportional to their difference times a fixed gain set by the resistor ratio.\n This configuration is easy to build with off the shelf parts, though its input impedance and CMRR are both limited compared to a dedicated instrumentation amplifier built from multiple internal stages.\n For most everyday measurement tasks, this simple four resistor version is perfectly adequate, reserving the more elaborate multi stage instrumentation design for applications demanding very high CMRR and input impedance.\n Common Mistakes to Avoid\n 1\n Using mismatched discrete transistors instead of a matched pair, degrading CMRR significantly.\n 2\n Replacing the current source with a simple resistor, sacrificing common mode rejection for simplicity.\n 3\n Ignoring PCB trace layout, letting physical asymmetry undo good component matching.\n 4\n Exceeding the common mode input voltage range, causing unexpected distortion or clipping.\n Measuring CMRR on the Bench\n Tying both inputs together and applying a known AC signal to that common point, while measuring the small residual output, gives the common mode gain directly from a bench test setup.\n Comparing that measured common mode gain against the separately measured differential gain, taken with a normal differential input signal, yields the practical CMRR figure for the actual physical circuit under test.\n Real measured values are almost always lower than a datasheet's typical figure, since production tolerances and PCB layout both introduce extra mismatch beyond the ideal simulated circuit.\n Watch: Differential Amplifier Basics and CMRR\n Differential Amplifier FAQs\n What does CMRR measure?\n The ratio of differential gain to common mode gain, showing how well noise is rejected.\n Why use a current source instead of a resistor?\n A current source presents much higher impedance, significantly improving common mode rejection.\n Does transistor matching affect performance?\n Yes, mismatched transistors let common mode signal leak through, reducing achievable CMRR.\n Is this the same as an op amp?\n Not quite, but it forms the input stage found inside nearly every op amp made.\n What is a good CMRR value?\n Well designed instrumentation circuits often exceed 100 decibels of common mode rejection.\n Can this circuit be built with op amps directly?\n Yes, a standard op amp with four resistors forms a common subtractor style version.\n Why does layout matter for CMRR?\n Unequal trace lengths or exposure to noise sources can undo careful component matching.\n What happens if common mode voltage is too high?\n The circuit can clip or distort once it exceeds its rated common mode input range.\n You May Also Like\n Operational Amplifier, Op Amp Basics\n A broader look at the op amp circuits that build directly on this input stage.\n Read Full Article \u2192 \r\n Related Articles on This Site\n Operational Amplifier, Op Amp Basics \n Cascode Amplifier Working Principle \n Transistor Common Emitter Amplifier \n Wheatstone Bridge, 10 Applications \n BJT Currents and Voltages Explained \n External References\n Differential Amplifier, Wikipedia \n Differential Amplifier Configuration, Electronics Tutorials \n Advertisement \n What We Learn Today\n A differential amplifier amplifies the difference between two inputs while rejecting their shared common signal.\n CMRR quantifies how well the circuit rejects unwanted common mode noise versus the wanted signal.\n A matched transistor pair and a proper current source are essential for achieving high CMRR.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

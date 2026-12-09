@@ -1,0 +1,104 @@
+{
+ "id": 20132,
+ "slug": "control-valve-stroking-time",
+ "mode": "elementor",
+ "title": "Valve Stroking Time: 7 Proven Fixes for Slow, Unsafe Valves",
+ "focus": "valve stroking time",
+ "queries": [
+  "control valve parts",
+  "control valve",
+  "control valve diagram",
+  "parts of control valve",
+  "control valve characteristics"
+ ],
+ "h2s": [
+  {
+   "text": "What Is Valve Stroking Time?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why Stroke Speed Matters in Plants",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Factors That Decide Valve Stroking Time",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Solenoid Valves, Tubing and Series Cv",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Estimating Stroke Time From Air Volume",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Valve Stroking Time Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example With a Quick Exhaust Valve",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "7 Proven Fixes for a Slow Valve",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How to Measure Valve Stroking Time on Site",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Valve Stroking Time in ESD Proof Tests",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Advantages and Limits of Faster Valves",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Common Mistakes and Troubleshooting Tips",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Fisher SS 263 Volume Booster Bulletin",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Volume Boosters on Valve Systems Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Valve Stroking Time FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 3,
+ "text": "Control Valves\n Valve Stroking Time: 7 Proven Fixes for Slow, Unsafe Valves\n A shutdown valve that takes twelve seconds to close when the study allowed only four is a hidden hazard waiting for a real trip. Knowing where the air goes, and what slows it down, lets you measure, predict and shorten stroke time with confidence.\n Stroke Speed \r\n ESD Valves \r\n Solenoid Cv \r\n Volume Boosters \r\n Quick Exhaust \r\n Every pneumatic valve needs time to fill or vent its actuator, and that time decides whether a loop responds well or a trip is safe. This guide explains the factors behind valve stroking time, how to measure it and seven proven ways to make a slow valve faster.\n Hello everyone, today we are going to learn what valve stroking time is, why ESD and control valves have stroke speed limits, which accessories slow the air path and how to estimate and improve it.\r\n Quick Answer\n What Is Valve Stroking Time?\n Valve stroking time is the time a valve takes to travel from one end position to the other after a command, for example from fully open to fully closed, measured separately for opening and closing.\n It depends mainly on actuator volume, air path capacity (tubing bore, fittings, solenoid Cv, positioner output), supply pressure and valve friction or torque. For ESD valves it must fit within the process safety time, and typical ESD shutoff closing times are 1 to 2 seconds. Volume boosters and quick exhaust valves shorten it.\n What Is Valve Stroking Time?\n Valve stroking time is the time a valve takes to travel from one end position to the other after it receives a command, for example from fully open to fully closed. It is usually measured separately in the opening and closing directions, because a pneumatic valve actuator fills and vents through different paths.\n For an on off safety valve, the command is normally the solenoid valve losing power, and the stroke ends when the limit switch confirms the final position. For a modulating process control valve , engineers also look at dead time and step response, but full stroke speed still matters for surge and pressure relief duties.\n Image credit: Fluid Handling Pro . Image courtesy of Fluid Handling Pro and Habonim, shown here for educational reference. \r\n The total time includes three parts: the electrical delay of the logic and solenoid, the dead time before the actuator pressure has changed enough to overcome friction and spring preload, and the actual travel time. A good test records all three, not only the movement you see with your eyes.\n Advertisement \n Why Stroke Speed Matters in Plants\n In an emergency shutdown system , the valve is usually the slowest part of the safety function. If the valve closes too late, the trip logic may be perfect and the hazard still happens, so valve stroking time is written into the safety requirements and checked during every proof test.\n IEC 61511 asks that the response time of a safety instrumented function stays within the process safety time, the time between the start of a demand and the hazardous event. Many companies keep the full function response below about half of that time as a design margin, which leaves very little room for a slow valve.\n 1 to 2 s Typical ESD shutoff closing time, Habonim \n 0.2 s Small 100 Nm Habonim actuator closing \n under 1 s SS 263 duty, stroke on solenoid trip \n 1.5 to 2.0 Usual ESD actuator torque safety factor \n Compressor antisurge valves, turbine bypass valves and pressure letdown valves also need fast travel, because a slow opening allows surge or overpressure within seconds. Emerson states in its Fisher SS 263 volume booster bulletin that such valves can need full stroke times under 2 seconds on positioner control and under 1 second on a solenoid trip.\n Do You Know?\n In a Habonim case study, a fire safe ball valve on a 3 inch gas line was made to close in 120 milliseconds, including all electrical and mechanical delays. The standard actuator first needed 230 to 300 milliseconds.\n Factors That Decide Valve Stroking Time\n Air must move into or out of the actuator to change its position, so valve stroking time is mainly a question of how much air is needed and how fast the pneumatic path can carry it. The friction and torque of the valve itself add a smaller, but real, share.\n Actuator Volume\n Bigger diaphragm cases and longer piston strokes need more free air for every stroke.\n Best for: large rotary and globe valves\n Main factor \n Air Path Capacity\n Tubing bore, fittings, solenoid Cv and positioner output limit the flow.\n Best for: every pneumatic valve\n Bottleneck \n Supply Pressure\n Higher supply fills faster, while a weak regulator starves the actuator.\n Best for: long headers and shared supplies\n Variable \n Valve Friction and Torque\n Tight packing, high seat torque and process pressure slow the start of travel.\n Best for: ball and plug valves\n Mechanical \n Spring return actuators vent to close or open, so the exhaust path decides the fail safe stroke. The air volume of diaphragm and piston actuators differs a lot, and a piston type usually has a smaller volume for the same thrust because it runs at higher pressure.\n Quick Tip\n Before you blame the actuator, read the supply gauge at the actuator port during a stroke. A sharp pressure dip there points to an undersized regulator, solenoid or tubing run, not to the valve.\n Solenoid Valves, Tubing and Series Cv\n The solenoid valve in an ESD hookup is often a small 1/4 inch body chosen for low power, and its Cv can be the narrowest point of the whole air path. When parts are in series, the combined flow coefficient is always lower than the smallest single one.\n Series Cv: 1 \u00f7 Cv total\u00b2 = 1 \u00f7 Cv1\u00b2 + 1 \u00f7 Cv2\u00b2 + ... \nExample: solenoid Cv 1.5 in series with tubing and fittings Cv 4.0\n1 \u00f7 1.5\u00b2 = 0.444, 1 \u00f7 4.0\u00b2 = 0.0625\nSum = 0.507, so Cv total = 1 \u00f7 \u221a0.507\n Cv total = 1.40, close to the solenoid alone \r\n Long tube runs, sharp bends, small bore push in fittings and a partly blocked filter add hidden restrictions. Moisture also matters, because water and rust in the lines narrow the bore over the years, as explained in dew point risks in instrument air .\n Estimating Stroke Time From Air Volume\n A first estimate of valve stroking time treats the actuator as a tank that must be filled or emptied. The free air to move equals the actuator volume times the pressure change, divided by atmospheric pressure, and the time equals that free air divided by the average flow of the path.\n Free air: Vfree = V \u00d7 \u0394P \u00f7 1.013 \n Stroke time: t = Vfree \u00d7 60 \u00f7 Q \nV = actuator volume in litres, \u0394P = pressure change in bar\nQ = average effective flow of the air path in NL/min\nExample: V = 10 L, \u0394P = 5.5 bar, Q = 600 NL/min\nVfree = 10 \u00d7 5.5 \u00f7 1.013 = 54.3 NL\n t = 54.3 \u00d7 60 \u00f7 600 = 5.43 s \r\n The average flow Q should be lower than the catalogue maximum, because flow falls as the actuator pressure approaches the supply or the atmosphere. Treat this result as a screening value and always confirm the final number by a field test.\n Valve Stroking Time Calculator\n Estimate Stroke Time From Actuator Air Volume\n Actuator volume, litres \n Pressure change, bar \n Average path flow, NL/min \n Calculate \r\n Result\n Estimated stroke time 5.43 s, free air 54.3 NL\n Advertisement \n Second Worked Example With a Quick Exhaust Valve\n Suppose the safety study allows a closing time of 3 seconds for the same 10 litre actuator, and the field test confirms about 5.4 seconds. The solenoid exhaust path is the bottleneck, so a quick exhaust valve is fitted right at the actuator port.\n If the quick exhaust valve raises the average venting flow to 3000 NL/min, the time becomes 54.3 \u00d7 60 \u00f7 3000 = 1.09 s. The new valve stroking time meets the 3 second limit with a healthy margin, which the next proof test must confirm.\n Do You Know?\n A quick exhaust valve vents the actuator directly to atmosphere at the port, so the air never travels back through the long tube and the small solenoid. That one change often removes most of the exhaust delay on spring return actuators.\n Advertisement \n 7 Proven Fixes for a Slow Valve\n 1\n Measure First\n Record command, start of travel and end of travel times in both directions.\n 2\n Check Supply\n Confirm regulator size and pressure at the actuator port during the stroke.\n 3\n Upsize the Solenoid\n Choose a body with higher Cv, or a pilot operated design for big actuators.\n 4\n Add a Quick Exhaust Valve\n Mount it at the actuator port to vent air straight to atmosphere.\n 5\n Fit a Volume Booster\n Let a booster supply and vent large flows while the positioner only signals.\n 6\n Shorten and Enlarge Tubing\n Remove bends, small fittings and long runs between solenoid and actuator.\n 7\n Reduce Friction\n Service packing and check that the actuator torque margin is still correct.\n A volume booster is a pneumatic relay that copies its small input signal but passes much larger supply and exhaust flows, which suits a control valve positioner on a large actuator. Its bypass needle must be set so the positioner stays stable and the valve does not hunt.\n Emerson states that one Fisher SS 263 booster can replace up to three Fisher 2625 boosters and offers about three times their flow capacity. The same bulletin lists a maximum supply and exhaust Cv of 9.5 and a fixed 1 to 1 input to output ratio.\n Quick Tip\n Never add a booster without its bypass adjustment set during commissioning. A booster that opens on every tiny positioner change makes a modulating valve overshoot and cycle.\n How to Measure Valve Stroking Time on Site\n Isolate and Permit Bypass or take the loop out of service under a valid permit\n Connect Timing Log the command and limit switch signals together\n Trip the Valve Remove solenoid power or send the close command\n Read the Times Dead time, travel time and total time\n Repeat and Record Test both directions and compare with the limit\n A stopwatch is fine for a quick check of a slow valve, but a recorded test is far better for safety valves. Plant logic can timestamp the command and the limit switch change, and a sequence of events recorder gives millisecond resolution.\n Smart positioners and partial stroke test devices also record travel against time. A partial stroke test can show a growing breakaway delay long before a full trip fails, which helps you plan maintenance.\n Valve Stroking Time in ESD Proof Tests\n Each proof test should compare the measured valve stroking time with the value written in the safety requirements and with earlier tests. A steady rise points to packing friction, a sticking solenoid or a degraded air path, all of which reduce SIS final element reliability .\n Valve tag, safety function and allowed closing time are on the test sheet.\n Supply pressure at the actuator port is recorded during the stroke.\n Command and limit switch signals are logged with timestamps.\n Opening and closing times are measured separately.\n Results are compared with the last three tests for trends.\n Any time above the limit is raised as a failure for the safety record.\n Myth: Bigger tubing always makes a valve faster.\n Fact: If the solenoid Cv is the bottleneck, larger tubing changes the series Cv very little.\n Myth: A faster valve is always better.\n Fact: Very fast closing can create water hammer or surge, so the speed must match the process study.\n Myth: Stroke time never changes once commissioned.\n Fact: Packing wear, dirty air and failing solenoids slowly raise it, so it must be trended.\n Advantages and Limits of Faster Valves\n Benefits of a Short Stroke Time\n Safety functions act well inside the process safety time.\n Antisurge and relief duties respond before damage occurs.\n Better loop response on large modulating valves.\n Clear margin for ageing and dirty air over the years.\n Limitations and Trade Offs\n Boosters and quick exhaust valves add cost and parts.\n High air demand can drop header pressure for other users.\n Very fast closing can cause water hammer or surge.\n Fast modulating valves can become unstable if poorly tuned.\n Any change to valve stroking time on a safety valve is a modification under management of change, because the response time is part of the verified design. Recheck the SIL calculation if new parts such as boosters or extra solenoids enter the final element.\n Common Mistakes and Troubleshooting Tips\n If a valve suddenly becomes slow, check the solenoid first, then the regulator, the tubing and finally the actuator and packing. Guidance on mechanical causes is collected in valve torque and actuator failure and control valve troubleshooting .\n Fisher SS 263 Volume Booster Bulletin\n PDF\n Fisher SS 263 Volume Booster Product Bulletin\n Emerson bulletin, booster use for fast stroking on large actuators\n Volume Boosters on Valve Systems Video\n Valve Stroking Time FAQ\n What is valve stroking time?\n It is the time a valve takes to move from one end position to the other after it receives a command. It is normally measured separately for opening and closing, because the air fills and vents through different paths.\n The total includes electrical delay, dead time and actual travel time. Safety valves have a maximum value written in their safety requirements and checked at every proof test.\n Why is stroking time important for ESD valves?\n The valve is usually the slowest part of a safety instrumented function. If it closes too late, the hazard can still develop even when the logic acted perfectly.\n IEC 61511 requires the function to respond within the process safety time. Many companies also keep a margin of about half that time for the whole function.\n What makes a pneumatic valve slow?\n Large actuator volume, a small solenoid valve and long, narrow tubing are the usual causes. A weak regulator or low header pressure also starves the actuator during the stroke.\n High packing friction and seat torque can add a delay before movement starts. Dirty or wet instrument air slowly narrows passages and makes things worse over time.\n How does a quick exhaust valve help?\n It sits at the actuator port and vents the air straight to atmosphere. The air no longer travels back through the long tube and small solenoid exhaust path.\n On spring return actuators this often cuts the venting time by a large factor. It is a simple, low cost fix for slow fail closed or fail open valves.\n When should a volume booster be used?\n A booster suits large actuators driven by a positioner that cannot supply enough air. It copies the positioner signal and passes much larger supply and exhaust flows.\n Emerson states that its SS 263 booster helps large valves stroke in under 2 seconds on positioner control. The bypass must be tuned so that the valve stays stable.\n How is valve stroking time measured in the field?\n Log the trip command and the limit switch signals together, then trip the valve. Read the dead time, travel time and total time from the recorded trend.\n A sequence of events recorder or a smart positioner gives good millisecond resolution for this. Always test both directions and compare the result with earlier tests and the limit.\n Can a valve close too fast?\n Yes, a very fast closing on a long liquid line can cause water hammer and pipe stress. Some compressor and pump systems can also be upset by sudden isolation.\n Engineers then add a speed control valve or orifice in the exhaust path. The final speed must match the limits set by the surge or process study.\n Advertisement \n Related Articles\n Emergency Shutdown System ESD \n Partial Stroke Testing of ESD Valves \n Solenoid Valve Working Principle \n Control Valve Positioner Working \n SIS Final Element Reliability \n External References\n Fisher SS 263 Volume Booster Product Bulletin, Emerson \n Emergency Shut Down Valve Automation for Large, High Torque Valves, Fluid Handling Pro \n Valve Actuator, Wikipedia \n What We Learn Today\n Valve stroking time is the full time from command to end position, including electrical delay, dead time and actual travel, measured separately for opening and closing.\n Actuator volume, solenoid Cv, tubing,"
+}

@@ -1,0 +1,98 @@
+{
+ "id": 19259,
+ "slug": "tdlas-tunable-diode-laser-analyzer",
+ "mode": "elementor",
+ "title": "TDLAS Analyzer Guide: 7 Proven Steps to Best Gas Accuracy",
+ "focus": "TDLAS",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is a TDLAS Analyzer?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How Tunable Diode Laser Spectroscopy Works",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Beer Lambert Law and the Concentration Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Absorbance to Concentration Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "In Situ Cross Stack vs Extractive Designs",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Key Gases a TDLAS Analyzer Measures",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "TDLAS Analyzer for Combustion and Ammonia Slip",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "7 Proven TDLAS Analyzer Commissioning Steps",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Advantages and Limitations",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Worked Example: Path Averaged Ammonia Slip",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Troubleshooting Common Problems",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Selection and Hazardous Area Notes",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "TDLAS Analyzer Reference Document",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "TDLAS Oxygen Sensor Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "TDLAS Analyzer FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Analytical\n TDLAS Analyzer Guide: 7 Proven Steps to Best Gas Accuracy\n A tunable diode laser reads one narrow absorption line of one gas, so it ignores almost everything else in a hot, dusty flue. That selectivity gives sub second, drift free readings of O2, moisture and ammonia where older analyzers struggle.\n Beer Lambert Law \r\n Cross Stack \r\n Extractive Cell \r\n NH3 Slip \r\n Line Lock \r\n Tunable diode laser absorption spectroscopy shines a narrow laser line through the gas and measures how much light one molecule absorbs. This guide explains the principle, the installation styles and the field practice that keeps readings trustworthy.\n Hello everyone, today we are going to learn how a TDLAS analyzer works, from the Beer Lambert law and laser scanning to cross stack installation, commissioning, troubleshooting and a concentration calculator.\r\n Quick Answer\n How Does a TDLAS Analyzer Work?\n A TDLAS analyzer scans a tunable diode laser across one absorption line of the target gas and calculates concentration from how much light a photodiode sees absorbed.\n A = ln(I0 \u00f7 I) = k \u00d7 C \u00d7 L, so C = A \u00f7 (k \u00d7 L) . Example: I0 = 1000 mV, I = 985 mV, k = 0.0025, L = 2 m gives A = 0.01511 and C = 3.02 %. Firmware compensates k for gas temperature and pressure.\n What Is a TDLAS Analyzer?\n A TDLAS analyzer is a gas analyzer that uses a tunable diode laser to scan across a single absorption line of the target molecule and calculates concentration from how much light is absorbed. It belongs to the optical family of gas analyzers and needs no chemical cell or consumable.\n The letters stand for tunable diode laser absorption spectroscopy. Unlike a broadband NDIR gas analyzer , the laser linewidth is far narrower than the gas absorption line, so the instrument sees the fine shape of that one line.\n Image credit: AMETEK Process Instruments . Diagram courtesy of AMETEK Process Instruments, shown here for educational reference. \r\n AMETEK Process Instruments explains that its 5100 series splits the laser beam into two paths, one through a sealed reference cell and one through the process gas. The reference path keeps the TDLAS analyzer locked on the correct line, a feature often called line lock.\n Do You Know?\n The laser in a typical near infrared analyzer is scanned by changing its drive current, which shifts its wavelength by a tiny amount many times each second. No grating, prism or moving mirror is needed to sweep the spectrum.\n Advertisement \n How Tunable Diode Laser Spectroscopy Works\n Every gas molecule absorbs light only at particular wavelengths that match its vibration and rotation energy levels. Oxygen has a well known band near 760 nanometres, while water vapour, ammonia, CO and CO2 have usable lines in the 1.3 to 2.3 micrometre region.\n The TDLAS analyzer ramps the laser wavelength across the chosen line and a photodiode records the transmitted intensity. Where the gas absorbs, a dip appears in the detector signal, and the depth and area of that dip give the concentration.\n Laser Driver Current ramp tunes the wavelength\n Launch Optics Beam crosses the duct or cell\n Gas Absorption Target line removes a little light\n Detector Photodiode converts light to signal\n Signal Processing Line area, T and P compensation\n Output 4 to 20 mA, relay or digital\n Endress+Hauser describes wavelength modulation spectroscopy, where the laser is also modulated at a high frequency such as 7.5 kHz and the detector reads the second harmonic, called 2f. This removes low frequency noise and allows parts per billion detection.\n Endress+Hauser also notes that Herriott multipass cells can fold an optical path of up to 28 metres into a compact volume. A longer path means more absorption, so trace moisture and trace ammonia become measurable in extractive designs.\n Beer Lambert Law and the Concentration Formula\n The Beer Lambert law links absorbed light to concentration and path length. The measured absorbance grows in direct proportion to both, provided the absorption stays weak and temperature and pressure are known.\n I = I0 \u00d7 e^(minus k \u00d7 C \u00d7 L) \n Absorbance A = ln(I0 \u00f7 I) = k \u00d7 C \u00d7 L \n C = A \u00f7 (k \u00d7 L) \nI0 = detector signal with no absorption, I = signal at the line centre\nk = effective absorption coefficient from calibration, per percent per metre\nL = optical path length in metres\nExample:\nI0 = 1000 mV, I = 985 mV, k = 0.0025, L = 2 m\nA = ln(1000 \u00f7 985) = 0.01511\n C = 0.01511 \u00f7 (0.0025 \u00d7 2) = 3.02 % \r\n In real instruments the coefficient k depends on gas temperature and pressure, so the firmware applies compensation from live signals. A cross stack oxygen reading therefore usually needs a temperature input from a thermocouple or RTD in the same duct.\n Quick Tip\n Always wire the process temperature and pressure signals to the TDLAS analyzer before commissioning. Running on fixed default values can shift the reading by several percent of value when the furnace load changes.\n Absorbance to Concentration Calculator\n Gas Concentration From Laser Absorbance\n Signal with no absorption I0, mV \n Signal at line centre I, mV \n Absorption coefficient k, per % per m \n Optical path length L, m \n =a){o.innerText='Please enter positive values with I lower than I0';}else{var A=Math.log(a/b);var c=A/(k*l);o.innerText='Absorbance '+A.toFixed(5)+', concentration '+c.toFixed(2)+' %';}document.getElementById('tdl-res').style.display='block';\">Calculate \r\n Result\n Absorbance 0.01511, concentration 3.02 %\n Advertisement \n In Situ Cross Stack vs Extractive Designs\n In Situ Cross Stack\n Transmitter and receiver sit on opposite flanges of a duct and read the average gas across the full path.\n Best for: combustion O2, CO and NH3 slip in large ducts\n Fast \n Probe Type In Situ\n A single probe with a folded path and reflector is inserted from one side.\n Best for: ducts with access on one side only\n Compact \n Extractive Cell\n Sample is drawn into a heated or multipass cell inside an analyzer house.\n Best for: trace H2O, H2S and CO2 in natural gas and petrochemical streams\n Sensitive \n Yokogawa reports that its TDLS200 in situ design suits ducts up to about 20 metres wide and gas temperatures as high as 1500 \u00b0C. That lets a cross stack TDLAS analyzer read gas at the real process condition without any sample transport as in a gas chromatograph .\n An extractive TDLAS analyzer trades speed for control of the gas. The sample can be filtered, heated and held at constant pressure, which suits clean hydrocarbon streams where parts per billion accuracy is needed.\n Key Gases a TDLAS Analyzer Measures\n Gas\n Typical Line Region\n Common Use\n Typical Style\n O2\n Near 760 nm\n Combustion control, safety\n Cross stack\n H2O\n Near 1.4 \u00b5m\n Natural gas dryness, drying\n Extractive\n NH3\n Near 1.5 \u00b5m\n SCR ammonia slip\n Cross stack\n CO\n Near 2.3 \u00b5m\n Combustion, CO breakthrough\n Cross stack\n H2S\n Near 1.6 \u00b5m\n Sour gas, fuel gas\n Extractive\n CO2\n Near 2.0 \u00b5m\n Synthesis gas, carbon capture\n Extractive\n Yokogawa lists O2, NH3, H2O, CO and CO2 as target gases for its in situ analyzer. For stack reporting, the same components often feed a continuous emissions monitoring system .\n Sub second Response, per Endress+Hauser \n \u00b13 ppb H2O in N2 repeatability \n 28 m Herriott cell path length \n 1500 \u00b0C In situ gas limit, Yokogawa \n TDLAS Analyzer for Combustion and Ammonia Slip\n In fired heaters and boilers, the TDLAS analyzer reads average O2 across the whole radiant section, not one point. Many plants still keep a zirconia oxygen analyzer in the flue, but zirconia cells run hot and can be affected by combustibles.\n In SCR denitration, excess ammonia that passes the catalyst is called ammonia slip. Yokogawa describes using the laser NH3 reading to trim ammonia injection, which saves reagent and limits ammonium bisulphate fouling of the air heater, a common problem around boiler back ends.\n Fired Heaters\n O2 and CO across the firebox for safe, lean firing.\n SCR Units\n NH3 slip after the catalyst to trim injection.\n Natural Gas Pipelines\n Trace moisture and H2S for tariff quality.\n Petrochemical Streams\n Trace impurities in ethylene and propylene.\n Carbon Capture\n CO2 in process and product streams.\n 7 Proven TDLAS Analyzer Commissioning Steps\n 1\n Confirm Process Data\n Collect composition, phase, temperature and pressure for the stream.\n 2\n Check Line Selection\n Verify the chosen line has no interference from other gases.\n 3\n Mount and Align\n Fit flanges square and align the beam for maximum transmission.\n 4\n Set Up Purge\n Start instrument air or nitrogen purge on both window sides.\n 5\n Wire Compensation\n Connect live temperature and pressure signals.\n 6\n Verify With Gas\n Use a flow through cell or known gas to check span.\n 7\n Record Baseline\n Log transmission, line position and alarms for later trending.\n AMETEK stresses that stream composition, phase, temperature and pressure must be known before choosing an analyzer, because other species can absorb at nearby wavelengths. Skipping this first step is the most common cause of a disappointing installation.\n Beam alignment of a TDLAS analyzer is done with the process hot, since duct walls move as they heat. Store the transmission figure after alignment, because a later drop in that value is the earliest warning of dust, window fouling or drift in the mounting, just as trend data helps in oxygen analyzer calibration .\n Quick Tip\n Never switch off the window purge while the duct is hot. Flue gas then condenses on the windows within minutes and the transmission can fall below the working limit.\n Advantages and Limitations\n Why Engineers Choose TDLAS\n Highly selective, one line of one gas.\n Sub second response suits control loops.\n No consumables or moving parts in the optics.\n In situ designs avoid sample transport delay.\n Path average reading across the whole duct.\n Where TDLAS Needs Care\n Each laser usually measures one or two gases.\n Heavy dust can block the beam.\n Needs accurate temperature and pressure input.\n Alignment and purge must be maintained.\n Higher first cost than a point analyzer.\n Myth: A TDLAS analyzer needs frequent calibration like an electrochemical cell.\n Fact: Line lock and stable absorption physics keep drift low, so most sites only verify periodically.\n Myth: Laser analyzers cannot work in dusty flue gas.\n Fact: They tolerate a good deal of dust, since only a fraction of the light is needed for a reading.\n Myth: Every TDLAS analyzer measures all combustion gases at once.\n Fact: Each laser covers a small window, so separate lasers are usually needed for O2 and CO.\n Myth: A cross stack reading must match a point probe.\n Fact: The laser gives a path average, so a difference often reveals real stratification.\n Advertisement \n Worked Example: Path Averaged Ammonia Slip\n Many cross stack analyzers report an integrated value in ppm\u00b7m, which is concentration multiplied by path length. Suppose an SCR outlet duct has an optical path of 5 metres and the instrument shows 10 ppm\u00b7m for NH3.\n The path average concentration is 10 \u00f7 5 = 2 ppm. If the plant target is a slip of 2 to 3 ppm, the reading is on the edge, and the control system should trim injection slightly before the air heater fouls.\n Troubleshooting Common Problems\n Check transmission percentage against the commissioning baseline.\n Inspect purge air flow and window cleanliness.\n Confirm live temperature and pressure signals are healthy.\n Verify line lock status and reference cell alarms.\n Look for beam misalignment after shutdowns or duct work.\n Check for new gases in the stream that may interfere.\n Compare against a portable reference analyzer or known gas.\n A TDLAS analyzer reading that drops to zero with a transmission alarm usually means a blocked beam, not low gas. Good alarm design, as in alarm management to ISA 18.2 , separates such diagnostic alarms from process alarms so operators respond correctly.\n If the output is noisy while transmission is fine, check the 4 to 20 mA loop shielding and grounding before suspecting the optics. Most modern units also carry HART or Modbus diagnostics that show line position and signal strength.\n Selection and Hazardous Area Notes\n Many TDLAS installations sit in classified areas such as fuel gas lines or refinery heaters. The transmitter and receiver heads are then supplied as flameproof or purged designs, so check the zone and gas group using hazardous area classification before ordering.\n For choosing between protection methods, compare explosion proof and intrinsically safe instruments . Also plan platform access at both flanges, since alignment and window cleaning need people at each side of the duct.\n Quick Tip\n Before buying a TDLAS analyzer, ask the vendor for an interference study based on your actual gas composition. A written line selection report saves weeks of arguments if the reading later disagrees with lab results.\n Do You Know?\n Endress+Hauser quotes repeatability better than plus or minus 50 ppb for NH3 in ethylene with its TDLAS analyzer. Such trace levels are important because ammonia poisons downstream polymerisation catalysts.\n TDLAS Analyzer Reference Document\n PDF\n TDLS200 Tunable Diode Laser Gas Analyzer and Its Applications\n Yokogawa Technical Report, in situ O2, NH3, H2O, CO and CO2\n TDLAS Oxygen Sensor Video\n TDLAS Analyzer FAQ\n What is a TDLAS analyzer?\n It is a gas analyzer that scans a tunable diode laser across one narrow absorption line of the target gas. The amount of light absorbed at that line gives the gas concentration directly.\n Because the laser line is extremely narrow, other gases rarely interfere with the reading. It needs no chemical sensor and responds in well under a second.\n Which gases can a TDLAS analyzer measure?\n Common targets are O2, H2O, NH3, CO, CO2, H2S and methane. Each gas has its own absorption lines, so the laser wavelength is chosen for that gas.\n Yokogawa lists O2, NH3, H2O, CO and CO2 for its in situ model. Endress+Hauser adds trace H2S, CO2 and moisture in natural gas for its extractive TDLAS analyzer range.\n What is the difference between in situ and extractive TDLAS?\n An in situ unit sends the beam straight across the duct and reads the gas at process conditions. It is fast and avoids any sample transport delay.\n An extractive unit draws a sample into a cell inside an analyzer house. It suits clean streams where trace accuracy and a controlled cell temperature matter more than speed.\n Why does TDLAS need temperature and pressure compensation?\n The strength and width of an absorption line change with gas temperature and pressure. Without compensation, the same gas mixture would read differently every time the furnace load changes.\n Most TDLAS analyzer models accept live 4 to 20 mA inputs for both values. Fixed defaults are acceptable only when the process conditions are truly steady.\n How does dust affect the reading?\n Dust scatters light and lowers the overall transmission, but it does not absorb at one narrow line like the gas does. The analyzer normalises the absorption dip to the remaining light.\n Readings stay valid until transmission falls below the vendor limit. Beyond that point the unit raises a diagnostic alarm instead of reporting a false value.\n What is ammonia slip and why measure it?\n Ammonia slip is the unreacted NH3 that passes straight through an SCR catalyst bed. It wastes costly reagent and forms ammonium bisulphate that fouls the air heater downstream.\n A cross stack TDLAS analyzer reading lets the control system trim injection in real time. Plants usually aim to keep the slip at only a few ppm.\n How often should a TDLAS analyzer be calibrated?\n Line lock and stable absorption physics keep TDLAS analyzer drift very low compared with many sensor types. Most sites simply do a periodic verification with a certified known gas or a flow through cell.\n Follow the vendor interval and your plant quality procedure. Log the transmission and line position at each check to spot slow changes early.\n Advertisement \n Related Articles\n Zirconia Oxygen Analyzer Working Principle "
+}

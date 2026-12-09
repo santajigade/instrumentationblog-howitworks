@@ -1,0 +1,101 @@
+{
+ "id": 20217,
+ "slug": "motor-thermistor-protection-ptc-relay",
+ "mode": "elementor",
+ "title": "Motor Thermistor Protection: 6 Vital Checks for Safe Motors",
+ "focus": "motor thermistor protection",
+ "queries": [
+  "motor protection relay",
+  "motor protection relay setting calculation excel"
+ ],
+ "h2s": [
+  {
+   "text": "What Is Motor Thermistor Protection?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How PTC Sensors Behave Around the Trip Point",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Motor Thermistor Protection Relay Trip and Reset Values",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Choosing the Sensor Response Temperature",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Wiring Motor Thermistor Protection",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Loop Resistance Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Thermistor Loop Resistance Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Six Sensors on One Relay",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Thermistor Inputs on VFDs",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Motor Thermistor Protection vs Overload Relay",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "6 Vital Checks for Testing Motor Thermistor Protection",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Troubleshooting Common Problems",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "ABB Thermistor Relay Data Sheet",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "SIRIUS Thermistor Relay Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Motor Thermistor Protection FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Motors & Drives\n Motor Thermistor Protection: 6 Vital Checks for Safe Motors\n A current based overload relay only guesses how hot a motor is, and it can be fooled by blocked cooling, high ambient or slow running on a drive. Tiny PTC sensors buried in the windings measure the real temperature and trip the motor before the insulation is damaged.\n PTC Sensors \r\n DIN 44081 \r\n Trip and Reset \r\n VFD Inputs \r\n Testing \r\n Thermal overload relays model heat from current, but they cannot see a choked fan cowl or a hot pump room. PTC thermistors in the windings close that gap by reacting to the actual winding temperature.\n Hello everyone, today we are going to learn how motor thermistor protection works, from PTC sensors in the windings and relay trip values to wiring, drive inputs and field tests.\r\n Quick Answer\n How Does Motor Thermistor Protection Work?\n Motor thermistor protection uses PTC thermistors embedded in the stator windings, monitored by a relay that trips the motor when the winding reaches its rated temperature limit.\n A PTC sensor keeps a low, steady resistance until it nears its nominal response temperature (TNF), then its resistance rises very sharply. The sensors of all three phases are wired in series to the relay, so one hot sensor raises the loop resistance and opens the contactor coil circuit. Single sensors follow DIN 44081 and triple sets DIN 44082.\n What Is Motor Thermistor Protection?\n Motor thermistor protection is a direct temperature protection scheme in which PTC thermistors embedded in the stator windings are monitored by a relay that trips the motor when the winding reaches its rated limit. Unlike a thermal overload relay , it measures heat where it is produced instead of estimating it from current.\n A PTC thermistor has a low, fairly steady resistance until it nears its nominal response temperature, after which resistance rises very sharply. The basic physics of these sensors is covered in NTC and PTC thermistor working , and that steep rise is what makes a simple relay enough to read them.\n Typical connection of PTC sensors in series to a thermistor protection relay \r\n The diagram shows the usual arrangement, with the sensors from all three phases wired in series to two relay terminals and the output contact placed in the contactor coil circuit. When any one sensor gets hot, the loop resistance jumps and the relay opens its contact.\n Advertisement \n How PTC Sensors Behave Around the Trip Point\n Single PTC sensors for motors follow DIN 44081, and triple sensors, three in one moulded set for a 3 phase winding, follow DIN 44082. The standard defines the resistance at fixed points around the nominal response temperature, often written as TNF.\n Temperature Point\n Single Sensor, DIN 44081\n Triple Sensor, DIN 44082\n TNF minus 20 K\n 250 \u03a9 or less\n 750 \u03a9 or less\n TNF minus 5 K\n 550 \u03a9 or less\n 1650 \u03a9 or less\n TNF plus 5 K\n 1330 \u03a9 or more\n 3990 \u03a9 or more\n TNF plus 15 K\n 4000 \u03a9 or more\n 12000 \u03a9 or more\n Within about 10 K the resistance of a triple set climbs from below 1650 \u03a9 to above 3990 \u03a9. A relay that trips near 3 to 4 k\u03a9 and resets near 1.5 to 2 k\u03a9 therefore acts almost exactly at the rated sensor temperature.\n Do You Know?\n A PTC motor sensor is not a measuring element like an RTD, it behaves like a temperature switch. You can tell that a winding passed its limit, but not by how many degrees.\n Motor Thermistor Protection Relay Trip and Reset Values\n 3300 \u03a9 Typical trip level \n 1650 \u03a9 Typical reset level \n 15 \u03a9 Short circuit detection \n 1.5 k\u03a9 Maximum total cold loop \n Electrical Engineering Portal gives typical IEC control unit values of 3300 \u03a9 plus or minus 100 \u03a9 for trip and 1650 \u03a9 plus or minus 100 \u03a9 for reset, with short circuit detection at 15 \u03a9 or less. Control units of this kind are covered by IEC 60947 8, while IEC 60034 11 deals with built in thermal protection of the motor.\n The ABB CM MSE data sheet lists a trip band of 2.7 to 3.7 k\u03a9 and a reset band of 1.7 to 2.3 k\u03a9. It also limits the total resistance of the series sensors to 1.5 k\u03a9 in the cold state.\n Relays with short circuit detection also trip if the sensor leads are shorted, which would otherwise hide a hot winding forever. Most units latch after a trip and need a manual reset, similar to other protective relays , so an operator must investigate before restarting.\n Quick Tip\n Always choose a relay with short circuit and open circuit monitoring for motors in critical service. A pinched sensor cable that shorts during maintenance is far more common than most engineers expect.\n Choosing the Sensor Response Temperature\n In motor thermistor protection, the nominal response temperature is matched to the insulation class of the winding, explained in motor insulation classes . Electrical Engineering Portal lists trip sensors at 130 \u00b0C for Class B, 150 \u00b0C for Class F and 175 \u00b0C for Class H motors.\n Trip Group\n Sensors at the class limit, wired to the trip relay.\n Best for: every protected motor\n Trip \n Alarm Group\n Sensors 5 to 10 \u00b0C lower for early warning.\n Best for: large or critical motors\n Alarm \n Bearing Sensors\n Separate PTC or RTD in the bearing housings.\n Best for: pumps and fans with heavy belts\n Bearings \n Large motors often carry two sensor sets, an alarm group 5 or 10 \u00b0C below the trip group, as the same source explains. The alarm gives the control room time to reduce load before the trip group stops the drive.\n Wiring Motor Thermistor Protection\n 1\n Identify Leads\n Find the sensor leads in the terminal box, usually marked TP or PTC.\n 2\n Series Connection\n Join all trip sensors in one series loop, keep alarm sensors separate.\n 3\n Separate Cable\n Run a dedicated twisted cable, away from motor power cores.\n 4\n Relay Terminals\n Land the loop on the relay sensor terminals, often T1 and T2.\n 5\n Contactor Interlock\n Place the relay output contact in series with the contactor coil.\n 6\n Reset and Indication\n Wire the reset button and a trip lamp or DCS input.\n The ABB data sheet allows sensor cable runs of up to 2 \u00d7 400 m at 2.5 mm\u00b2 and 2 \u00d7 100 m at 0.75 mm\u00b2. Keep the sensor cable apart from power cores, and use shielded twisted pair cable near drives, since induced voltage can cause nuisance trips.\n In a motor control centre , the thermistor relay normally sits in the starter module next to the overload relay. Its auxiliary contact is also wired back to the PLC or DCS so the trip reason is clear.\n Loop Resistance Formula\n Before commissioning, check that the cold resistance of the whole loop stays below the limit of the relay. The loop includes every sensor in series plus the go and return resistance of the cable.\n R loop = n \u00d7 R sensor + 2 \u00d7 L \u00d7 \u03c1 \u00f7 A \n\u03c1 for copper = 0.0178 \u03a9 mm\u00b2 per m\nExample: 3 sensors at 250 \u03a9 worst case cold value\nCable L = 100 m, A = 1.5 mm\u00b2\nCable part = 2 \u00d7 100 \u00d7 0.0178 \u00f7 1.5 = 2.37 \u03a9\n R loop = 750 + 2.37 = 752.37 \u03a9, below 1500 \u03a9 \r\n Thermistor Loop Resistance Calculator\n Cold Loop Resistance of PTC Sensors\n Number of sensors in series \n Cold resistance per sensor, \u03a9 \n Cable length one way, m \n Cable cross section, mm\u00b2 \n Calculate \r\n Result\n Loop resistance 752.37 ohm, within the 1500 ohm limit\n Advertisement \n Second Worked Example: Six Sensors on One Relay\n Electrical Engineering Portal notes that up to six sensors may be connected in series if the total resistance at ambient stays at or below 1.5 k\u03a9. Using the worst case DIN figure of 250 \u03a9 each gives 6 \u00d7 250 = 1500 \u03a9 before adding any cable, which leaves no margin.\n In practice a new sensor at 25 \u00b0C reads far below its worst case value, often around 100 \u03a9 or less, which gives about 600 \u03a9 for six sensors. Measure the real cold value and enter it in the calculator, and use two relays if the loop is still close to the limit.\n Thermistor Inputs on VFDs\n Most modern drives accept a PTC loop directly on an analog or dedicated input and can be set to warn or trip, as part of VFD parameter configuration . This makes motor thermistor protection very useful, because a self cooled motor running at low speed loses fan airflow while current stays near normal.\n Drive output voltage pulses can couple noise into sensor leads, and the sensor circuit must be safely isolated from the windings. Check the drive manual for its insulation requirements, and see VFD overload trip causes for other heat related trips.\n Quick Tip\n When a drive input is used, test the trip by heating one sensor or by inserting a resistor of about 4 k\u03a9 in the loop. Never assume the parameter is active just because the wiring is in place.\n Motor Thermistor Protection vs Overload Relay\n Motor Thermistor Protection\n Measures actual winding temperature.\n Detects blocked cooling, high ambient and dirty fins.\n Protects at low speed on a VFD.\n Handles frequent starts and heavy duty cycles.\n Simple, robust relay with fail safe logic.\n Its Limitations\n Slow for locked rotor on rotor critical motors.\n Cannot be added easily to an existing motor.\n Gives a trip only, not a temperature value.\n Sensor failure inside the winding needs a rewind to fix.\n The best practice is to use both, an overload relay or motor protection relay for fast current faults and motor thermistor protection for slow overheating. On large motors, RTDs in the windings give an actual temperature trend instead, as explained in how an RTD works .\n Myth: Thermistor relays make overload relays unnecessary.\n Fact: A locked rotor can overheat the rotor before stator sensors respond, so current protection is still needed.\n Myth: PTC and NTC sensors are interchangeable.\n Fact: A motor relay expects a PTC rising curve, an NTC would never trip it.\n Myth: You can megger the sensor leads like windings.\n Fact: High test voltage can destroy PTC sensors, so use a low voltage ohmmeter only.\n Myth: A reading of zero ohms means a cold motor.\n Fact: Zero ohms usually means a shorted loop, which hides any overheating.\n Advertisement \n 6 Vital Checks for Testing Motor Thermistor Protection\n Measure loop resistance cold with a low voltage multimeter.\n Confirm the reading is below 1.5 k\u03a9 and above the short circuit level.\n Check insulation of the loop to earth at low voltage only.\n Simulate a trip with a resistor of about 4 k\u03a9.\n Short the loop and confirm short circuit detection operates.\n Verify the reset and the trip signal to PLC or DCS.\n Record the cold loop resistance at commissioning, since a later change shows sensor or cable damage. Never connect an insulation tester across the sensor pair, and disconnect the relay before testing the windings.\n Do You Know?\n The sensors used for motor thermistor protection are placed in the winding overhang during manufacture or rewinding. They cannot be added to a finished winding, so specify them when ordering the motor.\n Troubleshooting Common Problems\n Repeated nuisance trips of motor thermistor protection with a cold motor usually point to induced voltage or a loose terminal, while a trip with a genuinely hot motor points to cooling, load or supply problems. Check fan cowl blockage, dust on fins, voltage unbalance and the number of starts per hour.\n A loop reading of several kilohms on a cold motor means an open sensor or a broken lead inside the winding. Plan a rewind and meanwhile protect the motor with careful overload settings based on the motor full load current .\n ABB Thermistor Relay Data Sheet\n PDF\n Thermistor Motor Protection Relay CM MSE Data Sheet\n ABB data sheet with trip, reset and wiring limits\n SIRIUS Thermistor Relay Video\n Motor Thermistor Protection FAQ\n What is motor thermistor protection?\n It is a scheme in which PTC sensors inside the stator windings are monitored by a dedicated relay. The relay trips the motor when the winding reaches its rated temperature.\n Because it measures real winding heat, it catches problems that current based relays miss. Blocked cooling, high ambient and slow running on a drive are typical examples.\n What resistance does a thermistor relay trip at?\n Typical IEC control units trip near 3300 ohms and reset near 1650 ohms. The ABB CM MSE data sheet lists a trip band of 2.7 to 3.7 kilohms.\n Many relays also trip below about 15 ohms to detect a shorted loop. Always check the exact trip, reset and short circuit values in the data sheet of your own relay model.\n How many PTC sensors can be connected in series?\n Up to six sensors are commonly allowed, provided the total cold resistance stays within the limit of the relay. That limit is usually 1.5 kilohms for the whole loop.\n Measure the actual cold resistance and add the cable resistance before deciding. If the remaining margin is small, split the sensors between two separate relays instead.\n What is the difference between DIN 44081 and 44082?\n DIN 44081 covers single PTC sensors for motor protection. DIN 44082 covers triple sensors, three sensors moulded in series for the three phases of a winding.\n Both define resistance at fixed points around the nominal response temperature, such as 5 K and 15 K above it. A triple set has three times the single sensor values at each of these points.\n Can a VFD read the motor thermistor directly?\n Yes, most modern drives have an input that accepts a PTC loop and can be set to warn or trip. It must be enabled correctly in the drive parameters.\n Check the insulation level that the drive manual requires for the sensor circuit. Then test the function by inserting a resistor of about 4 kilohms in the loop.\n Why should I not megger thermistor leads?\n PTC sensors are rated for only a few volts, and a 500 or 1000 volt test can destroy them. A damaged sensor is buried in the winding and is very hard to replace.\n Use a low voltage multimeter on the sensor loop instead. Disconnect the relay and short the sensor leads to earth before testing winding insulation.\n Do I still need an overload relay with thermistors?\n Yes, because thermistors respond slowly to a locked rotor or a sudden short overload. Some large motors also have a rotor that overheats long before the stator sensors notice.\n Use the overload relay for fast current faults and the thermistor relay for slow heating. Together with motor thermistor protection, they give complete thermal cover for every operating condition of the motor.\n Advertisement \n Related Articles\n Thermal Overload Relay Explained \n NTC and PTC Thermistor Working \n Motor Insulation Classes \n Motor Protection Relay Types \n VFD Parameter Configuration \n External References\n Thermistor Motor Protection Relays CM MSE, ABB \n Practical Tips for Thermistor Motor Protection, Electrical Engineering Portal \n Thermistor, Wikipedia \n What We Learn Today\n Motor thermistor protection uses PTC sensors in the windings whose resistance rises sharply near the rated temperature, so a simple relay can trip the motor.\n Typical relays trip near 3300 \u03a9, reset near 1650 \u03a9 and detect shorts below 15 \u03a9, with a cold loop limit of 1.5 k\u03a9.\n Use thermistors together with an overload relay, since thermistors catch slow overheating while current relays handle locked rotor and fast faults.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n Author \u00b7 instrumentationblog.in \r\n Editorial Staff\n Instrumentation Blog\u2019s Editorial Staff are industry professionals and technical writers with a strong interest in industrial electrical systems. They specialize in simplifying complex technical concepts into clear, practical, and easy to understand insights. All articles written by the Editorial Staff are technically reviewed before publication.\n Technically reviewed on 12 October 2026 \n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

@@ -1,0 +1,98 @@
+{
+ "id": 19498,
+ "slug": "callendar-van-dusen-equation-rtd",
+ "mode": "elementor",
+ "title": "Callendar Van Dusen: 5 Smart Steps for Better RTD Accuracy",
+ "focus": "Callendar Van Dusen",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is the Callendar Van Dusen Equation?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "The Callendar Van Dusen Formula and IEC 60751 Coefficients",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Callendar Van Dusen Resistance Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example Below Zero",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Converting Resistance Back to Temperature",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Alpha, Delta and Beta: The Older Callendar Form",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Callendar Van Dusen Meets ITS 90",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "5 Smart Steps for Sensor Transmitter Matching",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "IEC 60751 Tolerance Classes and the Standard Curve",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Installation Factors That Still Matter",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Common Mistakes With RTD Coefficients",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Applications of Matched RTD Curves",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "TI Guide to RTD Measurements",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Sensor Transmitter Matching Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Callendar Van Dusen FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Temperature\n Callendar Van Dusen: 5 Smart Steps for Better RTD Accuracy\n A platinum RTD is not perfectly linear, and a straight line model quietly adds error as the temperature moves away from the ice point. The right equation with the right coefficients turns every ohm into a trustworthy temperature reading.\n IEC 60751 \r\n A, B, C Coefficients \r\n Sensor Matching \r\n Pt100 Curve \r\n ITS 90 \r\n Every Pt100 transmitter in your plant converts ohms to degrees with a polynomial, whether you see it or not. Knowing that equation, and feeding it coefficients from a real calibration, can cut the measurement error by more than half.\n Hello everyone, today we are going to learn the Callendar Van Dusen equation for platinum RTDs, its IEC 60751 coefficients, how to calculate resistance by hand and how sensor transmitter matching improves accuracy.\r\n Quick Answer\n What Is the Callendar Van Dusen Equation for RTD?\n The Callendar Van Dusen equation is the polynomial that relates platinum RTD resistance to temperature using constants A, B and C, and it is the model behind the standard Pt100 table in IEC 60751.\n R(T) = R0 (1 + A\u00b7T + B\u00b7T\u00b2) for 0 \u00b0C and above, with A = 0.0039083 and B = \u22120.0000005775. Below 0 \u00b0C a C term is added.\n Example: Pt100 at 150 \u00b0C gives R = 100 \u00d7 1.573251 = 157.33 \u03a9.\n What Is the Callendar Van Dusen Equation?\n The Callendar Van Dusen equation is the polynomial that relates the resistance of a platinum resistance thermometer to its temperature, using three constants called A, B and C. It is the model behind the standard Pt100 table and behind the linearisation inside almost every temperature transmitter used with RTDs.\n A platinum element changes resistance smoothly with temperature, as explained in what is an RTD and how it works . The change is close to linear, yet a small curvature grows large over a wide span, so a straight line is not good enough for accurate work.\n Image credit: Endress Hauser . Image courtesy of Endress Hauser, shown here for educational reference. \r\n Hugh Longbourne Callendar proposed the quadratic form in the late nineteenth century while studying platinum thermometers. Later, M. S. Van Dusen added a fourth order term that corrects the curve below 0 \u00b0C, which gave the equation its two part name.\n Do You Know?\n The famous alpha of a Pt100, 0.00385 per \u00b0C, is simply A plus 100 times B from the equation. With the IEC 60751 values this works out to 0.0038506 per \u00b0C.\n Advertisement \n The Callendar Van Dusen Formula and IEC 60751 Coefficients\n The equation has two forms that share the same A and B constants. Above 0 \u00b0C the C term is zero and the curve is a simple quadratic, while below 0 \u00b0C an extra term bends the curve to match real platinum behaviour.\n For 0 \u00b0C to 850 \u00b0C: R(T) = R0 \u00d7 (1 + A\u00b7T + B\u00b7T\u00b2) \n For minus 200 \u00b0C to 0 \u00b0C: R(T) = R0 \u00d7 (1 + A\u00b7T + B\u00b7T\u00b2 + C\u00b7(T minus 100)\u00b7T\u00b3) \nIEC 60751 values for industrial platinum:\nA = 0.0039083 per \u00b0C\nB = minus 0.0000005775 per \u00b0C\u00b2\nC = minus 0.000000000004183 per \u00b0C\u2074\nExample, Pt100 at 150 \u00b0C:\nA\u00b7T = 0.0039083 \u00d7 150 = 0.586245\nB\u00b7T\u00b2 = minus 0.0000005775 \u00d7 22500 = minus 0.012994\n1 + 0.586245 minus 0.012994 = 1.573251\n R(150) = 100 \u00d7 1.573251 = 157.33 \u03a9 \r\n R0 is the resistance at 0 \u00b0C, which is 100 \u03a9 for a Pt100 and 1000 \u03a9 for a Pt1000, as compared in Pt100 vs Pt1000 differences . The coefficients stay the same for both, because they describe the platinum and not the element size. Plug your own figures into this free calculator to check the result.\n Texas Instruments, in its application note A Basic Guide to RTD Measurements, lists exactly these IEC 60751 values. The same note warns that a straight line fit across the full range can be wrong by more than 16 \u03a9, which is why linearisation matters.\n 0.0039083 A coefficient per \u00b0C \n minus 0.0000005775 B coefficient per \u00b0C\u00b2 \n 0.00385 Standard alpha, Pt100 \n minus 200 to 850 \u00b0C Range of IEC 60751 \n Callendar Van Dusen Resistance Calculator\n Enter R0, the temperature and the three coefficients from your sensor certificate. Enter B and C as positive magnitudes, because the calculator applies their negative sign for you.\n Pt RTD Resistance From Temperature\n R0 at 0 \u00b0C, \u03a9 \n Temperature T, \u00b0C \n A \u00d7 1000 \n B magnitude \u00d7 10 million \n C magnitude \u00d7 10 to the 12 \n 850){o.innerText='Please enter a temperature between minus 200 and 850 \u00b0C';}else{var A=a/1000,B=-b/1e7,C=-c/1e12;var k=1+A*t+B*t*t;var s=A+2*B*t;if(t Calculate \r\n Result\n R = 157.33 \u03a9, R/R0 = 1.57325, slope 0.3735 \u03a9 per \u00b0C\n The slope tells you how many ohms the sensor changes per degree at that point. It falls slowly as temperature rises, which is the nonlinearity that the equation captures and that a RTD resistance to temperature calculator must also handle in reverse.\n Second Worked Example Below Zero\n Take the same Pt100 at minus 100 \u00b0C, where the C term now applies. First, A\u00b7T = 0.0039083 \u00d7 (minus 100) = minus 0.39083, and B\u00b7T\u00b2 = minus 0.0000005775 \u00d7 10000 = minus 0.005775.\n Next, C\u00b7(T minus 100)\u00b7T\u00b3 = minus 0.000000000004183 \u00d7 (minus 200) \u00d7 (minus 1000000) = minus 0.000837. Adding everything gives 1 minus 0.39083 minus 0.005775 minus 0.000837 = 0.602558, so R = 60.26 \u03a9, which matches the standard Pt100 table.\n Quick Tip\n When you check a transmitter with a decade box, set the box to the table value from the Callendar Van Dusen curve, not a value from a straight line. At minus 100 \u00b0C the straight line answer with alpha 0.00385 is 61.50 \u03a9, which looks like a 3 \u00b0C fault.\n Advertisement \n Converting Resistance Back to Temperature\n Transmitters must solve the equation in reverse, because they measure ohms and report degrees. Above 0 \u00b0C the quadratic has a direct solution, T = (minus A + \u221a(A\u00b2 minus 4\u00b7B\u00b7(1 minus R/R0))) \u00f7 (2\u00b7B).\n Below 0 \u00b0C the fourth order term has no neat closed form, so firmware uses a lookup table, a fitted polynomial or a few Newton iterations. Your Pt100 RTD calibration guide values should agree with any of these methods to within a few millikelvin.\n Alpha, Delta and Beta: The Older Callendar Form\n Some transmitters, including several Emerson models, ask for alpha, delta and beta instead of A, B and C. The two sets are exactly equivalent and can be converted with three short formulas.\n A = \u03b1 \u00d7 (1 + \u03b4 \u00f7 100) \n B = minus \u03b1 \u00d7 \u03b4 \u00f7 10000 \n C = minus \u03b1 \u00d7 \u03b2 \u00f7 100000000 \nIEC 60751 platinum: \u03b1 = 0.00385055, \u03b4 = 1.4999, \u03b2 = 0.10863\nA = 0.00385055 \u00d7 1.014999 = 0.0039083\nB = minus 0.00385055 \u00d7 1.4999 \u00f7 10000 = minus 0.0000005775\r\n Alpha is the average slope between 0 \u00b0C and 100 \u00b0C divided by R0, delta describes the curvature above zero and beta the extra bend below zero. Beta is zero when the sensor is used only above 0 \u00b0C.\n Myth: All Pt100 sensors follow the exact standard curve.\n Fact: Each sensor deviates slightly, and the tolerance class only limits how far it can drift from the IEC 60751 curve.\n Myth: A higher accuracy transmitter fixes sensor error.\n Fact: The transmitter cannot know the real curve of the sensor unless you load its own coefficients.\n Myth: The C term matters at every temperature.\n Fact: C is used only below 0 \u00b0C, so it has no effect on a sensor that always runs hot.\n Myth: Callendar Van Dusen defines the ITS 90 scale.\n Fact: ITS 90 uses separate reference functions for standard platinum thermometers, not this industrial equation.\n Where Callendar Van Dusen Meets ITS 90\n The International Temperature Scale of 1990, ITS 90, defines temperature with fixed points and reference functions for standard platinum resistance thermometers. Earlier scales such as IPTS 68 used a modified form of the Callendar Van Dusen equation, but ITS 90 dropped it for primary work.\n Industrial sensors still use the IEC 60751 form because it is simple and accurate enough for process work. Laboratories accredited under ISO 17025 requirements calibrate against ITS 90 references and then fit custom Callendar Van Dusen coefficients to the results.\n Do You Know?\n A calibration certificate often states the fitted coefficients together with a residual error at each test point. Small residuals show that the three coefficient model describes that particular sensor well.\n 5 Smart Steps for Sensor Transmitter Matching\n Endress Hauser explains that a Pt100 class AA sensor with a high accuracy transmitter gives about \u00b10.4 \u00b0C at 150 \u00b0C. When the same sensor is matched to the transmitter with its own coefficients, the total drops to about \u00b10.18 \u00b0C.\n 1\n Calibrate the Sensor\n Test the RTD at three or more points in a bath or dry block.\n 2\n Fit the Coefficients\n Calculate R0, A, B and C from the measured points.\n 3\n Load the Transmitter\n Enter the values through HART, a handheld or the configuration tool.\n 4\n Verify the Loop\n Simulate or immerse at one point and compare readings.\n 5\n Record and Tag\n Link the sensor serial number to the transmitter tag.\n Endress Hauser also notes that at least three calibration points are needed to derive A, B and C, and that matching gives a more or less constant tolerance over the calibrated range. Use a stable dry block calibrator or liquid bath with a reference probe for those points.\n Loading the coefficients is part of normal temperature transmitter configuration and ranging . Most modern devices from Endress Hauser, Yokogawa, Emerson and ABB accept the values directly, often under a menu called sensor matching or CVD.\n Quick Tip\n Write the sensor serial number into the transmitter tag description after matching. When an RTD is replaced during a shutdown, that note warns the technician to reload new coefficients.\n Advertisement \n IEC 60751 Tolerance Classes and the Standard Curve\n IEC 60751 sets tolerance classes that limit how far a real sensor may stray from the standard Callendar Van Dusen curve. The allowed error grows with temperature, which creates the funnel shape that matching removes.\n Class\n Tolerance in \u00b0C\n Error at 150 \u00b0C\n AA\n \u00b1(0.1 + 0.0017 \u00d7 |t|)\n \u00b10.355 \u00b0C\n A\n \u00b1(0.15 + 0.002 \u00d7 |t|)\n \u00b10.45 \u00b0C\n B\n \u00b1(0.3 + 0.005 \u00d7 |t|)\n \u00b11.05 \u00b0C\n C\n \u00b1(0.6 + 0.01 \u00d7 |t|)\n \u00b12.1 \u00b0C\n Thin film elements usually meet class A or B, and wire wound elements can reach AA, as discussed in thin film RTD and its advantages . Matching a class B sensor can often beat an unmatched class AA sensor at much lower cost.\n Standard Curve\n Transmitter uses standard Callendar Van Dusen values.\n Best for: routine loops and interchangeable spares\n Simple \n Matched Coefficients\n Transmitter uses fitted values from the sensor certificate.\n Best for: custody, energy and quality loops\n Accurate \n Table or Spline\n Software uses many calibration points directly.\n Best for: laboratories and reference probes\n Highest \n Installation Factors That Still Matter\n Callendar Van Dusen coefficients only correct the sensor curve, so wiring errors remain. Lead resistance must be cancelled with 3 wire or 4 wire connections, explained in 2 wire, 3 wire and 4 wire RTD , and terminals should be clean and tight.\n Immersion depth, stem conduction and self heating also add error that no equation can remove. A summary of these effects is given in temperature measurement errors , and good thermowell design reduces most of them.\n Advantages of Using Callendar Van Dusen Coefficients\n Matches the real curve of platinum closely.\n Built into almost every RTD transmitter.\n Custom values cut sensor error by more than half.\n Simple to calculate by hand or in a PLC.\n Limitations\n Matched values are valid only for that one sensor.\n Needs a calibration with at least three points.\n Does not correct wiring, immersion or drift errors.\n Below 0 \u00b0C the reverse calculation needs iteration.\n Common Mistakes With RTD Coefficients\n Confirm R0 is 100 \u03a9 or 1000 \u03a9 before entering coefficients.\n Check the sign of B and C, both are negative for platinum.\n Do not mix A, B, C with alpha, delta, beta fields.\n Match the decimal scaling the transmitter menu expects.\n Reload values whenever the sensor is replaced.\n Verify one point after loading the coefficients.\n Keep the calibration certificate with the loop file.\n A wrong exponent is the most frequent error, because a B value entered a thousand times too large produces a reading that drifts badly at high temperature. The same care applies when you calibrate a temperature transmitter and compare it with a reference.\n Applications of Matched RTD Curves\n Pharma Sterilisers\n Autoclave and SIP loops need tight error at 121 \u00b0C.\n Energy Metering\n Heat meters subtract two temperatures, so matched pairs matter.\n Custody Transfer\n Oil volume correction depends on accurate product temperature.\n Calibration Labs\n Reference probes use custom coefficients from accredited labs.\n Food Pasteurisers\n Hold tube temperature is a legal record.\n For general guidance on where RTDs suit better than thermocouples, see thermocouple vs RTD . In each of the above uses, the equation is the bridge between a certified sensor and a trusted reading.\n TI Guide to RTD Measurements\n PDF\n A Basic Guide to RTD Measurements\n Texas Instruments application note SBAA275 covering RTD equations and wiring\n Sensor Transmitter Matching Video\n Callendar Van Dusen FAQ\n What is the Callendar Van Dusen equation?\n It is the polynomial that links the resistance of a platinum RTD to its temperature. It uses the ice point resistance R0 and three coefficients called A, B and C as constants.\n Above 0 \u00b0C only A and B are used, while below zero the extra C term is added. IEC 60751 gives standard values for every industrial Pt100 and Pt1000 sensor.\n What are the IEC 60751 coefficient values?\n A is 0.0039083 per \u00b0C and B is minus 0.0000005775 per \u00b0C squared. C is minus 0.000000000004183 per \u00b0C to the fourth power and applies only below zero.\n These three values generate the standard Pt100 table from minus 200 \u00b0C up to 850 degrees. Custom values from a calibration certificate replace them whenever sensor matching is used.\n Why is the C term used only below zero?\n Real platinum bends slightly more below 0 \u00b0C than a simple quadratic can follow. Van Dusen added the fourth order term in 1925 to correct that cold region of the curve.\n Above 0 \u00b0C the quadratic already fits within the tolerance needed for industrial work. Setting C to zero there also keeps the reverse calculation simple for transmitter firmware.\n What is sensor transmitter matching?\n It means loading the measured coefficients of one specific RTD into its own transmitter. The transmitter then uses the real curve of that sensor instead of the standard one.\n Endress Hauser reports that this can improve total accuracy at 150 \u00b0C from about \u00b10.4 \u00b0C to about \u00b10.18 degrees. The sensor and transmitter must then stay together as a documented pair.\n How many calibration points are needed for Callendar Van Dusen fitting?\n At least three points are needed to fit R0, A and B above zero. A fourth point below 0 \u00b0C is added when the C coefficient must also be found from the data.\n Choose points that cover the real operating range of the loop rather than the full sensor range. Extra points improve confidence and reveal the residual error of the fit.\n How do alpha, delta and beta relate to A, B and C?\n They are an older way of writing exactly the same equation with different constants. A equals alpha times one plus delta over 100, and B equals minus alpha times delta over 10000.\n C equals minus alpha times beta divided by one hundred million. Use whichever set your transmitter menu asks for, but never mix the two sets in one device.\n Does the equation correct lead wire error?\n No, it only describes how the platinum element itself behaves with temperature. Lead resistance, poor immersion, stem conduction and self heating must be handled separately in the installation.\n Use 3 wire or 4 wire connections and a correct immersion depth for good results. Then the fitted coefficients can deliver their full accuracy benefit in the loop.\n Advertisement \n Related Articles\n What Is RTD and How It Works \n RTD Pt100 vs Pt1000 Differences \n Pt100 RTD Calibration Guide \n RTD Resistance to Temperature Calculator \n Temperature Transmitter Configuration and Ranging \n External References\n A"
+}

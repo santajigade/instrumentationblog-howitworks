@@ -1,0 +1,73 @@
+{
+ "id": 18533,
+ "slug": "lightning-protection-system-rolling-sphere",
+ "mode": "elementor",
+ "title": "Lightning Protection System: 4 Smart Rolling Sphere Rules",
+ "focus": "lightning protection system",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is a Lightning Protection System?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How the Rolling Sphere Method Works",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "4 Smart Rolling Sphere Rules by Protection Level",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Protected Zone Formula With Example",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Down Conductors and Earthing",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Air Terminal Types",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Rolling Sphere Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "UL Lightning Protection Guide PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Rolling Sphere Design Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Lightning Protection System FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Electrical Design & Calculations\n Lightning Protection System: 4 Smart Rolling Sphere Rules\n A single strike can carry tens of kiloamperes, so the path it takes to earth must be planned long before the storm arrives.\n IEC 62305 \r\n Rolling Sphere \r\n Air Terminals \r\n Down Conductors \r\n An external lightning protection system intercepts a strike, carries the current safely down the building and spreads it into the soil. The rolling sphere method decides exactly where air terminals are needed.\n Hello everyone, today we are going to learn how a lightning protection system is designed with the rolling sphere method, what the IEC 62305 protection levels mean and how to calculate the protected zone of an air terminal.\r\n Quick Answer\n What Is the Rolling Sphere Method in Lightning Protection?\n The lightning protection system rolling sphere method rolls an imaginary sphere over the building, and every point it touches needs an air terminal or conductor. A smaller sphere gives stricter protection. For a fast answer with your own values, the rolling sphere calculator does the math for you.\n IEC 62305 LPL\n Sphere radius\n Mesh size\n Down conductor spacing\n I\n 20 m\n 5 m \u00d7 5 m\n 10 m\n II\n 30 m\n 10 m \u00d7 10 m\n 10 m\n III\n 45 m\n 15 m \u00d7 15 m\n 15 m\n IV\n 60 m\n 20 m \u00d7 20 m\n 20 m\n Pick the level by risk assessment.\n What Is a Lightning Protection System?\n A lightning protection system, often shortened to LPS, is a planned network of air terminals, down conductors and earth electrodes that gives a strike a safe, low impedance path to ground. It works together with surge protection devices that protect the equipment inside the building.\n IEC 62305 splits the job into an external part, which intercepts and conducts the strike, and an internal part, which prevents dangerous sparking and surges. This article focuses on the external design.\n Image credit: Cat Van Loi \r\n The three external parts are the air termination, the down conductors and the earth termination. Each must be sized and spaced according to the chosen lightning protection level.\n A poor design can be worse than none, because side flashes jump from the conductor into nearby metal or wiring. Correct spacing and bonding prevent this.\n Advertisement\n How the Rolling Sphere Method Works\n Imagine a giant ball rolled over and around the building in every direction. Any point the sphere touches can receive a direct strike, so it needs an air terminal or conductor.\n The sphere radius equals the striking distance of the downward leader for a given minimum current. A smaller sphere reaches into more corners and gives stricter protection.\n Leader Descends Stepped leader approaches the ground\n Striking Distance Final jump occurs within radius R\n Sphere Touch Points Exposed points are identified\n Air Terminals Rods, wires or mesh placed at touch points\n Safe Discharge Current flows down to earth electrodes\n Axis Electricals notes that Class I uses the smallest sphere and gives the highest protection. The radius grows through Classes II, III and IV.\n 4 Smart Rolling Sphere Rules by Protection Level\n LPL\n Sphere Radius\n Mesh Size\n Down Conductor Spacing\n I\n 20 m\n 5 m \u00d7 5 m\n 10 m\n II\n 30 m\n 10 m \u00d7 10 m\n 10 m\n III\n 45 m\n 15 m \u00d7 15 m\n 15 m\n IV\n 60 m\n 20 m \u00d7 20 m\n 20 m\n 1\n Pick the Level\n Use the IEC 62305 risk assessment to select LPL I to IV.\n 2\n Roll the Sphere\n Check roofs, corners and parapets for touch points.\n 3\n Fill Gaps With Mesh\n Flat roofs use a mesh sized for the level.\n 4\n Space Down Conductors\n Follow the spacing and keep routes short and straight.\n Hospitals, fuel storage and control rooms usually need LPL I or II. Ordinary buildings often fall into LPL III or IV after the risk assessment.\n For hazardous plants, the lightning protection system must also respect hazardous area zones , since a spark inside a zone is itself a hazard.\n Protected Zone Formula With Example\n d = \u221a(h \u00d7 (2R minus h)) \n Protected radius at height hx = \u221a(h(2R minus h)) minus \u221a(hx(2R minus hx)) \nh = air terminal height, R = sphere radius, hx = height of the object to protect\nWorked example, LPL III:\nR = 45 m, rod height h = 10 m, object height hx = 3 m\n\u221a(10 \u00d7 80) = 28.3 m, \u221a(3 \u00d7 87) = 16.2 m\n Protected radius \u2248 12.1 m around the rod at 3 m height \r\n The formula applies when the terminal is shorter than the sphere radius. Taller structures also need side protection, because the sphere can touch their walls.\n Always cross check with a scaled drawing or 3D software, especially on buildings with several roof levels.\n Advertisement\n Down Conductors and Earthing\n Down conductors split the current so no single path carries the whole strike. They join a ring or rod earth system, designed like any plant earthing system .\n IEC 62305 recommends a low earth resistance, commonly around 10 \u03a9, for the earth termination. Use the earthing resistance calculation guide to size rods and spacing.\n Bond all metal parts, pipes and cable trays to the LPS to avoid side flashes. Conductor sizes follow the same logic as the earth conductor size calculation .\n Air Terminal Types\n Vertical Rods\n Franklin rods placed at touch points and corners.\n Best for: towers, tanks and roof corners\n Common \n Catenary Wires\n Overhead wires strung between masts.\n Best for: substations and open storage yards\n Wide Area \n Roof Mesh\n Conductors laid in a grid on flat roofs.\n Best for: large industrial and commercial roofs\n Flat Roofs \n Natural Components\n Metal roofs and structural steel used as parts of the LPS.\n Best for: steel framed buildings\n Economical \n Early streamer emission rods are not recognised by IEC 62305. Designs based only on their claimed radius should be treated with caution.\n Advertisement\n Rolling Sphere Calculator\n Air Terminal Protected Radius\n Sphere radius R, m \n Air terminal height h, m \n Object height hx, m \n R||x>=h){o.innerText='Enter positive values with hx below h and h not above R';}else{var d=Math.sqrt(h*(2*R-h))-Math.sqrt(x*(2*R-x));o.innerText='Protected radius '+d.toFixed(1)+' m at '+x+' m height';}document.getElementById('lps-res').style.display='block';\">Calculate \r\n Result\n Protected radius 12.1 m at 3 m height\n Change R to 20 m to see how LPL I shrinks the protected area. More rods or a mesh then become necessary.\n Good Practice\n Risk assessment before design.\n Short, straight down conductors.\n Bonding of all nearby metalwork.\n Annual visual inspection and testing.\n Common Mistakes\n Too few down conductors.\n Sharp bends in conductors.\n Unbonded pipes and trays.\n Relying on unproven rod claims.\n UL Lightning Protection Guide PDF\n PDF\n Lightning Protection Marking and Application Guide\n UL guide covering components, installation and inspection\n Rolling Sphere Design Video\n Advertisement\n Lightning Protection System FAQ\n What is a lightning protection system?\n A network of air terminals, down conductors and earth electrodes that carries a strike safely to ground.\n What does the rolling sphere method do?\n It finds every point on a structure that a strike could reach.\n What sphere radius is used for LPL I?\n 20 m, the strictest level.\n What radius applies to LPL IV?\n 60 m.\n Why bond metal parts?\n To prevent side flashes between the conductor and nearby metal.\n Which standard applies?\n IEC 62305 parts 1 to 4.\n Does it protect electronics?\n Only partly, surge protection devices are also needed.\n Related Articles\n Surge Protector Types \n Earthing Resistance Calculation \n Earth Conductor Size Calculation \n TN, TT and IT Earthing Systems \n Earthing in Process Plants \n External References\n Lightning Protection Application Guide, UL \n Rolling Sphere Method, Axis Electricals \n Lightning Rod, Wikipedia \n What We Learn Today\n The rolling sphere shows every point a strike can reach.\n Sphere radius, mesh size and down conductor spacing depend on the LPL.\n Good earthing and bonding complete the protection.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}
