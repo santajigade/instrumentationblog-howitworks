@@ -1,0 +1,73 @@
+{
+ "id": 18677,
+ "slug": "pfc-circuit-boost-power-factor-correction",
+ "mode": "elementor",
+ "title": "PFC Circuit Explained: 3 Boost Modes for Cleaner Input Power",
+ "focus": "PFC circuit",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is a PFC Circuit?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How the Boost PFC Circuit Works",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "3 Boost PFC Circuit Modes",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Power Factor and Input Current Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Passive vs Active PFC",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Design Checklist",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Input Current Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Infineon PFC Design Guide PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How Boost PFC Works Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "PFC Circuit FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Power Electronics & Protection\n PFC Circuit Explained: 3 Boost Modes for Cleaner Input Power\n A plain rectifier and capacitor sip current in sharp spikes, and a boost stage can reshape that current into a clean sine wave.\n Boost Converter \r\n Power Factor \r\n THD \r\n IEC 61000 3 2 \r\n Most power supplies start with a bridge rectifier and a bulk capacitor, which draw current only near the voltage peaks. Power factor correction forces the input current to follow the voltage, cutting harmonics and wasted current.\n Hello everyone, today we are going to learn how a PFC circuit works, why a boost converter is the standard choice, how CCM, CRM and DCM modes compare, and how power factor affects input current.\r\n Quick Answer\n What Is a PFC Circuit in a Power Supply?\n A PFC circuit is a power factor correction stage after the input rectifier that shapes the input current into a sine wave in phase with the mains voltage. The common form is an active boost converter with a MOSFET, diode and inductor, holding the DC bus near 390 V to 400 V.\n PF = cos \u03c6 \u00f7 \u221a(1 + THD\u00b2) \n Example: 1200 W at 230 V draws 5.55 A with PFC (PF 0.99) against 8.2 A without (PF 0.67).\n What Is a PFC Circuit?\n A PFC circuit is a power factor correction stage placed after the input rectifier of a power supply that shapes the input current into a sine wave in phase with the mains voltage. The most common form is an active boost converter, which builds on the boost converter working principle .\n Without correction, a diode rectifier feeding a large capacitor draws narrow current pulses near each voltage peak. The power factor then falls to about 0.5 to 0.7 and harmonic distortion is very high.\n Image credit: All About Circuits \r\n All About Circuits notes that a boost PFC stage needs only a switch, usually a MOSFET, a diode and an inductor. The controller varies the duty cycle so the average inductor current follows the rectified sine voltage.\n The same power factor idea used in plants, explained in power factor, kW, kVA and kVAR , applies here, but the problem is distortion rather than phase shift.\n Advertisement\n How the Boost PFC Circuit Works\n Rectify Bridge produces a rectified sine\n Sense Controller reads input voltage and inductor current\n Switch MOSFET turns on and off at tens of kHz\n Shape Current Average current follows the voltage\n Regulate Bus Output held near 390 V to 400 V DC\n Because the boost output must stay above the peak input, the DC bus sits around 390 V to 400 V for universal input. A second converter then steps this down to the required output.\n The switch is driven by a gate driver , and fast recovery or silicon carbide diodes reduce losses at turn off. The switching device itself is covered in MOSFET working principle .\n 3 Boost PFC Circuit Modes\n CCM\n Continuous conduction, inductor current never reaches zero.\n Best for: above about 300 W, servers and industrial supplies\n High Power \n CRM or TCM\n Critical conduction, current falls to zero each cycle before the next pulse.\n Best for: below about 300 W, adapters and lighting\n Simple Control \n DCM\n Discontinuous conduction with fixed frequency.\n Best for: small supplies under 100 W\n Lowest Cost \n The Infineon design guide uses CCM for its 1200 W example because it keeps peak currents low. Lower ripple current means smaller input filters at high power.\n CRM designs switch at zero current, which removes diode reverse recovery loss. The price is variable frequency and higher peak currents.\n Power Factor and Input Current Formula\n PF = cos \u03c6 \u00f7 \u221a(1 + THD\u00b2) \n I input rms = P out \u00f7 (\u03b7 \u00d7 V rms \u00d7 PF) \nWith PFC: THD 10 percent, cos \u03c6 0.995\nPF = 0.995 \u00f7 1.005 = 0.990\n1200 W, \u03b7 0.95, 230 V: I = 5.55 A\nWithout PFC: THD 100 percent, cos \u03c6 0.95\nPF = 0.95 \u00f7 1.414 = 0.67, I = 8.2 A\n PFC cuts input current by about one third \r\n All About Circuits reports its example reaching a power factor just under 0.99 with about 10 percent THD. That is enough for IEC 61000 3 2 limits and 80 Plus efficiency programs.\n The link between distortion and wasted current is explained in THD calculation and power harmonics .\n Advertisement\n Passive vs Active PFC\n Feature\n Passive PFC\n Active PFC\n Parts\n Large 50 Hz inductor\n Switch, diode, small inductor, controller\n Power factor\n About 0.7 to 0.85\n 0.95 to 0.99\n Input range\n Often switch selected\n Universal 90 V to 264 V\n Size and weight\n Heavy\n Compact\n Cost\n Low\n Higher\n Passive correction still appears in low cost products, but an active PFC circuit dominates above 75 W. Regulations in many regions require it.\n A totem pole bridgeless PFC circuit removes the input bridge losses and reaches efficiencies near 99 percent with GaN or SiC switches.\n Design Checklist\n 1\n Pick the Mode\n CCM for high power, CRM for lower power.\n 2\n Size the Inductor\n Set ripple current, often 20 to 40 percent.\n 3\n Choose the Switch\n Voltage rating around 600 V to 650 V.\n 4\n Select the Diode\n Fast recovery or SiC for CCM.\n 5\n Bulk Capacitor\n Size for hold up time and ripple current.\n 6\n EMI Filter\n Meet conducted emission limits.\n Bulk capacitor ripple current and ESR decide its life, much like in any switching supply . A UPS input stage uses the same PFC circuit arrangement.\n Advertisement\n Input Current Calculator\n Power Factor and RMS Input Current\n Output power, W \n Efficiency, percent \n Input voltage, V rms \n Current THD, percent \n Displacement factor cos \u03c6 \n 1||v 1){o.innerText='Please enter valid positive values';}else{var pf=c/Math.sqrt(1+t*t);o.innerText='PF '+pf.toFixed(3)+', input current '+(P/(e*v*pf)).toFixed(2)+' A rms';}document.getElementById('pfc-res').style.display='block';\">Calculate \r\n Result\n PF 0.990, input current 5.55 A rms\n Set THD to 100 percent and cos \u03c6 to 0.95 to see a supply without correction. The extra current heats wiring and fills breaker capacity.\n Benefits\n Power factor near unity.\n Low input harmonics.\n Universal input voltage.\n Stable high voltage bus.\n Challenges\n Extra switching losses.\n EMI filtering needed.\n More components and cost.\n High voltage design care.\n Infineon PFC Design Guide PDF\n PDF\n PFC Boost Converter Design Guide, 1200 W Example\n Infineon application note on CCM boost design\n How Boost PFC Works Video\n Advertisement\n PFC Circuit FAQ\n What does a PFC circuit do?\n It shapes input current into a sine wave in phase with the mains voltage.\n Why use a boost converter?\n It draws current across the whole cycle and gives a stable DC bus.\n What is CCM?\n Continuous conduction mode, used at higher power.\n What PF can active PFC reach?\n About 0.95 to 0.99.\n What bus voltage is typical?\n Around 390 V to 400 V DC.\n Is passive PFC still used?\n Yes, in low cost and low power products.\n Which standard sets harmonic limits?\n IEC 61000 3 2 for equipment up to 16 A per phase.\n Related Articles\n Boost Converter Working Principle \n Power Factor Correction Explained \n Flyback Converter Working Principle \n Buck Converter Working Principle \n THD Calculation \n External References\n CCM Boost Design Guide, Infineon \n How the Boost Converter Improves Power Quality, All About Circuits \n Power Factor, Wikipedia \n What We Learn Today\n A boost PFC circuit shapes input current to follow the mains voltage.\n CCM suits high power and CRM suits lower power supplies.\n Higher PF cuts input current, harmonics and wiring losses.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

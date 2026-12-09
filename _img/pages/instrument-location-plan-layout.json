@@ -1,0 +1,100 @@
+{
+ "id": 20042,
+ "slug": "instrument-location-plan-layout",
+ "mode": "elementor",
+ "title": "Instrument Location Plan: 7 Smart Steps to Better Layouts",
+ "focus": "instrument location plan",
+ "queries": [
+  "instrument location plan"
+ ],
+ "h2s": [
+  {
+   "text": "What Is an Instrument Location Plan?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why an Instrument Location Plan Matters on Site",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Inputs Needed Before You Start",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "What an Instrument Location Plan Shows",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Coordinates, Elevations and Drawing Scale",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Placing Instruments for Access and Maintenance",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Junction Box Locations and Cable Routes",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "7 Smart Steps to Prepare an Instrument Location Plan",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Cable Length From Coordinates",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Instrument to JB Cable Length Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Links to Hook Up Drawings and the Cable Schedule",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Common Mistakes and Review Checks",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Tweed EL04 Installation Specification",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Instrument and JB Location Layout Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Instrument Location Plan FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 3,
+ "text": "Design\n Instrument Location Plan: 7 Smart Steps to Better Layouts\n A P&ID says what instruments a plant needs, but it never says where the installer should bolt each one. The location drawing turns tags into real positions, heights and cable paths that construction crews can build without guessing.\n Plot Plan Base \r\n Tag and Elevation \r\n JB Locations \r\n Cable Routes \r\n Access \r\n An instrument location plan places every field instrument on a scaled plan view with its tag, coordinates and elevation. It also shows junction boxes and cable routes, so it links the P&ID to the hook up drawings and the cable schedule.\n Hello everyone, today we are going to understand what an instrument location plan is, what information it carries, how designers prepare it and how it connects to hook up drawings and the cable schedule.\r\n Quick Answer\n What Is an Instrument Location Plan?\n An instrument location plan is a scaled plan view of a plant area that shows where each field instrument is installed, with its tag number, plant coordinates and elevation. It also shows junction boxes, air manifolds and main cable routes.\n Designers prepare it during detailed engineering from the P&ID, piping plans and isometrics, plot plan, instrument index and hook up drawings. Construction crews use it to fix stands and route cables, and maintenance teams use it later to find instruments quickly.\n What Is an Instrument Location Plan?\n An instrument location plan is a scaled plan view of a plant area that shows where each field instrument is installed, with its tag number, plant coordinates and elevation, along with junction boxes, air manifolds and main cable routes. It is prepared during detailed engineering from the piping and instrumentation diagram and the piping layout.\n The drawing is also called an instrument location layout or instrument location drawing. Construction teams use it to fix stands and route cables, while maintenance teams use it years later to find an instrument quickly.\n Image credit: Automation Forum . Drawing courtesy of Automation Forum, shown here for educational reference. \r\n An ISA Autoquiz, based on the ISA book Maintenance of Instruments and Systems, states that the drawing shows the location, elevation and tag number of each instrument. Specification numbers belong on instrument lists, and wiring details belong on conduit schedules or cabling diagrams.\n Advertisement \n Why an Instrument Location Plan Matters on Site\n A transmitter placed in the wrong spot can end up behind a pipe rack column, above a hot line or out of reach without scaffolding. Fixing such errors after piping is erected costs far more than moving a symbol on a drawing.\n The drawing also decides the length of every field cable, the size of the junction boxes and the number of cable tray runs. That makes it an input to the bill of materials, to cable tray fill calculation and to the construction schedule.\n Do You Know?\n ISA points out that the instrument location plan is mainly for new plant installation. It tells the installer exactly where each instrument goes and at what height, such as grade, a platform or a point on a process line.\n Inputs Needed Before You Start\n Automation Forum lists the reference documents used to prepare an instrument location plan. Collect the latest revision of each one before placing the first symbol.\n P&ID\n Gives the tags, line numbers and process connections.\n Piping Plans and Isometrics\n Confirm the real tapping points and nozzle orientation.\n Plot Plan and Equipment Layout\n Provides plant grid, coordinates and platform levels.\n Instrument Index and Data Sheets\n Give instrument type, size and mounting needs.\n Hook Up Drawings\n Show stand type, tubing and manifold arrangement.\n Loop Diagrams and Control Narratives\n Show which control system each device connects to.\n When a piping isometric moves a tapping point, the instrument location plan must follow it. The same tapping point affects impulse line routing, explained in impulse line installation slope , so both documents need checking together.\n What an Instrument Location Plan Shows\n Instrument tag number with symbol for each device.\n Plant coordinates, east and north, of the instrument stand.\n Elevation of the instrument, stand and process tap.\n Junction box tag, position and elevation.\n Instrument air manifold location and elevation.\n Main cable tray or trench routes with tags.\n Hook up drawing reference for each instrument.\n Notes on access, platforms and special supports.\n Automation Forum adds that the drawing may list the instrument type, measured variable, range or set point and the control system it connects to. On large projects these extra fields often move to the instrument index so the plan stays readable.\n Inline items, such as control valves, flow elements and magnetic flow meters , are shown at their pipe location with a tag only. Their exact position is fixed by the piping layout, not by the instrument designer.\n 1500 mm Transmitter height above grade, Tweed EL04 \n 300 mm Power to instrument cable gap, Tweed EL04 \n 2100 mm Head clearance over walkways, Tweed EL04 \n IP65 Minimum junction box rating, Tweed EL04 \n Advertisement \n Coordinates, Elevations and Drawing Scale\n Most plants use a plant grid of east and north coordinates referenced to a project datum, with plant north shown on every sheet. Many projects set finished grade at a notional elevation such as EL 100.000 so that no level in the plant becomes a negative number.\n Elevations on an instrument location plan usually refer to the centre of the instrument or the top of the stand base. State the convention in the general notes, because a 300 mm mistake on a platform level can put a gauge out of sight.\n Tweed Shire Council specification EL04 requires that all drawings be to scale. Seattle Public Utilities guidance suggests detailed site plans at 1 inch to 20 feet or larger where possible, which shows how much detail a crowded area needs.\n Quick Tip\n Show each instrument at its stand position, not at the tapping point, when the two differ. Add a small leader to the tap so the installer sees both locations clearly.\n Placing Instruments for Access and Maintenance\n Automation Forum advises placing the instrument on a stand as close as practicable to the tapping point, or where the operator needs it for reading and maintenance. The Tweed EL04 specification sets an optimum working height of 1500 mm above grade or walkway.\n The same specification says field instruments must be serviceable or replaceable without a ladder or scaffold, unless the owner approves otherwise. Dial thermometers and pressure gauges must be plainly visible and accessible from grade or a platform.\n Myth: Instruments go wherever the tap happens to be.\n Fact: The stand goes where people can reach and read it, close to the tap.\n Myth: The P&ID already shows the location.\n Fact: The P&ID is not to scale and shows no real position or height.\n Myth: Cable routes can be decided by the contractor.\n Fact: Routes affect tray sizes and lengths, so the designer must show them.\n Myth: Elevations are optional on plan drawings.\n Fact: ISA lists elevation as one of the three key items on the plan.\n Keep instruments out of walkways, vehicle routes and lifting zones, and avoid hot surfaces and vibration. Transmitter mounting advice from pressure transmitter installation best practices applies directly when you choose each stand position.\n Junction Box Locations and Cable Routes\n Junction boxes collect individual field cables and send multicore cables to the control room or marshalling cabinet . Place them at the centre of their instrument cluster, at an accessible height and away from drain points and steam leaks.\n Tweed EL04 asks for 316 stainless steel external junction boxes rated IP65 or better, with gland plates and terminal rails sized for 25 percent spare. It also separates power and instrument cables by at least 300 mm and keeps 2100 mm head clearance over floors and walkways.\n Separate intrinsically safe and non intrinsically safe cables, and analog from digital and power, as set out in shielded cable and twisted pair practice. In classified areas, check the zone boundaries in hazardous area classification before fixing each box.\n Do You Know?\n A single change of a junction box position can alter dozens of cable lengths in the cable schedule. That is why designers freeze JB locations early and revise them only with a formal change note.\n 7 Smart Steps to Prepare an Instrument Location Plan\n 1\n Collect Inputs\n Gather the latest P&ID, plot plan, piping plans and instrument index.\n 2\n Set the Base\n Use the plot plan with grid, plant north and platform levels as background.\n 3\n Place Instruments\n Locate each tag near its tap with access for reading and service.\n 4\n Add Elevations\n Write elevation for each instrument, stand and tapping point.\n 5\n Locate JBs and Manifolds\n Group instruments and position junction boxes and air manifolds.\n 6\n Route Cables\n Draw tray and trench routes from instruments to JBs and onward.\n 7\n Review and Issue\n Check clashes in the 3D model, take comments and issue for construction.\n Many EPC contractors produce these drawings in a 3D plant design tool linked to the instrument database, but the logic is the same on a 2D sheet. Clashes with cable trays, discussed in cable tray sagging , are easier to catch in the 3D review.\n Cable Length From Coordinates\n The instrument location plan gives coordinates and elevations, so a designer can estimate cable length to the junction box before the cable schedule is final. Cables follow trays at right angles, so the route length is the sum of the differences, not the straight line distance.\n Route = |\u0394E| + |\u0394N| + |\u0394EL| \n Cable length = Route \u00d7 (1 + Allowance \u00f7 100) \nInstrument at E 125.5, N 340.0, EL 104.2\nJB at E 110.0, N 352.0, EL 101.5\nRoute = 15.5 + 12.0 + 2.7 = 30.2 m\n Cable length = 30.2 \u00d7 1.15 = 34.7 m \r\n Instrument to JB Cable Length Calculator\n Field Cable Length From Plan Coordinates\n Instrument east, m \n Instrument north, m \n Instrument elevation, m \n JB east, m \n JB north, m \n JB elevation, m \n Allowance for loops and terminations, percent \n Calculate \r\n Result\n Route 30.2 m, cable length with allowance 34.7 m\n Use the result for early estimates only, and confirm the final value from the routed model. Long analog runs also need a check on loop resistance, as explained in analog input stability and cable length .\n Quick Tip\n Add the cable tray or trench tag at every change of direction on the plan. Installers then follow the route without guessing which tray level to use.\n Advertisement \n Links to Hook Up Drawings and the Cable Schedule\n Each instrument symbol carries the number of its hook up drawing, which shows the stand, tubing, valves and fittings. The cable schedule then takes the JB tag and route from the plan to list cable number, type, size and length.\n After installation, the instrument location plan supports the instrument loop checking procedure , because the commissioning team must find every device in the field. It is also updated to as built status and kept with the other instrumentation and control standards documents of the plant.\n Benefits of a Good Instrument Location Plan\n Installers know exact position and height.\n Cable lengths and tray loads can be estimated early.\n Access and maintenance problems are caught on paper.\n Maintenance teams find instruments quickly for years.\n Common Problems\n Out of date when piping moves taps.\n Crowded sheets become hard to read.\n Wrong elevation reference causes rework.\n Missing JB or tray tags slow down installation.\n Common Mistakes and Review Checks\n The most frequent error is placing an instrument from an old piping revision, so the tag sits on a pipe that has moved. The next is forgetting platform levels, which leaves gauges hidden above head height or inside handrails.\n Tweed EL04 also requires that as constructed changes be clouded on the drawing during construction and approved before handover. A disciplined as built update keeps the drawing useful for the life of the plant.\n Tweed EL04 Installation Specification\n PDF\n EL04 Installation of Electrical and Instrumentation Works\n Tweed Shire Council specification for instrument mounting, cabling and as built drawings\n Instrument and JB Location Layout Video\n Instrument Location Plan FAQ\n What is an instrument location plan?\n It is a scaled plan drawing that shows where each field instrument is installed in a plant area. Each symbol carries the tag number, coordinates and elevation.\n It also shows junction boxes, air manifolds and the main cable tray or trench routes. Installers during construction and maintenance teams later both rely on it to find devices in the field.\n Which documents are needed to prepare it?\n The main inputs are the P&ID, plot plan, piping plans and piping isometrics. The instrument index, data sheets and hook up drawings add type and mounting details.\n Loop diagrams and control narratives show which control system each device connects to. Always use the latest revision of every input document to avoid costly rework on site.\n What three items must every symbol show?\n An ISA Autoquiz lists location, elevation and tag number as the core content of each entry. Without these three items, an installer cannot place the instrument correctly in the field.\n Specification numbers are kept on instrument lists and installation details instead of this plan. Wiring details belong on conduit schedules, cable schedules and cabling diagrams.\n How high should field transmitters be mounted?\n The Tweed EL04 specification gives an optimum working height of 1500 mm above grade or walkway. It also asks that instruments be serviceable without a ladder or scaffold.\n Your own project specification may give a different figure, so follow it first. In every case, local gauges and indicators must be readable from grade or a fixed platform.\n Where should junction boxes be placed?\n Place them near the centre of their instrument group at an accessible height. Keep them away from drains, steam leaks, hot lines and vehicle routes.\n External boxes are usually stainless steel with at least IP65 protection, as Tweed EL04 requires. Leave about 25 percent spare terminals and gland space for future instruments in the area.\n How does the plan link to the cable schedule?\n The plan gives each instrument its junction box and its tray or trench route. The cable schedule uses that route to record cable number, size and length.\n Any change of JB position on the plan must therefore be carried into the schedule straight away. A formal change note keeps both documents consistent through every revision.\n When is the drawing updated to as built?\n It is updated during construction whenever an instrument or junction box is moved in the field. Changes are clouded and approved before handover to the plant owner.\n The final as built issue is then stored with the other plant records and drawings. Maintenance teams use that version for many years of troubleshooting and plant modifications.\n Advertisement \n Related Articles\n Piping and Instrumentation Diagram \n Marshalling Cabinet DCS Wiring \n Cable Tray Fill Calculation \n Hazardous Area Classification Zone \n Instrument Loop Checking Procedure \n External References\n EL04 Installation of Electrical and Instrumentation Works, Tweed Shire Council \n Instrument Location Layout, Automation Forum \n Piping and Instrumentation Diagram, Wikipedia \n What We Learn Today\n An instrument location plan places every field instrument on a scaled plan with its tag number, plant coordinates and elevation for installers and maintenance teams.\n It also shows junction boxes, air manifolds and cable routes, which feed the cable schedule, tray sizing and early cable length estimates.\n Good placement keeps instruments near their taps yet reachable from grade or platforms, ideally around 1500 mm high without ladders or scaffolds.\n Advertisement \n I hope "
+}

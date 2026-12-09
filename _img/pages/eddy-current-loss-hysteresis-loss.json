@@ -1,0 +1,73 @@
+{
+ "id": 18545,
+ "slug": "eddy-current-loss-hysteresis-loss",
+ "mode": "elementor",
+ "title": "Eddy Current Loss: 6 Simple Ways to Cut Core Heat Fast",
+ "focus": "eddy current loss",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is Eddy Current Loss?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "What Is Hysteresis Loss?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Core Loss Formulas",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Eddy Current Loss vs Hysteresis Loss",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "6 Simple Ways to Cut Core Heat",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Eddy Currents Are Useful",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Loss Separation Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "NYU Core Loss Separation PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Core Losses Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Eddy Current Loss FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Electrical Fundamentals\n Eddy Current Loss: 6 Simple Ways to Cut Core Heat Fast\n A transformer core warms up even with no load connected, and two hidden magnetic effects explain almost all of that heat.\n Core Loss \r\n Laminations \r\n Steinmetz Formula \r\n Silicon Steel \r\n Iron or core loss is the power wasted inside the magnetic core of transformers and motors. It is made of hysteresis loss, from repeated magnetising, and eddy loss, from currents circulating inside the steel.\n Hello everyone, today we are going to learn what causes eddy current loss and hysteresis loss, how each depends on frequency and flux density, and how engineers keep core heating low.\r\n Quick Answer\n What Is the Difference Between Eddy Current Loss and Hysteresis Loss?\n Eddy current loss and hysteresis loss together make core loss: eddy loss is I\u00b2R heat from currents induced in the core, while hysteresis loss comes from magnetic domains reversing every half cycle.\n Feature\n Hysteresis loss\n Eddy loss\n Formula\n Ph = Kh \u00d7 Bm^1.6 \u00d7 f \u00d7 V\n Pe = Ke \u00d7 Bm\u00b2 \u00d7 f\u00b2 \u00d7 t\u00b2 \u00d7 V\n Frequency\n Proportional to f\n Proportional to f\u00b2\n Thickness\n No effect\n Proportional to t\u00b2\n Reduced by\n Silicon steel, amorphous alloy\n Thin insulated laminations\n What Is Eddy Current Loss?\n Eddy current loss is the heat produced when a changing magnetic flux induces small circulating currents inside a conducting core. These currents flow in closed loops through the steel resistance and waste power as I\u00b2R heat, following Ohm law .\n The effect follows Faraday law, the same principle that makes a transformer work. Any conductor exposed to alternating flux will carry these unwanted loops.\n Image credit: Electrical4U \r\n Electrical4U explains that core losses stay almost constant with load, unlike copper losses in the windings. They depend on voltage and frequency, so they are present whenever the machine is energised.\n That is why no load loss appears as a fixed term in transformer efficiency calculation . It is measured in the open circuit test.\n Advertisement\n What Is Hysteresis Loss?\n Hysteresis loss comes from the magnetic domains in the steel reversing direction every half cycle. Some energy is needed to overcome the residual alignment each time, and it is lost as heat.\n The area of the B H loop represents the energy lost per cycle per unit volume. Soft magnetic materials with narrow loops, such as silicon steel, keep this loss small.\n AC Flux Core is magnetised in one direction\n Domain Reversal Domains flip every half cycle\n Residual Magnetism Extra energy needed to reverse\n Loop Area Energy lost per cycle\n Heat Core temperature rises\n Core Loss Formulas\n Hysteresis loss Ph = Kh \u00d7 Bm^1.6 \u00d7 f \u00d7 V \n Eddy loss Pe = Ke \u00d7 Bm\u00b2 \u00d7 f\u00b2 \u00d7 t\u00b2 \u00d7 V \nBm = peak flux density, f = frequency, t = lamination thickness, V = core volume\nKey effects:\nDouble the frequency: hysteresis doubles, eddy loss becomes 4 times\nHalve the lamination thickness: eddy loss falls to one quarter\n Thin laminations and low Bm give the biggest savings \r\n The exponent 1.6 is the classic Steinmetz value, and modern steels use values between 1.5 and 2.5. The square of thickness is why every transformer core is built from thin insulated sheets.\n At 60 Hz the eddy part grows faster than the hysteresis part. High frequency cores in switch mode supplies use ferrite, which has very high resistivity.\n Eddy Current Loss vs Hysteresis Loss\n Feature\n Hysteresis Loss\n Eddy Loss\n Cause\n Domain reversal\n Induced circulating currents\n Frequency\n Proportional to f\n Proportional to f\u00b2\n Thickness effect\n None\n Proportional to t\u00b2\n Reduced by\n Low loss steel, amorphous alloy\n Thin laminations, high resistivity\n Load dependence\n Constant\n Constant\n A study on a 15 kVA distribution transformer at NYU found the eddy share was about 61.5 percent of no load loss. This is higher than the old assumption of a 50 50 split.\n Both losses are verified during transformer routine and type tests . Rising core loss over time can point to damaged lamination insulation.\n Advertisement\n 6 Simple Ways to Cut Core Heat\n 1\n Thin Laminations\n Use 0.23 to 0.35 mm sheets insulated from each other.\n 2\n Silicon Steel\n About 3 percent silicon raises resistivity and lowers loss.\n 3\n Grain Oriented Steel\n CRGO steel aligns domains with the flux path.\n 4\n Amorphous Cores\n Glassy metal gives very low no load loss.\n 5\n Lower Flux Density\n Design for a moderate Bm to stay away from saturation.\n 6\n Clean Burr Free Edges\n Burrs short laminations and create new eddy paths.\n Amorphous core transformers can cut no load loss by about two thirds compared with CRGO. They cost more but pay back in lightly loaded distribution networks.\n Motors use the same lamination approach in stator and rotor cores. Better steel is one reason for higher IEC motor efficiency classes .\n Where Eddy Currents Are Useful\n Induction Heating\n Deliberate eddy heating melts and hardens metals.\n Magnetic Braking\n Trains and rides use eddy braking.\n Metal Detectors\n Eddy fields reveal hidden metal.\n Inductive Sensors\n Proximity sensors detect targets by eddy damping.\n Energy Meters\n Old disc meters used eddy torque.\n NDT Testing\n Eddy probes find cracks in tubes.\n The inductive proximity sensor is a good example, since its oscillator detects the eddy loss in a nearby metal target.\n Advertisement\n Loss Separation Calculator\n Two Frequency Method, Same V \u00f7 f\n Frequency f1, Hz \n No load loss at f1, W \n Frequency f2, Hz \n No load loss at f2, W \n Calculate \r\n Result\n At f1: hysteresis 40.0 W, eddy 60.0 W\n The method works because P \u00f7 f = a + b \u00d7 f when flux density is held constant. Plotting several points gives a straight line whose slope is the eddy term.\n Low Loss Design\n Thin insulated laminations.\n Silicon or amorphous steel.\n Moderate flux density.\n Careful cutting and stacking.\n Loss Increasers\n Overvoltage and overfluxing.\n Harmonics at higher frequency.\n Damaged lamination insulation.\n Burrs and core bolts shorting sheets.\n NYU Core Loss Separation PDF\n PDF\n Separation of Core Losses in Distribution Transformers\n Experimental paper splitting hysteresis and eddy parts\n Core Losses Video\n Advertisement\n Eddy Current Loss FAQ\n What is eddy current loss?\n Heat from currents induced inside a core by changing flux.\n What causes hysteresis loss?\n Energy used to reverse magnetic domains every cycle.\n Why are cores laminated?\n Thin sheets break eddy paths, and loss falls with thickness squared.\n Do core losses change with load?\n No, they stay nearly constant while voltage and frequency are fixed.\n How does frequency affect each loss?\n Hysteresis rises with f and eddy loss rises with f\u00b2.\n What material has the lowest loss?\n Amorphous alloy, followed by grain oriented silicon steel.\n Are eddy currents ever useful?\n Yes, in induction heating, braking and sensors.\n Related Articles\n Transformer Efficiency Calculation \n Transformer Routine and Type Tests \n Inductor Working Principle \n How an AC Induction Motor Works \n Current Transformer Working Principle \n External References\n Separation of Core Losses, NYU \n Iron and Copper Loss in Transformer, Electrical4U \n Eddy Current, Wikipedia \n What We Learn Today\n Core loss is hysteresis plus eddy heating and stays constant with load.\n Eddy current loss grows with frequency squared and lamination thickness squared.\n Thin silicon or amorphous steel keeps cores cool.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

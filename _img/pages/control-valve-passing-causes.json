@@ -1,0 +1,94 @@
+{
+ "id": 15623,
+ "slug": "control-valve-passing-causes",
+ "mode": "elementor",
+ "title": "Control Valve Passing: 14 Hidden Causes Behind Costly Shutoff Failures",
+ "focus": "control valve passing",
+ "queries": [
+  "control valve parts",
+  "control valve",
+  "control valve diagram",
+  "parts of control valve",
+  "control valve characteristics"
+ ],
+ "h2s": [
+  {
+   "text": "What Control Valve Passing Actually Means",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How a Control Valve Should Close Under Normal Conditions",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Common Symptoms of a Passing Control Valve",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "14 Major Causes of Control Valve Passing",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Control Valve Shutoff Performance by Valve Type",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How to Troubleshoot a Passing Control Valve",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Field Diagnostic Techniques for Detecting Control Valve Passing",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Control Valve Leakage Classes Explained (ANSI/FCI 70-2)",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Live Class V Leakage Rate Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Real Industrial Example of a Passing Control Valve",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Do's and Don'ts When Diagnosing Control Valve Passing",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Reference Whitepapers on Valve Leakage and Cavitation",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Key Takeaways on Control Valve Passing",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "FAQs on Control Valve Passing",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 1,
+ "text": "Control Valves\n Control Valve Passing: 14 Hidden Causes Behind Costly Shutoff Failures\n A control valve reading zero percent open on the DCS screen isn't proof that flow has actually stopped. Control valve passing is one of the most misdiagnosed problems in a process plant, and replacing a healthy valve rarely fixes it.\n 14 Root Causes \r\n Interactive Symptom Check \r\n Live Class V Leakage Calculator \r\n Control valve passing means process fluid keeps moving through a valve that the control system believes is fully shut, and it's almost always a symptom of a different underlying problem rather than valve failure itself.\n Steam, water, gas, chemicals or slurry, it doesn't matter what's flowing. When a valve keeps passing after the controller commands zero percent, plants see unexpected temperature spikes, rising downstream pressure, or a level that never stops climbing. Many engineers assume the control valve itself has failed and order a replacement straight away.\n In practice, the valve is usually just showing the symptom of a different disease. The actuator, positioner, instrument air supply, valve trim, process conditions, or even the original valve sizing can all be the actual root cause. Finding that root cause first, before swapping hardware, is what separates a five minute fix from a repeat failure two weeks later.\n Quick Answer\n What Causes Control Valve Passing?\n Control valve passing means process fluid keeps flowing through a valve the control system believes is fully shut, beyond the leakage allowed by its shutoff class.\n It is usually a symptom of another problem rather than valve failure. Common causes include a damaged valve seat from wire drawing or erosion, a damaged or scratched plug, debris such as weld slag or scale trapped between plug and seat, and incorrect actuator travel or thrust settings. Find the root cause before replacing the valve.\n What Control Valve Passing Actually Means\n A control valve moves a plug, ball, disc, or gate against a sealing surface to throttle or stop flow. Once fully closed, flow should drop to whatever leakage rate the manufacturer allows, not to true zero. Engineers use the word \"passing\" specifically when flow continues well beyond that allowed limit.\n Internal Leakage\n Fluid flows through the valve seat despite the valve reading fully closed. This is what most engineers mean by \"passing,\" and it's usually caused by worn trim or debris trapped at the seat.\n Most common form of passing\n Seat Leakage\n Leakage specifically across the internal sealing surfaces. Every valve has an allowable seat leakage limit tied to its shutoff class, so a small amount is normal, not a fault.\n Governed by ANSI/FCI 70-2 class\n Body Leakage\n Fluid escapes through the valve body itself, caused by casting defects, cracks, or a failed body gasket. This leaks outward, not through the closed flow path.\n Structural, not seat related\n External Leakage\n Leakage around packing glands, bonnet joints, flanges, or instrument fittings. Serious, but distinct from internal valve passing since it doesn't involve flow through the closed valve.\n Visible from outside the valve\n No standard control valve is truly leak free unless it's specifically built for bubble tight shutoff. Compare the actual measured leakage against the specified shutoff class before concluding the valve has failed.\n Advertisement \r\n Advertisement \r\n How a Control Valve Should Close Under Normal Conditions\n Knowing the normal closing sequence makes it much easier to spot exactly where things go wrong on a passing valve.\n Controller commands close \r\n \u2192 \r\n Positioner changes actuator pressure \r\n \u2192 \r\n Actuator stem moves \r\n \u2192 \r\n Plug travels to seat \r\n \u2192 \r\n Seating force seals flow \r\n The last few millimeters of stem travel matter more than any other part of the stroke. Even slight damage to the plug, seat ring, or stem alignment at this final stage can prevent proper sealing and let process flow continue.\n If the closing force is too low, leakage can continue even after the position indicator reads zero percent. A position reading of \"closed\" is not the same thing as a valve that has actually sealed.\n Field engineering principle on control valve shutoff\n Common Symptoms of a Passing Control Valve\n Recognizing these field symptoms early helps engineers catch control valve passing before it turns into a major production loss. Control valve passing rarely announces itself directly, it usually shows up first as a process trend that just won't settle. Check off anything you're currently seeing on your process.\n \ud83d\udd0d Control Valve Passing Symptom Check\n Flow continues after the valve reaches zero percent open \n Downstream pressure keeps rising after the valve is shut \n Tank or vessel level keeps rising unexpectedly \n Temperature doesn't drop even with the steam valve fully closed \n Pumps or compressors keep running under load when they should unload \n The controller keeps hunting because the process never settles \n Equipment can't be properly isolated for maintenance \n 0 of 7\n Check any boxes that apply, then read on for the likely causes.\n Advertisement \r\n Advertisement \r\n 14 Major Causes of Control Valve Passing\n Here are the 14 root causes that actually explain most control valve passing problems in the field, in roughly the order engineers should check them.\n 1\n Damaged Valve Seat\n The seat is the main sealing surface, and continuous service wears, dissolves, or corrodes it over time. High velocity steam grooves the seat through wire drawing, while abrasive slurry particles erode it through repeated impact.\n 2\n Damaged Valve Plug\n Scratches, corrosion, impact damage, or a bent stem stop the plug from making even contact with the seat. Under high differential pressure, even a minor surface flaw on the plug can cause significant leakage.\n 3\n Foreign Material Between Seat and Plug\n Rust flakes, welding slag, scale, sand, or packing debris often get caught between the plug and seat during closure. The plug never fully seats, and a leak channel forms around the trapped debris.\n 4\n Incorrect Actuator Adjustment\n Wrong travel limits, incorrect mechanical stop settings, or insufficient actuator thrust mean the position indicator reads zero percent while the plug is still slightly above the seat.\n 5\n Insufficient Instrument Air Supply\n Low air pressure reduces actuator thrust and stops the valve from seating correctly. Check for tubing leaks, a clogged filter, or a failing regulator before assuming the valve itself is defective.\n 6\n Positioner Problems\n A miscalibrated positioner can stop the actuator short of fully closing the valve. Worn linkages, loose feedback arms, pneumatic leaks, and wrong digital settings all contribute to imprecise positioning.\n 7\n Valve Sizing Problems\n An oversized valve normally operates close to the closed position, where a tiny stem movement causes a huge flow change. This low valve authority makes tight shutoff genuinely difficult by design.\n 8\n High Differential Pressure\n A larger pressure differential across a closed valve pushes harder against the plug and seat. If the actuator wasn't sized for that force, it simply can't produce enough seating force for tight shutoff.\n 9\n Cavitation and Flashing Damage\n Near the fluid's vapor pressure, liquid service can cavitate or flash. Collapsing vapor bubbles pit the internal surfaces, and this erosion slowly destroys the seat and plug's ability to seal.\n 10\n Trim Erosion\n High velocity fluid carrying abrasive particles wears down trim components continuously. This is especially common in power plants, mining, and slurry handling, where sealing surfaces degrade until shutoff performance drops.\n 11\n Packing Problems\n Over-tightened packing increases stem friction to the point where the stem can't reach its final seating position smoothly, even though the packing itself is doing its sealing job correctly.\n 12\n Stem Misalignment\n Bent stems, worn stem guides, excess pipe tension, or a poor installation can misalign the plug and seat. Even minor misalignment creates uneven seating and opens up leak paths.\n 13\n Actuator Mechanical Failure\n A broken spring, ruptured diaphragm, damaged piston, worn seal, or sticking mechanical part inside the actuator can all reduce closing force enough that the actuator never completes its full stroke.\n 14\n Wrong Valve Type Selected\n Choosing a throttling globe valve where bubble tight isolation is actually required, or a butterfly valve for a severe differential pressure service, is a design mismatch that shows up later as chronic passing.\n Control Valve Shutoff Performance by Valve Type\n Selecting the right valve type for the application matters just as much as maintaining the trim correctly.\n Valve Type\n Typical Shutoff Performance\n Common Applications\n Globe Valve\n Excellent control, good shutoff\n Steam, flow, pressure, and temperature control\n Ball Valve\n Excellent isolation, bubble tight shutoff\n On/off applications\n Butterfly Valve\n Moderate, depends on seat design\n Cooling water, HVAC, utilities\n Plug Valve\n Good isolation, simple construction\n Chemical and utility services\n Gate Valve\n Isolation only, not for throttling\n Pipeline isolation\n How to Troubleshoot a Passing Control Valve\n Troubleshooting control valve passing well means resisting the urge to disassemble the valve first. A systematic approach prevents unnecessary replacement, and most control valve passing cases resolve at step 5 or earlier. Work through these steps in order rather than jumping straight to disassembly.\n 1 Review process trends\n Examine historical flow, pressure, level, and temperature data to pin down exactly when the leakage first appeared.\n 2 Confirm the valve command\n Verify the control system is genuinely commanding the valve to zero percent, not just displaying it.\n 3 Check valve position feedback\n Compare actual valve position against controller output. A mismatch points toward the positioner or actuator.\n 4 Measure in-use flow\n Don't rely on position alone. Confirm leakage with the process flow meter or a portable flow meter.\n 5 Check upstream and downstream pressure\n Abnormal pressure readings can point to excessive differential pressure or an unplanned process change.\n 6 Verify actuator travel\n Confirm the actuator moves smoothly all the way to its mechanical stop without sticking or hesitating.\n 7 Perform a stroke test\n Slowly cycle the valve through its full travel, watching for smooth, consistent operation.\n 8 Check instrument air pressure\n Measure supply pressure to the actuator while the valve is actually moving, not just at rest.\n 9 Check the positioner\n Verify calibration, linkage condition, air leaks, and any diagnostic warnings the positioner is reporting.\n 10 Perform a seat leakage test\n Compare measured leakage against the valve's specified shutoff class from the datasheet.\n 11 Inspect the valve internals\n During a shutdown, check the plug, seat, stem, guides, and trim for visible wear or damage.\n 12 Recheck valve sizing and process conditions\n Confirm the valve is genuinely suitable for current operating conditions and the shutoff performance actually required.\n Field experience consistently shows that combining process data with a physical inspection identifies the real root cause far faster than replacing components one at a time.\n Advertisement \r\n Advertisement \r\n Field Diagnostic Techniques for Detecting Control Valve Passing\n Modern plants combine several diagnostic methods to confirm internal valve leakage before opening anything up.\n \ud83d\udcdf\n Pressure Gauges\n Reveal unexpected pressure changes across a valve that should be closed.\n \ud83c\udf21\ufe0f\n Temperature Readings\n Detect leaking steam valves through unwanted heat transfer downstream.\n \ud83d\udca7\n Portable Flow Meters\n Verify whether fluid is still flowing after the valve is commanded shut.\n \ud83d\udd0a\n Ultrasonic Leak Detectors\n Listen for the high-frequency sound produced by an internal leak.\n \ud83d\udcf7\n Thermal Cameras\n Spot hot regions instantly, useful for finding a faulty steam valve fast.\n \ud83d\udcca\n Valve Signature Analysis\n Evaluates friction, seating force, and travel characteristics together.\n \ud83d\udcbb\n Digital Valve Diagnostics\n Flags travel deviation, hysteresis, and excessive friction automatically.\n \ud83e\uddea\n Partial Stroke Testing\n Confirms the actuator moves freely without ever stopping the plant.\n \ud83d\udcc8\n Online Condition Monitoring\n Continuous valve health tracking that supports predictive maintenance.\n Control Valve Leakage Classes Explained (ANSI/FCI 70-2)\n Every control valve gets tested and rated against a leakage class, and comparing measured leakage to the correct class is the fastest way to know if a valve has genuinely failed.\n Leakage Class\n Allowable Leakage\n Typical Valve Type\n Common Industries\n Class II\n Small allowable leakage\n Globe valve\n Chemical plants\n Class III\n Lower than Class II\n Globe valve\n Oil and gas\n Class IV\n Common industrial shutoff, metal-to-metal seating\n Globe valve\n Refineries\n Class V\n 0.0005 mL per minute, per psi differential pressure, per inch of port diameter\n Globe valve with lapped metal seat\n Power plants, high pressure steam letdown\n Class VI\n Bubble tight: 2 bubbles/min (1\"), 3 (2\"), 6 (3\"), 11 (4\"), 27 (6\"), 45 (8\") of air at up to 50 psig\n Soft-seated valves (PTFE or elastomer)\n Pharmaceutical, food, specialty chemical\n Higher leakage classes need tighter manufacturing tolerances and better sealing surfaces. Always verify the specified leakage class on the datasheet before concluding a valve is defective, since some leakage may still fully comply with its design standard.\n Live Class V Leakage Rate Calculator\n Class V shutoff is defined by a strict formula rather than a percentage of flow capacity: 0.0005 mL of water per minute, per inch of port diameter, per psi of differential pressure. Enter your valve's port diameter and differential pressure to check the allowable leakage.\n \ud83e\uddee Control Valve Class V Leakage Calculator\n Port Diameter (inches) \r\n Differential Pressure (psi) \r\n Calculate Allowable Leakage \r\n -\n Max Leakage (mL/min)\n Real Industrial Example of a Passing Control Valve\n Process Problem\n A refinery reactor showed inconsistent temperature control because a steam control valve kept reading zero percent open, yet reactor temperature kept climbing during low output hours.\n Root Cause Investigation\n The operations team first suspected poor controller tuning and retuned the loop several times, but the temperature problem persisted. Technicians then confirmed positioner calibration, actuator travel, and instrument air pressure were all within specification.\n Inspection Findings\n During a scheduled outage the valve was pulled for inspection. Engineers found extensive cavitation damage on the plug and seat, with microscopic grooves that let steam pass even at full closed travel.\n Corrective Action and Results\n The damaged trim was replaced with a cavitation-resistant design suited to the actual service conditions. A follow-up seat leakage test confirmed the valve met its required shutoff class, reactor temperature stabilized, and steam consumption dropped back to normal. Retuning the controller alone could never have solved a mechanical trim failure.\n Do's and Don'ts When Diagnosing Control Valve Passing\n \u2714 Do\n Check the process trend before touching the valve itself\n Compare measured leakage against the actual specified shutoff class\n Verify instrument air pressure and positioner calibration first\n Inspect trim for cavitation, erosion, or debris during any planned outage\n \u2718 Don't\n Assume the valve has failed just because it's passing\n Replace the valve before confirming actuator and positioner health\n Ignore high differential pressure conditions the valve wasn't designed for\n Over-tighten packing to \"fix\" a leak without checking stem friction\n Reference Whitepapers on Valve Leakage and Cavitation\n PDF\n Functional Safety in Practice: Seat Leakage and Proof Testing\n Valmet whitepaper on seat leakage guides and proof test intervals\n \u2192\n PDF\n Fisher Control Valve"
+}

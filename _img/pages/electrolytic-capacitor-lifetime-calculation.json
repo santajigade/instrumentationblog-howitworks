@@ -1,0 +1,93 @@
+{
+ "id": 20241,
+ "slug": "electrolytic-capacitor-lifetime-calculation",
+ "mode": "elementor",
+ "title": "Electrolytic Capacitor Lifetime: 6 Proven Steps Made Easy",
+ "focus": "electrolytic capacitor lifetime",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is Electrolytic Capacitor Lifetime?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How Manufacturers Rate the Endurance Hours",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "The 10 \u00b0C Rule and the Arrhenius Equation",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Ripple Current and Self Heating",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Does Voltage Derating Extend Life?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "6 Steps to Calculate Electrolytic Capacitor Lifetime",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Electrolytic Capacitor Lifetime Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Cooler Running Doubles Life",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Electrolytic Capacitor Lifetime Myths",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Choosing Capacitors for Long Life",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Field Checks for Ageing Capacitors",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "W\u00fcrth Elektronik Lifetime Support Note",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Video on How Capacitor Life Is Determined",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Electrolytic Capacitor Lifetime FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 3,
+ "text": "Electronic Components\n Electrolytic Capacitor Lifetime: 6 Proven Steps Made Easy\n The aluminium electrolytic capacitor is usually the first part to wear out in a power supply, LED driver or drive. A simple temperature based calculation tells you how many years it will really last and what to change when that is not enough.\n 10 \u00b0C Rule \r\n Rated Hours \r\n Ripple Heating \r\n Voltage Derating \r\n Core Temperature \r\n Every aluminium electrolytic capacitor slowly dries out, and heat decides how fast that happens. This guide shows how to estimate electrolytic capacitor lifetime from the datasheet hours, the real core temperature and the ripple current.\n Hello everyone, today we are going to learn how electrolytic capacitor lifetime is rated, why temperature and ripple current control it and how to calculate the expected life of a capacitor in a real circuit.\r\n Quick Answer\n How Do You Calculate Electrolytic Capacitor Lifetime?\n Electrolytic capacitor lifetime is calculated with the 10 \u00b0C rule: life doubles for every 10 \u00b0C drop in core temperature and halves for every 10 \u00b0C rise.\n Lx = L0 \u00d7 2^((T0 \u2212 Tx) \u00f7 10) , where Tx is ambient plus ripple self heating. Example: a 2000 h, 105 \u00b0C part at 55 \u00b0C ambient with a 5 \u00b0C ripple rise runs at 60 \u00b0C, so Lx = 2000 \u00d7 22.63 = 45255 h, about 5.2 years.\n What Is Electrolytic Capacitor Lifetime?\n Electrolytic capacitor lifetime is the number of operating hours an aluminium electrolytic capacitor can run before its capacitance, loss factor or leakage drifts outside the limits set by the manufacturer. Unlike a resistor , it wears out by design, because its liquid electrolyte slowly escapes through the rubber seal.\n Nippon Chemi Con explains that this diffusion through the seal lowers capacitance and raises tan \u03b4, the loss factor. As the electrolyte dries, the equivalent series resistance rises, the part runs hotter and the ageing speeds up further.\n Plot of aluminium electrolytic capacitor lifetime multiplier against ambient temperature and ripple current \r\n That is why a power supply that worked perfectly for years can suddenly show hum, reboots or ripple on the output. The chart above shows how the life multiplier grows quickly as the temperature and ripple current fall, which is the whole idea behind this article.\n Advertisement \n How Manufacturers Rate the Endurance Hours\n Datasheets state an endurance figure such as 2000 hours at 105 \u00b0C, measured with rated voltage and rated ripple current applied. Analog Devices engineer Mark Fortunato notes that these endurance ratings typically run from 1000 to 10000 hours at maximum temperatures of 85 \u00b0C or 105 \u00b0C.\n Two thousand hours is less than three months of continuous running, which shocks many students. The good news is that very few circuits run their capacitors at the full rated temperature, so the real electrolytic capacitor lifetime is much longer.\n 1000 to 10000 h Typical endurance rating \n 85 or 105 \u00b0C Common rated temperatures \n 2 times Life gain per 10 \u00b0C cooler \n 15 years Chemi Con cap on estimates \n End of life is defined by limits, not by an explosion. A common set is capacitance change within about 20 percent of the initial value, tan \u03b4 no more than twice the specified value and leakage current within the specified value, though each series lists its own numbers.\n Do You Know?\n W\u00fcrth Elektronik notes that a polymer capacitor gains ten times the life for every 20 \u00b0C reduction, instead of two times per 10 \u00b0C. Below about 95 \u00b0C, a polymer part can outlast a liquid electrolytic part with the same 2000 hour rating.\n The 10 \u00b0C Rule and the Arrhenius Equation\n The electrolyte loss is a chemical and diffusion process, and its rate follows the Arrhenius law. For practical work, it reduces to a simple rule: electrolytic capacitor lifetime doubles for every 10 \u00b0C drop in temperature and halves for every 10 \u00b0C rise.\n Lx = L0 \u00d7 2^((T0 minus Tx) \u00f7 10) \nL0 = rated endurance hours at rated temperature T0\nTx = actual core temperature in \u00b0C\nTx = ambient temperature + ripple self heating\nExample:\nL0 = 2000 h, T0 = 105 \u00b0C, ambient 55 \u00b0C, ripple rise 5 \u00b0C\nTx = 55 + 5 = 60 \u00b0C\n2^((105 minus 60) \u00f7 10) = 2^4.5 = 22.63\n Lx = 2000 \u00d7 22.63 = 45255 h, about 5.2 years \r\n Nippon Chemi Con states that the temperature acceleration factor is generally between 1.7 and 2.3 per 10 \u00b0C, so 2 is a reasonable middle value. In its own tests, electrolyte weight loss rose about 1.9 times for each 10 \u00b0C step.\n The core temperature, not the room temperature, is what matters. Measure or estimate the air right around the can, then add the self heating from ripple current, because a thermocouple taped to the sleeve often reads much higher than the cabinet air.\n Quick Tip\n Chemi Con advises using 40 \u00b0C as the lowest ambient in any estimate and capping the result at 15 years. A calculation that gives 60 years only means temperature is no longer the limiting factor.\n Ripple Current and Self Heating\n Ripple current flows through the ESR and turns into heat, roughly W = I\u00b2 \u00d7 ESR. In a rectifier circuit or a buck converter , this internal heating can add several degrees to the core even in a cool cabinet.\n Chemi Con explains that the temperature rise grows with the square of the ratio of actual ripple to rated ripple. Running at half the rated ripple therefore gives only one quarter of the rated self heating, which is a strong reason to choose a slightly larger part for longer electrolytic capacitor lifetime.\n Ripple ratings are usually stated at 120 Hz, so a correction is needed at switching frequencies. Chemi Con lists a typical multiplier of 1.40 at 10 kHz for 100 to 1000 \u00b5F parts, which means the same can handles more ripple at higher frequency.\n Factor\n Effect on Life\n What to Check\n Core temperature\n Doubles per 10 \u00b0C cooler\n Ambient plus ripple rise\n Ripple current\n Heat grows with current squared\n Actual RMS against rating\n Ripple frequency\n Higher frequency allows more current\n Frequency multiplier table\n Applied voltage\n Small for most parts below rating\n Series specific voltage factor\n Airflow and mounting\n Cooler can, longer life\n Spacing from heat sinks\n Does Voltage Derating Extend Life?\n Here the manufacturers disagree, so always read the series datasheet. Nippon Chemi Con states that at or below rated voltage the voltage factor is 1, so running at lower voltage gives little extra life for most of its parts.\n Other makers do publish a voltage multiplier. A DigiKey engineering article on a Cornell Dubilier part uses Mv = 4.3 minus 3.3 \u00d7 (Va \u00f7 Vr), which gives about 1.37 at 400 V on a 450 V rating.\n Either way, the practical rule is to keep the peak of DC plus ripple below the rated voltage and never apply reverse voltage.\n Chemi Con warns that even about 1 V reverse can reduce capacitance. A Zener diode or a well designed rectifier stage helps keep surges within limits.\n Advertisement \n 6 Steps to Calculate Electrolytic Capacitor Lifetime\n 1\n Read the Rating\n Note endurance hours, rated temperature and rated ripple from the datasheet.\n 2\n Find Ambient\n Measure the air temperature right beside the capacitor in the worst season.\n 3\n Calculate Ripple Heating\n Use the ripple ratio squared, or measure the case rise.\n 4\n Get Core Temperature\n Add ambient and self heating to get Tx.\n 5\n Apply the Formula\n Use L0 \u00d7 2^((T0 minus Tx) \u00f7 10) and any voltage factor.\n 6\n Check the Limits\n Cap the answer at about 15 years and compare with the product target.\n These six steps work for SMPS output filters, LED drivers, UPS DC links and VFD bus capacitors alike. Write down every assumption, because the answer is only as good as the temperature you used.\n Electrolytic Capacitor Lifetime Calculator\n Expected Life From Temperature and Ripple Heating\n Rated endurance, hours \n Rated temperature, \u00b0C \n Ambient near capacitor, \u00b0C \n Ripple self heating, \u00b0C \n t){o.innerText='Please enter positive hours and a core temperature not above the rated temperature';}else{var x=a+d;var h=l*Math.pow(2,(t-x)/10);var y=h/8760;o.innerText='Estimated life '+Math.round(h)+' hours, about '+y.toFixed(1)+' years at '+x.toFixed(0)+' \u00b0C core';}document.getElementById('ecl-res').style.display='block';\">Calculate \r\n Result\n Estimated life 45255 hours, about 5.2 years at 60 \u00b0C core\n This electrolytic capacitor lifetime calculator assumes 24 hour running, 8760 hours per year. For a product that runs one shift a day, divide the years by the fraction of the day it is switched on.\n Second Worked Example: Cooler Running Doubles Life\n Analog Devices gives a real case from LED bulb design. A 2000 hour, 105 \u00b0C part running at 100 \u00b0C gives 2000 \u00d7 2^0.5, which is about 2800 hours, far too short for a lamp.\n In the same study, reducing self heating made the chosen 7000 hour, 105 \u00b0C part run about 10 \u00b0C cooler, which doubled its estimated endurance to around 40000 hours. One better part and a little less heat changed the product from weak to dependable.\n Now try a drive cabinet in an Indian summer at 50 \u00b0C with 10 \u00b0C of ripple rise and a 5000 hour, 105 \u00b0C part. The core is 60 \u00b0C, so the life is 5000 \u00d7 22.63, about 113000 hours, but the 15 year cap applies, which is useful for planning power supply ageing replacements.\n Do You Know?\n A DigiKey worked example estimated about 80000 hours from temperature alone for a 10000 hour, 105 \u00b0C part at 75 \u00b0C core. Adding full ripple at 360 Hz from a 3 phase rectifier cut the estimate to just over one year.\n Electrolytic Capacitor Lifetime Myths\n Myth: Rated hours are the real life.\n Fact: Rated hours apply only at full rated temperature and ripple, so real life is usually much longer.\n Myth: Lower voltage always gives much longer life.\n Fact: Chemi Con states voltage has little effect below rating for most of its parts.\n Myth: Room temperature is the right input.\n Fact: Only the core temperature, including ripple self heating, gives a meaningful estimate.\n Myth: A bigger capacitance value is always better.\n Fact: A larger can helps only if its ripple rating and ESR suit the circuit.\n Choosing Capacitors for Long Life\n 105 \u00b0C Long Life Series\n Rated 5000 to 10000 hours, the safe default for SMPS and drives.\n Best for: industrial power supplies\n Preferred \n 85 \u00b0C General Purpose\n Cheaper, but gives only about one quarter of the life of a similar 105 \u00b0C part at the same core temperature.\n Best for: cool consumer circuits only\n Budget \n Polymer and Hybrid\n Very low ESR and a gentler temperature curve.\n Best for: high ripple, compact boards\n Low ESR \n Compare electrolytic capacitor lifetime between datasheets at equal temperature and ripple, not on rated hours alone. The failure modes of electrolytic, ceramic and tantalum capacitors also differ, which matters when you choose a replacement technology.\n Place the capacitor away from heat sinks, power resistors and magnetics, since a few centimetres can mean 10 \u00b0C. Good cooling fan airflow and thermal vias lower the core temperature directly.\n Quick Tip\n Parallel two smaller capacitors instead of one large can when ripple is high. The ripple splits between them, and the self heating in each part drops sharply because it follows the current squared.\n Advantages of Calculating Life Early\n Shows weak parts before the design is frozen.\n Gives a basis for preventive replacement intervals.\n Uses only datasheet values and a temperature measurement.\n Helps justify a better capacitor series to buyers.\n Limitations of the Simple Model\n Ignores surge voltage, inrush and storage effects.\n Assumes a steady temperature over the whole life.\n Differs between manufacturers and series.\n Gives an estimate, not a guarantee for one unit.\n Advertisement \n Field Checks for Ageing Capacitors\n Measure the case temperature with an IR gun under full load.\n Check output ripple on an oscilloscope against the original value.\n Measure ESR with an ESR meter, compared with the datasheet.\n Look for bulging vents, dried electrolyte or brown residue.\n Confirm the replacement has equal or higher ripple and temperature rating.\n Record the date code and operating hours for trend analysis.\n In plants, ageing bus capacitors often show up first as VFD trips or as noisy analog signals from a tired 24 V supply. Planned replacement after the calculated life is cheaper than a sudden shutdown.\n W\u00fcrth Elektronik Lifetime Support Note\n PDF\n Expected Lifetime of Aluminum Electrolytic and Aluminum Polymer Capacitor, SN008a\n W\u00fcrth Elektronik support note with lifetime equations\n Video on How Capacitor Life Is Determined\n Electrolytic Capacitor Lifetime FAQ\n How is electrolytic capacitor lifetime calculated?\n The usual method multiplies the rated endurance hours by 2 raised to the temperature margin divided by 10. The temperature margin is the rated temperature minus the actual core temperature.\n A 2000 hour, 105 \u00b0C part at a 60 \u00b0C core gives about 45000 hours. Some makers also add separate voltage and ripple factors to this basic estimate.\n What does 2000 hours at 105 \u00b0C mean?\n It is the endurance test result at full rated temperature, voltage and ripple current. After that time the capacitance, loss factor and leakage still stay within the stated end of life limits.\n It does not mean the part fails after 2000 hours in your circuit. At lower core temperatures the real life is many times longer.\n Why does temperature matter so much?\n The electrolyte slowly escapes through the rubber seal, and this process speeds up with heat. Chemi Con measured about 1.9 times faster electrolyte loss for each 10 \u00b0C rise.\n So a capacitor running 20 \u00b0C cooler lasts roughly four times longer. Cooling the part is the cheapest way to extend electrolytic capacitor lifetime in any power supply or drive panel.\n How does ripple current shorten life?\n Ripple current flows through the internal resistance and creates heat inside the can. That extra heat raises the core temperature above the ambient air.\n The temperature rise grows with the square of the ripple current. Doubling the ripple therefore gives about four times the self heating and a much shorter service life for the part.\n Does running at lower voltage help?\n For most Chemi Con parts the voltage factor is 1 at or below rated voltage, so the gain is small. Some makers, including Cornell Dubilier, publish a voltage multiplier that does reward derating.\n Always follow the formula in the datasheet for the exact series. Never exceed rated voltage, and avoid any reverse voltage across the part.\n Is a polymer capacitor longer lasting?\n Polymer parts follow a 20 \u00b0C rule, gaining ten times life for each 20 \u00b0C reduction according to W\u00fcrth Elektronik. At moderate temperatures they usually outlast liquid parts.\n They also have much lower internal resistance, which reduces ripple heating. They cost more and are usually available in lower voltage ranges, so check the rating carefully before you swap technologies.\n When should I replace capacitors in a panel?\n Replace them before the calculated life ends, and sooner if the measured ripple or internal resistance has clearly risen. Bulging vents, brown residue or leaking electrolyte call for immediate replacement of the part.\n Record the operating hours and case temperature for each drive or supply. That record turns the electrolytic capacitor lifetime estimate into a practical maintenance plan.\n Advertisement \n Related Articles\n Capacitor ESR Equivalent Series Resistance \n Electrolytic vs Ceramic vs Tantalum Capacitor Failure Modes \n Capacitor Types Explained \n Power Supply Aging in Automation \n How Decoupling Capacitors Work \n External References\n Expected Lifetime of Aluminum Electrolytic and Polymer Capacitors, W\u00fcrth Elektronik \n Ensure Long Lifetimes from Electrolytic Capacitors, Analog Devices \n Aluminum Electrolytic Capacitor, Wikipedia \n What We Learn Today\n Electrolytic capacitor lifetime roughly doubles for every 10 \u00b0C drop in core temperature, so the rated hours at 105 \u00b0C grow fast in cooler circuits.\n Ripple current heats the capacitor through its ESR, and the self heating rises with the square of the cur"
+}

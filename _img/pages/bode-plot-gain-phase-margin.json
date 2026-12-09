@@ -1,0 +1,68 @@
+{
+ "id": 18658,
+ "slug": "bode-plot-gain-phase-margin",
+ "mode": "elementor",
+ "title": "Bode Plot Made Simple: 5 Easy Steps to Check Stability",
+ "focus": "Bode plot",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is a Bode Plot?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Pole and Zero Building Blocks",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "5 Easy Steps to Sketch a Bode Plot",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Gain Margin and Phase Margin",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Bode Plot in Real Designs",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Loop Stability Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "MIT Gain and Phase Margin Lecture PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Gain and Phase Margin Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Bode Plot FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Electronics Fundamentals\n Bode Plot Made Simple: 5 Easy Steps to Check Stability\n Two simple graphs of gain and phase against frequency tell you whether an amplifier, power supply or control loop will settle or oscillate.\n Magnitude in dB \r\n Phase in Degrees \r\n Gain Margin \r\n Phase Margin \r\n Frequency response shows how a system treats signals of different frequencies. Plotting gain and phase on log scales turns complicated transfer functions into straight line sketches that engineers read at a glance.\n Hello everyone, today we are going to learn how a Bode plot shows gain and phase against frequency, how to sketch one from poles and zeros, and how to read gain and phase margin for stability.\r\n Quick Answer\n How to Find Gain Margin and Phase Margin From a Bode Plot?\n A Bode plot shows gain margin and phase margin by reading the magnitude (dB) and phase (degrees) curves of the loop against log frequency.\n Find the gain crossover frequency, where loop gain is 0 dB.\n Read the phase there: PM = phase + 180\u00b0 , so minus 120\u00b0 gives 60\u00b0.\n Find the phase crossover frequency, where phase is minus 180\u00b0.\n Read the gain there: GM = minus gain in dB .\n Both margins positive means stable; aim for at least 45\u00b0 and 6 to 10 dB.\n What Is a Bode Plot?\n A Bode plot is a pair of graphs that show the magnitude, in decibels, and the phase, in degrees, of a system transfer function against frequency on a logarithmic axis. It was introduced by Hendrik Bode at Bell Labs and remains the standard tool for amplifier, filter and control loop design.\n Magnitude in dB equals 20 \u00d7 log10 of the gain ratio. A gain of 10 is 20 dB, a gain of 1 is 0 dB and a gain of 0.1 is minus 20 dB.\n Image credit: Electrical4U \r\n Log scales turn multiplication into addition, so each pole and zero adds its own simple curve. The total response is just the sum.\n Phase describes the time shift between input and output, as explained in phase angle in AC circuits . Too much phase lag at the wrong frequency causes oscillation.\n Advertisement\n Pole and Zero Building Blocks\n Element\n Magnitude Slope\n Phase Change\n Where\n Constant gain K\n Flat at 20 log K\n 0\u00b0\n All frequencies\n Integrator 1 \u00f7 s\n Minus 20 dB per decade\n Minus 90\u00b0\n All frequencies\n Real pole\n Minus 20 dB per decade after fc\n 0\u00b0 to minus 90\u00b0\n 0.1 fc to 10 fc\n Real zero\n Plus 20 dB per decade after fz\n 0\u00b0 to plus 90\u00b0\n 0.1 fz to 10 fz\n Double pole\n Minus 40 dB per decade\n 0\u00b0 to minus 180\u00b0\n Around fn\n At the corner frequency of a single pole, the true magnitude is 3 dB below the straight line and the phase is minus 45\u00b0. These two numbers are worth remembering.\n An RC low pass filter is the simplest single pole example. Its corner sits at 1 \u00f7 (2\u03c0 RC).\n 5 Easy Steps to Sketch a Bode Plot\n 1\n Factor the Transfer Function\n Write it as gain, poles and zeros in standard form.\n 2\n Mark Corner Frequencies\n Place each pole and zero on the log axis.\n 3\n Start the Magnitude Line\n Begin at 20 log K, or the integrator slope.\n 4\n Change Slope at Corners\n Minus 20 dB per decade per pole, plus 20 per zero.\n 5\n Add the Phase Curves\n Each pole subtracts 90\u00b0 spread over two decades.\n Straight line Bode plot asymptotes are accurate within 3 dB for real poles. Software then refines the curve for complex poles, where peaking appears.\n Measure a real circuit with a frequency response analyser, or with a signal generator and an oscilloscope stepping through frequencies.\n Advertisement\n Gain Margin and Phase Margin\n Gain Crossover Frequency where loop gain is 0 dB\n Read Phase Phase margin = phase + 180\u00b0\n Phase Crossover Frequency where phase is minus 180\u00b0\n Read Gain Gain margin = minus gain in dB there\n Judge Stability Both margins positive means stable\n Electrical4U explains that gain margin is how much the gain can rise before instability, read at the phase crossover. A phase of minus 120\u00b0 at gain crossover gives a phase margin of 60\u00b0.\n Positive margins mean a stable closed loop, zero means marginal and negative means unstable. Common targets are at least 45\u00b0 phase margin and 6 dB to 10 dB gain margin.\n Phase margin PM = \u03c6 at gain crossover + 180\u00b0 \n Gain margin GM = minus |L| in dB at phase crossover \nExample loop, K = 100, poles at 10 Hz, 1 kHz, 10 kHz:\nGain crossover \u2248 784 Hz, phase \u2248 minus 131.9\u00b0\n PM \u2248 48.1\u00b0, phase crossover \u2248 3180 Hz, GM \u2248 20.9 dB \r\n Bode Plot in Real Designs\n Op Amp Circuits\n Checking stability with capacitive loads.\n Switch Mode Supplies\n Tuning compensation networks.\n PID Loops\n Checking robustness of process control.\n Active Filters\n Verifying cutoff and roll off.\n Audio Amplifiers\n Flatness across the audio band.\n Motor Drives\n Speed and current loop bandwidth.\n Op amps are compensated so their open loop Bode plot falls at 20 dB per decade through crossover, see op amp basics . Power supply designers use the same method on a buck converter feedback loop.\n Process engineers read phase margin as robustness, which ties directly to PID tuning parameters . Low margin shows up as overshoot and ringing.\n Loop Stability Calculator\n Three Pole Loop Margins\n DC loop gain K \n Pole 1, Hz \n Pole 2, Hz \n Pole 3, Hz \n 0)lo=m;else hi=m;}return m;};var fg=B(function(f){return M(f)-1;}),pm=F(fg)*180/Math.PI+180,fp=B(function(f){return F(f)+Math.PI;}),gm=-20*Math.log10(M(fp));o.innerText='Crossover '+fg.toFixed(0)+' Hz, PM '+(pm 0&&gm>0?', stable':', unstable');}document.getElementById('bdp-res').style.display='block';\">Calculate \r\n Result\n Crossover 784 Hz, PM 48.1 degrees, GM 20.9 dB, stable\n Raise K to 1000 and watch both margins shrink until the loop turns unstable. Moving pole 2 higher restores margin.\n Why Engineers Like It\n Easy straight line sketches.\n Shows bandwidth and margins at once.\n Works with measured data.\n Adds effects of stages simply.\n Limitations\n Assumes linear systems.\n Hard to read with multiple crossovers.\n Time response only implied.\n Right half plane zeros need care.\n Advertisement\n MIT Gain and Phase Margin Lecture PDF\n PDF\n Gain and Phase Margins, Frequency Response Design\n MIT OpenCourseWare 2.004 lecture notes\n Gain and Phase Margin Video\n Advertisement\n Bode Plot FAQ\n What does a Bode plot show?\n Magnitude in dB and phase in degrees against log frequency.\n What slope does a pole add?\n Minus 20 dB per decade after its corner frequency.\n What is phase margin?\n Phase at gain crossover plus 180\u00b0.\n What is gain margin?\n How many dB the gain can rise at phase crossover before instability.\n What margins are good?\n At least 45\u00b0 phase margin and 6 dB to 10 dB gain margin.\n What happens at the corner frequency?\n Magnitude is 3 dB down and phase is minus 45\u00b0 for one pole.\n Can it be measured?\n Yes, with a frequency response analyser or generator and scope.\n Related Articles\n PID Controller Tuning Guide \n RC Low Pass and High Pass Filter \n Op Amp Basics \n Phase Angle in AC Circuits \n How to Tune a PID Controller \n External References\n Gain and Phase Margins Lecture, MIT OpenCourseWare \n Gain Margin and Phase Margin, Electrical4U \n Bode Plot, Wikipedia \n What We Learn Today\n A Bode plot shows gain and phase on log frequency axes.\n Poles and zeros add simple slopes that sum into the full response.\n Phase margin and gain margin measure how far a loop is from oscillation.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

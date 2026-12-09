@@ -1,0 +1,68 @@
+{
+ "id": 18770,
+ "slug": "industrial-dmz-it-ot-level-3-5",
+ "mode": "elementor",
+ "title": "Industrial DMZ: 6 Essential Rules to Separate IT and OT",
+ "focus": "industrial DMZ",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is an Industrial DMZ?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "What Lives in the Industrial DMZ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Firewall Designs",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "6 Essential Industrial DMZ Rules",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why Brokers Reduce Connections",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Connection Count Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Cisco and Rockwell IDMZ Guide PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Industrial Demilitarized Zone Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Industrial DMZ FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 3,
+ "text": "Cybersecurity\n Industrial DMZ: 6 Essential Rules to Separate IT and OT\n Business users want plant data, vendors want remote access and IT wants to push patches, yet every direct path into the control network is a path for attackers too. A buffer zone in the middle lets data flow while no session ever crosses straight through.\n Purdue Level 3.5 \r\n Firewalls \r\n Jump Host \r\n Replicated Historian \r\n Connecting the office network directly to control systems is one of the most common and dangerous OT mistakes. A dedicated buffer network between them brokers every exchange so neither side talks to the other directly.\n Hello everyone, today we are going to learn what an industrial DMZ is, where it sits in the Purdue model, which services live inside it, and which rules keep IT to OT traffic under control.\r\n Quick Answer\n What Is an Industrial DMZ in the Purdue Model?\n An industrial DMZ, also called IDMZ or level 3.5, is a separate network zone between the enterprise IT network (levels 4 to 5) and the OT network (levels 0 to 3). All traffic between the two ends in the DMZ, where dedicated servers broker it, so no session passes straight through.\n It typically holds a replicated historian, a remote access jump host with MFA, patch and antivirus servers and a file transfer broker, protected by back to back firewalls that deny by default.\n What Is an Industrial DMZ?\n An industrial DMZ, often called IDMZ or level 3.5, is a separate network zone between the enterprise IT network and the operations network, where all traffic between the two ends and is brokered by dedicated servers. It builds on the Purdue model for ICS security .\n Palo Alto Networks explains that levels 0 to 3 are the OT side and levels 4 to 5 are the IT side. Level 3.5 was not part of the original Purdue model but is now considered essential.\n Image credit: InstruNexus \r\n The core rule is that no traffic passes straight through. A user on the office network connects to a server in the DMZ, and that server separately connects to the plant.\n In IEC 62443 terms, the zone is a conduit with strong controls, as described in IEC 62443 zones and conduits .\n Advertisement\n What Lives in the Industrial DMZ\n Replicated Historian\n A copy of plant data for business users.\n Best for: reports, dashboards, analytics\n Data \n Remote Access Gateway\n Jump host with MFA for vendors and engineers.\n Best for: support sessions\n Access \n Patch and AV Servers\n Stage updates before they enter OT.\n Best for: WSUS and antivirus updates\n Updates \n File Transfer Broker\n Scanned, logged file exchange.\n Best for: recipes, reports, backups\n Files \n The historian mirror means business users never query the real process historian . Replication runs outward from OT only.\n Remote sessions land on a jump host and are recorded, following the practices in PLC remote access security .\n Firewall Designs\n Enterprise Network Level 4 and 5 users\n IT Side Firewall Allows only DMZ services\n Industrial DMZ Brokers every exchange\n OT Side Firewall Allows only defined OT flows\n Control Network Level 3 and below\n The Cisco and Rockwell Automation CPwE design guide describes securely traversing data across the IDMZ with back to back firewalls or a three legged firewall. Many sites use two different firewall vendors for extra defence.\n Rules must deny by default and allow only listed ports between named hosts. Any rule that allows IT to OT directly defeats the design.\n Advertisement\n 6 Essential Industrial DMZ Rules\n 1\n No Direct Traffic\n Every flow terminates in the DMZ.\n 2\n Deny by Default\n Allow only documented ports and hosts.\n 3\n No Shared Accounts\n Separate domains or credentials for IT and OT.\n 4\n MFA for Remote Access\n Record and time limit sessions.\n 5\n Scan Files and Media\n Check every file entering OT.\n 6\n Monitor and Log\n Send logs to a security monitoring system.\n These rules support a zero trust OT architecture , where every connection is verified. They also appear in most SCADA security checklists .\n Avoid dual homed computers with one card in IT and one in OT, as explained in air gapped vs segmented networks .\n Why Brokers Reduce Connections\n Direct paths = OT servers \u00d7 IT consumers \n Brokered paths = OT servers + IT consumers \nExample:\n6 OT data sources and 40 IT consumers\nDirect design = 240 firewall paths to manage\n Industrial DMZ design = 46 paths, over 80 percent fewer \r\n Fewer paths mean fewer firewall rules, simpler audits and a smaller attack surface. That is the practical value of a broker based design.\n Connection Count Calculator\n Direct vs Brokered Paths\n OT data sources or servers \n IT consumers or systems \n r?((1-r/d)*100).toFixed(0)+' percent fewer':'no saving');}document.getElementById('idz-res').style.display='block';\">Calculate \r\n Result\n Direct 240 paths, brokered 46 paths, 81 percent fewer\n Very small systems may see little saving. The security benefit of breaking direct sessions still applies.\n Benefits\n No direct IT to OT sessions.\n Smaller attack surface.\n Controlled vendor access.\n Easier audits and compliance.\n Challenges\n Extra servers to maintain.\n Replication design effort.\n Needs skilled firewall management.\n Temptation to add exceptions.\n Understanding common types of cyber attacks helps justify each rule to management.\n Advertisement\n Cisco and Rockwell IDMZ Guide PDF\n PDF\n Securely Traversing IACS Data Across the Industrial Demilitarized Zone\n Cisco and Rockwell Automation design and implementation guide\n Industrial Demilitarized Zone Video\n Advertisement\n Industrial DMZ FAQ\n What is an industrial DMZ?\n It is a buffer network at Purdue level 3.5 between IT and OT. All traffic ends there and is brokered by dedicated servers.\n Why not just use one firewall?\n A single firewall that allows direct sessions still exposes control systems. The DMZ ensures no connection crosses straight from IT to OT.\n What servers belong in it?\n Replicated historians, remote access gateways, patch and antivirus servers and file transfer brokers are typical. Each has tightly limited rules.\n How do vendors connect remotely?\n They log in to a jump host in the DMZ with multi factor authentication. Sessions are recorded and limited in time.\n Is it required by standards?\n IEC 62443 zones and conduits and most sector guidance expect this separation. It is considered basic good practice today.\n Can data flow both ways?\n Only through defined brokers and ports. Outbound replication from OT is preferred, and inbound flows are kept to a minimum.\n What is the biggest mistake?\n Adding convenience rules that allow direct IT to OT traffic. Every exception should be justified, documented and reviewed.\n Related Articles\n Purdue Model ICS Cybersecurity \n IEC 62443 Zones and Conduits \n Zero Trust for OT Networks \n Air Gapped vs Segmented Networks \n SCADA Network Security \n External References\n IDMZ Design Guide, Cisco and Rockwell Automation \n Purdue Model for ICS Security, Palo Alto Networks \n DMZ in Computing, Wikipedia \n What We Learn Today\n An industrial DMZ brokers every exchange between IT and OT.\n Historian mirrors, jump hosts and patch servers live in level 3.5.\n Deny by default and never allow direct IT to OT sessions.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

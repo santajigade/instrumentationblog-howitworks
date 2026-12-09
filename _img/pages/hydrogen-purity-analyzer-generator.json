@@ -1,0 +1,93 @@
+{
+ "id": 19815,
+ "slug": "hydrogen-purity-analyzer-generator",
+ "mode": "elementor",
+ "title": "Hydrogen Purity Analyzer: 3 Vital Modes for Safe Generators",
+ "focus": "hydrogen purity analyzer",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is a Hydrogen Purity Analyzer?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why Generators Are Cooled With Hydrogen",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How a Hydrogen Purity Analyzer Measures",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Purity Estimate Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Hydrogen Purity Analyzer Linear Estimate Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "3 Operating Modes of a Generator Gas Analyzer",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Purging Sequence With Carbon Dioxide",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Alarm Levels and Interlocks",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Calibration Routine and Calibration Gases",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Safety and Hazardous Area Design",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Troubleshooting Purity Readings",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Michell XTC601 Generator Monitoring Datasheet",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Generator Gas Analyzer Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Hydrogen Purity Analyzer FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 3,
+ "text": "Analytical\n Hydrogen Purity Analyzer: 3 Vital Modes for Safe Generators\n Large turbo generators run in hydrogen because it carries heat away far better than air and creates much less windage loss. Keeping that hydrogen pure, and purging it safely with carbon dioxide, depends on one dependable thermal conductivity analyzer.\n Thermal Conductivity \r\n H2 Cooled Generators \r\n CO2 Purge \r\n Alarm Levels \r\n Calibration Gases \r\n Hydrogen cooling lets big generators deliver more power from a smaller frame, but only while the gas stays pure. This guide explains how the analyzer measures purity, handles purge modes, sets alarms and stays calibrated.\n Hello everyone, today we are going to learn how a hydrogen purity analyzer works on a hydrogen cooled generator, including its measuring principle, purge modes, alarm levels, calibration and safety.\r\n Quick Answer\n How Does a Hydrogen Purity Analyzer Work?\n A hydrogen purity analyzer works by measuring the thermal conductivity of the gas in a hydrogen cooled generator casing. Hydrogen conducts heat far better than air or carbon dioxide (6.80 against 1.00 for air), so the reading shows its percentage directly.\n Mode\n Gas pair\n Range\n Purity\n H2 in air\n 80 to 100%\n Purge in\n H2 in CO2\n 0 to 100%\n Purge out\n Air in CO2\n 0 to 100%\n A 1% purity drop raises windage loss by about 12%.\n What Is a Hydrogen Purity Analyzer?\n A hydrogen purity analyzer is a gas analyzer that continuously measures the percentage of hydrogen inside the casing of a hydrogen cooled generator, and also tracks the mixtures of hydrogen, carbon dioxide and air created during purging. Most designs use the thermal conductivity of the gas, because hydrogen conducts heat far better than any other common gas.\n It belongs to the family of binary gas analyzers described in gas analyzers explained . Unlike a process analyzer that tracks a product, its first duty is machine protection and personnel safety.\n Image credit: Nova Analytical Systems . Product photo courtesy of Nova Analytical Systems, shown here for educational reference. \r\n Wikipedia notes that generators from about 60 MW to 450 MW are usually hydrogen cooled, and larger ones add water cooling. The hydrogen fills the stator frame at a small positive pressure and circulates through coolers by fans mounted on the rotor.\n 6.80 H2 thermal conductivity vs air 1.00 at 100 \u00b0C \n 12% Windage loss rise per 1% purity drop \n 2100 kW Output loss, 99% to 92% purity \n 4 to 75% Flammable range of H2 in air \n Nova Analytical Systems reports that a 1 percent fall in hydrogen purity creates about a 12 percent increase in windage loss. The same source states that a drop from 99 percent to 92 percent purity can cut generator output by up to 2100 kW.\n Advertisement \n Why Generators Are Cooled With Hydrogen\n Hydrogen has the lowest density of any gas, so the rotor churns it with very little friction, known as windage. It also has very high thermal conductivity, and Nova rates it at 6.80 against 1.00 for air at 100 \u00b0C, which lets the coolers remove more heat.\n The cost is a fire and explosion risk, since hydrogen burns in air from about 4 to 75 percent by volume. Every generator therefore has a gas system with seal oil, a excitation system interlocked to protection, and a hydrogen purity analyzer that watches the gas day and night.\n Do You Know?\n Air leaking into the casing slowly lowers purity, so a falling reading is often the first sign of a seal oil or gasket problem. Operators then top up with fresh hydrogen or partly scavenge the gas.\n How a Hydrogen Purity Analyzer Measures\n Inside the sensor, two heated elements sit in small cells, one exposed to the sample and one to a sealed reference gas. Both form arms of a Wheatstone bridge supplied with constant current.\n Sample In Gas from the generator flows past the measuring cell\n Heat Loss Hydrogen rich gas cools the element strongly\n Resistance Change Element temperature and resistance fall\n Bridge Output Imbalance against the reference cell gives a voltage\n Purity Signal Electronics linearise it to percent and 4 to 20 mA\n A purer hydrogen stream cools the measuring element more, so its resistance drops further and the bridge output grows. The electronics then convert this signal to percent using a stored calibration curve for each gas pair.\n Because only one property is measured, the method assumes a binary mixture of two known gases. That is why the analyzer needs separate ranges for hydrogen in air, hydrogen in carbon dioxide and air in carbon dioxide, which is very different from a multi component gas chromatograph .\n Purity Estimate Formula\n A simple linear estimate treats the mixture conductivity as a weighted average of the two pure gases. Real hydrogen and air mixtures are slightly non linear, so commercial analyzers use measured calibration curves, but the estimate shows the idea well.\n x (percent H2) = (k mix minus k air) \u00f7 (k H2 minus k air) \u00d7 100 \nk values are relative thermal conductivities, air = 1.00\nExample:\nk mix = 6.40, k H2 = 6.80, k air = 1.00\n(6.40 minus 1.00) \u00f7 (6.80 minus 1.00) = 5.40 \u00f7 5.80 = 0.9310\n x = 93.10 percent H2, air = 6.90 percent \r\n Hydrogen Purity Analyzer Linear Estimate Calculator\n Linear Purity Estimate From Relative Conductivity\n Measured mixture conductivity, relative to air \n Pure H2 conductivity, relative to air \n Air conductivity, relative \n h){o.innerText='Please enter values with air below the mixture and the mixture below pure H2';}else{var x=(m-a)/(h-a)*100;o.innerText='Estimated H2 purity '+x.toFixed(2)+' percent, air '+(100-x).toFixed(2)+' percent';}document.getElementById('hpa-res').style.display='block';\">Calculate \r\n Result\n Estimated H2 purity 93.10 percent, air 6.90 percent\n Treat this as a teaching estimate, not a substitute for the real analyzer reading. Temperature, pressure and moisture also shift conductivity, which is why good analyzers control cell temperature closely.\n Advertisement \n 3 Operating Modes of a Generator Gas Analyzer\n Purity Mode, H2 in Air\n Normal running, shows hydrogen purity and detects air ingress.\n Best for: continuous duty\n 80 to 100% \n Purge In, H2 in CO2\n Hydrogen displaces carbon dioxide during filling.\n Best for: start up purge\n 0 to 100% \n Purge Out, Air in CO2\n Air displaces carbon dioxide before maintenance.\n Best for: shutdown purge\n 0 to 100% \n Michell Instruments lists the same three phases for its XTC601 hydrogen purity analyzer, with a normal range of 80 to 100 or 90 to 100 percent hydrogen in air. Phase 2 covers 0 to 100 percent hydrogen in carbon dioxide and phase 3 covers 0 to 100 percent carbon dioxide in air.\n Nova describes the same modes on its 436 series, with a 4 to 20 mA output and two alarms on the 85 to 100 percent purity range. The mode is chosen by a selector switch, a digital input from the control system or the operator panel.\n Quick Tip\n Always confirm the selected analyzer mode before reading the display during a purge. A hydrogen in air range read during a carbon dioxide purge gives a meaningless number.\n Purging Sequence With Carbon Dioxide\n Hydrogen and air must never mix in the flammable range inside the casing. Carbon dioxide is used as an inert buffer, so the two gases never meet directly.\n 1\n Admit CO2\n With the machine on turning gear, feed carbon dioxide at the bottom to push air out at the top.\n 2\n Monitor Air in CO2\n Continue until the analyzer shows that air is almost fully displaced.\n 3\n Admit H2\n Feed hydrogen at the top to push carbon dioxide out at the bottom.\n 4\n Monitor H2 in CO2\n Continue until hydrogen reaches near full concentration.\n 5\n Switch to Purity Mode\n Raise pressure and change to the hydrogen in air range.\n The reverse sequence is used before maintenance: carbon dioxide displaces hydrogen, then air displaces carbon dioxide until the casing is safe to open. Carbon dioxide is heavier than air and hydrogen is the lightest gas, which explains the bottom and top feed points.\n The carbon dioxide used for purging is sometimes checked with an infrared method, similar to the NDIR gas analyzer . Exact endpoint values come from the generator OEM manual, so never copy figures from another machine.\n Do You Know?\n Michell quotes a T90 response time below 20 seconds for its purity and purge in phases. That speed lets operators follow the purge front and avoid wasting expensive gas.\n Alarm Levels and Interlocks\n Signal\n Typical action\n Who decides\n Low purity alarm\n Operator scavenges or tops up hydrogen\n Generator OEM\n Low low purity alarm\n Urgent action, investigate air ingress\n Generator OEM\n Analyzer fault\n Check sample flow, power and sensor\n Plant instrument team\n Purge end point\n Allow next purge step\n Operating procedure\n Alarm values are set by the generator manufacturer, often in the mid 90 percent range for low purity. Configure them with a clear priority and response, following alarm management to ISA 18.2 , so that a slow purity drift is noticed early.\n The analyzer output usually goes to the DCS through a 4 to 20 mA loop with a separate fault contact. Many plants also show the hydrogen purity analyzer reading on the generator control panel for the operator at site.\n Calibration Routine and Calibration Gases\n Michell recommends calibrating its XTC601 monthly for the purity range, before use for the hydrogen in carbon dioxide range and annually for the air in carbon dioxide range. Its datasheet quotes linearity within 1 percent of range and repeatability within 0.2 percent of range.\n Use certified gases with valid certificates and correct cylinder regulators.\n Zero and span each range with gases near its low and high ends.\n Set sample flow to the value given in the manual before applying gas.\n Allow the reading to stabilise for several response times.\n Record as found and as left values for each range.\n Leak test all fittings with a hydrogen safe detector.\n Return the analyzer to the correct mode and restore the alarms.\n The general method follows any analyzer calibration, and the same discipline is shown in oxygen analyzer calibration . Keep the calibration gas lines short and purged so that trapped air does not spoil the span point.\n Quick Tip\n Moisture in the sample changes thermal conductivity and lowers the reading. Check the generator gas dryer and the sample line drains whenever purity suddenly drifts without any change in hydrogen make up.\n Safety and Hazardous Area Design\n The space around the generator gas system is usually a classified area, so the analyzer must suit the zone, as explained in hazardous area classification . Hydrogen is a group IIC gas, the most demanding group described in gas groups IIA, IIB and IIC .\n A hydrogen purity analyzer is supplied as a flameproof unit or in a purged cabinet, and the protection concepts are compared in explosion proof vs intrinsically safe instruments . The sample vent must discharge outdoors at a safe height, never inside the analyzer shelter.\n Myth: Higher purity readings are always good news.\n Fact: A reading above the true value can hide a drifting sensor, so calibrate on schedule.\n Myth: Carbon dioxide purging is optional.\n Fact: It prevents hydrogen and air from ever forming a flammable mixture inside the casing.\n Myth: One range covers all modes.\n Fact: A thermal conductivity sensor needs the right binary range for each gas pair.\n Myth: The analyzer also detects hydrogen leaks in the room.\n Fact: Room leaks need separate fixed gas detectors in the fire and gas system.\n Area leak detection belongs to the fire and gas system , not to the generator gas analyzer. Both are needed, and they serve different purposes.\n Advantages of a Hydrogen Purity Analyzer\n Continuous reading of purity and purge progress.\n Non depleting thermal conductivity sensor with no moving parts.\n Fast response, below 20 seconds T90 in Michell data.\n Early warning of air ingress and seal problems.\n Limitations and Trade Offs\n Works only for known binary gas pairs.\n Moisture and temperature affect the reading.\n Needs regular calibration gases on site.\n Wrong mode selection gives misleading values.\n Advertisement \n Troubleshooting Purity Readings\n Reading Drifts Down Slowly\n Look for air ingress, seal oil problems or a wet sample.\n Reading Jumps or Is Noisy\n Check sample flow, pressure regulation and loose wiring.\n Reading Stuck at One Value\n Suspect a blocked sample line or a failed sensor.\n Purge Takes Too Long\n Check gas feed rates, vent valves and analyzer mode.\n Analyzer Fault Alarm\n Inspect power, cell temperature control and diagnostics.\n Compare the online reading with a portable hydrogen purity analyzer whenever doubt arises, since an independent instrument quickly shows whether the gas or the analyzer is wrong. Good records support the plant reasons given in importance of analytical measurements .\n Michell XTC601 Generator Monitoring Datasheet\n PDF\n Michell XTC601 Hydrogen Cooled Generator Monitoring Datasheet\n Ranges, response times and calibration intervals for all three phases\n Generator Gas Analyzer Video\n Hydrogen Purity Analyzer FAQ\n What does a hydrogen purity analyzer measure?\n It measures the percentage of hydrogen in the gas inside a hydrogen cooled generator. It also tracks carbon dioxide and air mixtures while the machine is being purged.\n Most units work on thermal conductivity, which is very high for hydrogen. The reading is sent to the control system as a 4 to 20 mA signal with alarm contacts.\n Why does purity matter so much?\n Air in the casing raises gas density and therefore windage loss. Nova reports about a 12 percent rise in windage loss for each 1 percent fall in purity.\n Lower purity also reduces cooling, and the hydrogen purity analyzer is the only continuous warning of it. Very low purity moves the gas toward the flammable range, which is a serious safety concern.\n Why is carbon dioxide used for purging?\n Carbon dioxide is inert and separates hydrogen from air during filling and emptying. The two gases therefore never form a flammable mixture inside the generator.\n It is heavier than air and is fed at the bottom of the casing. Hydrogen, the lightest gas, is fed at the top so each gas pushes the other out cleanly.\n What are the three analyzer modes?\n The first is hydrogen in air, used for normal running and continuous purity monitoring. The second is hydrogen in carbon dioxide while hydrogen is filled.\n The third is air in carbon dioxide, used while the casing is emptied before maintenance. Each mode uses its own stored calibration curve because the sensor only sees a binary mixture.\n How often should it be calibrated?\n Follow the maker and plant procedures for each range. Michell suggests monthly checks for the purity range and annual checks for the air in carbon dioxide range.\n The hydrogen in carbon dioxide range of the hydrogen purity analyzer should be checked before each purge. Use certified gases and record as found and as left values every time.\n What alarm levels are typical?\n Alarm values come from the generator manufacturer and are written in its manual. Many machines raise a low purity alarm somewhere in the mid 90 percent range.\n A second low low alarm on the hydrogen purity analyzer asks for urgent action. Set priorities and operator responses following ISA 18.2 so that drifts are handled early and calmly.\n Can moisture affect the reading?\n Yes, water vapour changes the thermal conductivity of the gas mixture. A wet sample therefore shows a lower hydrogen value than the true one.\n Check the gas dryer and the sample line drains whenever purity drifts for no clear reason. A separate dew point monitor on the gas system helps to confirm whether moisture is the real cause.\n Advertisement \n Related Articles\n Gas Analyzers Explained \n What Is Thermal Conductivity \n Oxygen Analyzer Calibration \n Hazardous Area Classification Zone \n Generator Excitation System and AVR \n External References\n XTC601 Hydrogen Cooled Generator Monitoring Datasheet, Michell Instruments \n Power Generation and Hydrogen Purity, Nova "
+}

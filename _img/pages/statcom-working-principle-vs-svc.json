@@ -1,0 +1,94 @@
+{
+ "id": 19159,
+ "slug": "statcom-working-principle-vs-svc",
+ "mode": "elementor",
+ "title": "STATCOM Explained: 5 Powerful Wins for Amazing Grid Support",
+ "focus": "STATCOM",
+ "queries": [
+  "igbt working principle",
+  "rtd working principle",
+  "rtd working principle in hindi",
+  "potentiometer working principle",
+  "differential pressure transmitter working principle"
+ ],
+ "h2s": [
+  {
+   "text": "What Is a STATCOM?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Main Building Blocks of a STATCOM",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How the STATCOM Controls Reactive Power",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Reactive Power Exchange Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Low Voltage Behaviour of STATCOM and SVC",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "STATCOM vs SVC Comparison",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "5 Key Advantages of a STATCOM",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where STATCOM Units Are Used",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Myths About STATCOM Technology",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Sizing and Selection Checklist",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Siemens Energy STATCOM Factsheet (PDF)",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Video: How the STATCOM Beats the SVC",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "STATCOM FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Power Systems\n STATCOM Explained: 5 Powerful Wins for Amazing Grid Support\n Modern grids with large wind and solar plants need reactive power that can change within a few milliseconds. A voltage source converter connected through a reactor can deliver exactly that, without any bank of switched capacitors or reactors.\n FACTS Device \r\n Voltage Source Converter \r\n Reactive Power \r\n D STATCOM \r\n A STATCOM holds grid voltage steady by injecting or absorbing reactive power through a fast power electronic converter. This guide explains its working principle, its operating modes and why it often outperforms the older SVC.\n Hello everyone, today we are going to learn how a STATCOM works, how the converter voltage controls reactive power, how it compares with an SVC and how to calculate the reactive power it exchanges with the grid.\r\n Quick Answer\n How Does a STATCOM Work?\n A STATCOM (static synchronous compensator) holds grid voltage steady by using a voltage source converter behind a coupling reactance to inject or absorb reactive power.\n Q = V \u00d7 (E \u2212 V) \u00f7 X . When converter voltage E exceeds bus voltage V it supplies capacitive VAr; when lower it absorbs them. Example: V = 33 kV, E = 34.5 kV, X = 5 \u03a9 gives Q = 9.90 MVAr. It responds in about 1 to 2 ms versus 20 to 40 ms for an SVC.\n What Is a STATCOM?\n A STATCOM, or static synchronous compensator, is a shunt connected FACTS device that uses a voltage source converter to generate or absorb reactive power. It behaves like a synchronous condenser without any rotating parts, and it helps control the reactive power flowing in a transmission or distribution network.\n The converter creates a three phase AC voltage behind a coupling reactance, in phase with the bus voltage. By changing the size of that voltage, the device decides whether reactive current flows into the grid or out of it.\n Image credit: Renewable Energy and Drives . Image courtesy of Renewable Energy and Drives, shown here for educational reference. \r\n Renewable Energy and Drives reports that a STATCOM responds in about 1 to 2 ms, while an SVC typically needs 20 to 40 ms. This speed comes from the high switching frequency of the power semiconductors inside the converter.\n Advertisement \n Main Building Blocks of a STATCOM\n Voltage Source Converter IGBT bridge or modular multilevel converter\n DC Capacitor Holds the DC voltage the converter switches\n Coupling Reactance Reactor or transformer leakage between converter and bus\n Controller Measures bus voltage and sets the reactive current\n PLL Locks the converter voltage to the grid phase\n Each converter valve is built from IGBT devices that can be switched on and off at will. This is the key difference from an SVC, whose thyristors can only be turned on and must wait for a current zero to turn off.\n Large units now use a modular multilevel converter, where many small submodules stack up to form a near sinusoidal voltage. Siemens Energy describes its Kusenhorst SVC PLUS unit as rated for 300 MVAr in both directions, built from 4.5 kV power modules.\n Do You Know?\n The DC capacitor of the converter does not need any external energy source in steady state. The converter draws only a small active current from the grid to cover its own losses and keep the capacitor charged.\n How the STATCOM Controls Reactive Power\n Q = V \u00d7 (E minus V) \u00f7 X \nV = bus line voltage, kV\nE = converter line voltage, kV\nX = coupling reactance per phase, \u03a9\nQ = 3 phase reactive power, MVAr\nExample 1:\nV = 33 kV, E = 34.5 kV, X = 5 \u03a9\nQ = 33 \u00d7 1.5 \u00f7 5\n Q = 9.90 MVAr, capacitive mode \r\n When E is larger than V, the current through the reactor leads the bus voltage, and the compensator supplies reactive power to the grid like a capacitor. When E is smaller than V, the current lags, and the device absorbs reactive power like a reactor.\n Textbooks often write the same relation as Q = V(V minus E) \u00f7 X, measured as power flowing into the device. In that form a positive result means absorption, so always check which direction the author treats as positive before comparing numbers.\n Quick Tip\n Before entering values in study software, confirm whether it reports reactive power as delivered to the grid or absorbed by the device. Mixing the two conventions is the most common error in STATCOM studies.\n A small phase shift between E and V is also held on purpose. It lets a little active power flow into the converter to cover switching losses and hold the DC capacitor voltage at its set point.\n Capacitive Mode\n Converter voltage E is higher than bus voltage V, so reactive power flows into the grid and raises the voltage.\n Best for: weak grids and voltage dips\n Supplies Q \n Inductive Mode\n Converter voltage E is lower than bus voltage V, so reactive power is absorbed and the voltage is pulled down.\n Best for: light load and Ferranti rise\n Absorbs Q \n Floating Mode\n E equals V, so no reactive current flows and the unit stays on standby.\n Best for: normal steady state\n Zero Q \n Inductive mode is useful at night on long lightly loaded lines, where the Ferranti effect raises the receiving end voltage. Capacitive mode is used during heavy load, faults and voltage dips.\n Reactive Power Exchange Calculator\n STATCOM Reactive Power Q = V(E minus V) \u00f7 X\n Bus line voltage V, kV \n Converter line voltage E, kV \n Coupling reactance X, \u03a9 per phase \n 0?'capacitive mode, supplies reactive power':'inductive mode, absorbs reactive power');o.innerText='Q = '+(q Calculate \r\n Result\n Q = 9.90 MVAr, capacitive mode, supplies reactive power\n Now try E = 32 kV with the same bus voltage and reactance. The result is minus 6.60 MVAr, which means the unit absorbs 6.60 MVAr in inductive mode.\n The same calculation can be done in per unit, which is often easier for studies, as explained in per unit system . A small change in E gives a large change in Q, because X is kept deliberately small.\n Advertisement \n Low Voltage Behaviour of STATCOM and SVC\n 1 to 2 ms STATCOM response time \n 20 to 40 ms SVC response time \n 0.2 pu Voltage down to which full current is available \n 300 MVAr Kusenhorst SVC PLUS rating each way \n PSMA Consulting explains that a STATCOM can deliver its full output current even when system voltage falls to about 0.2 per unit. Its reactive output therefore falls only in proportion to voltage, while an SVC output falls with the square of voltage.\n This matters most during faults and dips, exactly when the grid needs support. The behaviour of such events is covered in voltage sag, swell and flicker .\n Quick Tip\n When comparing quotes, compare the reactive power available at 0.9 and 0.5 per unit voltage, not only the nameplate rating. A smaller converter based unit can often match a larger SVC during a dip.\n STATCOM vs SVC Comparison\n Feature\n STATCOM\n SVC (TCR plus TSC)\n Switching device\n IGBT, turn off capable\n Thyristor, line commutated\n Response time\n About 1 to 2 ms\n About 20 to 40 ms\n Output at low voltage\n Proportional to V\n Proportional to V squared\n Harmonics\n Low with multilevel converters\n TCR needs harmonic filters\n Footprint\n Smaller, no large capacitor banks\n Larger, with banks and reactors\n Losses\n Higher\n Lower\n An SVC combines a thyristor controlled reactor with thyristor switched capacitors, and it varies an impedance. A STATCOM instead acts as a controlled current source, so its output does not depend on bank sizes.\n The thyristor controlled reactor of an SVC produces low order harmonics that need tuned filters, as covered in harmonic distortion and THD . Multilevel STATCOM designs produce very little distortion and can even run as an active harmonic filter .\n 5 Key Advantages of a STATCOM\n 1\n Faster Response\n Reacts within a few milliseconds to voltage changes.\n 2\n Better Low Voltage Support\n Keeps full current down to very low voltage.\n 3\n Smaller Footprint\n Needs no large banks of capacitors or reactors.\n 4\n Lower Harmonics\n Multilevel output is close to a sine wave.\n 5\n Smooth Control\n Output varies continuously from inductive to capacitive.\n PSMA Consulting also notes that for the same stability margin the converter rating can be lower than that of an SVC. The main drawback is that total losses are higher, because IGBT switching produces more heat than thyristors.\n Do You Know?\n A STATCOM with an energy storage device on its DC side can also exchange active power for short periods. Such hybrid designs are used for fast frequency support in some modern grids.\n Where STATCOM Units Are Used\n Wind and Solar Farms\n Meet grid code reactive power and fault ride through requirements at the connection point.\n Transmission Voltage Support\n Hold voltage steady on long lines and weak nodes.\n Arc Furnace Flicker\n Cancel fast reactive swings that cause visible light flicker.\n D STATCOM in Distribution\n Correct voltage and power factor near industrial loads.\n Traction Supplies\n Balance single phase railway loads on the 3 phase grid.\n Industrial Plants\n Support voltage during large motor starts.\n Grid codes, including the CEA connectivity standards in India, ask wind and solar plants to supply dynamic reactive power, typically across a 0.95 lagging to 0.95 leading power factor range. A plant STATCOM covers this range and also supports voltage during low voltage ride through.\n In an arc furnace plant, the compensator reacts within one cycle to the rapidly changing reactive demand of the arc. This fast response is what makes it more effective against flicker than slower static equipment such as an APFC panel .\n A D STATCOM is the distribution level version, usually rated from a few hundred kVAr to a few MVAr. It replaces or supplements fixed capacitor banks where the load changes quickly, and it is often placed on a radial distribution feeder with weak voltage.\n Advertisement \n Myths About STATCOM Technology\n Myth: A STATCOM is just a large capacitor bank.\n Fact: It is a voltage source converter that can both supply and absorb reactive power smoothly.\n Myth: A STATCOM needs a battery to work.\n Fact: It only needs a DC capacitor, charged by a small active current from the grid.\n Myth: SVC and STATCOM perform the same in a dip.\n Fact: SVC output falls with voltage squared, while STATCOM current stays near rated.\n Myth: Power factor correction and voltage support are the same job.\n Fact: Voltage support needs fast dynamic control that fixed banks cannot provide.\n Advantages\n Very fast and continuous control of reactive power.\n Strong support at low voltage.\n Compact layout, useful in space limited substations.\n Low harmonic output with multilevel converters.\n Limitations\n Higher cost per MVAr than an SVC.\n Higher losses from IGBT switching.\n Short time overload capacity is limited.\n Needs careful control tuning and cooling.\n Sizing and Selection Checklist\n Run load flow and dynamic studies to find the MVAr range needed.\n Check grid code limits for reactive power, voltage and ride through.\n Decide whether a hybrid with switched capacitors can reduce cost.\n Specify response time, overload rating and harmonic limits.\n Confirm the transformer and coupling reactance values.\n Plan cooling, auxiliary supply and redundancy.\n Agree commissioning tests with the grid operator.\n The required range usually comes from a load flow analysis that checks voltage at maximum and minimum load, and during outages. Combine the results with power factor correction needs, so that fixed steps take the slow part and the STATCOM handles the fast part.\n Siemens Energy STATCOM Factsheet (PDF)\n PDF\n Stable Voltage for Future Proof Networks, STATCOM Factsheet\n Siemens Energy factsheet on the Kusenhorst SVC PLUS project\n Video: How the STATCOM Beats the SVC\n STATCOM FAQ\n What is a STATCOM in simple words?\n A STATCOM is a power electronic device that injects or absorbs reactive power to control grid voltage. It uses a voltage source converter connected to the bus through a small reactance.\n By raising or lowering its own AC voltage, it pushes reactive current into the grid or draws it out. It works like a synchronous condenser but has no rotating parts.\n How does a STATCOM switch between capacitive and inductive mode?\n When the converter voltage is set higher than the bus voltage, the unit supplies reactive power and acts like a capacitor. When it is set lower, the unit absorbs reactive power and acts like a reactor.\n The change is made by the controller in a few milliseconds without any mechanical switching. The output can therefore move smoothly through zero from one mode to the other.\n Why is a STATCOM faster than an SVC?\n A STATCOM uses IGBT devices that can be turned on and off many times per cycle. An SVC uses thyristors that only turn off at a current zero, which slows its response.\n Renewable Energy and Drives quotes about 1 to 2 ms for a STATCOM against 20 to 40 ms for an SVC. This speed is valuable during faults, dips and flicker.\n How does a STATCOM behave at low voltage?\n PSMA Consulting explains that a STATCOM can supply full current down to about 0.2 per unit voltage. Its reactive power therefore falls only in direct proportion to voltage.\n An SVC behaves like a fixed admittance, so its output falls with the square of voltage. This gives the converter based design a clear advantage during deep voltage dips, when voltage support matters most.\n What is a D STATCOM?\n A D STATCOM is a smaller STATCOM installed in distribution networks, usually at medium or low voltage. It is typically rated from a few hundred kVAr to a few MVAr for industrial and utility feeders.\n It corrects voltage fluctuation, power factor and flicker close to the load it serves. Many units can also filter harmonics at the same time, which saves a separate filter.\n Does a STATCOM need a battery?\n No, a normal STATCOM needs only a DC capacitor on the converter side. The capacitor is kept charged by a small active current drawn from the grid to cover losses.\n Some designs add batteries or supercapacitors so that they can exchange active power as well. These hybrid systems are used for fast frequency support and short term power smoothing.\n What are the main drawbacks of a STATCOM?\n The main drawbacks are higher cost per MVAr and higher losses than an SVC. PSMA Consulting attributes the extra losses to the switching of the IGBT devices.\n Its short time overload capacity is also limited by the semiconductor ratings and cooling. Many projects therefore combine the converter with mechanically switched capacitors to reduce the overall cost.\n Advertisement \n Related Articles\n Active, Reactive and Apparent Power \n Power Factor Correction Explained \n Voltage Sag, Swell and Flicker Explained \n Active Harmonic Filter Working and Sizing \n Capacitor Bank Sizing for Power Factor Correction \n External References\n Stable Voltage for Future Proof Networks, STATCOM Factsheet, Siemens Energy \n STATCOM vs SVC: Choosing Dynamic Reactive Support, Renewable Energy and Drives \n Static Synchronous Compensator, Wikipedia \n What We Learn Today\n A STATCOM supplies reactive power when its converter voltage is higher than the bus voltage, and absorbs it when the converter voltage is lower.\n Compared with an SVC, it responds within milliseconds and keeps full current at low voltage, but it costs more and has higher losses.\n Wind and solar farms, arc furnaces, transmission nodes and distribution feeders use it for fast voltage support and flicker control.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

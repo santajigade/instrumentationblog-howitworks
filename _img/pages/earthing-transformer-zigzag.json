@@ -1,0 +1,98 @@
+{
+ "id": 20232,
+ "slug": "earthing-transformer-zigzag",
+ "mode": "elementor",
+ "title": "Earthing Transformer: 6 Essential Steps for Reliable Sizing",
+ "focus": "earthing transformer",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is an Earthing Transformer?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why Delta Systems Need an Earthing Transformer",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Zigzag and Star Delta Earthing Transformer Types",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Zero Sequence Path Through an Earthing Transformer and NER",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Earthing Transformer Rating Formulas",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Earthing Transformer Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: 11 kV Plant Bus",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "6 Essential Steps to Size an Earthing Transformer",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Earthing Transformer Use in Solar and Wind Plants",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Protection and Testing Practice",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Common Earthing Transformer Myths",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Standards and Selection Notes",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Zig Zag Transformer Simulation Note",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Grounding Transformer Fundamentals Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Earthing Transformer FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Power Systems\n Earthing Transformer: 6 Essential Steps for Reliable Sizing\n A delta winding has no neutral, so an earth fault on it draws almost no current and the healthy phases rise towards line voltage. A small zigzag or star delta unit gives the system a neutral point, a controlled fault current and protection that actually sees the fault.\n Zigzag Connection \r\n Star Delta Bank \r\n Zero Sequence Path \r\n NER Combination \r\n Short Time Rating \r\n Many 33 kV and 11 kV systems are fed from delta windings that offer no neutral for earthing. An earthing transformer creates that neutral, and with a resistor it limits fault current so earth fault relays can trip quickly and selectively.\n Hello everyone, today we are going to learn what an earthing transformer is, how zigzag and star delta types create a neutral, how to size one with an NER, and where solar and wind plants use them.\r\n Quick Answer\n What Is an Earthing Transformer and How Is It Sized?\n An earthing transformer is a zigzag or star delta connected three phase transformer that creates an artificial neutral on a system without one, such as a delta winding, giving earth fault current a low impedance zero sequence path.\n Zigzag short time rating S = VLL \u00d7 IN \u00f7 3 . For a 33 kV bus with 400 A for 10 s, S = 33 \u00d7 400 \u00f7 3 = 4400 kVA, and the continuous equivalent is 3 percent, about 132 kVA. An NER in the neutral limits the fault current.\n What Is an Earthing Transformer?\n An earthing transformer is a three phase transformer, usually zigzag or star delta connected, whose only job is to create an artificial neutral point on a system that has none, such as a delta winding. It carries almost no current in normal service, but during an earth fault it provides a low impedance path for zero sequence current.\n Without it, a delta system behaves like an isolated neutral system, described in TN, TT and IT earthing systems . A single earth fault then draws only a tiny capacitive current, protection may not see it, and the two healthy phases rise towards full line voltage to earth.\n Grounding transformer connections showing zig zag and grounded wye delta arrangements \r\n Electrical Engineering Portal describes the grounding transformer as a source of zero sequence current that turns a three wire ungrounded circuit into a four wire grounded one. It also notes that the zigzag connection is the most widely used design.\n Advertisement \n Why Delta Systems Need an Earthing Transformer\n Most Indian generating stations and pooling substations use step up transformers with a delta winding on the lower voltage side, because the delta traps triplen harmonics and gives a stable vector group, as explained in transformer vector groups . The penalty is that this side has no star point to earth.\n An isolated neutral is allowed in some small systems, but it brings high transient overvoltages during arcing earth faults and difficult fault location. The difference between floating and referenced systems is covered in floating versus grounded voltage .\n 3% Continuous rating of a 10 s unit \n 7% Continuous rating of a 1 min unit \n 1/3 Neutral current carried by each leg \n 10 s Common short time rating \n The PSCAD example from Manitoba Hydro International shows the effect of an earthing transformer clearly in simulation. Without a zigzag unit the healthy phase voltages swell and fault current is nearly zero, while with it the fault becomes detectable and the voltage rise is much smaller.\n Do You Know?\n An earthing transformer on a healthy, balanced system carries only its small magnetising current. It wakes up only when zero sequence voltage appears, which is during an earth fault or a heavy unbalance.\n Zigzag and Star Delta Earthing Transformer Types\n Zigzag (ZN)\n Each core leg carries two half windings from different phases, connected in opposite sense.\n Best for: compact earthing of delta buses\n Most used \n Star Delta (YNd)\n Earthed star primary with a closed delta secondary that circulates zero sequence current.\n Best for: when an auxiliary LV supply is also needed\n Flexible \n Zigzag With Auxiliary Winding\n Zigzag primary plus a star LV winding for station supply.\n Best for: substations short of auxiliary power\n Dual use \n In the zigzag connection, zero sequence currents in the two half windings on each leg produce opposing ampere turns, so the zero sequence flux cancels and the impedance is low. Positive sequence voltage, however, sees the full magnetising impedance, so normal load current hardly flows, a point worth comparing with star and delta connection .\n In the star delta type, zero sequence current enters the earthed star and is balanced by a current circulating in the closed delta. Electrical Engineering Portal notes that for both designs the zero sequence impedance equals the impedance between one primary winding and its secondary.\n Quick Tip\n On the nameplate, look for the rated neutral current and its time, for example 400 A for 10 s, rather than the kVA alone. The neutral current and time are what the protection study needs.\n Zero Sequence Path Through an Earthing Transformer and NER\n Earth Fault Occurs One phase touches earth on the delta system.\n Zero Sequence Voltage The neutral shifts and V0 appears across the windings.\n Current Through Legs Each leg carries one third of the neutral current.\n NER Limits Current The resistor in the neutral sets the fault current.\n Relay Trips Neutral CT relay operates and clears the fault.\n Most medium voltage installations connect a neutral earthing resistor between the star point and earth, so the fault current is limited to a planned value, often a few hundred amperes. Resistor sizing is covered step by step in neutral grounding resistor sizing .\n Together with the earthing transformer, the NER keeps damage at the fault point low and controls transient overvoltages, while still giving enough current for a definite time or IDMT relay on the neutral CT. A reactor can replace the resistor where a larger fault current is acceptable.\n Earthing Transformer Rating Formulas\n Zigzag short time rating S = V LG \u00d7 I N \u00f7 \u221a3 = V LL \u00d7 I N \u00f7 3 \n Star delta bank rating S = V LG \u00d7 I N \n NER resistance R \u2248 V LG \u00f7 I N \nExample, 33 kV solar plant bus, 400 A for 10 s:\nS = 33 \u00d7 400 \u00f7 3 = 4400 kVA short time\nContinuous equivalent = 3 percent \u00d7 4400 = 132 kVA\n R \u2248 33000 \u00f7 1.732 \u00f7 400 = 47.63 \u03a9 \r\n Electrical Engineering Portal, quoting ANSI and IEEE Standard 32, states that a 10 second unit has a continuous rating of 3 percent of its short time rating, and a 1 minute unit 7 percent. Because each zigzag winding sees less than line to earth voltage by a factor of \u221a3, the zigzag unit is smaller than a star delta bank for the same duty.\n The NER value above ignores the earthing transformer zero sequence impedance, which is small compared with the resistor at medium voltage. Fault levels for the wider study come from short circuit fault current calculation , and the per unit system helps combine impedances.\n Earthing Transformer Calculator\n Zigzag Rating and NER Value\n System line voltage, kV \n Earth fault current limit, A \n Continuous rating percent, 3 for 10 s, 7 for 1 min \n 100){o.innerText='Please enter positive voltage and current and a percent between 0 and 100';}else{var s=v*i/3;var k=s*c/100;var r=v*1000/Math.sqrt(3)/i;o.innerText='Short time rating '+s.toFixed(0)+' kVA, continuous equivalent '+k.toFixed(0)+' kVA, NER about '+r.toFixed(2)+' \u03a9';}document.getElementById('etf-res').style.display='block';\">Calculate \r\n Result\n Short time rating 4400 kVA, continuous equivalent 132 kVA, NER about 47.63 \u03a9\n Second Worked Example: 11 kV Plant Bus\n Take an 11 kV delta bus in a process plant, with the fault current limited to 300 A for 10 seconds. The zigzag rating is 11 \u00d7 300 \u00f7 3 = 1100 kVA short time, and 3 percent of that gives a continuous equivalent of 33 kVA.\n The NER is about 11000 \u00f7 1.732 \u00f7 300 = 21.17 \u03a9, rated for 300 A for 10 seconds. Electrical Engineering Portal gives a larger utility case, where a 12.47 kV system with 6000 A of earth fault current needs a 24.9 MVA zigzag unit for 10 seconds.\n Advertisement \n 6 Essential Steps to Size an Earthing Transformer\n 1\n Confirm the Need\n Check that the bus is fed only from delta windings with no star point.\n 2\n Set Fault Current\n Choose the earth fault limit, often a few hundred amperes on MV systems.\n 3\n Choose Time Rating\n Pick 10 s or 1 min to cover the slowest backup relay with margin.\n 4\n Calculate kVA\n Apply the zigzag or star delta formula for the short time rating.\n 5\n Check Continuous Duty\n Add any standing unbalance current to the continuous rating.\n 6\n Size NER and CT\n Select the resistor, neutral CT ratio and relay settings together.\n Step five matters on feeders with single phase loads, because standing unbalance flows through the earthing transformer all the time. Electrical Engineering Portal warns that losing the only ground source can cause high phase to neutral voltages, so the unit must be in service whenever the source is.\n Earthing Transformer Use in Solar and Wind Plants\n Solar Pooling Substations\n Earth the 33 kV collector bus fed by delta windings.\n Wind Farm Collectors\n Provide a neutral for 33 kV cable rings between turbines.\n Generator Delta Buses\n Earth medium voltage buses in captive power plants.\n Battery Storage Plants\n Earth the medium voltage side of inverter transformers.\n Islanding Protection\n Hold phase voltages when a feeder separates from the grid.\n In large Indian solar and wind parks, the 33 kV collector system is often fed through transformers whose 33 kV winding is delta, so an earthing transformer with an NER is installed on each 33 kV bus section. The inverters themselves, explained in power inverter working principle , usually cannot supply zero sequence current.\n Electrical Engineering Portal also notes that distributed generation often needs a grounded source to prevent overvoltage when a generator islands on a feeder. The zigzag unit gives that reference, so earth fault relays at the collector feeders can still operate.\n Do You Know?\n A zigzag winding can also trap triplen harmonic currents, because those currents behave like zero sequence quantities. Some data centres and commercial buildings use zigzag units mainly to relieve overloaded neutrals.\n Advantages of an Earthing Transformer\n Creates a neutral on any delta system.\n Allows resistance earthing and selective relaying.\n Limits overvoltage on healthy phases.\n Short time rating keeps the unit small.\n Limitations and Cautions\n Must stay in service whenever the source is live.\n Overloads if an upstream phase opens.\n Adds cost, space and a protection zone.\n Standing unbalance raises the continuous duty.\n Advertisement \n Protection and Testing Practice\n Fit a CT in the neutral and set an earth fault relay with a time below the transformer and NER time rating.\n Protect the unit itself with phase overcurrent or differential relays.\n Interlock so the source cannot run without the earthing path.\n Measure winding resistance and insulation resistance at site.\n Check the zero sequence impedance against the test report.\n Confirm NER resistance and continuity before energising.\n Monitor oil temperature where the unit has a continuous rating.\n Routine factory tests follow the same pattern as other units in transformer routine and type tests , with the zero sequence impedance test being the key extra check. At site, a Megger insulation test confirms the windings before the first energisation.\n Quick Tip\n Never apply a back up earth fault time longer than the NER time rating. A 10 second resistor that sees 15 seconds of fault current can crack or open, leaving the system unearthed.\n The protection for the zigzag unit is part of the overall scheme described in protective relays explained . Its own earth mat connection should follow the conductor sizing in earth conductor size calculation .\n Common Earthing Transformer Myths\n Myth: An earthing transformer supplies load.\n Fact: A plain zigzag unit supplies no load, it only provides a path for zero sequence current.\n Myth: The kVA must match the main transformer.\n Fact: It is sized for short time fault duty, so it is much smaller than the main transformer.\n Myth: A zigzag unit removes the need for an NER.\n Fact: Without an NER the fault current is set only by the transformer impedance and can be very high.\n Myth: It can be switched off when the bus is lightly loaded.\n Fact: The bus then becomes unearthed, so the unit must stay in service with the source.\n Standards and Selection Notes\n IEC 60076 part 6 covers reactors and earthing transformers, and IEEE C57.32 covers neutral grounding devices including resistors and earthing transformers. The specification should state the neutral current, the time rating, the zero sequence impedance, the insulation level and the cooling method.\n Oil filled units suit outdoor substations, while dry type units are common indoors, with cooling chosen as in transformer cooling methods . Also coordinate the system with surge protection, as in surge arrester selection , because earthing affects the arrester voltage rating.\n Zig Zag Transformer Simulation Note\n PDF\n Zig Zag Transformer for Grounding System\n Manitoba Hydro International PSCAD example\n Grounding Transformer Fundamentals Video\n Earthing Transformer FAQ\n What is an earthing transformer?\n It is a three phase transformer used only to create a neutral point on a system without one. It is usually zigzag or star delta connected and installed on a delta bus.\n In normal service it carries almost no current. During an earth fault it gives zero sequence current a path, so protection can detect and clear the fault.\n Why is a zigzag connection preferred?\n In a zigzag winding, the zero sequence ampere turns of the two half windings on each leg cancel. This gives a low zero sequence impedance in a compact core.\n Each winding sees less than line to earth voltage by a factor of root three. The unit is therefore smaller than a star delta bank for the same fault duty.\n Why use an NER with the zigzag unit?\n The resistor limits earth fault current to a planned value, often a few hundred amperes on medium voltage systems. This greatly reduces burning and damage at the fault point.\n It also controls transient overvoltages during arcing faults. The fault current still stays high enough for a sensitive neutral CT relay to trip quickly and selectively.\n What is the short time rating?\n The unit is designed to carry its full neutral current only for a short time, commonly 10 seconds or 1 minute. This keeps its size and cost low.\n Electrical Engineering Portal states that a 10 second unit has a continuous rating of about 3 percent. A 1 minute unit has a continuous rating of about 7 percent.\n How do I calculate the zigzag rating?\n Multiply the line voltage in kV by the neutral current in amperes and divide by three. The answer gives the short time rating of the earthing transformer in kilovolt amperes.\n For a 33 kV bus with 400 A for 10 seconds, the short time rating is 4400 kilovolt amperes. The matching NER for that duty is about 47.6 ohms.\n Why do solar and wind plants need an earthing transformer?\n Their 33 kV collector buses are often fed through transformer windings connected in delta, which have no star point. The solar inverters and wind converters also usually cannot supply zero sequence current.\n The earthing transformer gives the whole collector system a stable neutral reference. Earth fault relays on each cable feeder can then operate reliably and selectively.\n What happens if the unit trips while the bus is live?\n The system becomes unearthed and an earth fault will raise healthy phase voltages towards line voltage. Earth fault relays may also stop seeing faults on any of the outgoing feeders.\n For this reason the earthing transformer is interlocked with the source breaker. Losing the only earthing source should trip or block the source as well.\n Advertisement \n Related Articles\n Neutral Groundi"
+}

@@ -1,0 +1,59 @@
+{
+ "id": 15076,
+ "slug": "weigh-feeder-working-principle",
+ "mode": "elementor",
+ "title": "Weigh Feeder Working Principle: Loss-in-Weight vs Belt Feeder Explained",
+ "focus": "Weigh Feeder",
+ "queries": [
+  "igbt working principle",
+  "rtd working principle",
+  "rtd working principle in hindi",
+  "potentiometer working principle",
+  "differential pressure transmitter working principle"
+ ],
+ "h2s": [
+  {
+   "text": "Weigh Feeder Working Principle: Loss-in-Weight vs Belt Feeder Explained",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "What is a Weigh Feeder?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Loss-in-Weight vs Weigh Belt Feeder",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Weigh Belt Feeder Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Comparison Table",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Applications",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Loss-in-Weight Feeder: Video Walkthrough",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Frequently Asked Questions",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 1,
+ "text": "Process Instrumentation\n Quick Answer\n How Does a Weigh Feeder Work?\n A weigh feeder is a continuous gravimetric device that measures and controls the mass flow rate of dry bulk solids using load cells. A loss in weight feeder weighs the whole hopper and controls feed rate from how fast its weight falls, with \u00b10.25 to 1% accuracy.\n A weigh belt feeder combines belt loading with belt speed: Rate = Weight per unit length \u00d7 Belt speed \n Example: 50 lb/ft \u00d7 300 ft/min = 15,000 lb/min.\n Weigh Feeder Working Principle: Loss-in-Weight vs Belt Feeder Explained\n A conveyor scale doesn't ask how much material is on the belt. It asks how much weight passed by, per foot, thousands of times a minute, and integrates the answer into a running total.\n Process Instrumentation \r\n Weigh Feeder \r\n Loss-in-Weight \r\n 9 Min Read \r\n A weigh feeder continuously measures and controls the mass flow rate of dry bulk solids, using either a loss-in-weight or belt-based approach. This guide explains both technologies, the core weighing formulas, and a clear comparison to help you choose the right one.\n What is a Weigh Feeder?\n A weigh feeder is a continuous gravimetric feeding device that measures and controls the rate at which dry bulk solid material is delivered into a process, expressed as weight per unit time rather than volume per unit time. Because gravimetric feeding is based on mass, not volume, it remains accurate even when a material's bulk density changes due to moisture, particle size, or settling, something a purely volumetric feeder cannot compensate for on its own.\n Two main technologies dominate industrial gravimetric feeding: the loss-in-weight (LIW) feeder and the weigh belt feeder (WBF), each built around a load cell sensing element but using a fundamentally different measurement strategy.\n \ud83d\udca1 Quick Summary: A loss-in-weight feeder continuously weighs an entire hopper and its contents, controlling feed rate by the measured rate at which that total weight decreases. A weigh belt feeder measures the weight of material on a moving belt section combined with belt speed to calculate mass flow directly. LIW feeders typically offer the tightest accuracy; belt feeders handle large particles and higher throughput more easily.\n Advertisement \r\n Advertisement \r\n Real Life Example\n Think of a loss-in-weight feeder like watching a kitchen scale under a bag of flour with a small hole in the bottom, timing exactly how fast the bag's weight drops as flour trickles out. A weigh belt feeder is more like a supermarket conveyor scale at checkout: it weighs whatever's currently sitting on a short section of moving belt and multiplies by how fast that belt is moving, to figure out how much total product is passing by per minute. Both answer the same question, \"how much material per unit time,\" just by watching a different physical quantity change.\n \ud83d\udcd6 Did You Know? During a loss-in-weight feeder's hopper refill cycle, the controller cannot sense loss-in-weight, since the hopper is actively being filled rather than emptied. The system automatically switches to volumetric control during this brief window, then resumes gravimetric (weight-based) control once refill completes and the reading settles.\n Loss-in-Weight vs Weigh Belt Feeder\n \u2696\ufe0f Loss-in-Weight Feeder\n Continuously weighs the entire hopper, feeding mechanism, and contained material. Feed rate is controlled by the measured rate of weight loss over time. Excellent accuracy (\u00b10.25 to 1%), but struggles with very large particle sizes in screw-type designs.\n \ud83c\udfa2 Weigh Belt Feeder\n A load cell measures the weight of material on a fixed-length belt section; a tachometer measures belt speed. Handles large particles (rocks, limestone, cornhusks) and higher throughput ranges more easily than screw-type LIW designs.\n Advertisement \r\n Advertisement \r\n Weigh Belt Feeder Formula\n Mass Flow Rate\n Rate = Weight per unit length \u00d7 Belt Speed \n Weight per unit length: the load cell measures the weight of material across the weighed belt section, typically in lb/ft or kg/m. Belt speed: measured by a tachometer/encoder, in ft/min or m/min.\n Worked Example\n Belt loading = 50 lb/ft, belt speed = 300 ft/min\n Rate = 50 \u00d7 300 = 15,000 lb/min \n At this speed, the totalizer processes roughly 30,000 weight additions per minute for smooth, high-resolution readings.\n \ud83d\udca1 Engineering Tip: An inclined conveyor belt scale requires angle compensation. At a fixed 30\u00b0 incline, cosine(30\u00b0) = 0.866, meaning the scale reads a 40 lb weight as only about 34.6 lbs unless the reading is corrected by dividing by cos(angle). Fixed-angle installations can apply a constant correction factor; stacker conveyors with variable angle need a live angle compensator.\n Comparison Table\n Factor\n Loss-in-Weight (LIW)\n Weigh Belt Feeder (WBF)\n Typical Accuracy\n \u00b10.25% to 1% of set rate\n Comparable in overlapping ranges\n Large Particle Handling\n Limited (screw feeder pinch points)\n Excellent (rocks, aggregate, cornhusks)\n Refill Interruption\n Brief switch to volumetric mode during refill\n No refill interruption, continuous belt feed\n Space Footprint\n Self-contained, own support structure\n Requires separate support stand\n Best For\n Fine powders, precise dosing, small particle sizes\n High-throughput, large or difficult materials\n Applications\n \ud83c\udfed\n Cement and Aggregate\n Belt feeders handle coarse raw materials at high throughput rates reliably.\n \ud83d\udc8a\n Pharmaceutical Dosing\n LIW feeders provide the fine powder precision pharmaceutical formulation requires.\n \ud83c\udf6b\n Food Processing\n Both technologies support accurate ingredient dosing in food batching lines.\n \u2697\ufe0f\n Plastics and Polymer Compounding\n LIW feeders precisely dose additives and colorants into extrusion processes.\n \u26cf\ufe0f\n Mining and Minerals\n Belt scales totalize bulk ore and mineral transport across conveyor systems.\n \ud83c\udf3e\n Animal Feed Manufacturing\n Gravimetric feeders ensure accurate ingredient ratios in feed formulation.\n Loss-in-Weight Feeder: Video Walkthrough\n Advertisement \r\n Advertisement \r\n Frequently Asked Questions\n What happens during a loss-in-weight feeder's refill cycle?\n The controller cannot sense loss-in-weight while the hopper is being refilled, so it temporarily switches to volumetric control to maintain consistent material delivery. Once refill completes and the reading settles, the system resumes gravimetric (weight-based) control.\n Why do weigh belt feeders handle large particles better than loss-in-weight feeders?\n Many loss-in-weight feeders use a screw feeding mechanism with tight clearances between the screw and feed tube. Large particles can become caught at pinch points, stopping the feed or damaging the screw, whereas a weigh belt feeder's open belt surface has no such constriction.\n Why does an inclined belt scale need angle compensation?\n On an inclined conveyor, gravity's effect on the load cell reading is reduced by the cosine of the incline angle. Without compensation, the scale would under-read the actual material weight, requiring either a fixed correction factor for constant-angle conveyors or a live angle compensator for variable-angle stacker conveyors.\n Is gravimetric feeding more accurate than volumetric feeding?\n Generally yes, because gravimetric feeding measures actual mass directly, while volumetric feeding assumes a constant bulk density that can shift with moisture, particle size, or settling, introducing error that gravimetric methods avoid.\n Can both belt tension and speed accuracy affect a weigh belt feeder's reading?\n Yes. A weigh belt feeder needs both accurate belt speed and accurate weight sensing to achieve its rated accuracy. Overtensioning a belt, often done to prevent slippage or tracking issues, can apply extra downward force on the scale mechanism and degrade accuracy even if belt speed is measured correctly.\n Related articles on this site \r\n Load Cell Working Principle \n Strain Gauge Working Principle \n Positive Displacement Flow Meter Working Principle \n Coriolis Flow Meter Working Principle \n Difference Between Mass Flow and Volumetric Flow Explained Simply \n External References \r\n Merrick Industries, Weigh Belt or Loss-in-Weight: Choosing the Correct Feeder Technology \n Thayer Scale, Gravimetric Feeder \n Belt-Way Scales, Application and Operating Principles of Conveyor Belt Scales \n Advertisement \r\n Advertisement \r\n What We Learn Today\n Weigh feeders control mass flow rate of bulk solids gravimetrically, unaffected by bulk density changes\n Loss-in-weight feeders track the rate at which a weighed hopper's total weight decreases\n Weigh belt feeders combine belt-section weight and belt speed to calculate mass flow directly\n LIW feeders offer excellent precision for fine powders; belt feeders handle large particles and higher throughput\n Inclined belt scales require angle compensation, since gravity's effect on the load cell reduces with incline angle\n \"I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for Reading !! Happy Learning\"\n WhatsApp Channel\r\n Telegram\r\n Buy Me a Coffee"
+}

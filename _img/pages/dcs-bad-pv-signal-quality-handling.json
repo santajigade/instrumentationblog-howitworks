@@ -1,0 +1,88 @@
+{
+ "id": 19546,
+ "slug": "dcs-bad-pv-signal-quality-handling",
+ "mode": "elementor",
+ "title": "Bad PV Handling: 7 Essential DCS Rules for Safe Loop Control",
+ "focus": "Bad PV",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is Bad PV Handling?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Good, Uncertain and Bad Signal Status",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "NAMUR NE 43 Limits for 4 to 20 mA",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "NE 43 Status and PV Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How a PID Loop Reacts: Mode Shedding",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Hold Last Value or Go to a Safe Output?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "7 Essential Bad PV Handling Rules",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Bad PV Handling for Alarms",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Bad PV Handling in Interlocks and Voting",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Troubleshooting Bad PV Handling in the Field",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Fieldbus Cascade Control Safety Paper",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "NAMUR NE 43 Explained in Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Bad PV Handling FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "DCS\n Bad PV Handling: 7 Essential DCS Rules for Safe Loop Control\n A controller acting on a broken measurement can drive a valve fully open in seconds and push a unit into a trip or worse. Every DCS therefore checks the quality of each process value and decides what the loop, the alarm and the interlock should do when that value cannot be trusted.\n Signal Status \r\n NAMUR NE 43 \r\n Mode Shedding \r\n Hold Last Value \r\n Voting \r\n A failed transmitter does not just give a wrong number, it can mislead a control loop and an interlock at the same time. Learn how a DCS detects a bad process value and how loops, alarms and voting logic should respond.\n Hello everyone, today we are going to learn what bad PV handling means in a DCS, how signal status is decided, how NAMUR NE 43 limits help, and how loops, alarms and interlocks should respond to a failed measurement.\r\n Quick Answer\n What Is Bad PV Handling in a DCS?\n Bad PV handling is the set of DCS rules that detect when a process variable can no longer be trusted and decide how control loops, alarms and interlocks react to it.\n Loop current\n Status\n 3.6 mA or less\n Bad, downscale failure\n 3.6 to 3.8 mA\n Uncertain\n 3.8 to 20.5 mA\n Good\n 20.5 to 21 mA\n Uncertain\n 21 mA or more\n Bad, upscale failure\n These limits follow NAMUR NE 43.\n What Is Bad PV Handling?\n Bad PV handling is the set of DCS rules that detect when a process variable can no longer be trusted and then decide how control loops, alarms and interlocks react to it. It starts at the input card, where a broken wire or a failed transmitter on a 4 to 20 mA current loop first shows up.\n Every value in a modern DCS carries a status along with its number. The status flows through the function blocks described in DCS function block programming , so a downstream PID block knows whether its input is healthy.\n The Control.com fieldbus textbook explains that blocks can be programmed to switch mode when a Bad or Uncertain input status is detected. The same source notes that a Bad status propagates downstream, so no block acts on data it should not trust.\n Advertisement \n Good, Uncertain and Bad Signal Status\n Good\n The value is valid and within its configured range, and the device reports no fault.\n Best for: normal automatic control\n Use \n Uncertain\n The value may be usable but has lower confidence, such as a reading beyond range or a sensor near its limits.\n Best for: display, cautious control\n Review \n Bad\n The device, wiring or card has a detected fault, so the number must not drive control.\n Best for: alarm and safe action\n Reject \n FOUNDATION Fieldbus, HART devices and OPC servers all use this three level idea, with substatus codes such as sensor failure, device failure, out of service or last usable value. The KMITL fieldbus paper states that devices separate serious problems as Bad and less serious ones as Uncertain, a scheme also used in FOUNDATION Fieldbus .\n For plain analog signals, bad PV handling begins at the DCS input card, which assigns the status itself from the current level and its own diagnostics. HART devices add more detail through device status bits, as explained in how the HART protocol works .\n Do You Know?\n NAMUR NE 107 groups device diagnostics into four signals: Failure, Function Check, Out of Specification and Maintenance Required. A DCS can map Failure to Bad and Out of Specification to Uncertain for each process value.\n NAMUR NE 43 Limits for 4 to 20 mA\n NAMUR NE 43 lets the input card tell a real measurement from a failure signal. A transmitter keeps its measuring signal between 3.8 and 20.5 mA, and drives 3.6 mA or less, or 21 mA or more, when it detects an internal fault, as covered in NAMUR NE 43 standard explained .\n Loop Current\n Meaning\n Status in DCS\n 3.6 mA or less\n Transmitter failure, downscale\n Bad\n 3.6 to 3.8 mA\n Below measuring range, not yet failure\n Uncertain\n 3.8 to 20.5 mA\n Valid measurement including slight over range\n Good\n 20.5 to 21 mA\n Above saturation, not yet failure\n Uncertain\n 21 mA or more\n Transmitter failure, upscale\n Bad\n Near 0 mA\n Open wire or lost loop power\n Bad\n Whether a transmitter fails high or low is a configuration choice. Temperature transmitters call this burnout direction, described in burnout function in temperature transmitters , and it should match what makes the process safer.\n Quick Tip\n During loop checks, use a HART communicator to force 3.5 mA and 22 mA from the transmitter. Confirm the DCS shows Bad status and raises the right alarm before you sign the loop sheet.\n NE 43 Status and PV Calculator\n This calculator converts a loop current into engineering units and classifies its status using the NE 43 bands. It helps when deciding which band a reading falls in during loop checks or troubleshooting.\n PV = LRV + (mA minus 4) \u00f7 16 \u00d7 (URV minus LRV) \n Percent of span = (mA minus 4) \u00f7 16 \u00d7 100 \nExample: 20.8 mA on a 0 to 200 \u00b0C range\nPV = 0 + 16.8 \u00f7 16 \u00d7 200 = 210.00 \u00b0C\nPercent = 16.8 \u00f7 16 \u00d7 100 = 105.0 %\n 20.8 mA lies between 20.5 and 21 mA, so status is Uncertain \r\n Loop Current to PV and NE 43 Status\n Loop current, mA \n Lower range value LRV \n Upper range value URV \n =21){o.innerText='Status Bad, NE 43 failure signal, do not use for control';}else{var p=(m-4)/16;var pv=l+p*(u-l);var st=(m 20.5)?'Uncertain':'Good';o.innerText='Status '+st+', PV '+f(pv,2)+' at '+f(p*100,1)+' % of span';}document.getElementById('bpv-res').style.display='block';\">Calculate \r\n Result\n Status Uncertain, PV 210.00 at 105.0 % of span\n At 3.7 mA the same range gives minus 3.75 \u00b0C with Uncertain status, a common sign of a drifting transmitter or a leaking cable. Values outside the measuring band should be investigated even when they are not yet marked Bad.\n Advertisement \n How a PID Loop Reacts: Mode Shedding\n When the PV of a PID block turns Bad, the usual bad PV handling action on most DCS platforms is to shed the loop from AUTO or CASCADE to MANUAL, or to an initialisation manual mode, and freeze the output. The available modes are explained in DCS control modes .\n Input Fault Wire break or NE 43 failure current\n Status Bad Card or block marks the PV\n Mode Shed PID moves from AUTO to MAN\n Output Held Last output kept or safe value applied\n Alarm Operator told which tag failed\n Recovery PV good again, operator returns to AUTO\n In a cascade, a Bad secondary PV also breaks the outer loop, which must stop integrating and track its output. The structure of such loops is described in cascade control .\n The KMITL paper on FOUNDATION Fieldbus cascade control describes a further option, where the PID passes a Bad status to the AO block. That forces the AO fault state and drives the valve to its configured safe position because control cannot continue without a measurement.\n Do You Know?\n Writing in Control magazine, John Rezabek describes a refinery fired heater startup where a temperature loop did not shed to manual as expected. The case shows that status options must be tested, never assumed.\n Hold Last Value or Go to a Safe Output?\n Hold Last Value\n Process stays where it was, no sudden valve movement.\n Suits slow, stable loops such as tank levels.\n Gives operators time to switch to a backup measurement.\n Avoids nuisance trips from short glitches.\n Drive to a Safe Output\n Removes risk when holding could overfill or overheat.\n Matches the valve fail position for the hazard.\n Needed when the loop protects equipment directly.\n Can upset the unit, so use with care.\n In bad PV handling, the choice should follow the process hazard, not a default setting. For final elements, align it with the valve fail action covered in fail safe valve positions .\n 7 Essential Bad PV Handling Rules\n 1\n Configure NE 43\n Set transmitters and cards to the same failure current and direction.\n 2\n Map Status\n Map card, HART and fieldbus diagnostics to Good, Uncertain and Bad.\n 3\n Decide Uncertain\n Choose per loop whether Uncertain is treated as good or causes shedding.\n 4\n Set Shed Mode\n Define the mode and output action for every loop on Bad PV.\n 5\n Alarm Once\n Raise one clear bad PV alarm per failed tag, not a flood.\n 6\n Vote Safely\n Decide how a Bad input counts in every voting interlock.\n 7\n Test It\n Simulate failures during FAT, SAT and after every change.\n Rule three is where many surprises hide. Rezabek reports that a default option, use uncertain as good, left unchecked made PID blocks shed to manual whenever the measurement went beyond its configured full scale, even though the signal was accurate.\n Advertisement \n Bad PV Handling for Alarms\n A bad PV alarm, often called input open or IOP, tells the operator that a measurement has failed, not that the process has changed. Its priority should follow the rationalisation rules of ISA 18.2 alarm management .\n When a value goes Bad, process alarms on that tag such as high and low should be suppressed, since they are now meaningless. Without this, one failed transmitter can produce several alarms, a problem tools in alarm shelving cannot fully solve.\n Quick Tip\n Add a short delay of a few seconds to bad PV alarms on noisy analog points. It stops one momentary spike from creating an alarm and then a return to normal message.\n Bad PV Handling in Interlocks and Voting\n In a 2oo3 trip, a Bad input is commonly configured to vote as tripped, so the logic degrades to 1oo2 and still protects the plant. The voting logic itself is explained in 2oo3 voting logic .\n Other plants vote a Bad input as healthy and raise a high priority alarm, which avoids spurious trips but reduces protection until repair. The trade off between safety and availability is covered in voting architectures in safety systems .\n Myth: A frozen PV is a good PV.\n Fact: A stuck value can still carry Good status, so add rate of change or deviation checks between redundant transmitters.\n Myth: Mode shedding makes the loop safe.\n Fact: It only stops the PID, and the held output may still be unsafe for the process.\n Myth: Uncertain always means faulty.\n Fact: Uncertain values are often usable, so treat them per loop rather than one global rule.\n Myth: The SIS will handle any bad measurement.\n Fact: The control system must handle it too, since the SIS acts only at the trip point.\n Troubleshooting Bad PV Handling in the Field\n Read the loop current at the marshalling terminals with a clamp meter.\n Check the status and diagnostics on the transmitter or HART communicator.\n Look for open wires, loose terminals and water in junction boxes.\n Confirm loop supply voltage and fuse at the card.\n Check card and channel diagnostics in the DCS.\n Verify ranges match between transmitter and DCS tag.\n Return the loop to AUTO only after the PV is Good.\n If several tags go Bad together, suspect a common cause such as a card, power supply or remote I/O node, as listed in remote I/O failure modes . Single tags usually point to field wiring or the transmitter, explained in analog input problems and solutions .\n Fieldbus Cascade Control Safety Paper\n PDF\n How to Fully Benefit from Function Blocks of Foundation Fieldbus for Digital Cascade Control with High System Safety\n KMITL paper on status, fault state and safe cascade loops\n NAMUR NE 43 Explained in Video\n Bad PV Handling FAQ\n What is bad PV handling in a DCS?\n It is the set of rules that detect an untrustworthy process variable and define the response. The response covers the control loop, the alarm system and any interlock using that signal.\n Typical actions are mode shedding, holding the last output and raising a clear alarm. Voting logic must also define how a failed input counts toward a trip.\n What do Good, Uncertain and Bad mean?\n Good means the value is valid and the device reports no fault at all. Uncertain means the value may be usable but carries less confidence, such as a slight over range.\n Bad means a detected fault, so the value must not drive control or a trip directly. Substatus codes explain the reason, for example a sensor failure or an out of service device.\n How does NAMUR NE 43 help?\n It supports bad PV handling by reserving 3.8 to 20.5 mA for real measurement and uses 3.6 mA or less, or 21 mA or more, for failure. The input card can then tell a real process value from a transmitter fault.\n Values between the two bands are usually given an Uncertain status by the input card. Set the transmitter burnout direction to the side that is safer for the process.\n What is controller mode shedding?\n It is the automatic change of a PID block from AUTO or CASCADE to a manual mode when its PV becomes Bad. The output is frozen so the loop stops reacting to a wrong number.\n Some systems instead send a fault state to the output block to move the valve to a safe position. The right choice depends on the process hazard.\n Should the output hold or go to a safe value?\n In bad PV handling, holding the last output avoids upsets and suits slow, stable loops such as tank levels. It gives the operator time to switch to a backup measurement while the fault is repaired.\n A safe output is better when holding could overfill, overheat or overpressure equipment. Align that output with the valve fail position chosen during hazard reviews.\n How should voting logic treat a Bad input?\n Many plants vote a Bad input as tripped, so a 2oo3 function degrades to 1oo2 and stays protective. That approach favours safety over availability.\n Others vote it as healthy and raise a high priority alarm to avoid a spurious trip of the unit. Whichever rule is chosen must be documented in the safety requirements and tested.\n How do I test bad PV handling?\n Force failure currents of about 3.5 mA and 22 mA from the transmitter or a loop calibrator during checks. Then confirm the status, the alarm and the controller mode change on the DCS screen.\n Repeat the test for cascade loops and voting interlocks during factory and site acceptance tests. Retest after every DCS upgrade, since default options can change between versions.\n Advertisement \n Related Articles\n NAMUR NE43 Standard Explained \n DCS Control Modes: Manual, Auto and Cascade \n What Is 2oo3 Voting Logic \n Alarm Management ISA 18.2 \n Burnout Function in Temperature Transmitter \n External References\n How to Fully Benefit from Function Blocks of Foundation Fieldbus for Digital Cascade Control, KMITL \n A Complex DCS Quandary, Control Global \n Current Loop, Wikipedia \n What We Learn Today\n Bad PV handling starts with status, where every DCS value is marked Good, Uncertain or Bad from card diagnostics, HART data or fieldbus substatus.\n NAMUR NE 43 keeps measurement between 3.8 and 20.5 mA and signals failure at 3.6 mA or less, or 21 mA or more.\n On a Bad PV, loops shed to manual or a safe output, one clear alarm is raised and voting logic follows a documented, tested rule.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

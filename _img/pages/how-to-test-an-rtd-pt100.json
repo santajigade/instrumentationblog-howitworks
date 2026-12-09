@@ -1,0 +1,96 @@
+{
+ "id": 20352,
+ "slug": "how-to-test-an-rtd-pt100",
+ "mode": "elementor",
+ "title": "How to Test an RTD: Pt100 Resistance Table & Calculator",
+ "focus": "how to test an RTD",
+ "queries": [
+  "how to calibrate rtd pt100",
+  "rtd pt100 resistance to temperature calculator"
+ ],
+ "h2s": [
+  {
+   "text": "How Do You Test an RTD?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Pt100 Resistance Table for Field Testing",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Tools Needed for RTD Testing",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How to Test an RTD With a Multimeter in 7 Steps",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "3 Wire RTD Testing and 2 and 4 Wire Checks",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Resistance to Temperature Formula With Solved Example",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Insulation Resistance Test on an RTD",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "RTD Fault Finding Table",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How to Test an RTD Without Removing It",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "RTD Testing Myths",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Multimeter Check vs Calibrator Test",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Raychem RTD Installation Instructions PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Video on Checking a 3 Wire RTD",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How to Test an RTD FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 3,
+ "text": "Temperature\n How to Test an RTD (Pt100) With a Multimeter and Megger: Resistance Table, 2, 3 and 4 Wire Checks and Fault Finding\n A healthy Pt100 gives a predictable resistance at every temperature, so a simple ohm reading tells you a lot about the sensor. This field guide shows the readings to expect, the checks to run on every wire and the faults each reading points to.\n Pt100 Table \r\n Multimeter Check \r\n 3 Wire RTD \r\n Lead Resistance \r\n Megger Test \r\n Fault Finding \r\n Here is how to test an RTD: a Pt100 is checked by isolating it, measuring the element and lead resistances with a multimeter and comparing the result with the standard resistance table. This guide adds the insulation test, a fault table, a calculator and a solved example.\n Hello everyone, today we are going to see how to test an RTD in the field with a multimeter and a megger, and how to read the results like an experienced instrument technician.\r\n How Do You Test an RTD?\n The answer to how to test an RTD is simple: isolate the sensor, measure the resistance between its different coloured wires with a multimeter and compare the value with the Pt100 table at the actual temperature. Then check that same colour wires read close to zero and that the element is well insulated from the sheath, which is how every platinum RTD is proven in the field.\n Quick Answer\n A Pt100 reads 100.00 \u03a9 at 0 \u00b0C and 138.51 \u03a9 at 100 \u00b0C.\n At a room temperature of 25 \u00b0C, expect about 109.7 \u03a9 between red and white.\n Same colour wires should read close to 0 \u03a9, normally well below 1 \u03a9.\n An open circuit (OL) means a broken element or lead, a very low reading means a short.\n Insulation from element to sheath should be at least 100 M\u03a9.\n The resistance rises by about 0.385 \u03a9 per degree Celsius, so even a cheap multimeter can tell a good sensor from a dead one.\n Image credit: DwyerOmega . Image courtesy of DwyerOmega, shown here for educational reference. \r\n DwyerOmega explains that a Pt100 has 100 ohms at 0 \u00b0C and a Pt1000 has 1,000 ohms at 0 \u00b0C, which is the quickest way to tell the Pt100 and Pt1000 types apart. It adds that a much higher reading usually means the sensor is a thermistor, while a thermocouple shows only a very low loop resistance.\n Advertisement \n Pt100 Resistance Table for Field Testing\n Use the table below to judge your reading. Values follow the IEC 60751 curve for a standard Pt100 with alpha 0.00385, so multiply by 10 for a Pt1000.\n Temperature\n Pt100 resistance\n Pt1000 resistance\n minus 100 \u00b0C\n 60.26 \u03a9\n 602.6 \u03a9\n minus 50 \u00b0C\n 80.31 \u03a9\n 803.1 \u03a9\n 0 \u00b0C\n 100.00 \u03a9\n 1000.0 \u03a9\n 20 \u00b0C\n 107.79 \u03a9\n 1077.9 \u03a9\n 25 \u00b0C\n 109.73 \u03a9\n 1097.3 \u03a9\n 50 \u00b0C\n 119.40 \u03a9\n 1194.0 \u03a9\n 100 \u00b0C\n 138.51 \u03a9\n 1385.1 \u03a9\n 150 \u00b0C\n 157.33 \u03a9\n 1573.3 \u03a9\n 200 \u00b0C\n 175.86 \u03a9\n 1758.6 \u03a9\n 300 \u00b0C\n 212.05 \u03a9\n 2120.5 \u03a9\n 400 \u00b0C\n 247.09 \u03a9\n 2470.9 \u03a9\n For any value not in the table, use our RTD resistance to temperature calculator or the calculator further down this page. Remember that the table is for the element alone, so lead resistance must be removed before you compare.\n Tools Needed for RTD Testing\n Digital multimeter with a 200 \u03a9 range and good resolution\n Insulation tester (megger) set to a low test voltage\n Reference thermometer or the plant temperature indicator\n Pt100 resistance table or calculator\n Screwdriver set and terminal labels\n Permit to work and loop isolation from the control room\n Clean cloth and contact cleaner for terminals\n How to Test an RTD With a Multimeter in 7 Steps\n This is how to check a Pt100 with a multimeter, and the order matters because the first readings decide which later checks are needed. Each step is the same whether the sensor is wired to a temperature transmitter , a PLC card or a panel indicator.\n 1\n Isolate the Loop\n Inform operations, put the loop in manual or bypass and disconnect the RTD wires from the transmitter or card terminals.\n 2\n Note the Process Temperature\n Read a nearby thermometer or the plant indicator so you know which table value to expect.\n 3\n Identify the Wires\n A 3 wire Pt100 usually has one red wire and two white wires, or two of the same colour and one different.\n 4\n Measure Same Colour Pairs\n Set the meter to ohms and measure between the two wires of the same colour; this is the lead loop and should be close to zero.\n 5\n Measure the Element\n Measure from the different colour wire to each same colour wire; both readings should match the table plus lead resistance.\n 6\n Compare and Correct\n Subtract the lead loop reading, convert the result to temperature and compare with the reference reading.\n 7\n Test the Insulation\n Join all RTD wires, then test from the wires to the sheath with a low voltage megger before reconnecting.\n If the readings look correct, reconnect the wires, restore the loop and watch the value settle. A good sensor that still reads wrong at the DCS usually points to transmitter configuration , such as the wrong sensor type or wire count.\n Quick Tip\n Always measure at the sensor head first and then at the marshalling cabinet. If the head reading is good and the cabinet reading is not, the fault is in the cable or junction box, not the RTD.\n 3 Wire RTD Testing and 2 and 4 Wire Checks\n The wire count changes what you expect to see, so confirm it before judging any reading. Our guide on 2, 3 and 4 wire RTDs explains why the extra leads exist.\n 2 Wire RTD\n Only two leads, so the meter reads element plus both lead resistances. Long cables add a positive error you cannot separate in the field.\n Best for: Short runs and local indicators\n 2W \n 3 Wire RTD\n One red and two white leads. White to white gives the lead loop, red to either white gives element plus one lead loop.\n Best for: Most process plants and transmitters\n 3W \n 4 Wire RTD\n Two red and two white leads. Same colour pairs read near zero and any red to white pair reads the element.\n Best for: Labs, custody transfer and precision loops\n 4W \n The nVent Raychem RTD installation instructions give red to red readings from 0.22 to 21 \u03a9 depending on lead length, and about 107.8 \u03a9 red to white at 20 \u00b0C. That spread shows why a long sensor lead must be measured, not assumed.\n DwyerOmega gives a neat 3 wire example: red to white read about 110 \u03a9 and white to white read 0.6 \u03a9, which confirmed a healthy RTD near room temperature. A reading of 110 \u03a9 suggests about 26 \u00b0C before lead correction, consistent with the basic RTD curve .\n Do You Know?\n In a 3 wire circuit, the transmitter subtracts one lead resistance from the other. The method works only when both leads have the same length, size and terminal condition.\n Resistance to Temperature Formula With Solved Example\n Above 0 \u00b0C, IEC 60751 defines the Pt100 curve with the Callendar Van Dusen equation using A = 0.0039083 and B = minus 0.0000005775. Solving the quadratic for T turns any corrected reading into temperature.\n Rt = R0 (1 + A\u00b7T + B\u00b7T\u00b2) \nMeasured red to white = 110.50 \u03a9\nWhite to white lead loop = 0.60 \u03a9\nCorrected Rt = 110.50 minus 0.60 = 109.90 \u03a9\nT = [minus A + \u221a(A\u00b2 minus 4B(1 minus Rt/R0))] \u00f7 2B\nT = 25.43 \u00b0C\nReference thermometer = 25.20 \u00b0C\nDeviation = 0.23 \u00b0C\n Class B limit at 25 \u00b0C = 0.30 + 0.005 \u00d7 25 = \u00b10.43 \u00b0C, PASS \r\n RTD Resistance to Temperature Test Calculator\n Measured resistance, \u03a9 \n Lead loop resistance to subtract, \u03a9 \n R0 at 0 \u00b0C, \u03a9 (100 or 1000) \n Reference temperature, \u00b0C \n 3.9048){o.innerText='Corrected resistance '+c.toFixed(2)+' \u03a9 is outside the minus 100 to 850 \u00b0C range, so check for an open or shorted element';}else{var a=3.9083e-3,b=-5.775e-7;var tc=(-a+Math.sqrt(a*a-4*b*(1-q)))/(2*b);var dv=tc-t;var tol=0.3+0.005*Math.abs(tc);o.innerText='Corrected '+c.toFixed(2)+' \u03a9, temperature '+f(tc,2)+' \u00b0C, deviation '+f(dv,2)+' \u00b0C, Class B limit \u00b1'+tol.toFixed(2)+' \u00b0C, '+(Math.abs(dv) Calculate \r\n Result\n Corrected 109.90 \u03a9, temperature 25.43 \u00b0C, deviation 0.23 \u00b0C, Class B limit \u00b10.43 \u00b0C, PASS\n The quadratic is exact above 0 \u00b0C and close enough down to minus 100 \u00b0C; colder work needs the full equation in our Pt100 calibration guide .\n Advertisement \n Insulation Resistance Test on an RTD\n No method for how to test an RTD is complete without an insulation check, because a sensor with correct resistance can still drift if moisture enters the sheath. The nVent Raychem instructions call for a megohmmeter test at no more than 250 V DC, with at least 100 M\u03a9 between the leads and the sheath.\n Join all RTD wires together, connect the tester between them and the sheath or ground wire, and never apply the tester across the element itself, since that can damage it. The general method follows our megger test procedure , only at a much lower voltage.\n Quick Tip\n If the insulation reading is low, warm the sensor head gently and test again. A value that recovers after drying points to moisture at the head or connector rather than inside the sheath.\n RTD Fault Finding Table\n Knowing how to test an RTD is only half the job; this troubleshooting table turns each reading into a likely cause. Most of these faults also show up as early warning signs on the DCS trend before the sensor fails completely.\n Reading\n Likely fault\n Field action\n OL or open between red and white\n Broken element or lead, loose terminal\n Check at the head, then replace the insert\n Far below the table value, near 0 \u03a9\n Shorted element or leads\n Inspect the cable for crushing, replace the insert\n High by a fixed amount\n Lead or terminal resistance, 2 wire error\n Measure the lead loop, clean and tighten terminals\n Same colour pair reads several ohms\n Corroded or loose lead, wrong pairing\n Re identify wires, clean terminals\n Correct ohms, noisy reading\n Moisture, low insulation, poor shield earth\n Megger test, dry the head, check shield\n Correct ohms, wrong DCS value\n Wrong sensor type, wire count or range\n Check transmitter setup and HART configuration\n Reads low in process, fine on bench\n Poor immersion or air gap in thermowell\n Check insertion length and spring loading\n An open sensor often drives the output to its burnout value , so a sudden jump to full scale is a clue too.\n Do You Know?\n A reading that is correct at ambient but wrong in the process often comes from stem conduction. If the insertion depth is too short, heat flows along the sheath and the element sits below the true fluid temperature.\n How to Test an RTD Without Removing It\n Check the Trend Look for spikes, flat lines or slow drift on the DCS.\n Read the Transmitter Use HART to read the sensor ohms and the configured type.\n Measure at the Cabinet Disconnect and measure resistance from the marshalling side.\n Measure at the Head Repeat at the sensor head to split cable from sensor faults.\n Compare With a Reference Use a portable thermometer in a test well if one exists.\n A smart transmitter often reports raw sensor ohms over HART , which saves a trip to the head for a first check. If you must prove accuracy at more than one point, pull the insert and use a dry block calibrator instead of guessing from ambient readings.\n RTD Testing Myths\n Myth: If the multimeter shows about 110 \u03a9, the RTD is accurate.\n Fact: A plain multimeter only proves the element is alive. Accuracy needs lead correction and a comparison with a reference temperature.\n Myth: Lead resistance does not matter in a 3 wire RTD.\n Fact: Compensation works only when both leads match, so a single corroded terminal still adds error.\n Myth: A megger at 500 V is the safe default.\n Fact: Thin RTD leads and elements can be damaged, so follow the maker limit, such as 250 V DC for the nVent Raychem sensor.\n Advertisement \n Multimeter Check vs Calibrator Test\n When people ask how to test an RTD, they usually mean one of two things: is it alive, or is it accurate. A multimeter answers the first and a calibrator the second; refer to our note on temperature measurement errors when the gap is small.\n Multimeter Field Check\n Fast, cheap and needs no process shutdown beyond isolation.\n Finds open, short and lead faults within minutes.\n Works on any 2, 3 or 4 wire sensor.\n Good first step before calling for a calibration.\n Its Limits\n Meter resolution of 0.1 \u03a9 equals about 0.26 \u00b0C.\n Cannot prove accuracy at temperatures other than ambient.\n Two wire readings include lead error.\n Misses intermittent faults caused by vibration or heat.\n Raychem RTD Installation Instructions PDF\n PDF\n Raychem RTD MTO Resistance Temperature Detector Installation Instructions\n Maker instructions with lead, element and insulation test values\n Video on Checking a 3 Wire RTD\n How to Test an RTD FAQ\n How to test an RTD and check if it is working?\n Disconnect it, measure the resistance between the different coloured wires and compare it with the Pt100 table at the actual temperature. Then confirm that same colour wires read close to zero ohms.\n Finish with a low voltage insulation test from the wires to the sheath. A sensor that passes all three checks is healthy, and remaining errors usually sit in the transmitter or wiring.\n What should a Pt100 read at room temperature?\n A Pt100 reads about 107.8 ohms at 20 degrees and about 109.7 ohms at 25 degrees. Your meter shows a little more because lead resistance adds to the reading.\n Measure the lead loop between the same colour wires and subtract it. The corrected value should sit within a few tenths of an ohm of the table figure.\n How do you test a 3 wire RTD with a multimeter?\n Measure between the two same colour wires first, which gives the lead loop and should read well below one ohm. Then measure from the single colour wire to each of the other two.\n Both of those readings should be equal and match the table plus the lead loop. A big difference between them points to a bad lead or a loose terminal on one side.\n What resistance does a Pt100 have at 0 degrees?\n By definition, a Pt100 has exactly 100 ohms at 0 \u00b0C, and a Pt1000 has 1,000 ohms. At 100 \u00b0C, the Pt100 reaches about 138.5 ohms on the standard curve.\n These two points come from IEC 60751 and give the familiar 0.00385 alpha value. Most industrial sensors used in India follow this curve, so the same table works for most brands.\n Can you megger an RTD?\n Yes, but only between all wires joined together and the sheath, and at a low test voltage. The nVent Raychem instructions allow a maximum of 250 V DC and expect at least 100 megohms.\n Never connect the tester across the element itself, because the voltage can damage it. Disconnect the transmitter first so that its input circuit is not stressed by the test.\n Why does my RTD show a very high temperature?\n The most common cause is an open element or lead, which pushes many transmitters to an upscale burnout value. A loose terminal, a broken wire or water in the head can do the same.\n Measure the resistance at the head and at the cabinet to locate the break. If both read open, the insert itself has failed and needs replacement.\n Advertisement \n Related Articles\n What Is an RTD and How It Works \n RTD Sensor Connections \n Pt100 RTD Calibration Guide \n RTD Resistance to Temperature Calculator \n Thermocouple vs RTD \n External References\n Raychem RTD MTO Installation Instructions, nVent \n How to Identify Temperature Probes, DwyerOmega \n Resistance Thermometer, Wikipedia \n What We Learn Today\n Knowing how to test an RTD starts with the Pt100 table: 100 \u03a9 at 0 \u00b0C, 138.51 \u03a9 at 100 \u00b0C and about 0.385 \u03a9 per degree.\n Same colour lead pairs should read close to zero, and the lead loop must be subtracted before you convert a reading to temperature.\n A low voltage insulation test from all wires to the sheath, at least 100 M\u03a9, catches the moisture faults that ohm readings miss.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n Author \u00b7 instrumentationblog.in \r\n Sunayana Gadepatil \n Ms. Sunayana Gadepatil is an instrumentation professional, technical writer, and the author behind Instrumentation Blog. With a strong interest in industrial instrumentation, process measurement, and automation, she specializes in simplifying complex technical con"
+}
