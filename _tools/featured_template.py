@@ -102,10 +102,10 @@ HUB_OF = {
 }
 
 POSTS = [
-    ('predictive-maintenance-false-alarms', 'Predictive Maintenance False Alarms', 'Why Your AI Cries Wolf', 'Industrial AI', ['Anomaly', 'Vibration', 'Alarms'], 'ai', None),
-    ('kg-hr-to-m3-hr-conversion', 'kg/hr to m3/hr', 'Formula, Calculator & Solved Example', 'Flow Measurement', ['mass flow', 'density', 'Nm3/hr'], 'orifice', None),
-    ('compound-pressure-gauge', 'Compound Pressure Gauge', 'Range Chart & Comparison Table', 'Pressure Measurement', ['vacuum', 'EN 837', 'range'], 'gauge', None),
-    ('start-stop-plc-program-with-seal-in', 'Start Stop PLC Program with Seal In', 'Ladder Diagram & OpenPLC Test', 'PLC Tutorials', ['Seal In', 'Ladder', 'OpenPLC'], 'ladder', None),
+    ('drum-level-shrink-and-swell', 'Shrink and Swell', 'Why Drum Level Lies on Load Jumps', 'Level Measurement', ['Drum level', 'Steam load', '3 element'], 'tank', None),
+    ('temperature-transmitter-troubleshooting', 'Temperature Transmitter Troubleshooting', 'Fault Table & Fixes', 'Temperature Measurement', ['NAMUR NE43', 'RTD', 'Thermocouple'], 'rtd', None),
+    ('dissolved-oxygen-saturation-table', 'Dissolved Oxygen Saturation', 'Table & Formula by Temperature', 'Analytical Measurements', ['DO table', 'mg/L to %', 'Altitude'], 'ph', None),
+    ('set-reset-coil-ladder-logic', 'Set Reset Coil Ladder Logic', 'Solved Example & Scan Table', 'PLC Tutorials', ['S coil', 'R coil', 'OpenPLC'], 'ladder', None),
 ]
 
 if __name__ == '__main__':
