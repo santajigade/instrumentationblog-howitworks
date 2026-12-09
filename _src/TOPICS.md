@@ -89,9 +89,9 @@ Add new topics anywhere; keep slugs unique and blog slugs from _src/blog_slugs.t
 - [x] butterfly-valve | Butterfly Control Valve | Control Valve | butterfly-valve-vs-ball-valve-control
 - [x] catalytic-gas-detector | Catalytic Bead Gas Detector | Analytical | gas-analyzers-explained
 - [x] dead-weight-tester | Dead Weight Tester | Pressure | dead-weight-pressure-tester
-- [ ] infrared-thermometer | Infrared Thermometer | Temperature | infrared-thermometer-emissivity-guide
-- [ ] flow-nozzle | Flow Nozzle | Flow | flow-nozzle-working-principle
-- [ ] load-cell | Load Cell Tank Weighing | Level | load-cell-working-principle
+- [x] infrared-thermometer | Infrared Thermometer | Temperature | infrared-thermometer-emissivity-guide
+- [x] flow-nozzle | Flow Nozzle | Flow | flow-nozzle-working-principle
+- [x] load-cell | Load Cell Tank Weighing | Level | load-cell-working-principle
 - [ ] volume-booster | Volume Booster | Control Valve | pneumatic-volume-booster-control-valve
 - [ ] ndir-gas-analyzer | NDIR Gas Analyzer | Analytical | ndir-gas-analyzer-working-principle-co-co2-ch4
 - [ ] u-tube-manometer | U Tube Manometer | Pressure | u-tube-manometer-working-formula
