@@ -1,0 +1,68 @@
+{
+ "id": 18664,
+ "slug": "ground-bounce-pcb-simultaneous-switching",
+ "mode": "elementor",
+ "title": "Ground Bounce: 7 Proven PCB Fixes for Switching Noise",
+ "focus": "ground bounce",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is Ground Bounce?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How Switching Current Creates the Bounce",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Simultaneous Switching Noise Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "7 Proven Layout Fixes",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Bounce vs Other Ground Problems",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Bounce Voltage Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Ground Bounce Application Note PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Layout Change With Eric Bogatin",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Ground Bounce FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "PCB Design & Signal Integrity\n Ground Bounce: 7 Proven PCB Fixes for Switching Noise\n When many outputs switch at once, the chip ground itself jumps, and a quiet low output suddenly looks like a logic high.\n L di/dt \r\n Package Inductance \r\n Simultaneous Switching \r\n Decoupling \r\n Fast digital outputs pull sharp current spikes through tiny package and via inductances. The resulting voltage shifts the internal ground of the chip away from the board ground and creates false signals.\n Hello everyone, today we are going to learn what ground bounce is, why fast switching outputs create it, how to estimate it and which PCB layout fixes keep it under control.\r\n Quick Answer\n What Is Ground Bounce in PCB Design?\n Ground bounce is a temporary shift of an IC's internal ground caused when switching current flows through the inductance of its ground pins, bond wires and vias, so quiet low outputs can briefly look high.\n V = N \u00d7 L \u00d7 \u0394I \u00f7 \u0394t : 8 outputs switching 20 mA each in 1 ns through 5 nH give about 0.8 V of bounce. Close decoupling, a solid ground plane and many ground vias reduce it.\n What Is Ground Bounce?\n Ground bounce is a temporary shift of the internal ground reference of an IC, caused when switching current flows through the inductance of its ground pins, bond wires and vias. The die ground moves relative to the board ground, so outputs that should be low can briefly rise and inputs can be misread, a classic signal integrity problem.\n All About Circuits explains that switching current through package inductance, following V = L \u00d7 di/dt, creates a voltage difference between the PCB ground and the die ground. The faster the edge, the larger the jump.\n Image credit: All About Circuits \r\n The same effect on the supply pin is called supply bounce or rail collapse. Both happen together when outputs change state.\n Every pin, bond wire and via behaves like a small inductor , typically a few nanohenries. At nanosecond edges, that is enough to matter.\n Advertisement\n How Switching Current Creates the Bounce\n Output Switches Low Load capacitance discharges into the IC\n Current Spike Sharp di/dt through ground pin\n Inductive Voltage V = L \u00d7 di/dt appears on the pin\n Die Ground Rises Internal reference shifts\n Quiet Outputs Move Other low outputs show glitches\n All About Circuits also notes that the noise spreads through shared power and ground rails, not only at the gate that switched. Neighbouring logic and analog parts feel it too.\n Ringing follows the jump, because the inductance resonates with load and package capacitance. Our noise reduction for digital ICs guide covers related effects.\n Measuring it needs a low inductance probe ground, such as a spring tip, and a quiet output held low while the others switch. A long probe ground lead adds its own inductance and exaggerates what the scope shows.\n Simultaneous Switching Noise Formula\n V bounce = N \u00d7 L \u00d7 (\u0394I \u00f7 \u0394t) \nN = outputs switching together, L = shared ground inductance, \u0394I = current change per output, \u0394t = edge time\nWorked example:\n8 outputs, 20 mA each, edge 1 ns\nGround path inductance = 5 nH\nV = 8 \u00d7 5 nH \u00d7 0.02 A \u00f7 1 ns\n Ground bounce \u2248 0.8 V, enough to upset 3.3 V logic \r\n Halving the edge time doubles the bounce, and doubling the number of pins in parallel roughly halves it. That explains why modern packages have so many ground balls.\n The old Quality Semiconductor note on TTL logic shows the same trend, with bounce rising sharply as more outputs switch at once.\n Advertisement\n 7 Proven Layout Fixes\n 1\n Decouple Close\n Place capacitors right at each supply and ground pin pair.\n 2\n Solid Ground Plane\n Give return current a low inductance path.\n 3\n Many Ground Vias\n Use short vias from pads straight to the plane.\n 4\n Slower Edges\n Use slew rate control or small series resistors.\n 5\n Stagger Switching\n Avoid all outputs changing on one clock edge.\n 6\n Low Inductance Packages\n BGA and chip scale beat long lead packages.\n 7\n Reduce Load Capacitance\n Shorter traces and fewer loads cut current spikes.\n Decoupling is the first defence, explained in how decoupling capacitors work . All About Circuits stresses that capacitors close to the IC keep the current loop small.\n A continuous plane from the layer stackup gives the lowest inductance return path. See ground plane PCB design for layout rules.\n Bounce vs Other Ground Problems\n Problem\n Cause\n Frequency\n Main Fix\n Switching bounce\n L \u00d7 di/dt in package and vias\n Nanosecond edges\n Decoupling and low inductance\n Ground loop\n Multiple ground paths\n Mains and low frequency\n Single point grounding\n Crosstalk\n Coupling between traces\n Fast edges\n Spacing and planes\n Common impedance\n Shared return path\n Any\n Separate returns\n Ground loops are a very different, low frequency issue, covered in ground loop causes and prevention . Do not confuse the fixes.\n Via inductance adds directly to package inductance, so via count and length matter, see PCB via types .\n Bounce Voltage Calculator\n Simultaneous Switching Estimate\n Outputs switching together \n Ground inductance, nH \n Current change per output, mA \n Edge time, ns \n Calculate \r\n Result\n Estimated bounce 0.80 V\n Compare the result with the low level input threshold of the receiving logic, often about 0.8 V. Keep the bounce well below that with margin.\n Good Habits\n Decoupling at every supply pin.\n Short, wide ground connections.\n Controlled edge rates.\n Continuous planes under ICs.\n Common Causes\n Long lead packages.\n Shared ground vias.\n Wide buses switching together.\n Split planes under fast parts.\n Advertisement\n Ground Bounce Application Note PDF\n PDF\n Ground Bounce Noise in TTL Logic, AN 01\n Quality Semiconductor application note hosted by UCL\n Layout Change With Eric Bogatin\n Advertisement\n Ground Bounce FAQ\n What is ground bounce?\n A shift of the IC internal ground caused by switching current through ground inductance.\n What formula describes it?\n V = N \u00d7 L \u00d7 di/dt.\n Why do fast edges make it worse?\n A shorter edge raises di/dt.\n How do decoupling capacitors help?\n They supply current locally and keep the loop small.\n Does a ground plane help?\n Yes, it gives a low inductance return path.\n Is it the same as a ground loop?\n No, ground loops are low frequency and caused by multiple paths.\n What bounce is acceptable?\n Well below the logic low threshold, often under 0.4 V.\n Related Articles\n Ground Plane PCB Design \n How Decoupling Capacitors Work \n Signal Integrity for High Speed PCB \n Noise Reduction in Digital ICs \n Essential PCB Design Rules \n External References\n Noise in TTL Logic, Quality Semiconductor \n Reducing Switching Noise, All About Circuits \n Ground Bounce, Wikipedia \n What We Learn Today\n Ground bounce comes from L \u00d7 di/dt in package pins and vias.\n More simultaneous outputs and faster edges raise it.\n Close decoupling, solid planes and slower edges keep it small.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

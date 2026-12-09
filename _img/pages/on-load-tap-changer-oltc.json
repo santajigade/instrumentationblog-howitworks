@@ -1,0 +1,78 @@
+{
+ "id": 18398,
+ "slug": "on-load-tap-changer-oltc",
+ "mode": "elementor",
+ "title": "On Load Tap Changer: 4 Vital Parts That Keep Voltage Steady",
+ "focus": "on load tap changer",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is an On Load Tap Changer?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "4 Vital Parts of the Tap Changer",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Tap Change Sequence",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Tap Step Formula With a Worked Example",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Automatic Voltage Regulator Control",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "OLTC vs Off Circuit Tap Changer",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Maintenance and Common Problems",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Tap Steps Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Reinhausen Tap Changer Technical Paper",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Practical OLTC Explanation Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Frequently Asked Questions on OLTC",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Electrical Machines\n On Load Tap Changer: 4 Vital Parts That Keep Voltage Steady\n Changing transformer turns while full load current flows, without a single interruption, is a clever piece of engineering.\n OLTC \r\n Diverter Switch \r\n Voltage Regulation \r\n AVR Control \r\n An on load tap changer adjusts the turns ratio of a power transformer while it carries load. It keeps the secondary voltage within limits as supply voltage and load change during the day.\n Hello everyone, today we are going to learn how an on load tap changer works, what its main parts do, and how to calculate the tap position needed to restore voltage.\r\n Quick Answer\n How Does an On Load Tap Changer Work?\n An on load tap changer (OLTC) moves the transformer connection between winding taps while it carries load, changing the turns ratio to keep secondary voltage within limits.\n A tap selector preselects the next tap, then a diverter switch transfers current while transition resistors or reactors bridge both taps, so load current is never interrupted. Steps needed = Required change \u00f7 Step size , so a 5.26 percent raise with 1.25 percent steps needs 5 steps.\n What Is an On Load Tap Changer?\n An on load tap changer, or OLTC, is a switching device that moves the transformer connection between winding taps while the unit stays energized. Changing taps changes the turns ratio and secondary voltage .\n Grid voltage rises at night and falls at peak load, and long feeders add their own drop. Without regulation, customers would see voltages swing well outside acceptable limits.\n Image credit: Electrical Engineering Portal \r\n A typical OLTC provides a range of about plus and minus 10 percent in steps of 1.25 or 1.5 percent. Designs offer roughly 17 to 33 positions depending on the transformer.\n Off circuit tap changers are cheaper but can only be moved when the transformer is switched off. They suit distribution transformers where seasonal adjustment is enough.\n Advertisement\n 4 Vital Parts of the Tap Changer\n 1\n Tap Selector\n Preselects the next tap without breaking current.\n 2\n Diverter Switch\n Transfers load current from one tap to the next in a fraction of a second.\n 3\n Transition Impedance\n Resistors or reactors limit circulating current during the transfer.\n 4\n Motor Drive Unit\n Operates the mechanism step by step with interlocks and position indication.\n The golden rule is that load current must never be interrupted during a tap change. The transition impedance briefly bridges two taps so current always has a path.\n Resistor type OLTCs, common in Europe and India, switch very quickly. Reactor type designs, common in North America, can stay bridged between taps for extra positions.\n Tap Change Sequence\n Command AVR or operator requests a raise or lower\n Selector Moves Next tap is preselected with no current\n Diverter Operates Load moves through transition impedance\n New Tap Carries Load Circulating current stops\n Position Updated Counter and indication change\n The tap winding is usually on the high voltage side. Current is lower there, which reduces contact stress, and the outer winding makes tap leads easier to bring out.\n Modern units often use vacuum interrupters in the diverter. Arcing then happens inside sealed bottles, so the oil stays clean much longer and maintenance intervals stretch.\n Tap Step Formula With a Worked Example\n V2 = V1 \u00d7 (N2 \u00f7 N1) \n Steps needed = Required change \u00f7 Step size \nWorked example, 33 kV to 11 kV transformer:\nSupply falls to 95 percent, so 31.35 kV\nSecondary without correction = 10.45 kV\nRequired raise = 11 \u00f7 10.45 = 1.0526, about 5.26 percent\nStep size = 1.25 percent\n Steps = 5.26 \u00f7 1.25 \u2248 4 steps, giving about 10.98 kV \r\n Rounding to whole steps leaves a small residual error. That is why automatic regulators use a deadband slightly larger than half a step.\n Supply variations like these relate closely to voltage sag and swell events. The OLTC handles slow changes, not fast sags.\n Advertisement\n Automatic Voltage Regulator Control\n An automatic voltage regulator measures secondary voltage through a VT and compares it with a set point. If the error stays outside the deadband for longer than a time delay, it issues a raise or lower command.\n The time delay stops the tap changer hunting on short voltage swings. A typical first step delay is in the range of tens of seconds, with shorter delays for following steps.\n Line drop compensation can raise the set point with load current to hold voltage at a remote point. Parallel transformers need master follower or circulating current control to keep taps in step, and results are often logged in SCADA .\n OLTC vs Off Circuit Tap Changer\n Feature\n OLTC\n Off Circuit Tap Changer\n Operation\n Under load\n Only when de energized\n Range\n About \u00b110 percent or more\n Usually \u00b15 percent\n Control\n Automatic with AVR\n Manual\n Cost\n High\n Low\n Maintenance\n Regular inspection needed\n Minimal\n Typical use\n Grid and industrial power transformers\n Distribution transformers\n Choose an OLTC when supply or load voltage changes often during the day. For stable supplies, an off circuit changer set once per season is usually enough.\n Tap range and step size are confirmed during routine tests , including ratio tests at every position.\n Maintenance and Common Problems\n Contact Wear\n Diverter contacts erode with every operation.\n Oil Contamination\n Arcing carbon degrades diverter oil.\n Drive Faults\n Motor, gear or limit switch problems stop operation.\n Position Mismatch\n Parallel units drift out of step.\n Counter Limits\n Service is due after a set number of operations.\n Moisture\n Breather and seal faults let water in.\n NPC Electric notes that tap changer issues account for a large share of transformer failures. Follow the maker schedule for oil tests and inspections based on operation count and time.\n The tap changer compartment usually has its own protective relay, separate from the main tank. It works alongside other protective relays on the transformer.\n Advertisement\n Tap Steps Calculator\n Steps Needed to Restore Voltage\n Actual secondary voltage, percent of rated \n Step size, percent \n =0?n:0)*(need =0?'Raise ':'Lower ')+n+' steps, result about '+fin.toFixed(2)+' percent';}document.getElementById('olt-res').style.display='block';\">Calculate \r\n Tap action\n Raise 4 steps, result about 99.84 percent\n Enter 105 to see the lower direction. Compare the final value with the regulator deadband to check that it will not hunt.\n Advantages\n Voltage regulation without interruption.\n Automatic control with AVR.\n Wide regulation range.\n Supports long feeders and variable loads.\n Limitations\n High cost and complexity.\n Regular maintenance required.\n Contact and oil wear with operations.\n Adds a potential failure point.\n Reinhausen Tap Changer Technical Paper\n PDF\n Technical Paper on OLTC Design for Power Transformers\n Technical paper by Dr. Dieter Dohnal covering design principles and switching\n Practical OLTC Explanation Video\n Advertisement\n Frequently Asked Questions on OLTC\n What does an on load tap changer do?\n It changes transformer taps under load to regulate output voltage.\n Why is the tap winding on the HV side?\n Current is lower there, reducing contact stress.\n What is a diverter switch?\n The part that transfers load current between taps.\n Why use transition resistors?\n They limit circulating current while two taps are bridged.\n What is the typical step size?\n About 1.25 to 1.5 percent per step.\n What controls the OLTC automatically?\n An automatic voltage regulator with deadband and time delay.\n Do vacuum OLTCs need oil changes?\n Much less often, because arcing happens inside sealed vacuum bottles.\n Related Articles\n Transformer Turns Ratio and Secondary Voltage \n Transformer Routine and Type Tests \n Transformer Vector Group Explained \n Voltage Drop Explained \n Transformer kVA Rating Calculation \n External References\n OLTC Technical Paper, Maschinenfabrik Reinhausen \n Features of Transformer OLTC, EEP \n OLTC Design Guide, NPC Electric \n Tap Changer, Wikipedia \n What We Learn Today\n An OLTC changes transformer taps without interrupting load current.\n Selector, diverter, transition impedance and drive work in a fixed sequence.\n An AVR with deadband and delay controls taps automatically.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

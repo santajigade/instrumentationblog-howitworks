@@ -1,0 +1,93 @@
+{
+ "id": 19152,
+ "slug": "vfd-motor-bearing-currents",
+ "mode": "elementor",
+ "title": "Bearing Currents: 7 Proven Fixes to Stop Costly Motor Damage",
+ "focus": "bearing currents",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is Meant by VFD Bearing Currents?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How Common Mode Voltage Reaches the Shaft",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Three Main Kinds of Bearing Currents",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Bearing Voltage Ratio and Shaft Voltage Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Shaft Voltage Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How Bearing Currents Damage the Races",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Detecting Electrical Bearing Damage in 5 Steps",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "7 Proven Fixes for Bearing Currents",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Choosing a Solution by Motor Size",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Myths About Motor Bearing Currents",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Commissioning Checklist for Drive Fed Motors",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Clarage Engineering Note on Shaft Currents (PDF)",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Video: Shaft Current Protection for VFD Motors",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Bearing Currents FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Motors & Drives\n Bearing Currents: 7 Proven Fixes to Stop Costly Motor Damage\n A motor bearing built to run for years can fail within months once a variable frequency drive starts feeding the motor. The culprit is a tiny electrical discharge through the grease film, repeated millions of times until the races are ruined.\n Common Mode Voltage \r\n EDM Discharge \r\n Fluting \r\n Shaft Grounding \r\n VFD induced bearing currents are one of the most common hidden causes of repeat motor bearing failures. This guide explains where they come from, how to recognise the damage and which fixes actually work.\n Hello everyone, today we are going to learn how a VFD creates bearing currents in an induction motor, what frosting and fluting damage looks like, how to measure shaft voltage and how to stop the damage.\r\n Quick Answer\n What Causes VFD Motor Bearing Currents?\n VFD bearing currents are unwanted currents from the motor shaft through the bearings to the frame, driven by the common mode voltage of a PWM inverter. The grease film breaks down and arcs, causing frosting and fluting.\n Vshaft = BVR \u00d7 Vcm peak , with Vcm peak = Vdc \u00f7 2.\n Example, 400 V supply: Vdc = 540 V, Vcm peak = 270 V and BVR = 5 percent give Vshaft = 13.5 V.\n What Is Meant by VFD Bearing Currents?\n VFD bearing currents are unwanted currents that flow from the motor shaft through the bearing balls and races to the motor frame. They are driven by the fast switching voltage of a PWM inverter, described in VFD working principle , and they do not occur in the same way on a sine wave mains supply.\n In a mains fed AC induction motor , the three phase voltages add up to almost zero at every instant. An inverter switches each phase between the positive and negative DC bus, so the sum of the three output voltages is never zero, and this sum is called the common mode voltage.\n Image credit: AEGIS . Photo courtesy of AEGIS by Electro Static Technology, shown here for educational reference. \r\n Industrial Equipment News reports that shaft voltages of 70 V peak to peak or more are easily measured on VFD driven motors with an oscilloscope probe. It also notes that bearings designed for 100,000 hours of life can fail within about one month of operation.\n Advertisement \n How Common Mode Voltage Reaches the Shaft\n IGBT Switching Each phase jumps between the DC bus rails in nanoseconds\n Common Mode Voltage The average of the three phases steps in multiples of one sixth of the DC bus\n Stray Capacitance Stator winding couples the voltage to the rotor and frame\n Shaft Voltage The rotor charges up relative to the grounded frame\n Discharge The grease film breaks down and current arcs through the bearing\n The switching edges come from the fast IGBT devices in the inverter bridge, with rise times well below one microsecond. For a 2 level inverter the common mode voltage steps between plus and minus half of the DC bus voltage, at the carrier frequency.\n Inside the motor, the path for bearing currents is a network of small capacitors formed by the stator winding, the rotor and the frame. The winding to rotor capacitance couples part of the common mode voltage onto the rotor, while the rotor to frame and bearing capacitances divide it down.\n Do You Know?\n A healthy lubricant film in a running bearing is only about a micron thick and behaves like a small capacitor. When the shaft voltage exceeds its breakdown strength, bearing currents spark through it like an EDM machine and melt a tiny crater in the steel.\n Three Main Kinds of Bearing Currents\n Capacitive Discharge (EDM)\n The rotor charges through the winding to rotor capacitance until the lubricant film breaks down and discharges.\n Best for: small and medium motors\n Most common \n Circulating HF Current\n High frequency common mode current in the stator induces a shaft voltage, driving current axially through one bearing, the shaft and the other bearing.\n Best for: large motors, usually above about 100 kW\n Large frames \n Rotor Ground Current\n When the motor frame has a poor high frequency earth, current returns through the shaft and driven load to earth.\n Best for: poorly bonded pumps, fans and gearboxes\n Bonding issue \n Circulating bearing currents in large motors are driven by the high frequency common mode current that leaks from the winding to the stator core. This leakage current also causes the conducted noise described in electromagnetic interference , so both problems share a root cause.\n Bearing Voltage Ratio and Shaft Voltage Formula\n Vdc = 1.35 \u00d7 VLL \n Vcm peak = Vdc \u00f7 2 (2 level inverter)\n BVR = Cwr \u00f7 (Cwr + Crf + Cb) \n Vshaft = BVR \u00d7 Vcm peak \nExample, 400 V supply:\nVdc = 1.35 \u00d7 400 = 540 V\nVcm peak = 540 \u00f7 2 = 270 V\nCwr = 100 pF, Crf = 1800 pF, Cb = 100 pF\nBVR = 100 \u00f7 2000 = 0.05 = 5.00 %\n Vshaft = 0.05 \u00d7 270 = 13.50 V \r\n Cwr is the winding to rotor capacitance, Crf the rotor to frame capacitance across the air gap and Cb the total bearing capacitance. Published bearing voltage ratios usually fall in the range of a few percent, so a 400 V drive can easily produce a shaft voltage of 10 to 20 V and drive bearing currents.\n Clarage, in its engineering note FE 4000, states that bearing damage becomes likely when shaft voltage reaches about 20 to 30 V, because the lubricant film then breaks down. The same note says most affected motor bearings fail after 3 to 12 months of operation.\n Shaft Voltage Calculator\n Common Mode and Shaft Voltage Estimate\n Supply line voltage VLL, V \n Winding to rotor capacitance Cwr, pF \n Rotor to frame capacitance Crf, pF \n Bearing capacitance Cb, pF \n Calculate \r\n Result\n Vcm 270.00 V, BVR 5.00 %, shaft voltage 13.50 V\n Try a 690 V supply and the estimate rises to about 23 V, which is inside the damage range Clarage describes. This is why high voltage drives and large frames need more protection against bearing currents than small 415 V motors.\n Advertisement \n How Bearing Currents Damage the Races\n Damage stage\n What you see\n Typical cause\n Pitting\n Tiny melted craters of a few microns\n Single EDM discharges\n Frosting\n Dull, grey, matte band on the race\n Millions of overlapping pits\n Fluting\n Washboard ridges across the race\n Pits plus mechanical resonance of the balls\n Frosting is the first visible sign of bearing currents, and the race looks as if it was sand blasted. As the discharges continue, the balls start to bounce on the rough surface at a regular pitch, and the damage organises itself into evenly spaced flutes.\n Quick Tip\n When a failed bearing is removed, cut the outer race and inspect it under good light before throwing it away. A frosted band or regular flutes points to bearing currents and not to poor lubrication.\n Detecting Electrical Bearing Damage in 5 Steps\n 1\n Listen and Feel\n Note any new whine or growl that changes with drive speed.\n 2\n Vibration Spectrum\n Look for outer race defect frequency peaks with a raised high frequency floor.\n 3\n Shaft Voltage Probe\n Measure shaft to frame voltage with a brush probe and oscilloscope.\n 4\n Grease Check\n Look for blackened grease at the next relubrication.\n 5\n Race Inspection\n Cut and inspect failed bearings for frosting or flutes.\n A vibration sensor on the bearing housing picks up fluting as peaks at the outer race defect frequency and its harmonics. Adding these checks to your predictive maintenance route catches damage from bearing currents long before a seizure.\n Do You Know?\n Fluting spacing is set by the ball pass rhythm and the natural frequency of the bearing assembly, which is why flutes look so regular. A single discharge crater is often smaller than the width of a human hair.\n 7 Proven Fixes for Bearing Currents\n 1\n Shaft Grounding Ring\n A conductive microfibre ring gives the shaft a low impedance path to the frame, bypassing the bearing.\n 2\n Insulated Bearing\n A ceramic coated outer ring on the non drive end breaks the circulating current loop.\n 3\n Hybrid Ceramic Bearing\n Silicon nitride balls do not conduct, so no current can pass through the rolling elements.\n 4\n Common Mode Choke\n A nanocrystalline core around the three output phases limits high frequency common mode current.\n 5\n Symmetrical Shielded Cable\n Three symmetrical earth cores and a full braid return common mode current to the drive.\n 6\n HF Bonding\n Wide braided straps bond the motor frame to the driven machine and the drive earth.\n 7\n Output Filters\n Sine filters, and dv/dt filters to a lesser extent, reduce the voltage stress that drives the currents.\n AEGIS recommends that motors above about 100 HP use an insulated bearing on one end and a shaft grounding ring on the other end. Industrial Equipment News adds that a grounding ring usually costs less than 1 percent of the total drive and motor system.\n Against bearing currents, cable choice matters as much as bearing choice, and the construction of a good drive cable is covered in shielded cable and twisted pair . Terminate the shield with 360 degree glands at both the drive and the motor, not with a long pigtail.\n A dv/dt filter mainly protects the winding insulation from voltage spikes, and it only partly reduces bearing currents. A full sine filter with a common mode stage removes most of the common mode voltage, but it adds cost, losses and voltage drop.\n Lowering the carrier frequency in the VFD parameter settings reduces the number of discharges per second. It cannot remove the common mode voltage itself, so treat it as a helpful adjustment and not a cure.\n Quick Tip\n Never insulate both bearings without also fitting a grounding ring, because the rotor voltage then finds a path through the coupling into the gearbox or pump bearings. Always give the shaft one intended path to earth.\n Choosing a Solution by Motor Size\n Motor size\n Main current type\n Recommended protection\n Below 55 kW\n Capacitive EDM discharge\n Shaft grounding ring, shielded cable\n 55 kW to 100 kW\n EDM, some circulating\n Grounding ring, HF bonding, consider hybrid bearings\n Above 100 kW\n Circulating HF current\n Insulated NDE bearing plus grounding ring on DE\n Any size, poor bonding\n Rotor ground current\n HF bonding straps, symmetrical cable, common mode choke\n HVAC Fans\n Ducting amplifies fluting noise, so failures are heard early.\n Pumps\n Rotor ground current flows through couplings into pump bearings.\n Compressors\n Large frames suffer circulating current damage.\n Conveyors\n Long cable runs raise voltage overshoot and discharges.\n Advertisement \n Myths About Motor Bearing Currents\n Myth: Good earthing of the motor frame stops bearing currents.\n Fact: Low frequency safety earthing does little at MHz frequencies, so high frequency bonding and cable design are needed.\n Myth: An insulated bearing alone solves everything.\n Fact: It stops circulating current but can push EDM current into the load bearings unless the shaft is grounded.\n Myth: Only large motors are affected.\n Fact: Small motors suffer EDM damage too, and are actually the most common victims.\n Myth: A dv/dt filter removes the problem.\n Fact: It helps the winding, but the common mode voltage largely remains.\n Benefits of Proper Mitigation\n Bearing life returns close to its mechanical design value.\n Lower noise and vibration, especially on fans.\n Fewer unplanned outages and less secondary damage.\n Grounding rings are cheap and easy to retrofit.\n Practical Limitations\n No single fix covers every current path.\n Insulated and hybrid bearings cost more and need lead time.\n Filters add losses, heat and panel space.\n Brushes and rings need periodic inspection.\n Bearing currents often appear together with electrical stress on the winding, so review the motor insulation class when you plan mitigation. The site earthing design in earthing for process plants also affects how well HF bonding works.\n Commissioning Checklist for Drive Fed Motors\n Use symmetrical shielded motor cable with 360 degree shield glands at both ends.\n Fit HF bonding straps between the motor frame, base plate and driven machine.\n Install a shaft grounding ring on motors where EDM is expected.\n Specify an insulated NDE bearing on large frames.\n Measure shaft voltage at commissioning and record the peak value.\n Record baseline vibration spectra for future comparison.\n Record these results in the motor history file, together with any power quality issues seen on the same bus. Comparing later readings with this baseline makes early bearing currents easy to spot.\n Clarage Engineering Note on Shaft Currents (PDF)\n PDF\n VFD Induced AC Motor Shaft Current and Bearing Damage, FE 4000\n Clarage engineering note on causes and prevention\n Video: Shaft Current Protection for VFD Motors\n Bearing Currents FAQ\n What causes bearing currents in VFD motors?\n They are caused by the common mode voltage produced by the fast switching of the inverter. This voltage couples to the rotor through the stray capacitance of the winding.\n The rotor charges up relative to the grounded frame until the grease film breaks down. The resulting discharge current passes through the balls and races and slowly damages them.\n What is fluting?\n Fluting is a pattern of evenly spaced ridges across the bearing race, like a washboard. It develops after frosting, when the balls start bouncing over the rough surface in a regular rhythm.\n A fluted bearing makes a clear whine or growl that often changes with speed. Once fluting appears the bearing must be replaced, because the damage keeps growing.\n How is shaft voltage measured?\n A conductive brush probe touches the rotating shaft and connects to an oscilloscope referenced to the motor frame. The scope should have a bandwidth of at least 100 MHz to show the fast spikes.\n Sharp spikes that suddenly collapse show active discharges through the bearing. Industrial Equipment News notes that peaks of 70 V or more are easily seen on some motors.\n Does a shaft grounding ring really work?\n Yes, a ring with conductive microfibres gives the shaft a lower impedance path than the bearing. The current then flows through the fibres to the frame and the bearing is protected.\n It works best against capacitive discharge bearing currents in small and medium motors. On large frames it should be combined with an insulated bearing on the opposite end.\n When are insulated bearings needed?\n Insulated bearings are usually specified for large motors, typically above about 100 kW or 100 HP. In these machines the circulating high frequency current is the main problem.\n Only one bearing, usually the non drive end, is insulated to break the loop. The drive end then gets a grounding ring so the rotor voltage has a safe path.\n Can drive settings reduce bearing currents?\n Lowering the carrier frequency reduces the number of discharges each second, so damage builds up more slowly. It also slightly reduces the high frequency leakage current.\n However, it cannot remove the common mode voltage, which is fundamental to a 2 level inverter. Use it together with hardware fixes, such as grounding rings, rather than instead of them.\n Are small motors safe from bearing currents?\n No, small and medium motors are often the most affected, mainly by capacitive discharge currents. Their bearings are small and the voltage stress on the thin grease film is high.\n Clarage notes that most affected bearings fail within 3 to 12 months of operation. A simple grounding ring and good shielded cable prevent most of these failures.\n Advertisement \n Related Articles\n VFD Working Principle Explained \n dv/dt Filter for VFD Motor Protection \n Motor Insulation Classes \n Vibration Sensor Working \n Shielded Cable and Twisted Pair \n External References\n VFD Induced AC Motor Shaft Current and Bearing Damage, Clarage \n Preventing VFD Induced Electrical Damage to AC Motor Bearings, Industrial Equipment News \n Shaft Voltage, Wikipedia \n What We Learn Today\n VFD bearing currents come from the common mode voltage of the inverter, coupled to the rotor through stray capacitances inside the motor.\n Discharges first frost the bearing race and then create washboard fluting, which shows"
+}

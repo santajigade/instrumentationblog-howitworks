@@ -1,0 +1,93 @@
+{
+ "id": 19712,
+ "slug": "rtd-tolerance-class-iec-60751",
+ "mode": "elementor",
+ "title": "RTD Tolerance Class: 4 Essential IEC 60751 Grades Made Easy",
+ "focus": "RTD tolerance class",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is an RTD Tolerance Class?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "The 4 Tolerance Grades in IEC 60751",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Wire Wound and Thin Film: Why the Ranges Differ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How to Calculate RTD Tolerance Class Limits",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "RTD Tolerance Class Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Hot Oil Heater at 250 \u00b0C",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "What Does 1/3 DIN or 1/10 DIN Really Mean?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How to Choose an RTD Tolerance Class for a Loop",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Checking the RTD Tolerance Class During Calibration",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Common RTD Tolerance Class Mistakes",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Each Grade Is Typically Used",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "IEC 60751 Reference Paper",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Comparing Pt100 Accuracy Grades on Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "RTD Tolerance Class FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Temperature\n RTD Tolerance Class: 4 Essential IEC 60751 Grades Made Easy\n Two Pt100 sensors with the same label can disagree by almost a degree if they belong to different accuracy grades. Knowing how IEC 60751 defines each grade helps you buy the right sensor and set honest expectations for every loop.\n Class AA, A, B, C \r\n IEC 60751 \r\n Wire Wound vs Thin Film \r\n Tolerance Calculator \r\n IEC 60751 sorts platinum resistance thermometers into four accuracy grades, each with its own formula and valid temperature range. This guide explains every RTD tolerance class with worked examples, a calculator and practical selection advice.\n Hello everyone, today we are going to learn what an RTD tolerance class means, how IEC 60751 defines Class AA, A, B and C, and how to calculate the allowed error at any temperature.\r\n Quick Answer\n What Are the RTD Tolerance Classes in IEC 60751?\n An RTD tolerance class is the IEC 60751 accuracy grade of a platinum sensor, given as \u00b1 (a + b \u00d7 |t|) in \u00b0C. Values at 100 \u00b0C:\n Class\n Tolerance formula\n At 100 \u00b0C\n AA\n \u00b1 (0.1 + 0.0017 |t|)\n \u00b1 0.27 \u00b0C\n A\n \u00b1 (0.15 + 0.002 |t|)\n \u00b1 0.35 \u00b0C\n B\n \u00b1 (0.3 + 0.005 |t|)\n \u00b1 0.80 \u00b0C\n C\n \u00b1 (0.6 + 0.01 |t|)\n \u00b1 1.60 \u00b0C\n The band widens as temperature moves away from 0 \u00b0C.\n What Is an RTD Tolerance Class?\n An RTD tolerance class is the accuracy grade given by IEC 60751 to an industrial platinum resistance thermometer, stating how far its resistance, expressed in degrees, may deviate from the standard curve at a given temperature. The grade applies to sensors such as the Pt100 described in what is an RTD and how it works .\n Every Pt100 should read exactly 100 \u03a9 at 0 \u00b0C and follow the Callendar Van Dusen curve above and below it. Real elements never match perfectly, so the standard defines a permitted band around the ideal value, and that band widens as temperature moves away from zero.\n Image credit: Reotemp . Photo courtesy of Reotemp, shown here for educational reference. \r\n The class covers only the sensing element or the complete thermometer, not the transmitter, the cable or the installation. Those error sources are discussed in temperature measurement errors and must be added separately when you estimate loop accuracy.\n Do You Know?\n The resistance to temperature relationship used for industrial Pt100 sensors has not changed since 1995. The 2008 and 2022 editions of IEC 60751 changed tolerance rules, testing and marking, not the curve itself.\n Advertisement \n The 4 Tolerance Grades in IEC 60751\n The standard uses four grades, and each one has a formula with a fixed part and a part that grows with the absolute temperature in \u00b0C. The table below lists each RTD tolerance class formula exactly as published by IEC and repeated by manufacturers such as Reotemp and JUMO.\n Class\n Tolerance, \u00b0C\n Wire Wound Range\n Thin Film Range\n AA (W 0.1 or F 0.1)\n \u00b1 (0.1 + 0.0017 |t|)\n minus 50 to 250 \u00b0C\n 0 to 150 \u00b0C\n A (W 0.15 or F 0.15)\n \u00b1 (0.15 + 0.002 |t|)\n minus 100 to 450 \u00b0C\n minus 30 to 300 \u00b0C\n B (W 0.3 or F 0.3)\n \u00b1 (0.3 + 0.005 |t|)\n minus 196 to 600 \u00b0C\n minus 50 to 500 \u00b0C\n C (W 0.6 or F 0.6)\n \u00b1 (0.6 + 0.01 |t|)\n minus 196 to 600 \u00b0C\n minus 50 to 600 \u00b0C\n Class AA\n Tightest standard grade, about one third of Class B at 0 \u00b0C.\n Best for: reference loops, custody transfer, pharma\n Highest \n Class A\n Half the fixed error of Class B with a smaller slope.\n Best for: critical process loops and heat metering\n Precise \n Class B\n The most common industrial grade and the usual default.\n Best for: general plant monitoring and control\n Standard \n Class C\n Widest band, rarely specified for new projects.\n Best for: rough indication and low cost probes\n Basic \n The ranges matter as much as the formulas, because a sensor is guaranteed to its RTD tolerance class only inside the listed window. A thin film Class A element used at 400 \u00b0C is outside its range, so the class no longer applies there, which is explained in more depth in thin film RTD and its advantages .\n \u00b1 0.15 \u00b0C Class A at 0 \u00b0C \n \u00b1 0.3 \u00b0C Class B at 0 \u00b0C \n \u00b1 0.06 \u03a9 Class A Pt100 at 0 \u00b0C \n 0.385 %/\u00b0C Mean Pt100 coefficient \n Wire Wound and Thin Film: Why the Ranges Differ\n Since the 2008 edition, IEC 60751 marks the construction in the class name, with W for wire wound and F for film elements. A wire wound coil sits almost strain free in its ceramic former, so it keeps its calibration over a wider span than a film element bonded to a substrate.\n Thin film elements are smaller, cheaper and respond faster, as noted in RTD temperature sensor working . Their platinum layer and the substrate expand differently, so the standard narrows their valid range for each grade.\n Isothermal Technology explains in its paper on the 2008 changes that the standard now separates the sensing resistor from the complete thermometer. A finished probe can therefore carry a different class from the bare element inside it, once sheath, mineral insulation and leads are added.\n Quick Tip\n When a datasheet only says Class A, check whether it is W or F and read the stated range. A film element bought as Class A for a 350 \u00b0C oven line will not hold that grade.\n How to Calculate RTD Tolerance Class Limits\n The calculation is simple: take the absolute value of the process temperature, multiply it by the slope of the grade and add the fixed part. The result is the allowed deviation in \u00b0C, and you can convert it to ohms using the sensitivity shown in RTD resistance to temperature calculator .\n Tolerance = \u00b1 (a + b \u00d7 |t|) in \u00b0C \nAA: a = 0.1, b = 0.0017\nA: a = 0.15, b = 0.002\nB: a = 0.3, b = 0.005\nC: a = 0.6, b = 0.01\nExample at t = 100 \u00b0C:\nAA = 0.1 + 0.0017 \u00d7 100 = \u00b1 0.27 \u00b0C \nA = 0.15 + 0.002 \u00d7 100 = \u00b1 0.35 \u00b0C \nB = 0.3 + 0.005 \u00d7 100 = \u00b1 0.80 \u00b0C \nC = 0.6 + 0.01 \u00d7 100 = \u00b1 1.60 \u00b0C \nA measured error of 0.30 \u00b0C at 100 \u00b0C meets Class A but not Class AA\r\n RTD Tolerance Class Calculator\n Allowed Error per IEC 60751 Grade\n Process temperature, \u00b0C \n Measured sensor error, \u00b0C \n 850){o.innerText='Please enter a temperature between minus 200 and 850 \u00b0C and a numeric error';}else{var a=Math.abs(t),x=Math.abs(e);var c=[['AA',0.1,0.0017],['A',0.15,0.002],['B',0.3,0.005],['C',0.6,0.01]];var s=[],ok='none';for(var i=c.length-1;i>=0;i--){var v=c[i][1]+c[i][2]*a;if(x Calculate \r\n Result\n At 100 \u00b0C: AA \u00b1 0.27, A \u00b1 0.35, B \u00b1 0.80, C \u00b1 1.60 \u00b0C. Best class met: A\n Advertisement \n Second Worked Example: Hot Oil Heater at 250 \u00b0C\n A thermic fluid heater runs at 250 \u00b0C and the process engineer wants the sensor error below 1 \u00b0C. Class B gives 0.3 + 0.005 \u00d7 250 = 1.55 \u00b0C, which already fails the target before any transmitter error is added.\n Class A gives 0.15 + 0.002 \u00d7 250 = 0.65 \u00b0C, and 250 \u00b0C lies inside both the wire wound and the thin film window for that grade. Class AA would give 0.525 \u00b0C, but a thin film AA element is only valid up to 150 \u00b0C, so it would have to be wire wound.\n Next, add the transmitter error, for example 0.1 \u00b0C plus 0.02 percent of span, using root sum of squares as shown in measurement uncertainty in calibration . In this case a wire wound Class A sensor with a good head transmitter meets the 1 \u00b0C requirement with some margin.\n What Does 1/3 DIN or 1/10 DIN Really Mean?\n Many catalogues still offer 1/3 DIN and 1/10 DIN sensors, named after the old DIN 43760 Class B. The Temperature Data Instruments guide to IEC 60751 points out that these labels usually describe a tight selection of R0, the resistance at 0 \u00b0C, rather than a true accuracy grade across the whole range.\n A 1/10 DIN element is selected to about \u00b1 0.01 percent of R0, or roughly \u00b1 0.03 \u00b0C at the ice point. Away from 0 \u00b0C the slope of each element still varies, so its error grows and can approach that of the parent RTD tolerance class at high temperature.\n Myth: A 1/10 DIN sensor is ten times better than Class B at every temperature.\n Fact: The tight selection usually applies at 0 \u00b0C only, unless the supplier states a full special class with a range.\n Myth: Class A is valid up to 600 \u00b0C.\n Fact: Class A is limited to 450 \u00b0C for wire wound and 300 \u00b0C for thin film elements.\n Myth: The sensor class equals loop accuracy.\n Fact: The transmitter, wiring, immersion and self heating all add error on top of the class.\n Myth: Thin film elements are always less accurate.\n Fact: Within their stated range, film elements meet the same formulas as wire wound ones.\n Do You Know?\n At 0 \u00b0C, Class AA works out to \u00b1 0.1 \u00b0C, which is about one third of Class B. That is why older catalogues often sold the same tolerance under the name 1/3 DIN.\n How to Choose an RTD Tolerance Class for a Loop\n 1\n Define the Need\n Write the required loop accuracy at the normal operating temperature.\n 2\n Check the Range\n Confirm the operating and upset temperatures sit inside the grade window.\n 3\n Pick Construction\n Choose wire wound for wide or high ranges and thin film for speed and vibration.\n 4\n Budget the Loop\n Add transmitter, wiring and installation errors by root sum of squares.\n 5\n Consider Calibration\n For tight loops, buy a calibrated sensor or match it to the transmitter.\n 6\n Write the Datasheet\n State class, W or F, range, wiring and certificate clearly.\n For most utility and monitoring points the Class B RTD tolerance class is enough, especially when used with a 3 wire or 4 wire RTD connection . Class A suits product temperatures, heat transfer calculations and energy metering, where small errors become real money.\n Class AA or a calibrated sensor is worth it for reference measurements, pharmaceutical sterilisers and custody transfer temperature correction. In those services, matching the sensor curve inside a temperature transmitter removes most of the remaining interchangeability error.\n Quick Tip\n Write the class on the instrument datasheet as Class A, wire wound, IEC 60751, with the range in \u00b0C. A plain request for a Pt100 almost always gets you a Class B thin film element.\n Checking the RTD Tolerance Class During Calibration\n You can confirm the grade by comparing the sensor with a reference thermometer in a dry block calibrator or a stirred bath at two or three points. Convert each measured resistance to temperature with the standard curve and compare the difference with the formula limit.\n Use a 4 wire measurement to remove lead resistance.\n Allow enough immersion depth, at least 15 times the sheath diameter.\n Wait for stability before reading each point.\n Keep the measuring current at 1 mA or lower to limit self heating.\n Test at 0 \u00b0C and at the top of the normal operating range.\n Record as found and as left values with uncertainty.\n Compare each error with the RTD tolerance class formula, not a fixed number.\n A full procedure, including ice point checks, is covered in Pt100 RTD calibration guide . Keep the calibration uncertainty at least four times smaller than the tolerance you are checking, otherwise the result cannot prove conformity.\n Common RTD Tolerance Class Mistakes\n The most frequent mistake is quoting the 0 \u00b0C value as if it applied everywhere, which hides the slope term. Another is mixing up the sensor class with transmitter accuracy, as discussed in instrument accuracy and error .\n Benefits of Specifying the Right Grade\n Gives a clear, testable accuracy figure for each sensor.\n Makes sensors from different makers interchangeable.\n Helps size the full loop error budget early.\n Supports audits under ISO 17025 and ISO 9001.\n Limitations to Remember\n Covers only the element or thermometer, not the loop.\n Valid only inside the stated range for W or F.\n Fractional DIN labels are not always true classes.\n Drift after installation is not covered by the grade.\n Advertisement \n Where Each Grade Is Typically Used\n Class B\n Utility water, HVAC, motor windings and general tank temperatures.\n Class A\n Reactor jackets, heat exchangers and energy or BTU metering.\n Class AA\n Laboratory references, sterilisers and custody transfer correction.\n Calibrated Special\n Fiscal metering and validation where traceable certificates are mandatory.\n Class C\n Low cost indication where only a rough value is needed.\n Whichever grade you pick, install it well, since immersion and response matter as much as the label, as explained in thermocouple and RTD installation precautions . A precise element in a shallow thermowell still reads the wrong temperature.\n IEC 60751 Reference Paper\n PDF\n Changes to the International Standard for Industrial PRTs\n Isothermal Technology paper on IEC 60751 tolerance classes\n Comparing Pt100 Accuracy Grades on Video\n RTD Tolerance Class FAQ\n What is an RTD tolerance class?\n It is the accuracy grade that IEC 60751 assigns to a platinum resistance thermometer or its sensing element. The grade states how much the reading may deviate from the standard curve at each temperature.\n IEC 60751 defines four grades, from the tight Class AA to the wide Class C, each with its own formula. Every grade also has a valid range for wire wound and thin film elements.\n What is the Class A formula?\n Class A allows plus or minus 0.15 degrees plus 0.002 times the absolute temperature in degrees Celsius. At 100 \u00b0C that gives an allowed error of 0.35 degrees.\n This RTD tolerance class is valid from minus 100 to 450 \u00b0C for wire wound elements. Thin film elements hold Class A only from minus 30 to 300 degrees, so check the construction first.\n How accurate is a Class B Pt100?\n A Class B Pt100 allows plus or minus 0.3 degrees plus 0.005 times the absolute temperature. That equals 0.3 degrees at the ice point and 0.8 degrees at 100 \u00b0C in practice.\n It is the most common industrial grade and suits general monitoring well. For product quality loops or energy metering, a tighter grade is usually worth the small extra cost.\n What does W or F mean in the class name?\n W means a wire wound element and F means a thin film element in the sensor marking. The letter was added in the 2008 edition of the standard to make the construction clear.\n Both use the same tolerance formulas for each grade. Only the valid temperature range changes, and wire wound elements always cover a wider span than film elements.\n Is 1/10 DIN the same as a special class?\n Not always, because many suppliers use the label for a tight selection of resistance at 0 \u00b0C only. Away from the ice point the error can grow toward the parent grade.\n The 2022 edition allows special classes with a declared range and an sp marking. Ask the supplier which definition applies before relying on the figure.\n Does the RTD tolerance class include transmitter error?\n No, the grade covers only the sensing element or the complete thermometer assembly. Transmitter accuracy, lead wire effects and installation errors must be added separately.\n Engineers usually combine all these terms by root sum of squares to estimate the overall loop accuracy. Matching the transmitter to the actual sensor curve can remove most of the sensor term.\n How do I verify the grade in the field?\n Compare the sensor with a reference thermometer in a dry block or bath at two or three temperatures. Use a 4 wire connection and keep the measuring current at about 1 milliamp.\n Then compare each error with the formula limit at that temperature. Make sure your calibration uncertainty is several times smaller than the limit being tested.\n Advertisement \n Related Articles\n What Is RTD and How It Works \n Thin Film RTD and Its Advantages \n Pt100 RTD Calibration Guide \n RTD Pt100 vs Pt1000 Differences \n RTD Resistance to Temperature Calculator \n External References\n Changes to the International Standard for Industrial PRTs, Isothermal Technology \n IEC 60751 Tolerance Classes Explained, Temperature Data Instruments \n Resistance Thermometer, Wikipedia \n What We Learn Today\n Each RTD tolerance class in IEC 60751 adds a fixed part to a slope times absolute temperature, so the allowed error grows away from 0 \u00b0C.\n Wire wound and thin film elements share the same formulas, but film elements hold each grade over a narrower range, like 0 to 150 \u00b0C for AA.\n Fractional labels like 1/10 DIN usually describe resistance selection at 0 \u00b0C, so "
+}

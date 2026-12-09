@@ -1,0 +1,98 @@
+{
+ "id": 19617,
+ "slug": "voltage-unbalance-calculation-motors",
+ "mode": "elementor",
+ "title": "Voltage Unbalance in Motors: 7 Proven Fixes to Avoid Damage",
+ "focus": "voltage unbalance",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is Voltage Unbalance?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Two Ways to Define the Unbalance",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Voltage Unbalance Formula With Worked Example",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Voltage Unbalance Calculator for 3 Phase Supply",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Example From an ABB Technical Note",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How Unbalanced Voltage Hurts an Induction Motor",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "NEMA MG1 Motor Derating Table",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Common Causes of Phase Voltage Imbalance",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "7 Proven Fixes for Voltage Unbalance",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Measuring Supply Imbalance in the Field",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Standards and Limits at a Glance",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Protection Relays for Negative Sequence",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "ABB Technical Note PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Video: Motor Voltage and Current Unbalance",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Voltage Unbalance FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Power Quality & Protection\n Voltage Unbalance in Motors: 7 Proven Fixes to Avoid Damage\n A few volts of difference between the three phases looks harmless on a panel meter, yet it can push motor current and winding temperature far above normal. This guide shows how to calculate the problem, read the limits and fix it in the field.\n NEMA LVUR \r\n IEC Negative Sequence \r\n MG1 Derating \r\n Field Fixes \r\n Unequal phase voltages make 3 phase motors run hot, noisy and short lived. Learn how voltage unbalance is calculated, what the NEMA and IEC limits mean and how to bring it back under control.\n Hello everyone, today we are going to learn what voltage unbalance is, how to calculate it by the NEMA and IEC methods, how it derates induction motors and how to fix it on site.\r\n Quick Answer\n How Do You Calculate Voltage Unbalance in a 3 Phase Motor?\n Voltage unbalance is when the three line voltages are unequal in magnitude or not 120 degrees apart. It raises motor current and winding temperature.\n NEMA % unbalance = 100 \u00d7 Maximum deviation from average \u00f7 Average voltage \n Example: 415, 408 and 400 V average 407.67 V. Maximum deviation = 7.67 V, so unbalance = 100 \u00d7 7.67 \u00f7 407.67 = 1.88 percent and heating rises by about 2 \u00d7 1.88\u00b2 = 7.07 percent.\n What Is Voltage Unbalance?\n Voltage unbalance is the condition in a 3 phase supply where the three line voltages are not equal in magnitude, or are not spaced exactly 120 degrees apart. A perfectly balanced system, as explained in single phase vs three phase power , has three equal sine waves shifted by one third of a cycle.\n In real plants the voltages are never perfectly equal, because single phase loads, cables and transformers are never perfectly matched. The small difference becomes important when it feeds an AC induction motor , which reacts to it with a much larger difference in current.\n Image credit: Power Monitors . Diagram courtesy of Power Monitors, shown here for educational reference. \r\n The diagram shows the ideal case with three equal phasors. Any change in the length or angle of one phasor creates an unbalanced set, which can be split into positive, negative and zero sequence parts.\n Advertisement \n Two Ways to Define the Unbalance\n Engineers use two common definitions, and they give slightly different numbers. Knowing which one a meter or relay uses avoids arguments during commissioning.\n NEMA Line Voltage Unbalance Rate\n Maximum deviation of any line voltage from the average, divided by the average, times 100. It needs only a multimeter.\n Best for: motor checks and field surveys\n Simple \n IEC Voltage Unbalance Factor\n Ratio of negative sequence voltage to positive sequence voltage, times 100. It uses symmetrical components.\n Best for: power quality analysers and standards\n True \n The NEMA method, also used in ANSI C84.1, works with line to line readings and ignores angles. The IEC method is closer to the physics, because the negative sequence voltage is what actually creates a reverse rotating field inside the motor, a topic linked to phase angle in AC circuits .\n Do You Know?\n A few percent of negative sequence voltage drives a large negative sequence current, because the motor offers it roughly its locked rotor impedance. That is why small voltage differences cause large current differences.\n Voltage Unbalance Formula With Worked Example\n NEMA: % unbalance = 100 \u00d7 (maximum deviation from average \u00f7 average voltage) \n IEC: VUF % = 100 \u00d7 (V2 \u00f7 V1) \nFrom line voltages a, b, c: \u03b2 = (a\u2074 + b\u2074 + c\u2074) \u00f7 (a\u00b2 + b\u00b2 + c\u00b2)\u00b2\nVUF = 100 \u00d7 \u221a((1 minus \u221a(3 minus 6\u03b2)) \u00f7 (1 + \u221a(3 minus 6\u03b2)))\nExample, 415 V Indian plant supply:\nVry = 415 V, Vyb = 408 V, Vbr = 400 V\nAverage = (415 + 408 + 400) \u00f7 3 = 407.67 V\nMaximum deviation = 407.67 minus 400 = 7.67 V\n NEMA unbalance = 100 \u00d7 7.67 \u00f7 407.67 = 1.88 % \n IEC VUF = 2.13 % \nHeating rise \u2248 2 \u00d7 (1.88)\u00b2 = 7.07 %\r\n Notice that the IEC value is higher than the NEMA value here, so near a 2 percent limit the chosen definition of voltage unbalance can change the verdict.\n The heating rule, temperature rise in percent equals two times the square of the percent voltage unbalance, is the NEMA rule of thumb. It tells you that the extra heat grows with the square, so doubling the unbalance roughly quadruples the extra heating in the motor insulation class system.\n Voltage Unbalance Calculator for 3 Phase Supply\n NEMA and IEC Unbalance From Three Line Voltages\n Line voltage RY, volts \n Line voltage YB, volts \n Line voltage BR, volts \n =b+c||b>=a+c||c>=a+b){o.innerText='Please enter three positive line voltages that can form a triangle';}else{var av=(a+b+c)/3;var d=Math.max(Math.abs(a-av),Math.abs(b-av),Math.abs(c-av));var n=d/av*100;var be=(a*a*a*a+b*b*b*b+c*c*c*c)/Math.pow(a*a+b*b+c*c,2);var s=Math.sqrt(Math.max(0,3-6*be));var v=Math.sqrt((1-s)/(1+s))*100;var t=2*n*n;o.innerText='NEMA unbalance '+n.toFixed(2)+' %, IEC VUF '+v.toFixed(2)+' %, heating rise about '+t.toFixed(2)+' %';}document.getElementById('vub-res').style.display='block';\">Calculate \r\n Result\n NEMA unbalance 1.88 %, IEC VUF 2.13 %, heating rise about 7.07 %\n Enter three readings taken at the motor terminals with a true RMS meter under normal load. Readings at the main incomer can hide voltage unbalance created by a weak joint or long feeder, see voltage drop calculation .\n Quick Tip\n Take all three line readings within a few seconds of each other with the same meter. Load changes between readings can create a false voltage unbalance that disappears when you measure again.\n Advertisement \n Second Example From an ABB Technical Note\n ABB uses an example with measured line voltages of 460 V, 467 V and 450 V. The average is 459 V, the largest deviation is 9 V, and the NEMA result is 100 \u00d7 9 \u00f7 459 = 1.96 percent.\n The calculator gives an IEC factor of about 2.15 percent. ABB also notes that variable speed drives are usually allowed only about 3 percent at their input, because unbalance creates even larger current unbalance in the rectifier and DC bus capacitors.\n How Unbalanced Voltage Hurts an Induction Motor\n The negative sequence voltage produces a magnetic field that rotates opposite to the rotor. The rotor sees it at almost twice supply frequency, so large currents heat the rotor bars.\n 1 % NEMA ideal upper level \n 2 % Above this, NEMA calls it unacceptable \n 5 % Do not run motors \n \u2248 2 \u00d7 U\u00b2 Percent heating rise \n Power Monitors explains that NEMA treats less than 1 percent as ideal and more than 2 percent as unacceptable, and that a motor should not run at all when unbalance reaches 5 percent. In its example, a 3.13 percent voltage unbalance produced 22 to 24 percent current unbalance at full load. For a fast answer with your own values, the voltage unbalance calculator does the math for you.\n The same white paper reports about 19.6 percent temperature rise for that case, cutting winding life by about a quarter. Each 10 \u00b0C above rated temperature roughly halves insulation life, which is why thermal overload relays sized for balanced current may not protect a motor running on unbalanced voltage.\n Do You Know?\n At locked rotor, the same 3.13 percent unbalance produced only 3 to 6 percent current unbalance in the Power Monitors example. The effect is largest at no load and light load, where the negative sequence current is large compared with the normal current.\n NEMA MG1 Motor Derating Table\n Voltage Unbalance, %\n Approximate Derating Factor\n Practical Meaning\n 0 to 1\n 1.00\n Full nameplate output\n 2\n about 0.95\n Load the motor to 95 percent\n 3\n about 0.88\n Load the motor to 88 percent\n 4\n about 0.82\n Consider a larger motor\n 5\n about 0.75\n Operation not recommended\n The factors come from the NEMA MG1 derating curve. For example, a 30 kW motor on a 3 percent supply should carry about 30 \u00d7 0.88 = 26.4 kW, a useful check alongside the motor full load current calculation.\n For IEC motors used in India, IEC 60034 1 states that a motor should work with a negative sequence component up to 1 percent continuously, or 1.5 percent for a few minutes. Beyond that, the designer must derate, a point to note along with IEC 60034 efficiency classes when choosing a motor.\n Common Causes of Phase Voltage Imbalance\n Uneven Single Phase Loads\n Lighting, heaters and sockets placed mostly on one phase.\n Blown Capacitor Fuse\n One phase of a power factor capacitor bank out of service.\n Loose or Corroded Joints\n High resistance connection in a busbar, breaker or lug.\n Open Delta Transformers\n Two transformer banks supplying a 3 phase load.\n Unequal Transformer Taps\n Single phase units in a bank set on different taps.\n Long Untransposed Lines\n Unequal line impedances on rural feeders.\n Single Phasing\n A blown fuse or broken conductor, the extreme case.\n A blown fuse in one leg of an APFC panel is a classic hidden cause, because the panel still shows a good power factor on the healthy phases. Loose joints show up clearly in infrared thermography of electrical panels , long before they fail.\n Quick Tip\n When unbalance appears only at certain times of day, log it with a power quality analyser for a full week. The pattern usually points to a particular single phase load that switches on and off.\n 7 Proven Fixes for Voltage Unbalance\n 1\n Measure and Log\n Record line voltages at the motor and at the source for at least a week.\n 2\n Rebalance Single Phase Loads\n Move lighting, heaters and sockets until phase currents are close.\n 3\n Repair Connections\n Tighten or replace hot joints found by thermography or millivolt drop tests.\n 4\n Check Capacitor Banks\n Replace blown fuses and failed capacitor units on every phase.\n 5\n Correct Transformer Taps\n Set all single phase units in a bank on the same tap.\n 6\n Replace Open Delta Banks\n Use a full 3 phase transformer for motor loads.\n 7\n Protect the Motor\n Add a relay with unbalance or negative sequence trip, and derate when needed.\n Most voltage unbalance problems inside a factory are solved by the first four fixes. If the voltage unbalance is present at the incoming supply, talk to the utility with logged data, and meanwhile protect motors with suitable motor protection relays .\n An input line reactor helps a variable speed drive tolerate supply unbalance, as ABB recommends. It also reduces the input current harmonics described in THD calculation in power systems , which often appear together with unbalance.\n Myth: Current unbalance equals voltage unbalance.\n Fact: Current unbalance is usually several times larger than the voltage unbalance that causes it.\n Myth: A motor at light load is safe from unbalance.\n Fact: The percent current unbalance is often highest at no load and light load.\n Myth: Any good meter shows the IEC value.\n Fact: A simple multimeter gives the NEMA value only, the IEC factor needs phase angles or the formula.\n Myth: Overload relays always catch it.\n Fact: Thermal overload relays respond to average current, so rotor heating from negative sequence current can go unnoticed.\n Measuring Supply Imbalance in the Field\n Use a calibrated true RMS meter or a class A power quality analyser.\n Measure line to line voltages at the motor terminal box.\n Record all three readings at the same moment and same load.\n Measure the three motor currents with a clamp meter.\n Rotate the supply leads one position and see if the high current follows the supply or the motor.\n Log at least one week to capture daily load patterns.\n Compare results with NEMA, IEC 60034 1 and EN 50160 limits.\n The lead rotation test separates a supply problem from a motor problem. If the high current stays with the motor winding, check the motor using the insulation resistance test and winding resistance readings.\n Standards and Limits at a Glance\n Standard\n Quantity\n Typical Limit\n NEMA MG1\n Motor terminal unbalance\n Derate above 1 %, avoid above 5 %\n ANSI C84.1\n Supply at meter, no load\n 3 % maximum\n IEC 60034 1\n Negative sequence at motor\n 1 % continuous, 1.5 % short time\n EN 50160\n Public LV supply, 10 minute values\n 2 % for 95 % of the week\n Drive makers\n VFD input\n About 3 %\n Utility limits in India are set by the state regulator and grid code. Voltage unbalance is best logged with an analyser that also records voltage sag, swell and flicker .\n Benefits of Controlling Unbalance\n Lower motor winding and rotor temperature.\n Longer insulation and bearing life.\n Fewer nuisance trips on drives and relays.\n Lower losses in cables and transformers.\n Practical Limitations\n Utility side unbalance is outside plant control.\n Load rebalancing changes as loads change.\n Line reactors add cost, space and losses.\n Derating means buying a larger motor.\n Advertisement \n Protection Relays for Negative Sequence\n Numerical motor relays include an unbalance or negative sequence element, ANSI code 46, which trips when the negative sequence current stays high. A phase reversal or phase voltage element, ANSI code 47, blocks starting when the supply sequence or balance is wrong, as described in protective relays explained .\n Set the unbalance alarm below the trip level so maintenance staff get early warning, then fine tune both settings using the motor maker data.\n ABB Technical Note PDF\n PDF\n Three Phase Voltage Imbalances, How Do I Calculate Them\n ABB technical note with NEMA MG1 method and drive limits\n Video: Motor Voltage and Current Unbalance\n Voltage Unbalance FAQ\n What is voltage unbalance?\n It is a condition where the three line voltages of a 3 phase supply are not equal or not 120 degrees apart. Even a difference of a few volts matters for motors.\n It is expressed as a percentage, using either the NEMA method or the IEC negative sequence method. The two methods give close but not identical values for the same supply, so always state which one you used.\n How do I calculate it by the NEMA method?\n Find the average of the three line voltages and the largest deviation of any one voltage from that average. Divide the deviation by the average and multiply by 100.\n For readings of 415, 408 and 400 volts, the average is 407.67 volts and the largest deviation is 7.67 volts. The result is therefore about 1.88 percent, which is close to the NEMA warning level.\n What is the IEC voltage unbalance factor?\n It is the negative sequence voltage divided by the positive sequence voltage, expressed in percent. Power quality analysers calculate it from phase magnitudes and angles.\n You can also find it from three line voltages with the beta formula shown in this article. For the 415 volt example it gives about 2.13 percent, slightly above the NEMA value of 1.88 percent.\n What level is acceptable for motors?\n NEMA treats below 1 percent as ideal and above 2 percent as unacceptable without derating. Operation above 5 percent is not recommended at all.\n IEC 60034 1 allows a negative sequence component of 1 percent continuously. Short periods up to 1.5 percent are allowed for a few minutes, after which the motor must be derated or the supply corrected.\n Why does a small unbalance overheat the motor?\n The negative sequence voltage creates a reverse rotating field that the motor opposes with low impedance. Large negative sequence currents then flow and heat the rotor and stator.\n NEMA estimates the extra heating as about two times the square of the percent unbalance. So 3 percent unbalance gives roughly 18 percent extra temperature rise in the windings.\n How much should I derate a motor?\n Use the NEMA MG1 curve, which gives about 0.95 at 2 percent and 0.88 at 3 percent. At 5 percent the factor falls to about 0.75.\n Multiply the motor rating by the factor to find the safe continuous load. A 30 kW motor on a 3 percent supply should therefore carry no more than about 26.4 kilowatts.\n How can I reduce supply imbalance in a plant?\n Inside a plant, most voltage unbalance comes from uneven single phase loads, hot joints and blown capacitor fuses, so fix those first. Then check transformer taps and replace open delta banks.\n Protect important motors with relays that have an unbalance trip. Fit line reactors on drives, and share we"
+}

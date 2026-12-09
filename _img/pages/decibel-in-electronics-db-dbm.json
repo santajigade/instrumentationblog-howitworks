@@ -1,0 +1,73 @@
+{
+ "id": 18507,
+ "slug": "decibel-in-electronics-db-dbm",
+ "mode": "elementor",
+ "title": "Decibel in Electronics: 6 Easy Rules for dB, dBm and dBV",
+ "focus": "decibel in electronics",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is a Decibel in Electronics?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Power and Voltage Decibel Formulas",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "6 Easy Rules for the Decibel in Electronics",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Common Decibel References",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Decibel in Electronics Signal Chains",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where the Decibel in Electronics Is Used",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Decibel Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Keysight Decibel Application Note",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "EEVblog Decibel Tutorial Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Decibel FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Electronics Fundamentals\n Decibel in Electronics: 6 Easy Rules for dB, dBm and dBV\n A logarithmic unit that turns huge ratios into small, easy numbers and lets you add gains instead of multiplying them.\n Power and Voltage dB \r\n dBm \r\n dBV and dBu \r\n Gain and Loss \r\n The decibel expresses the ratio between two power or voltage levels on a logarithmic scale. Engineers use it because gains and losses simply add, and huge ranges fit into manageable numbers.\n Hello everyone, today we are going to understand the decibel in electronics, the difference between power and voltage decibels, and how references like dBm and dBV work in real measurements.\r\n Quick Answer\n What Is a Decibel in Electronics and How Is dBm Calculated?\n A decibel in electronics is a logarithmic way of expressing the ratio of two power, voltage or current levels.\n Power: dB = 10 \u00d7 log10(P2 \u00f7 P1); voltage: dB = 20 \u00d7 log10(V2 \u00f7 V1) . dBm uses 1 mW as the reference.\n Gains simply add: a \u221210 dBm signal through a 20 dB amplifier and 3 dB cable loss gives \u221210 + 17 = 7 dBm, about 5.01 mW. 3 dB doubles power and 6 dB doubles voltage.\n What Is a Decibel in Electronics?\n A decibel in electronics is a logarithmic way of expressing the ratio of two power, voltage or current levels. It appears in amplifier gain, filter response, signal to noise ratio , cable loss and RF power.\n The bel is the base 10 logarithm of a power ratio, and a decibel is one tenth of a bel. The unit keeps numbers small, since a million to one power ratio is only 60 dB.\n Image credit: All About Circuits \r\n TME notes that the logarithmic approach allows huge ranges to be expressed intuitively and matches how human senses respond to sound and light.\n A plain dB value is always a ratio between two quantities. When a reference is fixed, such as 1 mW, the unit gains a suffix like dBm and becomes an absolute level.\n Advertisement\n Power and Voltage Decibel Formulas\n Power: dB = 10 \u00d7 log10(P2 \u00f7 P1) \n Voltage or current: dB = 20 \u00d7 log10(V2 \u00f7 V1) \n dBm = 10 \u00d7 log10(P \u00f7 1 mW) \nWorked gain chain:\nInput = minus 10 dBm = 0.1 mW\nAmplifier gain = 20 dB, cable loss = 3 dB\nNet gain = 20 minus 3 = 17 dB\nOutput = minus 10 + 17 = 7 dBm\n 7 dBm = 1 mW \u00d7 10^(0.7) \u2248 5.01 mW \r\n The factor is 20 for voltage because power is proportional to voltage squared. Both formulas give the same dB value when source and load impedances are equal.\n Voltage dB values assume RMS values, explained in RMS value explained . Comparing peak with RMS values gives wrong results.\n 6 Easy Rules for the Decibel in Electronics\n 1\n 3 dB\n Doubles power, while minus 3 dB halves it.\n 2\n 10 dB\n Ten times the power.\n 3\n 6 dB\n Doubles voltage amplitude.\n 4\n 20 dB\n Ten times the voltage.\n 5\n Add in Cascade\n Total gain equals the sum of stage gains in dB.\n 6\n 0 dBm\n Exactly 1 mW of power.\n These rules let you estimate quickly without a calculator. For example, 23 dB of power gain is 20 dB plus 3 dB, so 100 times 2, which is 200 times.\n The minus 3 dB point is also the cutoff of a filter, where output power falls to half, as used in RC low pass and high pass filters .\n Advertisement\n Common Decibel References\n Unit\n Reference\n Typical Use\n dB\n Ratio, no reference\n Gain, loss, attenuation\n dBm\n 1 mW\n RF and telecom power\n dBW\n 1 W\n High power transmitters\n dBV\n 1 V RMS\n Consumer audio and measurement\n dBu\n 0.775 V RMS\n Professional audio\n dBi\n Isotropic antenna\n Antenna gain\n The dBu reference of 0.775 V comes from 1 mW into 600 \u03a9, an old telephone standard. dBV uses a round 1 V reference instead.\n Because dBm is based on power, the voltage for a given dBm depends on impedance . At 50 \u03a9, 0 dBm is about 0.224 V RMS.\n Decibel in Electronics Signal Chains\n Source Level Starting power in dBm\n Amplifier Gain Add its dB gain\n Filter Loss Subtract insertion loss\n Cable Loss Subtract dB per metre times length\n Output Level Final dBm at the load\n Signal chains become simple addition and subtraction in dB. That is why RF engineers build link budgets entirely in decibels.\n In amplifier design, gain of a common emitter amplifier or op amp stage is often quoted in dB for easy comparison.\n Common mode rejection is also given in dB, as covered in differential amplifier and CMRR .\n Where the Decibel in Electronics Is Used\n Amplifier Gain\n Voltage and power gain of stages.\n Filters\n Attenuation and cutoff at minus 3 dB.\n RF Links\n Transmit power, path loss and receiver sensitivity.\n Audio\n Signal levels and noise floors.\n Cables\n Loss per metre at a given frequency.\n Instrumentation\n Dynamic range, SNR and CMRR.\n Negative dB values simply mean loss or attenuation. A 20 dB attenuator reduces voltage to one tenth.\n Oscilloscopes and spectrum analyzers often display in dBV or dBm directly. Knowing the reference and impedance setting avoids reading errors of several dB during troubleshooting.\n When reading datasheets, always check whether a value is a ratio in dB or an absolute level in dBm or dBV.\n Decibel Calculator\n Ratio, dB and dBm Conversion\n Reference or input, mW \n Output, mW \n Calculate \r\n Result\n Gain 17.00 dB, output 7.00 dBm\n Negative results are written with the word minus to show loss. Try equal values to confirm the gain is zero.\n Why Engineers Like dB\n Huge ranges become small numbers.\n Gains and losses simply add.\n Matches human perception of sound.\n Standard across audio, RF and instrumentation.\n Common Confusions\n Mixing 10 log and 20 log formulas.\n Treating dBm as a ratio.\n Ignoring impedance with dBm and voltage.\n Comparing peak and RMS values.\n Keysight Decibel Application Note\n PDF\n Understanding the Decibel in Audio Measurements\n Keysight application note on dB, dBV, dBu and measurement practice\n EEVblog Decibel Tutorial Video\n Decibel FAQ\n What is a decibel in electronics?\n A logarithmic unit for the ratio of two power or voltage levels.\n Why use 20 log for voltage?\n Because power is proportional to voltage squared.\n What is 0 dBm?\n Exactly 1 mW of power.\n What does 3 dB mean?\n About double or half the power.\n What is the difference between dBV and dBu?\n dBV uses 1 V as reference, dBu uses 0.775 V.\n How do gains combine?\n Stage gains in dB simply add.\n What does a negative dB value mean?\n A loss or attenuation.\n Related Articles\n Signal to Noise Ratio Calculator \n RMS Value Explained \n RC Low Pass and High Pass Filter \n Op Amp Basics \n Electrical Units of Measure \n External References\n Understanding the Decibel, Keysight \n dB, dBm and dBV Guide, TME \n Decibels Textbook Chapter, All About Circuits \n Decibel, Wikipedia \n What We Learn Today\n Power uses 10 log and voltage uses 20 log of the ratio.\n Suffixes like dBm and dBV turn ratios into absolute levels.\n Gains and losses in dB add, which simplifies signal chains.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

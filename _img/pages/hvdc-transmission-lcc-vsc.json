@@ -1,0 +1,98 @@
+{
+ "id": 19356,
+ "slug": "hvdc-transmission-lcc-vsc",
+ "mode": "elementor",
+ "title": "HVDC Transmission: 4 Proven Link Types for Better Grids",
+ "focus": "HVDC transmission",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is HVDC Transmission?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why HVDC Transmission Wins Over Long Distances",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Inside an HVDC Converter Station",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "LCC vs VSC in HVDC Transmission",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "4 Proven HVDC Transmission Link Configurations",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "DC Line Loss Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "HVDC Transmission Line Loss Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Why Voltage Matters",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "HVDC Transmission Projects in India",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "HVDC Transmission Control and Harmonics",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Selecting LCC or VSC for a Project",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where HVDC Transmission Is Used",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "National Grid HVDC Technical Information PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "LCC and VSC Comparison Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "HVDC Transmission FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Power Systems\n HVDC Transmission: 4 Proven Link Types for Better Grids\n Moving thousands of megawatts across a subcontinent with AC means huge corridors, reactive power problems and stability limits. Direct current links solve these problems by carrying bulk power point to point with lower losses, fewer towers and full control of the flow.\n LCC and VSC \r\n Converter Station \r\n Break Even Distance \r\n Monopole and Bipole \r\n Indian UHVDC \r\n India now runs some of the longest \u00b1800 kV HVDC transmission links in the world, carrying power from central coal and renewable hubs to distant load centres. This guide explains how converters work, when DC beats AC and how the main link types differ.\n Hello everyone, today we are going to learn how HVDC transmission works, how LCC and VSC converters differ, why DC wins over long distances and how India uses \u00b1800 kV links.\r\n Quick Answer\n How Does HVDC Transmission Work?\n HVDC transmission transfers bulk power as high voltage direct current, with a converter station at each end: a rectifier turns AC into DC and an inverter turns it back.\n Point\n Detail\n Converter types\n LCC (thyristor) and VSC\n Loss per station\n LCC 0.7 to 0.8 percent, VSC about 1 percent\n Break even distance\n About 600 to 800 km overhead, 50 to 100 km cable\n India\n Links up to \u00b1800 kV\n The DC line carries no reactive power.\n What Is HVDC Transmission?\n HVDC transmission is the transfer of bulk electrical power using high voltage direct current, with a converter station at each end that turns AC into DC and back again. The basic contrast between the two forms of current is covered in difference between AC and DC .\n The sending station works as a rectifier and the receiving station as an inverter, although both can swap roles when power flow reverses. The same ideas appear on a small scale in diode rectifier circuits and in a power inverter , but here each valve handles hundreds of kilovolts.\n Image credit: Hitachi Energy . Photo courtesy of Hitachi Energy, shown here for educational reference. \r\n The line in HVDC transmission carries no reactive power and has no frequency, so its capacity is limited mainly by conductor heating and insulation. That makes HVDC transmission ideal for very long lines, submarine cables and links between unsynchronised grids.\n Advertisement \n Why HVDC Transmission Wins Over Long Distances\n An AC line needs reactive power to charge its capacitance and suffers voltage rise at light load, the Ferranti effect . It also carries current mostly near the conductor surface because of the skin effect , while HVDC transmission uses the full conductor area.\n A DC line needs only two conductors for a bipole instead of three for an AC circuit, so towers are lighter and corridors narrower. Against this saving, the converter stations are expensive, which leads to the idea of a break even distance.\n 0.7 to 0.8 % LCC loss per station \n About 1 % VSC loss per station \n \u00b1800 kV Highest Indian DC voltage \n 6000 MW Raigarh Pugalur rating \n National Grid explains that the longer the route, the more competitive HVDC transmission becomes, and that the break even distance can be several hundred kilometres depending on the installation. For overhead lines it is commonly quoted around 600 to 800 km, and for underground or submarine cables only about 50 to 100 km.\n Do You Know?\n A long AC cable is so capacitive that its charging current alone can use up most of its thermal rating. That is why nearly every long submarine power cable in the world runs on direct current.\n Inside an HVDC Converter Station\n AC Switchyard Breakers, AC filters and reactive compensation\n Converter Transformer Matches voltage and gives 30 degree phase shift\n Valve Hall Thyristor or IGBT valves convert AC to DC\n Smoothing Reactor Limits ripple and fault current rise\n DC Yard and Line DC filters, switches and the pole conductor\n National Grid lists valves, converter transformers, harmonic filters, reactive compensation and smoothing reactors as the main parts of a line commutated station. The converter transformers use star and delta windings, similar to the transformer vector group idea, to build a 12 pulse bridge.\n Switchyards at these stations are often indoor or gas insulated in tight sites, as discussed in GIS vs AIS substation . The valve hall itself is a climate controlled building with strict dust and humidity control.\n LCC vs VSC in HVDC Transmission\n Line commutated converters, LCC, use thyristor valves that turn on by a gate pulse and turn off only when the AC voltage reverses. Their working is explained in silicon controlled rectifiers , and each HVDC valve stacks many such devices in series.\n Voltage source converters, VSC, use IGBT valves that can switch on and off at will, usually in a modular multilevel arrangement. This lets them control active and reactive power independently and even start a dead network.\n Feature\n LCC\n VSC\n Valve device\n Thyristor\n IGBT\n Reactive power\n Consumes 50 to 60 % of rating\n Controls it in both directions\n Weak AC grid\n Needs a strong grid\n Works with weak grids\n Power reversal\n Reverse DC voltage polarity\n Reverse current only\n Black start\n Not possible\n Possible\n Station footprint\n About 200 m \u00d7 120 m\n About 120 m \u00d7 60 m\n PSMA Consulting notes that LCC schemes reach power levels up to 6400 MW and need reactive power of about 50 to 60 percent of their rating. It also notes that VSC schemes can start or restore an AC network with no generators running, which LCC cannot do.\n National Grid reports that a VSC station needs roughly 40 percent of the area of an LCC station of similar rating. That smaller footprint is a major reason VSC is chosen for offshore wind platforms and city infeeds.\n Quick Tip\n When you study an LCC scheme, always check the short circuit ratio of the receiving grid first. A weak grid makes commutation failure likely and often pushes the design toward VSC.\n 4 Proven HVDC Transmission Link Configurations\n Monopole\n One high voltage conductor with earth, sea or a metallic return.\n Best for: small links and submarine cables\n Lowest cost \n Bipole\n Two poles of opposite polarity, each able to run alone at half power.\n Best for: bulk overhead corridors\n Most common \n Back to Back\n Rectifier and inverter in one station with no DC line.\n Best for: linking asynchronous grids\n No line \n Multi Terminal\n Three or more stations on one DC system.\n Best for: hubs and offshore networks\n Flexible \n Most large HVDC transmission schemes in India are bipoles, because one pole can keep carrying power when the other trips. Back to back HVDC transmission stations were used earlier to join India regional grids before they were synchronised into one national grid.\n DC Line Loss Formula\n For a bipole, each pole carries current I = P \u00f7 (2 \u00d7 Vd), where Vd is the pole to earth voltage. The copper loss of the line is then 2 \u00d7 I\u00b2 \u00d7 R, with R the resistance of one pole conductor over the full length.\n Pole current: I = P \u00f7 (2 \u00d7 Vd) \n Line loss: Ploss = 2 \u00d7 I\u00b2 \u00d7 r \u00d7 L \nr = DC resistance of one pole bundle in \u03a9 per km, L = line length in km\nExample:\nP = 6000 MW, Vd = 800 kV, L = 1830 km, r = 0.006 \u03a9 per km\nI = 6000 \u00f7 1.6 = 3750 A\nR per pole = 0.006 \u00d7 1830 = 10.98 \u03a9\nPloss = 2 \u00d7 3750\u00b2 \u00d7 10.98 = 308.8 MW\n Loss = 5.15 % of rated power \r\n The resistance value here is an illustrative figure for a multi conductor bundle, so use the actual conductor data for real studies. Converter losses of each station come on top of this line loss.\n HVDC Transmission Line Loss Calculator\n Bipole DC Line Loss\n Power transferred, MW \n Pole voltage to earth, kV \n Line length, km \n Pole resistance, \u03a9 per km \n Calculate \r\n Result\n Pole current 3750 A, line loss 308.8 MW (5.15 % of rated power)\n Advertisement \n Second Worked Example: Why Voltage Matters\n Keep the same 6000 MW and line, but reduce the pole voltage to 500 kV. The pole current rises to 6000 \u00f7 1.0 = 6000 A, and the loss becomes 2 \u00d7 6000\u00b2 \u00d7 10.98 = 790.6 MW, about 13.2 percent.\n In HVDC transmission, the loss grows with the square of current, so raising voltage by 1.6 times cuts loss by about 2.56 times. This is the same logic that drives AC voltages upward, as seen in the per unit system studies used by grid planners.\n HVDC Transmission Projects in India\n Link\n Rating\n Voltage\n Length\n Technology\n Raigarh to Pugalur\n 6000 MW\n \u00b1800 kV\n 1830 km\n LCC bipole\n Champa to Kurukshetra\n 6000 MW, four poles\n \u00b1800 kV\n 1367 km\n LCC with metallic return\n Pugalur to Thrissur\n 2000 MW\n \u00b1320 kV\n Overhead and cable\n VSC\n Rihand to Dadri\n 1500 MW\n \u00b1500 kV\n About 800 km\n LCC bipole\n Hitachi Energy reports that the Raigarh Pugalur link carries 6000 MW over 1830 km at \u00b1800 kV and helps supply power to about 80 million people. It connects the western grid in Chhattisgarh to the southern grid in Tamil Nadu.\n Power Line magazine reports that the Champa Kurukshetra scheme runs 1367 km, with each of its four poles rated 1500 MW for a total of 6000 MW. It was built by GE T&D India and is described as the first \u00b1800 kV project in the world with a dedicated metallic return conductor.\n Do You Know?\n BHEL made converter transformers, reactors and thyristor valves for the Raigarh Pugalur link in India. Its earlier HVDC work includes Rihand to Dadri, Chandrapur to Padghe and the Barsoor to Lower Sileru link.\n HVDC Transmission Control and Harmonics\n In an LCC scheme, the rectifier normally controls DC current by adjusting its firing angle, while the inverter holds a minimum extinction angle to avoid commutation failure. Power is set by the operator and the controls hold it steady regardless of AC angle changes.\n Converters inject characteristic harmonics of order 12k \u00b1 1 on the AC side for a 12 pulse bridge, so tuned filters are needed, as explained in power harmonics explained . These filters also supply part of the reactive power that an LCC station draws, a topic linked to active, reactive and apparent power .\n Myth: DC transmission has no losses.\n Fact: It has line and converter losses, but for long routes they are lower than the equivalent AC losses.\n Myth: HVDC transmission is only for undersea cables.\n Fact: Most Indian links are long overhead bipoles carrying bulk power between regions.\n Myth: VSC has replaced LCC completely.\n Fact: For the highest ratings and voltages, LCC remains the main choice.\n Myth: A bipole stops when one pole trips.\n Fact: The healthy pole keeps running, usually at about half of the total power.\n Advertisement \n Selecting LCC or VSC for a Project\n Compare route length with the break even distance for lines or cables.\n Check short circuit ratio of both AC grids.\n Decide whether black start or reactive support is needed.\n Estimate site area available for the converter station.\n Plan the return path, earth, sea or metallic.\n Include AC and DC filter needs in the budget.\n Review future multi terminal expansion plans.\n If the receiving grid is weak or reactive support is needed, VSC is usually preferred, and it can act much like a large STATCOM at its terminals. Planners also check that any voltage sag and swell during AC faults will not trip the converter.\n Quick Tip\n For student projects, simulate a simple 12 pulse LCC link before a VSC one. Seeing firing angle, DC current and AC harmonics change together teaches the fundamentals much faster.\n Advantages of HVDC Transmission\n Lower line losses over long distances.\n Narrower corridors and lighter towers.\n Links grids of different frequency or phase.\n Fast and precise control of power flow.\n Limitations\n Very costly converter stations.\n Harmonics and filters at LCC stations.\n DC breakers are complex and costly.\n Tapping power midway is difficult.\n Where HVDC Transmission Is Used\n Bulk Power Corridors\n Coal and renewable hubs to far load centres.\n Submarine Cables\n Island supplies and cross border sea links.\n Offshore Wind\n VSC platforms export wind power to shore.\n Grid Interconnection\n Back to back links between unsynchronised systems.\n City Infeeds\n Compact VSC stations feed dense urban grids.\n As India adds large solar and wind parks in Rajasthan, Gujarat and Ladakh, HVDC transmission corridors are planned to move this energy to load centres. Readers new to renewable integration can also study THD calculation in power systems for the power quality side.\n National Grid HVDC Technical Information PDF\n PDF\n High Voltage Direct Current Electricity, Technical Information\n National Grid document on converters, losses, footprint and cable configurations\n LCC and VSC Comparison Video\n HVDC Transmission FAQ\n What is HVDC transmission?\n It is the transfer of bulk power using high voltage direct current between two or more converter stations. The sending station rectifies AC to DC and the receiving station inverts it back.\n It is used for long overhead lines, submarine cables and links between grids that are not synchronised. India uses it for large interregional corridors at \u00b1800 kilovolts.\n What is the break even distance?\n It is the route length beyond which HVDC transmission becomes cheaper overall than an AC link of the same capacity. The costly converter stations are offset by cheaper lines and lower losses.\n For overhead lines it is commonly quoted around 600 to 800 kilometres. For cables it is much shorter, often only 50 to 100 kilometres, because of AC charging current.\n What is the difference between LCC and VSC?\n An LCC station uses thyristor valves that turn off only when the AC voltage reverses. It handles the highest powers but needs a strong grid and large reactive support.\n A VSC station uses IGBT valves that switch on and off at will. It controls reactive power, works with weak grids and can even black start a network.\n What is a bipole link?\n A bipole has two conductors, one at positive and one at negative voltage with respect to earth. Normally the currents in both poles are equal, so little current flows in the return path.\n If one pole trips, the other can keep running alone with an earth or metallic return. The link then carries roughly half of its full power.\n Why does an LCC station need filters?\n The 12 pulse converter injects harmonic currents into the AC network at orders such as 11 and 13. Tuned AC filters absorb these harmonics and keep voltage distortion within limits.\n The filters also supply a large share of the reactive power the converter draws. DC side filters and a smoothing reactor reduce ripple on the line as well.\n What are the main Indian HVDC transmission links?\n Major Indian links include Raigarh to Pugalur and Champa to Kurukshetra, both rated 6000 megawatts at \u00b1800 kilovolts. Older bipoles include Rihand to Dadri and Chandrapur to Padghe.\n Pugalur to Thrissur is a 2000 megawatt VSC link serving Kerala in the south. Back to back stations were used earlier to join regional grids before national synchronisation.\n Why are losses lower in HVDC transmission?\n A DC line carries no reactive current and has no skin effect, so the full conductor carries useful current. Two conductors can also carry the power that needs three conductors on an AC circuit.\n Raising the pole voltage cuts current and therefore loss sharply. In the worked example, raising voltage 1.6 times reduced line loss by about 2.56 times.\n Advertisement \n Related Articles\n Difference Between AC and DC \n Silicon Controlled Rectifiers \n IGBT Working Principle and Applications \n Ferranti Effect in Transmission Lines \n Power Harmonics Explained \n External References\n High Voltage Direct Current Electricity Technical Information, National Grid \n Raigarh Pugalur UHVDC Link, Hitachi Energy \n High Voltage Direct Current, Wikipedia \n What We Learn Today\n HVDC transmission uses converter stations to turn AC into DC and back, giving lower losses and full control of power over very long routes.\n LCC uses thyristors and needs a strong grid with large reactive support, while VSC uses IGBTs and can control reactive power and black start networks.\n India runs \u00b1800 kV bipoles such as Raigarh to Pugalur at 6000 MW over 1830 km and Cham"
+}

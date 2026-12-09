@@ -1,0 +1,80 @@
+{
+ "id": 18329,
+ "slug": "transformer-differential-protection-87t",
+ "mode": "elementor",
+ "title": "Differential Protection: 5 Dangerous Pitfalls in 87T Relays",
+ "focus": "differential protection",
+ "queries": [
+  "linear variable differential transformer"
+ ],
+ "h2s": [
+  {
+   "text": "What Is Differential Protection?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How the Biased Differential Relay Works",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Differential Protection Formula With Worked Examples",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "5 Dangerous Differential Protection Pitfalls",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Inrush and Overexcitation Restraint",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Types of Differential Protection",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Differential vs Overcurrent Protection",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Bias Characteristic Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Harmonic Restraint Technical Paper",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Biased Differential Settings Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Differential Protection FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Power Quality & Protection\n Differential Protection: 5 Dangerous Pitfalls in 87T Transformer Relays\n By comparing current entering and leaving a transformer, the relay trips fast for internal faults and stays stable for everything outside.\n ANSI 87T \r\n Bias Slope \r\n Inrush Restraint \r\n CT Compensation \r\n Differential protection compares the current entering a protected zone with the current leaving it. If the difference is large, the fault must be inside the zone, so the relay trips instantly.\n Hello everyone, today we are going to understand how differential protection works for transformers, why biased slopes are needed, and which pitfalls cause false trips or missed faults.\r\n Quick Answer\n How Does Transformer Differential Protection (87T) Work?\n Transformer differential protection (ANSI 87T) compares the current entering and leaving the transformer through CTs on each side and trips instantly when they do not balance, applying Kirchhoff current law.\n The relay corrects CT ratio and vector group phase shift, uses a bias slope so CT errors during through faults do not trip it, and blocks on second harmonic (inrush, typically 10 to 15 percent) and fifth harmonic (overexcitation).\n What Is Differential Protection?\n Differential protection is a unit protection scheme that measures the current at both ends of a protected zone and trips when they do not balance. It applies Kirchhoff current law directly, since current entering a healthy zone must equal current leaving it.\n The zone is defined by the location of the current transformers on each side. Anything between the CTs is protected, and anything outside is ignored.\n Image credit: PAC Basics \r\n Because the scheme does not need to coordinate with downstream devices, it can trip very fast. That speed limits damage to expensive transformer windings.\n PAC Basics notes that transformer differential relays are generally applied on units of 10 MVA and above, and sometimes on 5 MVA units. The ANSI device number is 87T.\n Advertisement\n How the Biased Differential Relay Works\n HV CT Current Measured on the primary side\n LV CT Current Measured on the secondary side\n Compensation Ratio and phase shift corrected\n Differential and Bias Operate and restraint currents calculated\n Trip Decision Operate above the bias characteristic\n The relay calculates an operate current from the difference and a restraint, or bias, current from the average of the two sides. Tripping needs the operate current to exceed both a minimum pickup and a slope times the bias.\n The slope allows for errors that grow with current, such as CT mismatch and tap changer movement. At high through fault currents, a second, steeper slope adds security against CT saturation.\n Typical minimum pickup is 0.2 to 0.3 times the relay tap. This covers normal magnetizing current of about 1 to 4 percent.\n Differential Protection Formula With Worked Examples\n Id = I in minus I out \n Ibias = (I in + I out) \u00f7 2 \n Trip when Id > Pickup and Id > Slope \u00d7 Ibias \nSettings: Pickup = 0.3 pu, Slope = 25 percent\nExternal fault with CT error:\nI in = 10 pu, I out = 9.2 pu\nId = 0.8 pu, Ibias = 9.6 pu, limit = 2.4 pu\nResult: no trip, stable\nInternal fault fed from one side:\nI in = 10 pu, I out = 0 pu\nId = 10 pu, Ibias = 5 pu, limit = 1.25 pu\n Result: trip \r\n The example shows why a plain overcurrent relay could not tell these two faults apart. The bias makes the relay less sensitive only when high current flows straight through the transformer.\n PAC Basics lists tap variation near 10 percent, CT error of 3 to 10 percent and relay error near 5 percent. Together these explain why slopes of 25 to 30 percent are common.\n 5 Dangerous Differential Protection Pitfalls\n 1\n CT Ratio Mismatch\n HV and LV CTs rarely match the transformer ratio exactly, so the relay must apply tap factors.\n 2\n Vector Group Shift\n Delta star transformers shift phase by 30 degrees, which must be compensated.\n 3\n Zero Sequence Current\n Earth faults outside the zone can pass zero sequence current on only one side.\n 4\n Magnetizing Inrush\n Energizing draws a large one sided current rich in second harmonic.\n 5\n Overexcitation\n High voltage or low frequency raises magnetizing current with fifth harmonic.\n Pitfall 2 is where many commissioning errors start. Our guide on transformer vector groups explains how Dyn11 and similar groups shift phase.\n Pitfall 1 connects with CT selection and wiring. Never leave a live CT secondary open, as warned in CT secondary open circuit risks .\n Advertisement\n Inrush and Overexcitation Restraint\n When a transformer is energized, the core can saturate and draw a large inrush current on one side only. The relay sees it as a differential current, so it must recognize the second harmonic content and hold off.\n An SEL technical paper notes that inrush second harmonic used to be expected near 16 to 17 percent, but modern cores can show much less than 10 percent. Typical settings sit around 10 to 15 percent.\n Overexcitation produces strong fifth harmonic. The same paper suggests fifth harmonic restraint around 35 percent to stay secure for overvoltage below about 140 percent.\n An unrestrained high set element trips instantly for very large internal faults. It ignores harmonics because such currents cannot be inrush.\n Types of Differential Protection\n Transformer 87T\n Biased scheme with ratio, vector and harmonic compensation.\n Best for: power transformers\n 87T \n Generator 87G\n Compares neutral and terminal currents of the stator.\n Best for: generators\n 87G \n Motor 87M\n Protects large motor windings from internal faults.\n Best for: large HV motors\n 87M \n Busbar 87B\n Sums all feeders connected to a busbar.\n Best for: substation busbars\n 87B \n Line 87L\n Compares currents at both line ends over communication.\n Best for: transmission lines\n 87L \n Restricted Earth Fault\n Sensitive earth fault scheme for one winding.\n Best for: star windings\n REF \n All of these share the same principle as other protective relays , but each adds its own compensation. Busbar schemes, for instance, must handle many CTs with very different loading.\n Restricted earth fault protection is often added to transformer differential protection. It detects earth faults near the star point that the main scheme may miss.\n Differential vs Overcurrent Protection\n Feature\n Differential\n Overcurrent\n Zone\n Clearly bounded by CTs\n Not bounded\n Speed\n Instantaneous\n Time delayed\n Coordination needed\n No\n Yes\n Sensitivity to internal faults\n High\n Lower\n Backup for other zones\n No\n Yes\n Cost\n Higher\n Lower\n Differential relays protect only their own zone, so overcurrent protection is still needed as backup. Our article on breaker coordination explains how backup timing is set.\n Many modern numerical relays combine both functions in one box. They also record disturbances for later analysis.\n Advertisement\n Bias Characteristic Calculator\n Trip Check for Differential Relay\n Current in, pu \n Current out, pu \n Minimum pickup, pu \n Slope, percent \n l?'TRIP':'stable');}document.getElementById('dpr-res').style.display='block';\">Calculate \r\n Relay decision\n Id 0.80 pu, limit 2.40 pu, stable\n Enter 0 for the current out to simulate an internal fault fed from one side. The result will change to trip.\n Strengths\n Very fast tripping for internal faults.\n No coordination with other relays.\n Stable for through faults with bias.\n Clear, well defined protection zone.\n Pitfalls\n Wrong CT ratio or vector compensation.\n False trips on inrush without restraint.\n CT saturation on heavy through faults.\n Provides no backup outside its zone.\n Harmonic Restraint Technical Paper\n PDF\n Considerations for Using Harmonic Blocking and Harmonic Restraint\n SEL paper on inrush, overexcitation and harmonic settings for transformer relays\n Biased Differential Settings Video\n Advertisement\n Differential Protection FAQ\n What is differential protection?\n It compares current entering and leaving a zone and trips if they do not balance.\n What does 87T mean?\n ANSI device 87 is differential, and T means transformer.\n Why is a bias slope used?\n It keeps the relay stable when CT and tap errors grow at high through current.\n Why does inrush cause false trips?\n Inrush flows on one side only, so it looks like differential current.\n How is inrush detected?\n By its second harmonic content, typically set around 10 to 15 percent.\n Is vector group compensation needed?\n Yes, delta star transformers shift phase and must be compensated.\n Does it replace overcurrent protection?\n No, overcurrent still provides backup outside the zone.\n Related Articles\n Protective Relays Explained \n Current Transformer Working Principle \n Transformer Vector Group Explained \n Motor Protection Relay Types \n Short Circuit Current Calculation \n External References\n Biased Differential Protection for Transformers, PAC Basics \n Harmonic Blocking and Restraint, SEL \n Transformer Differential Protection ANSI 87T, Smartelec \n Differential Protection, Wikipedia \n What We Learn Today\n The relay trips when current in and out of its zone do not balance.\n Bias slopes and harmonic restraint keep it stable for through faults and inrush.\n Correct CT ratio and vector group compensation are essential before energizing.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

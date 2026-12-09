@@ -1,0 +1,95 @@
+{
+ "id": 20490,
+ "slug": "intrinsic-safety-calculation",
+ "mode": "elementor",
+ "title": "Intrinsic Safety Calculation: Entity Formula & Calculator",
+ "focus": "intrinsic safety calculation",
+ "queries": [
+  "\"intrinsic safety proofing tool\""
+ ],
+ "h2s": [
+  {
+   "text": "What Is Intrinsic Safety Calculation?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Entity Parameters: Uo, Io, Po, Co and Lo",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Cable Capacitance and Inductance Values",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "The 1 % Rule for Combined L and C",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Intrinsic Safety Calculation Solved Example",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Intrinsic Safety Calculation Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "IS Loop Calculation With a Higher Li Device",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Zener Barrier vs Galvanic Isolator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How Zone and Gas Group Change the Result",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Intrinsic Safety Calculation in 7 Design Steps",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Common Mistakes and Myths",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Extech Guide: How to Calculate an IS Loop Approval PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Video: Intrinsic Safety System Concept",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Intrinsic Safety Calculation FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Design\n Intrinsic Safety Calculation: Entity Parameters, Cable Capacitance and Inductance, Maximum Cable Length and Solved IS Loop Examples\n An intrinsically safe loop is only safe on paper when the barrier, the field device and the cable have been checked together against each other. This guide shows the entity rules, the cable numbers from the standards and two solved loops you can copy for your own hazardous area design.\n Intrinsic Safety Calculation \r\n Uo, Io, Po \r\n Co and Lo \r\n Cable Length \r\n Barrier vs Isolator \r\n Every intrinsic safety calculation makes five simple comparisons between the associated apparatus and the field device, with the cable added in. Here we work through them with real certificate style numbers and a calculator for maximum cable length.\n Hello everyone, today we are going to learn intrinsic safety calculation using the entity concept, from comparing barrier and device parameters to finding the maximum safe cable length.\r\n What Is Intrinsic Safety Calculation?\n Intrinsic safety calculation is the check that a barrier or isolator, a certified field device and the cable between them cannot release enough energy to ignite a gas, by comparing their entity parameters. The loop is safe when Uo \u2264 Ui, Io \u2264 Ii, Po \u2264 Pi, and the device plus cable capacitance and inductance stay within the Co and Lo allowed by the barrier.\n Quick Answer\n Voltage: Uo of the barrier \u2264 Ui of the field device\n Current: Io \u2264 Ii, and power: Po \u2264 Pi\n Capacitance: Ci + Ccable \u2264 Co\n Inductance: Li + Lcable \u2264 Lo\n Unknown cable: use 200 pF/m and 1 \u00b5H/m as defaults\n Intrinsic safety is one of several protection methods, and our comparison of explosion proof vs intrinsically safe instruments explains when it is the better choice. The zone and gas group used in the calculation come from the hazardous area classification drawing.\n Advertisement \n Entity Parameters: Uo, Io, Po, Co and Lo\n The associated apparatus, a barrier or isolator in the safe area, is certified with output values: Uo, Io, Po, Co and Lo. The intrinsically safe apparatus in the field is certified with input values: Ui, Ii, Pi, Ci and Li.\n Barrier Output\n Field Device Input\n Rule\n Meaning\n Uo, maximum voltage\n Ui\n Uo \u2264 Ui\n Device withstands the fault voltage\n Io, maximum current\n Ii\n Io \u2264 Ii\n Device withstands the fault current\n Po, maximum power\n Pi\n Po \u2264 Pi\n No overheating inside the device\n Co, allowed capacitance\n Ci + Ccable\n Ci + Cc \u2264 Co\n Stored electric energy stays safe\n Lo, allowed inductance\n Li + Lcable\n Li + Lc \u2264 Lo\n Stored magnetic energy stays safe\n American labels often show the same values as Voc, Isc, Ca and La on the barrier and Vmax, Imax, Ci and Li on the device, as Macromatic explains. The rules do not change, only the symbols.\n Gary Friend of Extech stresses that Uo, Io and Po are the maximum outputs under fault conditions, not the normal operating values. That is why an intrinsic safety calculation can never use the 24 V supply or the 20 mA signal in place of them.\n Do You Know?\n Simple apparatus such as a thermocouple, RTD or switch needs no certificate. An Endress+Hauser control drawing defines it as a device that does not generate more than 1.5 V, 100 mA or 25 mW, or a passive part dissipating no more than 1.3 W.\n Cable Capacitance and Inductance Values\n The cable is the part most often forgotten, yet it can store more energy than the transmitter. A Turck declaration cites EN 60079 14, section 16.2.2, which allows 200 pF/m and 1 \u00b5H/m to be used for cable capacitance and inductance.\n IEC 60079 25 allows the same defaults for two or three core conventional cables, or an L/R ratio instead, as quoted on the Control.com forum. Measured values from the cable datasheet are better, and Extech uses a typical 95 nF/km in its example.\nCcable = length \u00d7 capacitance per metre\nLcable = length \u00d7 inductance per metre\n 300 m \u00d7 200 pF/m = 60000 pF = 60 nF \n 300 m \u00d7 1 \u00b5H/m = 300 \u00b5H = 0.30 mH \nLmax length = (Co minus Ci) \u00f7 C per metre\r\n Use a screened twisted pair as described in shielded cable and twisted pair , and record the cable type and length in the instrument cable schedule so the intrinsic safety calculation can be repeated after any rerouting.\n Quick Tip\n Count the full route length from the barrier terminals to the device, including spare loops in the marshalling cabinet and junction box. A few extra metres coiled in a tray still add capacitance.\n The 1 % Rule for Combined L and C\n When both a lumped capacitance and a lumped inductance are present, the stored energies can combine. A Pepperl+Fuchs control drawing states that Co and Lo are reduced to 50 % when both Ci and Li of the external circuit exceed 1 % of Co and Lo.\n Advertisement \n Intrinsic Safety Calculation Solved Example\n Take a 28 V shunt diode barrier with 300 \u03a9, so Io = 28 \u00f7 300 = 93 mA, and certificate values for Group IIC Ex ia of Co = 83 nF and Lo = 4.2 mH, the same Co and Lo used in the Extech example. The transmitter certificate in this example shows Ui 30 V, Ii 100 mA, Pi 0.75 W, Ci 10 nF and Li 0, with 300 m of cable.\nUo 28 V \u2264 Ui 30 V: pass\nIo 93 mA \u2264 Ii 100 mA: pass\nPo = 28 \u00d7 0.093 \u00f7 4 = 0.65 W \u2264 Pi 0.75 W: pass\n C: 10 + 60 = 70 nF \u2264 83 nF: pass \n L: 0 + 0.30 = 0.30 mH \u2264 4.2 mH: pass \nMax length by C = (83 minus 10) \u00d7 1000 \u00f7 200 = 365 m\r\n The loop is safe with 300 m, but capacitance limits it to 365 m. In most IIC loops capacitance, not inductance, sets the maximum cable length, which is why the gas group matters so much.\n Intrinsic Safety Calculation Calculator\n Entity Check and Maximum Cable Length\n Barrier Uo, V \n Device Ui, V \n Barrier Io, mA \n Device Ii, mA \n Barrier Po, W \n Device Pi, W \n Barrier Co, nF \n Device Ci, nF \n Barrier Lo, mH \n Device Li, \u00b5H \n Cable length, m \n Cable capacitance, pF/m \n Cable inductance, \u00b5H/m \n 0.01*co&&li/1000>0.01*lo);var cA=lim?co/2:co;var lA=lim?lo/2:lo;var cT=ci+ln*cc/1000;var lT=li/1000+ln*lc/1000;var f=[];if(uo>ui){f.push('voltage');}if(io>ii){f.push('current');}if(po>pi){f.push('power');}if(cT>cA){f.push('capacitance');}if(lT>lA){f.push('inductance');}var mc=(cA-ci)*1000/cc;var ml=(lA-li/1000)*1000/lc;var mx=Math.min(mc,ml);var ms=mx>0?Math.floor(mx)+' m':'none';var r=(lim?' (50 % rule applied)':'')+'; C '+cT.toFixed(1)+' of '+cA.toFixed(1)+' nF, L '+lT.toFixed(2)+' of '+lA.toFixed(2)+' mH; max cable '+ms;o.innerText=(f.length?'NOT SAFE: fails on '+f.join(', '):'SAFE: U, I and P pass')+r;}document.getElementById('isc-res').style.display='block';\">Calculate \r\n Result\n SAFE: U, I and P pass; C 70.0 of 83.0 nF, L 0.30 of 4.20 mH; max cable 365 m\n The calculator applies the 1 % rule automatically. Pair it with our HART loop voltage budget calculator , because the barrier resistance that keeps the loop safe also drops volts at 20 mA.\n IS Loop Calculation With a Higher Li Device\n Now replace the transmitter with a device whose certificate shows Ci 10 nF and Li 0.5 mH, on the same barrier. Both are above 1 % of Co and Lo, so the allowed values halve.\n1 % of Co = 0.83 nF, Ci = 10 nF: above\n1 % of Lo = 0.042 mH, Li = 0.5 mH: above\n Allowed Co = 41.5 nF, allowed Lo = 2.1 mH \nMax length by C = (41.5 minus 10) \u00d7 1000 \u00f7 200 = 157 m\nMax length by L = (2.1 minus 0.5) \u00d7 1000 \u00f7 1 = 1600 m\n Max cable = 157 m, so 300 m now fails \r\n The same 300 m route that passed with a transmitter fails with this device. This is a very common surprise during revamps, and only a fresh intrinsic safety calculation will catch it.\n Free Design Tools for Hazardous Area Loops\n Back up each intrinsic safety calculation with these free voltage, signal and audit tools.\n Calculator HART Loop Voltage Budget Calculator Check that barrier resistance and cable still leave enough volts at the field device. Open Calculator \r\n Calculator 4 to 20 mA Signal Conversion Calculator Convert loop current to engineering units when testing an intrinsically safe input. Open Calculator \r\n Checklist Electrical Safety Audit Checklist Use a structured list to audit panels, earthing and protection before plant handover. Open Checklist \r\n Zener Barrier vs Galvanic Isolator\n Shunt Diode Barrier\n Zener diodes, a resistor and a fuse clamp voltage and current, and the fuse must be replaced if it blows.\n Best for: simple loops where a reliable IS earth exists\n Low Cost \n Galvanic Isolator\n An active, isolated circuit limits energy without depending on the IS earth and gives higher terminal voltage.\n Best for: long cables, HART loops and plants without a clean IS earth\n Flexible \n Extech warns in capital letters that using Zener barriers without an IS earth is not safe, so check the earthing in process plants before choosing them. The working of the diode itself is covered in what is a Zener diode , and the isolator approach in galvanic isolation .\n Extech also notes that isolators give more voltage at the terminals and allow longer cables, while most 4 to 20 mA isolators pass HART.\n Do You Know?\n Extech reports that the allowed Co for a 28 V Group IIC barrier changed from 130 nF to 83 nF after an IEC change. Plants built between 1995 and 2002 may still hold loop files based on the older value.\n How Zone and Gas Group Change the Result\n The gas group sets how much energy is allowed, so Co and Lo grow from IIC to IIB to IIA. In the Extech example the same 28 V loop allows 83 nF in IIC but 650 nF in IIB, so capacitance stops being a limit.\n Protection level matters too, because Ex ia uses a safety factor of 1.5 on cable parameters while Ex ic does not. Extech shows the same loop rated Ex ic for Zone 2 allowing about 2.5 km of cable, and temperature class, covered in temperature classes in hazardous areas , must still match the gas.\n Intrinsic Safety Calculation in 7 Design Steps\n 1\n Collect Certificates\n Get the IECEx or ATEX certificate of the barrier and the field device.\n 2\n Confirm Group and Zone\n Take gas group, zone and temperature class from the area drawing.\n 3\n Compare U, I and P\n Check Uo \u2264 Ui, Io \u2264 Ii and Po \u2264 Pi.\n 4\n Add the Cable\n Use datasheet values or 200 pF/m and 1 \u00b5H/m.\n 5\n Apply the 1 % Rule\n Halve Co and Lo if both Ci and Li exceed 1 %.\n 6\n Check C and L\n Confirm totals stay within allowed Co and Lo.\n 7\n Document the Loop\n Record values on the loop sheet and descriptive system document.\n Attach the final sheet to the instrument loop diagram , so the maintenance team can see the limits before swapping any device. Certificate types and markings are explained in ATEX and IECEx .\n Advertisement \n Common Mistakes and Myths\n Myth: A 24 V loop is always intrinsically safe.\n Fact: Safety depends on fault energy, which only the entity check proves.\n Myth: Cable length does not matter for IS.\n Fact: Cable capacitance often sets the maximum length in Group IIC.\n Myth: Any certified device works on any barrier.\n Fact: Each pair needs its own intrinsic safety calculation with the real cable.\n Barrier and device certificates are for the same gas group or better.\n Uo, Io and Po of the barrier are not above Ui, Ii and Pi.\n Cable capacitance and inductance use datasheet values or the defaults.\n The 1 % rule has been checked when the device has both Ci and Li.\n IS earth exists and is tested if Zener barriers are used.\n Advantages of the Entity Method\n Quick to apply with certificate data.\n Lets you mix devices from many makers.\n Easy to audit and repeat later.\n Limitations to Remember\n Needs exact certificate values.\n Default cable values can be very cautious.\n Multiple channel loops need a system method.\n Quick Tip\n For fieldbus segments use FISCO or the newer Ethernet APL approach instead of a device by device check. Our pages on Foundation Fieldbus and Ethernet APL explain those system level methods.\n Extech Guide: How to Calculate an IS Loop Approval PDF\n PDF\n How to Calculate an Intrinsically Safe Loop Approval\n Gary Friend of Extech on entity checks, Ex ic, gas groups and cable length limits\n Video: Intrinsic Safety System Concept\n Intrinsic Safety Calculation FAQ\n How do you calculate an intrinsically safe loop?\n Compare the barrier outputs Uo, Io and Po with the device inputs Ui, Ii and Pi, and each output must be equal or lower. Then add the cable capacitance and inductance to the device values.\n The totals must stay within the Co and Lo of the barrier. If any one of the five checks fails, the loop is not intrinsically safe as designed.\n What is the entity concept in intrinsic safety?\n The entity concept lets you connect certified devices from different makers by comparing their published parameters. The barrier gives output limits and the field device gives input limits.\n Because each device is certified on its own, no combined system certificate is needed for a simple loop. You only need a documented intrinsic safety calculation for each loop.\n What cable capacitance should be used if it is unknown?\n EN 60079 14 allows a default of 200 pF per metre and 1 \u00b5H per metre for the cable. These values are cautious, so real cables usually allow longer runs.\n If you have the cable datasheet or a measured value, use it instead. Record the value and its source on the intrinsic safety calculation sheet for later audits.\n How do you find the maximum cable length for an IS loop?\n Subtract the device Ci from the barrier Co and divide by the cable capacitance per metre. Repeat the same step for inductance using Lo, Li and the cable inductance per metre.\n The shorter of the two results is the maximum length. In Group IIC loops the capacitance limit is usually the one that decides it.\n What is the difference between a Zener barrier and an isolator?\n A Zener barrier limits energy with diodes, a resistor and a fuse, and it relies on a good IS earth. An isolator separates the circuits galvanically and does not need that earth.\n Isolators cost more but give more voltage at the field and longer cables. Many new projects choose them for HART loops and for plants with poor earthing.\n Advertisement \n Related Articles\n Explosion Proof vs Intrinsically Safe Instruments \n Hazardous Area Classification Zones \n Temperature Classes in Hazardous Areas \n What Is Galvanic Isolation \n Difference Between ATEX and IECEx \n External References\n How to Calculate an Intrinsically Safe Loop Approval, Gary Friend, Extech \n Understanding Entity Parameters, Macromatic \n Intrinsic Safety, Wikipedia \n What We Learn Today\n Intrinsic safety calculation compares barrier Uo, Io and Po with device Ui, Ii and Pi, then adds cable capacitance and inductance to the device values.\n When the cable is unknown, 200 pF/m and 1 \u00b5H/m are the accepted defaults, and capacitance usually sets the maximum length in Group IIC.\n If both Ci and Li exceed 1 % of Co and Lo, the allowed values halve, so a device swap can make a safe loop unsafe.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n Author \u00b7 instrumentationblog.in \r\n Sunayana Gadepatil \n Ms. Sunayana Gadepatil is an instrumentation professional, technical writer, and the author behind Instrumentation Blog. With a strong interest in industrial instrumentation, process measurement, and automation, she specializes in simplifying complex technical concepts into clear, practical, and easy to understand insights. Through her articles, Ms. Sunayana shares valuable knowledge on flow, pressure, level, temperature, control systems, and industrial automation for engineers, students, technicians, and industry professionals.\n Technically reviewed on 19 October 2026 \n Connect On LinkedIn About Author Read Her Articles \u2192 \n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

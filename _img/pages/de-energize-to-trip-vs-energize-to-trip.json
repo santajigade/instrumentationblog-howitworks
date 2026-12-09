@@ -1,0 +1,98 @@
+{
+ "id": 20078,
+ "slug": "de-energize-to-trip-vs-energize-to-trip",
+ "mode": "elementor",
+ "title": "De Energize to Trip: 7 Smart Rules for Reliable SIS Design",
+ "focus": "de energize to trip",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is De Energize to Trip?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How a Normally Energized Loop Holds the Plant Running",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Energize to Trip: When Power Must Cause the Action",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "De Energize to Trip vs Energize to Trip Compared",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Line Monitoring With End of Line Resistors",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Supervision Current Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: A Lower Current Supervision Loop",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "7 Smart Rules for Choosing the Trip Mode",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "What IEC 61511 Asks For",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Spurious Trips and How to Reduce Them",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Each Trip Philosophy Is Used",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Commissioning Checklist for Trip Circuits",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Energise to Trip Guidance Paper",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Fail Safe System Design Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "De Energize to Trip FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 3,
+ "text": "Safety Systems\n De Energize to Trip: 7 Smart Rules for Reliable SIS Design\n Most shutdown systems keep every input, relay and solenoid powered while the plant runs, so a broken wire or lost supply drives the process to its safe state. A few systems, such as deluge and fire suppression, do the opposite and need power to act.\n Fail Safe Design \r\n Energize to Trip \r\n Line Monitoring \r\n IEC 61511 \r\n A safety instrumented system can be designed so that loss of power causes a trip, or so that power is needed to cause a trip. This guide explains both philosophies, where each one belongs and how to protect the weaker one with line monitoring.\n Hello everyone, today we are going to understand the de energize to trip philosophy, how it differs from energize to trip, and how engineers choose, wire and monitor each type of safety loop.\r\n Quick Answer\n What Is the Difference Between De Energize to Trip and Energize to Trip?\n De energize to trip keeps every safety loop element powered in normal operation and trips when power is removed, while energize to trip needs power to act.\n Feature\n De energize to trip\n Energize to trip\n Normal state\n Powered\n Unpowered\n Cut cable or lost supply\n Safe trip\n No trip\n Typical use\n ESD systems\n Deluge, fire suppression\n Extra need\n None\n Line monitoring\n De energize to trip is fail safe, so it is the normal choice for shutdown loops.\n What Is De Energize to Trip?\n De energize to trip is a design philosophy in which every element of a safety loop is kept powered during normal operation, and the safe action happens when that power is removed. It is the normal choice for an emergency shutdown system because a cut cable, a blown fuse or a failed power supply all lead to the same safe result.\n In a typical loop the logic solver output holds a solenoid energized, the solenoid keeps instrument air on the actuator, and a spring holds the valve ready to close. When the output drops, the air vents and the spring drives the valve to the fail safe position without needing any outside energy.\n Image credit: Control and Instrumentation . Image courtesy of Control and Instrumentation, shown here for educational reference. \r\n The opposite approach, energize to trip, applies power to the final element only when a trip is demanded. It is less common, but it is the correct answer for systems where an unwanted action can itself hurt people or damage the plant.\n Advertisement \n How a Normally Energized Loop Holds the Plant Running\n Field Contact Closed Pressure switch or transmitter signal shows a healthy value\n Logic Solver Input True Safety PLC sees the healthy state and keeps the output on\n Output Energized 24 V DC holds the solenoid coil powered\n Air on Actuator Instrument air compresses the actuator spring\n Valve Held Open Process runs normally while every link stays healthy\n Any Link Lost Wire break, power loss or trip demand vents the air and the spring closes the valve\n Rockwell Automation states plainly in its Logix safety documentation that its safety controller is part of a de energize to trip system. All of its outputs are set to zero when a fault is detected, which is the same idea that governs a hardwired safety relay .\n The same principle extends to the sensor side. A transmitter can be configured so that a failure drives its current toward the trip value, using the downscale or upscale alarm levels defined in NAMUR NE43 .\n Do You Know?\n IEC 61511 uses the words energize and de energize for any motive force, not only electricity. Kenexis notes that pneumatic air pressure holding a valve open counts as energy in exactly the same way.\n Energize to Trip: When Power Must Cause the Action\n In an energize to trip loop the field device sits unpowered during normal operation, and the logic solver applies power only when a trip is needed. Loss of power or a broken wire therefore causes no action at all, which is a dangerous failure unless it is detected.\n De Energize to Trip\n Outputs and sensors stay powered in normal operation and removal of energy moves the process to its safe state.\n Best for: ESD, burner management, compressor and boiler trips\n Fail Safe \n Energize to Trip\n Final element stays unpowered and the logic applies energy to act, so circuits need supervision.\n Best for: deluge, fire suppression, emergency depressuring in some plants\n Avoids Spurious Action \n Hybrid Design\n Sensors and logic are normally energized while one final element or one output group is energize to act.\n Best for: F and G systems that share a safety PLC with ESD logic\n Mixed \n A fire and gas system is the classic case. A spurious deluge floods electrical equipment, a false CO2 release endangers anyone in the room, and a false halt of fire pumps would be worse than useless.\n De Energize to Trip vs Energize to Trip Compared\n Factor\n De energize to trip\n Energize to trip\n Wire break\n Causes a trip, safe\n No action, dangerous unless monitored\n Loss of power\n Causes a trip\n Function lost unless backup power exists\n Spurious trips\n Higher, every fault trips\n Lower, faults do not act\n Diagnostics needed\n Basic\n Line monitoring and power alarms\n Typical users\n ESD, BMS, machine safety\n Deluge, suppression, some F and G outputs\n Myth: Energize to trip is never allowed in an SIS.\n Fact: IEC 61511 permits it, provided the extra requirements for loss of power and circuit integrity are met.\n Myth: A normally energized loop has no dangerous failures.\n Fact: A stuck valve, welded relay contact or wrong transmitter failure direction can still prevent a trip.\n Myth: Fail safe always means the valve closes.\n Fact: The safe position comes from the hazard study, and some valves must fail open, such as a blowdown valve.\n Line Monitoring With End of Line Resistors\n Because an energize to trip circuit is idle most of the time, the logic solver must prove that the wiring is intact while nothing is happening. The usual method is to pass a small supervision current through the field circuit and watch for changes.\n A resistor placed across the field contact at the last device, the end of line resistor, lets a small current flow even when the contact is open. A series resistor in the contact branch limits the current when the contact closes, so open wire, healthy idle, active and short circuit all give different currents.\n The website Control and Instrumentation notes that there is no standard end of line resistor value, since each manufacturer and sometimes each input card sets its own. It also stresses that the resistor belongs at the last field device, never inside the control panel, or the cable itself is not supervised.\n Healthy idle current: I idle = V \u00f7 Rp \n Contact closed current: I active = V \u00f7 (Rp \u00d7 Rs \u00f7 (Rp + Rs)) \nRp is the end of line resistor across the contact, Rs is the series resistor\nR in k\u03a9 gives current directly in mA\nExample:\nV = 24 V, Rp = 10 k\u03a9, Rs = 4.7 k\u03a9\nI idle = 24 \u00f7 10 = 2.40 mA\nRp parallel Rs = 47 \u00f7 14.7 = 3.197 k\u03a9\n I active = 24 \u00f7 3.197 = 7.51 mA \r\n An open wire gives close to zero current and a short circuit gives a current far above the active value. The input card sets alarm bands between these levels, which is the same idea used in a NAMUR output sensor .\n Supervision Current Calculator\n Line Monitoring Currents for a Supervised Contact\n Loop supply V, volts \n End of line resistor Rp, k\u03a9 \n Series resistor Rs, k\u03a9 \n Calculate \r\n Result\n Healthy idle 2.40 mA, contact closed 7.51 mA\n Advertisement \n Second Worked Example: A Lower Current Supervision Loop\n Suppose a card vendor specifies Rp = 22 k\u03a9 and Rs = 2.2 k\u03a9 on the same 24 V supply. The idle current is 24 \u00f7 22 = 1.09 mA, and the parallel value is 22 \u00d7 2.2 \u00f7 24.2 = 2.0 k\u03a9.\n The contact closed current is therefore 24 \u00f7 2.0 = 12.0 mA, a wide gap from the idle value that the card can separate easily. Always confirm the alarm thresholds in the card manual, because cable resistance and leakage on long runs shift these values slightly.\n Quick Tip\n During loop checks, lift one wire at the last junction box and confirm the open circuit alarm, then short the pair and confirm the short circuit alarm. Record both results on the loop sheet before signing the circuit off.\n 7 Smart Rules for Choosing the Trip Mode\n 1\n Start From the Hazard\n Use the HAZOP and LOPA result to define the safe state of each function.\n 2\n Default to De Energize\n Choose the normally energized design unless a clear reason exists against it.\n 3\n Justify Every Exception\n Write down why a function is energize to act, such as harm from spurious deluge.\n 4\n Supervise the Circuit\n Add line monitoring for open and short circuits on every energize to trip loop.\n 5\n Back Up the Power\n Provide alarmed, redundant and preferably battery backed supply for energize to act loads.\n 6\n Set Sensor Failure Direction\n Configure transmitter burnout and NE43 levels toward the trip side where suitable.\n 7\n Record It in the SRS\n State the trip mode for each device in the safety requirements specification.\n What IEC 61511 Asks For\n Kenexis explains that clause 10 of IEC 61511 requires the safety requirements specification to state whether each SIS device is de energize to trip or energize to trip. For energize to trip, subclause 11.2.11 lists three attributes: alarm on loss of power, detection of circuit integrity faults, and a backup supply.\n Kenexis adds that the backup supply is no longer strictly mandatory from the 2016 edition, though it is still recommended. In Indian refineries these choices sit alongside OISD guidance, and the SIL target from safety integrity level studies drives the architecture.\n 80% Relay faults that open the contact \n 10% Relay faults that short the contact \n 60% Valve faults that are seat passing \n 3 IEC 61511 energize to trip attributes \n A 4 Sight Consulting paper published by the IET lists typical relay failure modes as about 80 percent open circuit contacts, 10 percent short circuit contacts and 10 percent coil faults. Since most relay faults open the circuit, a normally energized design turns the most common failure into a safe trip.\n Do You Know?\n The same 4 Sight Consulting paper notes that some systems sold as normally energized designs still contain energize to act elements. A reset circuit or a latching solenoid can quietly need power to complete the safe action.\n Spurious Trips and How to Reduce Them\n The price of de energize to trip is that every fault, including a loose terminal, trips the plant. Voting is the main cure, and voting architectures such as 2oo3 keep the plant running when one channel fails.\n Power supply design is the second cure, using redundant power supplies fed from separate sources and a UPS for the safety controller. On the final element side, two solenoids in a 2oo2 arrangement can stop a single coil failure from closing a valve.\n Quick Tip\n Before blaming the logic for a spurious trip, read the first out alarm and the safety PLC diagnostics. Loose terminals in marshalling cabinets and tired solenoid coils cause many nuisance trips.\n Advantages of the Normally Energized Design\n Wire breaks and power loss lead to a safe state.\n Most relay and cable faults are revealed by a trip.\n Simple wiring and fewer diagnostics needed.\n Limitations and Trade Offs\n Every fault trips the process, costing production.\n Coils run hot continuously and age faster.\n Power dips can cause unwanted shutdowns.\n Advertisement \n Where Each Trip Philosophy Is Used\n Emergency Shutdown Valves\n Spring return actuators on normally energized solenoids.\n Burner Management Systems\n Fuel valves close on any loss of flame signal or power.\n Compressor and Turbine Trips\n Trip solenoids held energized during running.\n Deluge and Sprinkler Valves\n Energize to open on confirmed fire detection.\n Clean Agent Suppression\n Release circuits supervised and energized only on demand.\n Final elements decide most of the real world performance, so read SIS final element reliability alongside this article. Partial stroke testing of ESD valves helps reveal a stuck valve between full proof tests.\n Commissioning Checklist for Trip Circuits\n Confirm the trip mode of every tag against the SRS.\n Remove loop power and verify the expected trip.\n Break each field wire and confirm the trip or the open circuit alarm.\n Short supervised pairs and confirm the short circuit alarm.\n Verify transmitter failure direction and NE43 alarm levels.\n Time the valve stroke and record it as a baseline.\n Energise to Trip Guidance Paper\n PDF\n Energise to Trip? De Energise to Trip? Simple Choice?\n 4 Sight Consulting paper hosted by the IET, failure modes and spurious trip trade offs\n Fail Safe System Design Video\n De Energize to Trip FAQ\n What does de energize to trip mean?\n It means every element of the safety loop is powered during normal operation. The safe action happens when that power or air is removed.\n A broken wire, blown fuse or lost supply therefore leads to the same safe result as a real demand. This is why most shutdown systems in process plants use this approach.\n When is energize to trip used?\n It is used where an unwanted action could itself be dangerous or very costly. Deluge valves, clean agent release and fire pump starts in fire protection systems are common examples.\n The final element sits unpowered and the logic applies energy only on demand. Such loops need line monitoring, power alarms and usually a backup supply to stay credible.\n Why do energize to trip circuits need line monitoring?\n A broken wire in such a circuit causes no action and gives no sign of trouble. The fault stays hidden until a real fire or demand arrives.\n An end of line resistor lets a small current flow at all times so the card can see the wiring. Open circuits and short circuits then raise alarms long before they matter.\n Does IEC 61511 allow energize to trip?\n Yes, the standard allows it when specific extra requirements are met. Kenexis lists alarm on loss of power, circuit integrity detection and a backup supply as the three attributes.\n The backup supply is recommended rather than strictly required since the 2016 edition. The chosen trip mode for every device must also be written into the safety requirements specification.\n Why do normally energized systems trip so often?\n Every fault in the loop, from a loose terminal to a power dip, produces a trip. That is safe but it costs production and erodes trust in the system.\n Voting such as 2oo3, redundant power supplies and good terminations reduce these spurious trips greatly. Healthy solenoid coils and clean instrument air also help a lot.\n Is fail safe the same as fail closed?\n No, fail safe simply means the valve goes to the position decided by the hazard study. For a feed valve that is usually closed, but for a blowdown valve it is usually open.\n The actuator spring direction must match that decision. Always check the fail position on the valve datasheet and confirm it during loop commissioning.\n How should transmitters fail in a safety loop?\n A transmitter should fail in the direction that causes a trip wherever the process allows it. Low level trips usually use downscale failure and high pressure trips usually use upscale failure.\n This setting extends the de energize to trip idea to the sensor side. The NAMUR NE43 alarm currents make such failures easy for the logic solver to detect.\n Advertisement \n Related Articles\n Emergency Shutdown System ESD \n Fire and Gas System in Process Plants \n Fail Safe Valve Position Explained \n Voting Architectures in Safety Systems \n Safety Instrumented Function Design \n External References\n Energise to Trip? De Energise to Trip? Simple Choice? 4 Sight Consulting, IET \n Safety Requirements Specifications: Energize to Trip Requirements, Kenexis \n Safety Instrumented System, Wikipedia \n What We Learn Today\n In a de energize to trip loop every input, output and solenoid stays powered, so wire breaks and power loss drive the process to its safe state.\n Energize to trip suits deluge and suppression systems where a spurious action is harmful, but "
+}

@@ -1,0 +1,98 @@
+{
+ "id": 20029,
+ "slug": "lock-up-valve-pneumatic-actuator",
+ "mode": "elementor",
+ "title": "Lock Up Valve Guide: 7 Proven Steps for Safe, Steady Valves",
+ "focus": "lock up valve",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is a Lock Up Valve?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why Plants Need Fail in Place Action",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How a Lock Up Valve Works Inside",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Lock Up Valve Types and Configurations",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Lock Up Valve Versus Spring Return Fail Safe",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Trip Pressure Setting Rules",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Hold Time Formula for Trapped Air",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Lock Up Valve Hold Time Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Choosing a Trip Point",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "7 Proven Steps to Install and Set a Lock Up Valve",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Testing and Maintenance in the Field",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Troubleshooting a Lock Up Valve",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Samson Type 3709 Lock Up Valve Data Sheet",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Air Lock Relay Demonstration Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Lock Up Valve FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 3,
+ "text": "Control Valves\n Lock Up Valve Guide: 7 Proven Steps for Safe, Steady Valves\n When instrument air fails, a spring return actuator drives its valve fully open or fully shut, and some processes cannot tolerate either. A small pneumatic relay can trap the air already in the actuator and keep the valve exactly where it was.\n Fail Last Position \r\n Trip Point \r\n Positioner Output \r\n Volume Tank \r\n Leak Down Test \r\n A lock up valve sits between the positioner and the actuator and closes the moment supply air drops below its trip point. The valve then holds its last position until the air system recovers and an operator resets the loop.\n Hello everyone, today we are going to study how a lock up valve holds a pneumatic actuator in its last position on air failure, how to set its trip pressure and how to test it in the field.\r\n Quick Answer\n What Is a Lock Up Valve on a Pneumatic Actuator?\n A lock up valve is a pneumatic relay between a positioner and an actuator that blocks the air line when supply pressure falls below a preset trip point, trapping air so the control valve stays in its last position.\n Supply air acts on a diaphragm against a spring. While supply is healthy, the positioner signal passes straight through. When it drops below the setting, the spring closes the plug. It creates fail locked action and is also called an air lock relay or fail freeze valve.\n What Is a Lock Up Valve?\n A lock up valve is a pneumatic relay that blocks the air line between a positioner and an actuator when the supply air pressure falls below a preset value, so the actuator keeps its trapped air and the control valve stays in its last position. In the language of fail open, fail closed and fail locked valves , it is the device that creates the fail locked action.\n It is also called a lock up relay, air lock relay, position lock or fail freeze valve. Whatever the name, it is an accessory on the actuator, much like the valve positioner and the filter regulator that feed it.\n Image credit: Automa . Diagram courtesy of Automation Forum, shown here for educational reference. \r\n Automation Forum explains that supply air acts on a diaphragm against a spring, and while the air force is higher the positioner signal passes straight to the actuator. When supply drops below the adjusted value, the spring wins and pushes the plug into its seat, trapping the actuator pressure.\n Advertisement \n Why Plants Need Fail in Place Action\n A spring return actuator gives a clear fail open or fail closed position, which suits most loops. Some services, however, are better served if the valve simply stays put, because a sudden swing to either end would upset the process far more than a steady last position.\n A boiler feedwater valve, a fuel gas control valve to a furnace or a compressor anti surge valve are typical examples. Double acting piston actuators, explained in diaphragm actuator vs piston actuator , have no spring at all, so a lock up relay on each cylinder port is the only reliable way to hold them.\n Do You Know?\n The Control.com textbook on valve failure modes notes that a pneumatic valve can fail locked only if an external device traps fluid pressure in the actuator chamber. Without such a device, a springless piston actuator may drift under unbalanced plug forces.\n 2.8 bar Minimum trip point, Fisher 377 \n 72 % Maximum trip point as share of supply, Fisher 377 \n 0.5 to 6 bar Set range, Samson Type 3709 \n 120 to 290 kPa Set range, Azbil VF02 relay \n How a Lock Up Valve Works Inside\n Normal Supply Supply air on the sensing diaphragm holds the spring compressed\n Signal Passes Positioner output flows freely to the actuator\n Supply Falls Pressure drops below the trip point set by the spring\n Plug Seats Spring force closes the passage and traps actuator air\n Position Held Valve stays in its last position until air returns\n Reset Supply rises above the reset point and the path opens again\n The adjusting screw sets spring compression and therefore the trip pressure. Many designs reset automatically when supply recovers, while some, such as the Azbil three way lock up relay, also offer a manual reset lever for interlock duties linked to an emergency shutdown system .\n Samson describes its Type 3709 as shutting off the signal pressure line either when the air supply falls below an adjusted value or fails completely. Its data sheet lists a switching accuracy of about 0.2 bar at a 2 bar set point and about 0.4 bar at a 6 bar set point.\n Quick Tip\n Always mount the lock up valve as close to the actuator as possible, with short rigid tubing. Every extra metre of tube adds volume and fittings that can leak once the air is trapped.\n Lock Up Valve Types and Configurations\n Single Acting Lock Up\n One supply port and one output path for a spring return diaphragm actuator.\n Best for: globe valves with diaphragm actuators\n Common \n Double Acting Lock Up\n Two output paths closed together for both cylinder ports of a piston actuator.\n Best for: springless piston and rotary actuators\n Stay Put \n Booster Type Lock Up\n High capacity passages, often used with volume boosters on large actuators.\n Best for: large rotary and fast stroking valves\n High Cv \n Emerson builds the Fisher 377 trip valve in three main modes: the 377D fails the piston down, the 377U fails it up and the 377L locks it in its last position. The D and U versions need a volume tank to stroke the piston, while the 377L needs no volume tank.\n Lock Up Valve Versus Spring Return Fail Safe\n Feature\n Spring Return Fail Safe\n Lock Up Relay Action\n Position on air loss\n Fully open or fully closed\n Last position before failure\n Extra hardware\n None, spring is built in\n Relay, fittings, sometimes volume tank\n Holding time\n Unlimited, spring always acts\n Limited by leakage of trapped air\n Typical actuator\n Spring diaphragm\n Piston or spring diaphragm\n Safety logic\n Simple, energy free\n Needs testing and leak control\n The spring is a passive device and never needs air, which is why most safety valves use it. The trapped air of this relay is only as good as the tightness of the tubing, the actuator seals and the pneumatic manifold fittings.\n Never treat fail last position as a safety function by default. If the hazard study says a valve must close on loss of air, a spring or a dedicated trip system is required, as discussed in SIS and BPCS differences .\n Myth: Trapped air holds the valve forever.\n Fact: Trapped air slowly leaks, so the valve may drift after minutes or hours.\n Myth: It reacts to the 4 to 20 mA signal.\n Fact: It senses supply air pressure only, so a signal failure is handled by the positioner.\n Myth: Any trip setting will do.\n Fact: The trip point must sit above the actuator stroking pressure and below normal supply.\n Myth: Fail locked is a safe state.\n Fact: It is a process choice, and the hazard study must confirm it is acceptable.\n Trip Pressure Setting Rules\n The trip point must be high enough that the relay closes while the actuator still has enough pressure to hold its load. It must also be low enough that normal dips in the air header do not cause nuisance locking.\n For the Fisher 377, the Emerson manual allows a trip point from a minimum of 2.8 bar up to 72 percent of supply pressure. It resets at 12.5 to 33 percent above the adjusted trip point, and supply must stay between 3.8 and 10.3 bar.\n Hold Time Formula for Trapped Air\n Once the relay closes, any leak from the actuator, tubing or solenoid valve lets the trapped pressure fall. With ideal gas behaviour at constant temperature, the time to lose a given pressure depends on the trapped volume and the leak rate.\n t = V \u00d7 \u0394P \u00f7 (Pa \u00d7 Q) \nV = trapped volume of actuator chamber and tubing, litres\n\u0394P = allowed pressure drop before the valve moves noticeably, bar\nPa = atmospheric pressure, 1.01325 bar\nQ = leak rate in normal litres per minute\nExample:\nV = 10 L, \u0394P = 0.3 bar, Q = 0.05 NL/min\nPa \u00d7 Q = 1.01325 \u00d7 0.05 = 0.0507\n t = 10 \u00d7 0.3 \u00f7 0.0507 = 59.2 min \r\n Lock Up Valve Hold Time Calculator\n Estimated Hold Time With Trapped Air\n Trapped volume V, litres \n Allowed pressure drop, bar \n Leak rate, normal litres per minute \n Calculate \r\n Result\n Hold time about 59.2 min (0.99 h)\n Advertisement \n Second Worked Example: Choosing a Trip Point\n A refinery header normally runs at 6 to 7 bar, and the filter regulator feeds the positioner at 5.5 bar. The actuator needs 3.0 bar to hold the valve against process forces at maximum travel.\n With a Fisher 377 style relay, the maximum trip point is 0.72 \u00d7 5.5 = 3.96 bar, so a setting of 3.8 bar keeps a margin above 3.0 bar. The reset then falls between 3.8 \u00d7 1.125 = 4.28 bar and 3.8 \u00d7 1.33 = 5.05 bar, which is safely below the 5.5 bar normal supply.\n Quick Tip\n Write the trip and reset pressures on a tag fixed to the relay and in the instrument data sheet. Future technicians then know the design value instead of guessing from the screw position.\n 7 Proven Steps to Install and Set a Lock Up Valve\n 1\n Check the Design\n Confirm fail last position is approved in the hazard study and data sheet.\n 2\n Mount Close\n Fit the relay on the actuator yoke with short rigid tubing.\n 3\n Pipe Correctly\n Positioner output to relay inlet, relay outlet to actuator, supply to sensing port.\n 4\n Add Gauges\n Fit a gauge on actuator pressure, or on the volume tank for piston actuators.\n 5\n Set the Trip\n Lower supply slowly with a regulator and adjust until it locks at the target.\n 6\n Check the Reset\n Raise supply and record where the path opens again.\n 7\n Leak Test\n Lock the valve and watch actuator pressure for at least 10 minutes.\n Automation Forum recommends a gauge showing actual diaphragm pressure on diaphragm actuators and a gauge on the reserve tank for piston actuators. Good supply air quality also matters, so keep moisture away as explained in dew point in instrument air .\n Testing and Maintenance in the Field\n The Emerson manual gives a simple periodic check: isolate the valve from the loop, watch the supply gauge and reduce supply slowly until the valve trips. Then raise supply and confirm the reset happens 12.5 to 33 percent above the trip point.\n Valve isolated from the process or loop in manual with permit.\n Supply gauge and actuator gauge calibrated and readable.\n Trip pressure within the tolerance on the data sheet.\n Reset pressure recorded and below normal supply.\n Valve position held steady after the trip.\n Pressure decay over 10 minutes recorded.\n Tubing and fittings soap tested for leaks.\n Results entered in the maintenance record.\n If the valve drifts quickly, check the actuator diaphragm, piston seals and every tube fitting before blaming the relay. A combined approach with a partial stroke test plan helps find sticking valves before a real air failure exposes them.\n Troubleshooting a Lock Up Valve\n Valve Drifts After Lock\n Leaking actuator seals or fittings, so do a soap test and replace seals.\n Valve Locks During Normal Operation\n Trip point too close to normal supply, or a dirty regulator causing dips.\n No Lock on Air Loss\n Broken spring, wrong port piping or a stuck plug.\n Slow Valve Response\n Relay passages too small for the actuator, so use a booster type.\n Will Not Reset\n Supply below the reset point or a jammed manual reset lever.\n A slow stroke after fitting the relay is a common complaint on large actuators. Compare the relay Cv with the positioner and booster capacity, and check the general causes in control valve troubleshooting .\n Do You Know?\n Double acting lock up versions close both cylinder ports at the same time. Samson routes the control pressure through a capillary tube to both spring systems so both plugs open and close together.\n Advantages of a Lock Up Valve\n Keeps the process steady during short air failures.\n Holds springless piston actuators in place.\n Simple, low cost and fully pneumatic.\n Can combine with trip valves and volume tanks.\n Limitations\n Holding time limited by leakage.\n Not a safety function on its own.\n Adds fittings and a possible failure point.\n Needs periodic trip and leak testing.\n Advertisement \n Quick Tip\n During commissioning, simulate air failure by closing the supply isolation valve, not by venting the positioner. Venting the positioner tests the wrong path and gives a false pass.\n Samson Type 3709 Lock Up Valve Data Sheet\n PDF\n Samson Type 3709 Pneumatic Lock Up Valve Data Sheet T 8391\n Samson data sheet with set ranges, Kvs values and versions\n Air Lock Relay Demonstration Video\n Lock Up Valve FAQ\n What does a lock up valve do?\n It blocks the air line between the positioner and the actuator when supply pressure falls below a set value. The air trapped in the actuator then holds the control valve in its last position.\n When supply recovers above the reset point, the air path opens again. The positioner then resumes normal control of the valve without any manual action on most models.\n Where is the relay installed?\n It sits between the positioner output and the actuator, as close to the actuator as practical. The sensing port takes air from the same supply that feeds the positioner.\n Short rigid stainless steel tubing keeps the trapped volume small and reduces leak points. A gauge on the actuator pressure helps a great deal during testing and fault finding.\n How is the trip pressure chosen?\n The trip point must be above the pressure the actuator needs to hold its load. It must also be below the lowest normal supply pressure to avoid nuisance locking.\n Emerson allows the Fisher 377 trip point from 2.8 bar up to 72 percent of supply. Always follow the data sheet of the exact model you are using.\n How long will the valve stay in position?\n Hold time depends on the trapped volume, the allowed pressure drop and the leak rate. A 10 litre volume leaking 0.05 normal litres per minute loses 0.3 bar in about an hour.\n Tight fittings and good actuator seals extend this time greatly. Measure the real pressure decay during commissioning instead of assuming a value from a data sheet.\n Is fail locked action a safe state?\n Not automatically, because the right fail position depends on the process hazard. Many shutdown valves must close fully, so they rely on springs or dedicated trip systems.\n Fail last position suits services where a sudden movement is worse than a steady valve. The hazard study and the valve data sheet must both confirm this choice in writing.\n Do double acting actuators need a volume tank?\n A volume tank stores air so a trip valve can drive a springless piston to a fixed end position. Emerson states the Fisher 377D and 377U need one, while the 377L lock mode does not.\n For pure fail locked duty, both cylinder ports are simply closed together. The tank is still useful if the design later needs a fail open or fail closed stroke.\n How often should the relay be tested?\n Test it at commissioning and then at the interval set by the maintenance plan, often during scheduled shutdowns. Critical services may need more frequent checks during the run.\n Each test should record the trip point, the reset point and the pressure decay over a fixed time. Rising leakage over several tests shows seals that need replacement soon.\n Advertisement \n Related Articles\n Fail Safe Valve Position: Fail Open, Fail Closed, Fail Locked \n Control Valve Positioner Working \n Diaphragm Actuator vs Piston Actuator \n Partial Stroke Testing of ESD Valves \n Control Valve Troubleshooting \n External References\n Type 3709 Pneumatic Lock Up Valve Data Sheet, Samson \n Control Valve Air Lock, Automation Forum \n Control Valve, Wikipedia \n What We Learn Today\n A lock up valve senses supply air pressure and traps the air in the actuator when supply falls below its trip point, holding the valve in place.\n The trip point must sit above the actuator holding pressure and below normal supply, and the reset point is set higher to avoid chattering.\n Hold time depends on trapped volume, allowed pressure drop and leak rate, so commissioning must include a measured pressure decay test.\n Advertisement \n I"
+}

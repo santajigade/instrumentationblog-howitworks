@@ -1,0 +1,95 @@
+{
+ "id": 19827,
+ "slug": "control-valve-signature-test-diagnostics",
+ "mode": "elementor",
+ "title": "Valve Signature Test: 6 Proven Checks for Healthy Valves",
+ "focus": "valve signature test",
+ "queries": [
+  "valve signature test"
+ ],
+ "h2s": [
+  {
+   "text": "What Is a Valve Signature Test?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How Pressure Versus Travel Is Recorded",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "6 Checks a Valve Signature Test Reveals",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Reading the Signature Plot and Friction Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Valve Friction Calculator From Signature Data",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Bench Set and Seat Load",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Offline Versus Online Valve Diagnostics",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Step Response and Dynamic Tests",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Valve Signature Test Procedure in the Field",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Troubleshooting With Signature Patterns",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Signature Testing Pays Off",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "ValveLink Signature Series Bulletin",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Valve Signature Analysis Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Valve Signature Test FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 3,
+ "text": "Control Valves\n Valve Signature Test: 6 Proven Checks for Healthy Valves\n A control valve can look fine from the outside while its packing grips the stem, its spring has relaxed or its plug no longer seats properly. One slow stroke recorded by a smart positioner draws a picture that reveals these hidden faults in minutes.\n Pressure vs Travel \r\n Friction \r\n Bench Set \r\n Seat Load \r\n Step Response \r\n A smart positioner can stroke a valve slowly and record actuator pressure against travel. That single valve signature test shows friction, spring range, seat load and response problems before they upset the process.\n Hello everyone, today we are going to learn how a valve signature test works, how to read the pressure versus travel plot and how to calculate friction and bench set from it.\r\n Quick Answer\n What Is a Valve Signature Test?\n A valve signature test is an offline diagnostic in which a smart positioner slowly ramps the valve through its full stroke in both directions while recording actuator pressure against stem travel.\n The plot is a fingerprint of the valve, actuator and positioner. The gap between the opening and closing curves shows packing friction, while the curve ends and slope give bench set, spring rate and seat load. Comparing it with the factory baseline shows whether the valve really needs removal at a turnaround.\n What Is a Valve Signature Test?\n A valve signature test is an offline diagnostic in which the positioner ramps the valve slowly through its full stroke in both directions while recording actuator pressure against stem travel. The resulting plot is a fingerprint of the complete valve, actuator and positioner assembly.\n Every mechanical part leaves its mark on that fingerprint, from packing friction to spring rate and plug seating. Engineers compare the plot with the factory baseline to decide whether a valve really needs to come out during a turnaround, as covered in control valve troubleshooting .\n Image credit: Processing Magazine . Graph courtesy of Processing Magazine, shown here for educational reference. \r\n The graph above, published by Processing Magazine, compares the expected signature of a steam conditioning valve with the recorded one. The recorded friction was roughly twice the expected value and the seating profile showed a shallow angle instead of a sharp transition, which pointed to plug and seat trouble.\n Advertisement \n How Pressure Versus Travel Is Recorded\n Before smart positioners, a technician had to fit a pressure transducer and a travel transducer on the valve and log both on a recorder. Today a HART or fieldbus positioner carries its own pressure sensors and travel feedback, so the test runs from a handheld or from asset software through the HART protocol .\n The input is ramped slowly, typically from slightly below 0 percent to slightly above 100 percent and back again. Emerson notes that its factory signature is recorded from minus 5 to 105 percent input, so the seating and full open regions are captured too.\n Isolate the Valve Bypass or shut down the loop and put the positioner out of service.\n Set Up the Test Choose ramp rate, start and end points and pressure limits.\n Ramp Opening Slowly drive the valve from closed to full open.\n Ramp Closing Drive it back to closed at the same rate.\n Analyse the Plot Read friction, bench set, spring rate and seat load.\n Compare Baseline Overlay the new curve on the factory or previous one.\n A slow ramp matters because the analysis assumes the actuator is almost in static balance at every point. If the ramp is too fast, dynamic pressure lag widens the loop and makes friction look larger than it really is.\n Do You Know?\n Processing Magazine reported a case in which online diagnostics found that valve hysteresis had quadrupled within one month. Positioning accuracy was also poor, which pointed to actuator fatigue well before operators noticed any process upset.\n 6 Checks a Valve Signature Test Reveals\n Friction\n Half the pressure gap between the opening and closing curves, multiplied by actuator area.\n Best for: packing and guiding health\n Primary \n Bench Set\n Extrapolated pressures at 0 and 100 percent travel show the actual spring range.\n Best for: spring and actuator setup\n Spring \n Spring Rate\n The slope of the curve in the stroking region gives force per unit travel.\n Best for: broken or wrong springs\n Slope \n Seat Load\n Extra pressure or spring force available once the plug touches the seat.\n Best for: shutoff and leakage\n Shutoff \n Seating Profile\n The shape of the curve near closed shows how cleanly the plug lands.\n Best for: trim damage and debris\n Trim \n Travel Range\n The measured stroke compared with rated travel and calibration end points.\n Best for: linkage and stops\n Stroke \n Each check links to a physical part described in basic parts of a control valve . Reading all six together is what makes the valve signature test far more powerful than a simple stroke check.\n Reading the Signature Plot and Friction Formula\n On the plot, the opening curve sits above the closing curve because friction always opposes motion. The vertical distance between the two curves at the same travel is therefore twice the friction expressed as pressure.\n Friction force F = (P open minus P close) \u00f7 2 \u00d7 A \n Mean spring pressure = (P open plus P close) \u00f7 2 \n Friction ratio = F \u00f7 (Mean pressure \u00d7 A) \u00d7 100 \nP open and P close at the same travel, psi; A = effective area, in\u00b2\nExample:\nA = 69 in\u00b2, P open = 10.2 psi, P close = 8.6 psi at 50 percent travel\nPressure band = 1.6 psi\nF = 1.6 \u00f7 2 \u00d7 69 = 55.2 lbf, about 245.5 N \nMean pressure = 9.4 psi, actuator force = 648.6 lbf\n Friction ratio = 55.2 \u00f7 648.6 \u00d7 100 = 8.5 percent \r\n Very low friction with graphite packing may mean the packing is loose and leaking, while very high friction causes stick slip and loop cycling. The sizing link between force and area is explained in diaphragm actuator vs piston actuator .\n Valve Friction Calculator From Signature Data\n Friction From the Pressure Gap\n Actuator effective area, in\u00b2 \n Pressure while opening, psi \n Pressure while closing, psi \n Calculate \r\n Result\n Friction 55.2 lbf or 245.5 N, pressure band 1.60 psi, friction ratio 8.5 percent\n Advertisement \n Second Worked Example: Bench Set and Seat Load\n Suppose an air to open globe valve has a nameplate bench set of 6 to 30 psi and an area of 69 in\u00b2. The signature shows the closing curve leaving the seat at 7.5 psi and the line through the stroking region reaching 100 percent at 31 psi.\n The lower bench set has therefore risen from 6 to 7.5 psi, which raises the spring preload on the seat. Seat load from the spring is roughly 7.5 \u00d7 69 = 517.5 lbf before fluid forces, so a falling value on later tests warns of spring relaxation and possible seat leakage.\n For an air to close valve the logic reverses, and seat load comes from supply pressure above the upper bench set. Required shutoff force depends on the leakage class in control valve seat leakage classes and on the fail action described in fail safe valve positions .\n Quick Tip\n Always note the supply pressure on the test record. A valve signature test taken at a lower supply than the baseline will show a smaller seat load even when nothing inside the valve has changed.\n Offline Versus Online Valve Diagnostics\n Feature\n Offline Signature\n Online Monitoring\n Process state\n Valve isolated or bypassed\n Valve in normal service\n Stroke covered\n Full stroke, both directions\n Only the travel the loop uses\n Key outputs\n Friction, bench set, spring rate, seat load\n Friction trend, travel deviation, supply pressure, drive signal\n Typical timing\n Turnaround or shutdown\n Continuous, alerts in real time\n Main value\n Detailed repair decision\n Early warning between shutdowns\n Online diagnostics watch the valve during normal operation and raise alerts in the DCS through HART or fieldbus . The offline valve signature test then confirms the fault and tells the workshop exactly which part to replace.\n Processing Magazine described an offline signature that helped decide whether a 20 inch steam valve truly needed removal. A failure of that valve had cost about one million dollars in lost production each day, so avoiding a needless pull was very valuable.\n Step Response and Dynamic Tests\n A signature shows static behaviour, but loop performance also depends on how fast and how accurately the valve answers small changes. Step tests apply small input steps such as 0.5, 1, 2 and 5 percent and record dead time, response time and overshoot.\n The standard ISA 75.25.01 describes how to measure control valve response from step inputs. Poor small step response is a common cause of oscillating loops, which is why tuning studies such as DCS PID auto tune and step tests should start with a healthy valve.\n minus 5 to 105% Emerson factory signature input range \n 0, 25, 50, 75, 100% Performance step test points \n 2 times Friction seen in the Processing Magazine steam valve \n 4 times Hysteresis rise within one month \n Emerson lists the valve signature, dynamic error band and drive signal among the baseline tests recorded at the factory. Its performance step test also captures status at 0, 25, 50, 75 and 100 percent travel for later comparison.\n Valve Signature Test Procedure in the Field\n 1\n Get Permits\n Agree the bypass or shutdown with operations and secure the work permit.\n 2\n Check Supply\n Confirm clean, dry air at the rated supply pressure.\n 3\n Connect the Tool\n Link the handheld or laptop and read the device tag and configuration.\n 4\n Load the Baseline\n Open the factory or previous test for comparison.\n 5\n Run the Ramp\n Stroke slowly from minus 5 to 105 percent and back.\n 6\n Run Step Tests\n Apply small and large steps and record response.\n 7\n Save and Report\n Store the files and return the positioner to service.\n Keep the ramp rate the same as the baseline test so the curves are comparable. A matching loop check, as in instrument loop checking procedure , confirms that the DCS output and feedback still agree after the work.\n Valve bypassed or process safely shut down\n Supply pressure recorded and at nameplate value\n Positioner firmware and device description supported by the tool\n Travel calibration done before the test\n Same ramp rate and range as the baseline\n Pressure limits set below actuator rating\n Results saved with tag, date and supply pressure\n Positioner returned to in service mode\n Quick Tip\n Run a fresh travel calibration before the valve signature test if the linkage was disturbed. A wrong zero or span shifts the whole plot and can be mistaken for a bench set fault.\n Troubleshooting With Signature Patterns\n Pattern on the Plot\n Likely Cause\n Typical Action\n Wide gap between curves\n Tight or dry packing, guide galling\n Adjust or replace packing, inspect guides\n Very narrow gap with leaks\n Loose packing\n Retighten to correct load, check stem finish\n Changed slope\n Broken or wrong spring\n Inspect and replace springs\n Shifted lower bench set\n Spring adjuster moved or relaxed\n Reset bench set to nameplate\n Rounded seating corner\n Plug or seat damage, debris\n Inspect trim during shutdown\n Jerky steps in curve\n Stick slip from high friction\n Treat friction, then retune loop\n Seat related patterns often go with internal passing, explained in control valve passing causes . Trim condition can also be checked against the guidance in control valve trim types .\n Myth: A valve that strokes fully is healthy.\n Fact: Full stroke says nothing about friction, seat load or spring condition.\n Myth: Higher friction is always worse.\n Fact: Too little friction can mean loose, leaking packing.\n Myth: A signature can be taken at any ramp speed.\n Fact: Fast ramps add dynamic lag and exaggerate friction.\n Myth: Online monitoring replaces offline tests.\n Fact: Online data covers only the travel in use, so a full valve signature test is still needed.\n Do You Know?\n The pressure gap between the two curves equals twice the friction, not the friction itself. Many new engineers forget to divide by two and report double the true value.\n Advantages of Signature Testing\n Finds hidden mechanical faults without dismantling\n Gives clear evidence for repair decisions\n Builds a history for each valve over years\n Supports planned turnaround scope\n Limitations\n Needs the valve isolated for full stroke\n Results depend on supply pressure and ramp rate\n Requires a smart positioner or test kit\n Does not measure fluid forces in service\n Advertisement \n Where Signature Testing Pays Off\n Severe Service Valves\n Steam conditioning and high pressure drop valves.\n Critical Loops\n Valves whose sticking causes trips or quality loss.\n Turnaround Planning\n Deciding which valves to pull and which to leave.\n Safety Valves\n Tracking stroke health alongside partial stroke tests.\n New Installations\n Recording a baseline at commissioning.\n For emergency shutdown valves, the same idea extends to the methods in partial stroke testing of ESD valves . In every case, a baseline taken when the valve is new makes every later test far easier to judge.\n ValveLink Signature Series Bulletin\n PDF\n ValveLink Software Signature Series Performance Testing\n Emerson product bulletin on factory baseline diagnostics\n Valve Signature Analysis Video\n Valve Signature Test FAQ\n What is a valve signature test?\n It is an offline test in which the positioner strokes the valve slowly while recording actuator pressure against travel. The resulting plot acts as a fingerprint of the valve assembly.\n Engineers read friction, bench set, spring rate and seat load from that plot. Comparing it with the factory baseline shows how the valve has changed over time.\n How is friction calculated from the plot?\n Take the opening and closing pressures at the same travel point on the valve signature test plot. Half of their difference, multiplied by the actuator effective area, gives the friction force.\n For example, 10.2 and 8.6 psi on a 69 square inch actuator give about 55 pounds force. Always remember to divide the measured pressure gap by two before multiplying.\n What does bench set mean on a signature?\n Bench set is the pressure range over which the spring alone strokes the actuator from closed to open. On the plot it appears as the pressures extrapolated to 0 and 100 percent travel.\n A shift from the nameplate value shows a moved adjuster or a relaxed spring. Correct bench set protects both seat load and full stroke capability.\n Why must the valve be isolated for the test?\n The valve signature test strokes the valve across its whole travel, which would disturb any running process. The loop is therefore bypassed or the unit is safely shut down first.\n Online diagnostics avoid this but only see the travel used in normal operation. The full offline test is therefore usually planned during turnarounds or short planned outages.\n What is seat load and why check it?\n Seat load is the force pressing the plug onto the seat once the valve is closed. It decides whether the closed valve meets its required shutoff leakage class.\n For an air to open valve it comes mainly from the spring preload set by the bench set. A falling seat load over successive tests warns of spring relaxation and coming seat leakage.\n How often should valves be signature tested?\n Many plants record a baseline valve signature test at commissioning and repeat it at each turnaround. Valves in severe or critical service may be tested more often.\n Online monitoring between turnarounds helps decide which valves need the full test. Keep the same ramp rate and supply pressure each time so that the results compare fairly.\n Can a step test replace the signature plot?\n No, a step test and a valve signature test answer different questions about the same valve. The signature shows static mechanical health such as friction, bench set and spring condition.\n Step tests show dynamic behaviour such as dead time, response time and overshoot after small input changes. A complete diagnostic record uses both tests toge"
+}

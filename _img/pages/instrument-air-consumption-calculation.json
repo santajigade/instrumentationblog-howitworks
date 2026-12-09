@@ -1,0 +1,93 @@
+{
+ "id": 19781,
+ "slug": "instrument-air-consumption-calculation",
+ "mode": "elementor",
+ "title": "Instrument Air Consumption: 7 Simple Steps for Smooth Sizing",
+ "focus": "instrument air consumption",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is Instrument Air Consumption?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where the Air Goes in a Process Plant",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Air Quality Required by ISA 7.0.01",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How to Calculate Instrument Air Consumption in 7 Steps",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Demand Formula and Worked Example",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Instrument Air Consumption Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Air Used per Valve Stroke",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Sizing the Air Receiver",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Header and Distribution Sizing",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Instrument Air System Review Checklist",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Ways to Reduce Air Use",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Instrument Air Piping Design Paper",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Instrument Air Compressor Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Instrument Air Consumption FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Design\n Instrument Air Consumption: 7 Simple Steps for Smooth Sizing\n Every positioner, converter and on off actuator in a plant draws a little air, and together they decide the size of the compressor, dryer, receiver and header. Getting the total right keeps valves responsive and avoids a costly shortage after start up.\n Positioner Bleed \r\n Stroking Demand \r\n Receiver Sizing \r\n ISA 7.0.01 \r\n Control valves stop moving when the air header collapses, so the air system must be sized from a careful demand estimate. This guide shows how to build an instrument air consumption figure and turn it into compressor, receiver and header sizes.\n Hello everyone, today we are going to learn how to calculate instrument air consumption for a plant, and how that figure sizes the compressor, dryer, receiver and air header.\r\n Quick Answer\n How to Calculate Instrument Air Consumption?\n Instrument air consumption is the total clean, dry air flow needed by all positioners, converters and actuators, plus allowances for leaks, growth and dryer purge.\n Q design = Q steady \u00d7 (1 + leak) \u00d7 (1 + margin) . Example: 40 positioners \u00d7 1.2 Nm\u00b3/h plus 20 on off valves \u00d7 0.5 Nm\u00b3/h gives 58 Nm\u00b3/h; 58 \u00d7 1.10 \u00d7 1.20 = 76.6 Nm\u00b3/h; with 15 percent dryer purge, 76.6 \u00f7 0.85 = 90.1 Nm\u00b3/h compressor capacity.\n What Is Instrument Air Consumption?\n Instrument air consumption is the total flow of clean, dry compressed air needed by all pneumatic instruments and actuators in a plant, usually expressed in Nm\u00b3/h or scfm. It includes the steady bleed of positioners and converters, the air used each time a valve strokes, purges, and an allowance for leaks and growth.\n Most of this air feeds control valves through a valve positioner , so the valve list is the starting point of the calculation. On off valves with solenoid valves add short bursts of demand each time they open or close.\n Image credit: Compressed Air Best Practices . Diagram courtesy of Compressed Air Best Practices, shown here for educational reference. \r\n The sketch above shows the usual chain of compressor, aftercooler, receiver, dryer and filters before the air reaches the plant header. Each of these items is sized from the same demand figure, so an error at the start spreads through the whole design.\n Advertisement \n Where the Air Goes in a Process Plant\n Positioner Steady Bleed\n Pilot relays bleed a small flow all the time, even when the valve is still.\n Best for: every modulating control valve\n Continuous \n I/P Converters\n Flapper nozzle converters also bleed continuously.\n Best for: older or separate I/P loops\n Continuous \n Stroking Demand\n Air to fill the actuator each time it moves.\n Best for: on off valves and large changes\n Intermittent \n Purges and Bubblers\n Small steady flows for level bubblers and analyzer or panel purges.\n Best for: tanks, analyzer houses\n Continuous \n Dryer Purge Loss\n Desiccant dryers use part of the dried air to regenerate.\n Best for: desiccant dryers\n Loss \n Sebesta Blomberg engineer Bruce Bullough gives examples from manufacturer data: one I/P converter needed 1.02 Nm\u00b3/h (0.60 scfm) and another 0.59 Nm\u00b3/h (0.35 scfm). A valve positioner bled 1.21 Nm\u00b3/h (0.71 scfm) at steady state but used 21.4 Nm\u00b3/h (12.6 scfm) while adjusting position.\n 1.21 Nm\u00b3/h Positioner steady bleed, Bullough example \n 21.4 Nm\u00b3/h Same positioner while moving \n 6 bar Typical plant air pressure \n 15 to 20 % Desiccant dryer purge loss \n Modern low bleed digital positioners use much less air than older designs, so always take figures from the actual datasheet. Power Engineering notes that desiccant dryer purge air consumes about 15 to 20 percent of compressor capacity, a loss that must be added on top of the instrument air consumption.\n Do You Know?\n A positioner can use more than ten times its steady bleed while it is moving the valve, as Bullough shows with 1.21 Nm\u00b3/h at rest and 21.4 Nm\u00b3/h during adjustment. This is why a header sized only on steady bleed can sag during a plant upset.\n Air Quality Required by ISA 7.0.01\n Parameter\n ISA 7.0.01 Requirement\n Why It Matters\n Pressure dew point\n At least 10 \u00b0C below the lowest ambient, never above 4 \u00b0C at line pressure\n Stops water and ice in tubing\n Particle size\n Maximum 40 micrometres\n Protects nozzles and relays\n Oil content\n Maximum 1 ppm w/w, liquid and vapour\n Prevents gummy deposits\n Contaminants\n Free of corrosive, flammable or toxic gases\n Protects people and parts\n Compressed Air Best Practices summarises these four limits of ISA 7.0.01, and Bullough adds that many plants specify a dew point of minus 40 \u00b0C, rarely higher than minus 20 \u00b0C. The risks of wet air are explained in dew point in instrument air and water vapour in instrument air lines .\n How to Calculate Instrument Air Consumption in 7 Steps\n 1\n List Every Consumer\n Use the instrument index and valve list to count positioners, I/P converters, on off valves and purges.\n 2\n Take Datasheet Bleed\n Enter the steady air use of each device at the actual supply pressure.\n 3\n Add Stroking Demand\n Estimate air per stroke and how many strokes happen in a busy period.\n 4\n Add Purges\n Include bubblers, panel purges and analyzer needs.\n 5\n Add Leakage\n Allow for leaks in fittings and tubing, often 10 percent or as per the client standard.\n 6\n Add Future Margin\n Add the spare capacity your specification requires.\n 7\n Size Equipment\n Add dryer purge and select compressor, receiver and header.\n Steps 1 to 4 give the real instrument air consumption, while steps 5 and 6 cover uncertainty and growth. Keep the margins visible in the sheet, so reviewers can see what is demand and what is allowance.\n Quick Tip\n Ask valve vendors for steady state air consumption at your actual supply pressure, not at their test pressure. Bleed rises with supply pressure, so a figure quoted at 1.4 bar can understate use at 4 bar.\n Demand Formula and Worked Example\n Q steady = N1 \u00d7 q1 + N2 \u00d7 q2 \n Q design = Q steady \u00d7 (1 + leak \u00f7 100) \u00d7 (1 + margin \u00f7 100) \n Q compressor = Q design \u00f7 (1 minus purge \u00f7 100) \nExample:\n40 positioners \u00d7 1.2 Nm\u00b3/h = 48 Nm\u00b3/h\n20 on off valves \u00d7 0.5 Nm\u00b3/h average = 10 Nm\u00b3/h\nQ steady = 58 Nm\u00b3/h\nQ design = 58 \u00d7 1.10 \u00d7 1.20 = 76.6 Nm\u00b3/h\n Q compressor = 76.6 \u00f7 0.85 = 90.1 Nm\u00b3/h \r\n Here 0.5 Nm\u00b3/h is an assumed average stroking demand per on off valve over a busy hour, and 15 percent is an assumed desiccant dryer purge. Replace both with your own datasheet values.\n Instrument Air Consumption Calculator\n Plant Instrument Air Demand\n Number of positioners \n Bleed per positioner, Nm\u00b3/h \n Number of on off valves \n Average demand per on off valve, Nm\u00b3/h \n Leakage allowance, percent \n Future margin, percent \n Dryer purge, percent \n =100){o.innerText='Please enter non negative values and a purge below 100 percent';}else{var d=(n1*q1+n2*q2)*(1+l/100)*(1+m/100);var c=d/(1-pu/100);o.innerText='Design demand '+d.toFixed(1)+' Nm\u00b3/h, compressor '+c.toFixed(1)+' Nm\u00b3/h';}document.getElementById('iac-res').style.display='block';\">Calculate \r\n Result\n Design demand 76.6 Nm\u00b3/h, compressor 90.1 Nm\u00b3/h\n Advertisement \n Second Worked Example: Air Used per Valve Stroke\n An on off ball valve has a double acting actuator with a swept volume of 5 litres, supplied at 6 bar gauge. The free air per stroke is 5 \u00d7 (6 + 1.013) \u00f7 1.013 = 34.6 litres, about 0.035 Nm\u00b3.\n If the valve cycles 10 times in an hour, it uses about 0.35 Nm\u00b3/h on average, but the peak during each stroke is much higher. Bullough notes a minimum of 0.0012 m\u00b3 (73 cubic inches) per operation for a spring less ball valve actuator, and the actuator styles are compared in valve actuator types .\n Do You Know?\n A spring return actuator uses air only to compress the spring, while a double acting actuator fills one side on every stroke in each direction. Choosing the actuator style and fail position therefore changes the instrument air consumption of a batch plant.\n Sizing the Air Receiver\n V = Q \u00d7 t \u00d7 Pa \u00f7 (P1 minus P2) \nQ in Nm\u00b3/min, t in minutes, pressures in bar\nExample:\nQ = 76.6 \u00f7 60 = 1.28 Nm\u00b3/min, t = 5 min\nP1 = 7 bar g, P2 = 4.5 bar g, Pa = 1.013 bar\n V = 1.28 \u00d7 5 \u00d7 1.013 \u00f7 2.5 = 2.6 m\u00b3 \r\n The receiver holds enough air to let valves reach their safe position or let a standby compressor start after a trip. The hold up time t comes from the project or client standard, and the minimum pressure P2 is the lowest supply at which every fail safe valve still works.\n Header and Distribution Sizing\n Compressor Delivers free air at about 7 to 8 bar\n Receiver Buffers peaks and gives hold up\n Dryer and Filters Meet ISA 7.0.01 quality\n Main Header Loop or ring with low pressure drop\n Sub Headers Isolation valve at each branch\n Air Filter Regulator Sets supply at each instrument\n Bullough recommends a typical plant air pressure around 6 bar, rarely above 8 bar, and his example header came out at 80 mm, so a 3 inch pipe was selected. Use the method in calculate pressure drop in pipes to keep the drop across the farthest branch small at peak flow.\n A ring main feeds each consumer from two directions and keeps pressure steadier than a dead end line. Instrument branches usually end in a pneumatic manifold or individual filter regulators near the valves.\n Quick Tip\n Fit a pressure transmitter at the far end of the header, not only at the compressor. It shows the true pressure the valves see and gives an early alarm before positioners starve.\n Myth: Steady bleed is the whole demand.\n Fact: Stroking peaks can be many times the bleed and must be covered by the receiver and header.\n Myth: A bigger compressor removes the need for a receiver.\n Fact: The receiver supplies peaks and hold up time when a compressor trips.\n Myth: Leaks are too small to matter.\n Fact: Many small fitting leaks add up and can rival the instrument air consumption of many valves.\n Myth: Any dry air is good enough.\n Fact: ISA 7.0.01 also limits particles, oil and corrosive gases.\n Instrument Air System Review Checklist\n Every positioner, I/P converter and on off valve is counted from the latest index.\n Bleed values are taken at the actual supply pressure.\n Stroking demand of large and frequently cycling valves is included.\n Leakage and future margins are stated separately.\n Dryer purge loss is added to compressor capacity.\n Receiver hold up time meets the project standard.\n Header pressure drop is checked at peak flow.\n Dew point, particle and oil limits match ISA 7.0.01.\n Compressors themselves are covered in single stage and multi stage compressors , and a valve that hunts or chatters can burn air steadily, as shown in control valve troubleshooting . Partial stroke tests on ESD valves, described in partial stroke testing , also draw short bursts of air.\n Advantages of a Careful Air Demand Estimate\n Right sized compressor and dryer with lower energy use.\n Stable header pressure during upsets.\n Valves reach safe positions after a compressor trip.\n Clear record for future plant expansion.\n Limitations of the Estimate\n Stroking demand depends on how the plant is operated.\n Datasheet bleed varies with supply pressure.\n Leakage grows with age and is hard to predict.\n Margins can oversize equipment if stacked carelessly.\n Advertisement \n Ways to Reduce Air Use\n Low Bleed Positioners\n Replace old high bleed relays with low bleed digital units.\n Leak Surveys\n Use ultrasonic detectors and fix fittings on a schedule.\n Right Supply Pressure\n Set regulators no higher than the actuator needs.\n Dryer Control\n Use dew point dependent purge control on desiccant dryers.\n Isolate Idle Units\n Close air to shut down sections and spare panels.\n Even a few low bleed retrofits can free compressor capacity for new valves, which is cheaper than adding a machine. For the valve side of such projects, see control valve sizing requirements .\n Instrument Air Piping Design Paper\n PDF\n Piping Design of Instrument Air Distribution Systems\n Bruce D. Bullough, Sebesta Blomberg, consumption data and header sizing examples\n Instrument Air Compressor Video\n Instrument Air Consumption FAQ\n What is instrument air consumption?\n It is the total flow of clean, dry compressed air used by all pneumatic instruments and actuators in a plant. Instrument air consumption is normally stated in Nm\u00b3/h or scfm at reference conditions.\n It covers positioner bleed, converters, valve stroking, purges and leaks. This total then sets the size of the compressor, dryer, receiver and header for the plant.\n How much air does a positioner use?\n Bullough quotes one positioner at 1.21 Nm\u00b3/h at steady state, rising to 21.4 Nm\u00b3/h while moving. Modern low bleed digital positioners can use far less than older relay designs.\n Always take the figure from the datasheet at your real supply pressure for the instrument air consumption sheet. Bleed rises as supply pressure goes up, so test pressure values can mislead.\n Why is stroking demand important?\n Each stroke fills the actuator volume with air at supply pressure in a few seconds. During a plant upset many valves move together and the flow peaks sharply.\n The receiver and header must cover that peak without dropping below the minimum pressure. Steady bleed alone hides this short but heavy demand on the air system.\n What does ISA 7.0.01 require?\n It sets a pressure dew point at least 10 \u00b0C below the lowest ambient, and never above 4 \u00b0C at line pressure in any case. It also limits particles to 40 micrometres in the air stream.\n Total oil content must stay below 1 ppm by weight, and the air must be free of corrosive or toxic gases. Many plants specify a dew point of minus 40 \u00b0C for extra safety.\n How is the air receiver sized?\n Use V = Q \u00d7 t \u00d7 Pa \u00f7 (P1 minus P2) with flow in Nm\u00b3/min and time in minutes. P1 is the normal pressure and P2 the lowest pressure at which valves still work.\n For 1.28 Nm\u00b3/min, 5 minutes and a 2.5 bar drop, the receiver needs about 2.6 cubic metres of volume. The hold up time itself comes from the project standard.\n Should dryer purge be added to the demand?\n Yes, because a desiccant dryer uses part of the dried air to regenerate its beds. Power Engineering puts this purge at about 15 to 20 percent of compressor capacity.\n Divide the design demand by one minus the purge fraction to get the compressor size. Dew point dependent purge control can reduce this loss a great deal.\n How much margin should be added?\n Most projects add a leakage allowance and a separate future margin to the instrument air consumption. Typical values come from the client standard, such as 10 percent leakage and 20 percent growth.\n Keep each margin visible in the sheet rather than hiding it inside bleed values. Stacked hidden margins often lead to oversized compressors that waste energy.\n Advertisement \n Related Articles\n Control Valve Positioner Working \n Dew Point in Instrument Air Risks \n Water Vapour in Instrument Air Lines \n Single Stage and Multi Stage Compressor \n Valve Actuator Types and Applications \n External References\n Piping Design of Instrument Air Distribution Systems, Bruce D. Bullough \n Understanding the ISA 7.0.01 Instrument Air Standard, Compressed Air Best Practices \n Compressed Air Dryer, Wikipedia \n What We Learn Today\n Instrument air consumption adds positioner and I/P bleed, valve stroking demand and purges, then applies leakage and future margins before sizing equipment.\n A positioner may bleed about 1.2 Nm\u00b3/h at rest yet use over 20 Nm\u00b3/h while moving, so peaks must be covered by the receiver.\n ISA 7.0.01 limits dew point to 4 \u00b0C at line pressure, particles to 40 micrometres and oil to 1 ppm in instrument air.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

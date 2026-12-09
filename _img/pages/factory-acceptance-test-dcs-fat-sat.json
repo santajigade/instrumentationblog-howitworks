@@ -1,0 +1,73 @@
+{
+ "id": 18763,
+ "slug": "factory-acceptance-test-dcs-fat-sat",
+ "mode": "elementor",
+ "title": "Factory Acceptance Test for DCS: 8 Proven Steps to Pass",
+ "focus": "factory acceptance test",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is a Factory Acceptance Test?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "FAT vs SAT vs SIT",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "8 Proven Factory Acceptance Test Steps",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Punch List Categories",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How the Test Is Organised",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Duration Estimate",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Duration Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "IEC 62381 FAT SAT SIT PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How to Conduct FAT Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Factory Acceptance Test FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 1,
+ "text": "DCS\n Factory Acceptance Test for DCS: 8 Proven Steps to Pass\n Every wiring error or logic bug found in the vendor workshop costs a fraction of the same fault found during plant start up. A structured test before shipping catches those faults while engineers, simulators and spare parts are all in one room.\n FAT \r\n SAT \r\n IEC 62381 \r\n Punch List \r\n Control systems are assembled and configured in the supplier factory, then shipped to site. A formal test in the factory proves the hardware and software meet the specification before anything leaves the building.\n Hello everyone, today we are going to learn how a factory acceptance test for a DCS or PLC system is planned and run, how it differs from SAT, and how to estimate the time it needs.\r\n Quick Answer\n What Is a Factory Acceptance Test for a DCS?\n A factory acceptance test for a DCS is a formal, owner witnessed test at the supplier facility proving hardware, software and documents meet the specification before shipment. SAT follows at site.\n Review documents and the FAT procedure\n Inspect cabinets, labels, wiring and earthing\n Power up and check every I/O channel\n Simulate logic, interlocks and PID loops\n Verify graphics, alarms and redundancy\n Close the punch list and sign off\n IEC 62381 defines FAT, SAT and SIT for process automation.\n What Is a Factory Acceptance Test?\n A factory acceptance test, or FAT, is a formal test of a control system at the supplier facility, witnessed by the owner, to prove that hardware, software and documentation meet the agreed specification before shipment. It covers the full system, from I/O cards to engineering and operator stations .\n Just Measure It explains that FAT is done at the manufacturer with the owner and often a third party, before the equipment ships. SAT follows at site once installation is complete.\n IEC 62381, updated in 2024, defines FAT, SAT and site integration testing for automation systems in the process industry. Many contracts reference it directly.\n For large DCS projects, FAT can last several weeks and include operators from the plant.\n Advertisement\n FAT vs SAT vs SIT\n Test\n Where\n Focus\n FAT\n Supplier factory\n Hardware, software and logic against specification\n SAT\n Plant site\n Installation, power, field wiring, communication\n SIT\n Plant site\n Integration with third party systems and packages\n SAT is followed by loop checks, described in cold and hot loop testing . Together they complete the path to commissioning.\n Faults found at site are costly because crews, cranes and schedules are waiting. That is why a thorough FAT pays back quickly.\n 8 Proven Factory Acceptance Test Steps\n 1\n Document Review\n Check drawings, I/O list and FAT procedure.\n 2\n Visual Inspection\n Cabinet build, labels, wiring and earthing.\n 3\n Power Up\n Supplies, redundancy and fan checks.\n 4\n I/O Checks\n Inject and read every channel.\n 5\n Logic and Loops\n Simulate interlocks, sequences and PID loops.\n 6\n Graphics and Alarms\n Verify every screen, faceplate and alarm.\n 7\n Redundancy Tests\n Fail controllers, networks and power.\n 8\n Punch List Sign Off\n Record, fix and close findings.\n Redundancy tests should pull a controller, a network cable and a power supply while the process simulation runs. Watch for bumpless switchover, as explained in DCS controller redundancy .\n Network failover is tested the same way for ring and dual networks . Record the switchover time for each test.\n Punch List Categories\n Category A\n Must be fixed before shipment.\n Best for: logic errors, wrong I/O, failed redundancy\n Blocker \n Category B\n Fix before or during SAT.\n Best for: graphic errors, missing labels\n Follow Up \n Category C\n Minor, fix when convenient.\n Best for: cosmetic issues, document typos\n Minor \n Every item needs an owner, a due date and a retest record. The FAT certificate is signed only when category A items are closed.\n Graphics are checked against the HMI philosophy, often based on ISA 101 . Operator involvement at this stage catches usability issues early.\n Advertisement\n How the Test Is Organised\n Test Procedure Approved before FAT starts\n Simulation Process or I/O simulator connected\n Witnessed Tests Client signs each sheet\n Punch List Findings logged and categorised\n FAT Certificate Release for shipment\n Simulation tools let the team run sequences without field devices. Tie back simulation is common for interlock and loop testing.\n Duration Estimate\n Hours = I/O count \u00d7 Minutes per point \u00f7 60 + Loops \u00d7 Minutes per loop \u00f7 60 + Fixed tests \nExample:\n1200 I/O at 3 min each = 60 h\n150 loops and sequences at 20 min each = 50 h\nGraphics, alarms and redundancy = 40 h\n Total 150 h, about 19 days at 8 hours per day \r\n Add time for punch fixes and retests, often 20 percent. Plan the schedule with the client witness team early.\n Advertisement\n Duration Calculator\n FAT Days Estimate\n I/O count \n Minutes per I/O point \n Loops and sequences \n Minutes per loop \n Other fixed tests, hours \n Calculate \r\n Result\n Total 150 hours, about 19 working days\n Parallel test teams can shorten the calendar time, as long as simulation stations are available.\n Benefits\n Finds faults before site.\n Trains client engineers.\n Reduces start up risk.\n Clear contractual milestone.\n Common Mistakes\n Testing only a sample of I/O.\n No redundancy failure tests.\n Unapproved test procedure.\n Closing punch items without retest.\n For safety systems, the same idea supports validation in the SIS safety lifecycle .\n IEC 62381 FAT SAT SIT PDF\n PDF\n IEC 62381 Automation Systems in the Process Industry, FAT, SAT and SIT\n Free preview of the 2024 edition\n How to Conduct FAT Video\n Advertisement\n Factory Acceptance Test FAQ\n What is a factory acceptance test?\n It is a witnessed test of a control system at the supplier facility before shipment. It proves the hardware, software and documents meet the specification.\n How is FAT different from SAT?\n FAT happens in the factory using simulation. SAT happens at site after installation and checks power, wiring and communication in the real environment.\n Which standard applies?\n IEC 62381 covers FAT, SAT and SIT for process automation systems. Many projects also use their own test specifications.\n Should every I/O point be tested?\n Yes, full I/O testing is best practice for control systems. Sampling saves time but often lets wiring or configuration errors reach site.\n What are punch list categories?\n Category A blocks shipment, B is fixed before or during SAT and C covers minor items. Each item needs an owner and a retest record.\n Why test redundancy?\n A redundant controller or network that fails to switch over can cause a plant trip. FAT is the safest place to prove bumpless failover.\n How long does FAT take?\n Small PLC systems take a few days while large DCS projects take several weeks. Estimate from I/O count, loops and fixed tests.\n Related Articles\n Distributed Control System \n DCS Controller Redundancy \n Cold Loop and Hot Loop Testing \n DCS Components ES, OS and AS \n DCS Migration and Obsolescence \n External References\n IEC 62381 Preview, IEC \n FAT, SAT and FIT in DCS Systems, Just Measure It \n Acceptance Testing, Wikipedia \n What We Learn Today\n A factory acceptance test proves the system before it ships.\n Test every I/O point, loop, graphic and redundancy path.\n Close category A punch items before signing the FAT certificate.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

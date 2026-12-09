@@ -1,0 +1,98 @@
+{
+ "id": 19644,
+ "slug": "sample-and-hold-circuit",
+ "mode": "elementor",
+ "title": "Sample and Hold Circuit: 7 Essential Specs for Accurate ADCs",
+ "focus": "sample and hold",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is a Sample and Hold Circuit?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why ADCs Need a Frozen Input",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How the Circuit Works, Step by Step",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "7 Essential Sample and Hold Specifications",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Acquisition Time and Droop Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Acquisition and Droop Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Aperture Jitter Budget",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Choosing the Hold Capacitor",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "The LF398 Monolithic Hold IC",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Design and Selection Steps",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Troubleshooting Hold Errors",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where These Circuits Are Used",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Analog Devices MT 090 Tutorial",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Op Amp Track and Hold Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Sample and Hold FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Analog Electronics\n Sample and Hold Circuit: 7 Essential Specs for Accurate ADCs\n An ADC needs a steady voltage while it converts, yet real signals keep moving during those few microseconds. A small switch, a capacitor and two buffers freeze the input for long enough to give every conversion a trustworthy value.\n Acquisition Time \r\n Droop Rate \r\n Aperture Jitter \r\n Hold Capacitor \r\n LF398 \r\n Successive approximation and many other converters need a frozen input while they work. A well designed sample and hold stage captures the signal at a precise instant and keeps it steady until conversion ends.\n Hello everyone, today we are going to learn what a sample and hold circuit is, how it works, which specifications matter, how to choose the hold capacitor and how the LF398 is used in ADC front ends.\r\n Quick Answer\n What Is a Sample and Hold Circuit and How Does It Work?\n A sample and hold circuit tracks an input voltage and, on command, freezes it on a capacitor so an ADC can convert a constant value. It uses an analog switch, a hold capacitor and two buffers.\n Acquisition time t = R \u00d7 C \u00d7 ln(2^(N+1)) ; droop \u0394V = I leakage \u00d7 t hold \u00f7 C \n Example: R = 200 \u03a9, C = 1 nF, N = 12 bits gives t = 0.2 \u00b5s \u00d7 9.01 = 1.80 \u00b5s.\n What Is a Sample and Hold Circuit?\n A sample and hold circuit is an analog stage that tracks an input voltage and then, on command, freezes it on a capacitor so that a converter can measure a constant value. It sits at the front of most analog to digital conversion systems.\n Electronics Hub describes the basic circuit as two parts, an analog switch and a holding capacitor. When the switch closes the capacitor follows the input, and when it opens the capacitor keeps the last voltage.\n Image credit: Electronics Hub . Diagram courtesy of Electronics Hub, shown here for educational reference. \r\n Electronics Hub also notes that two buffers, one at the input and one at the output, are added so the source can charge the capacitor quickly and the load cannot drain it. These buffers are usually op amp voltage followers .\n Do You Know?\n Many engineers say track and hold instead, because the output follows the input continuously during the sample phase. Analog Devices uses the term SHA, short for sample and hold amplifier, for both kinds.\n Advertisement \n Why ADCs Need a Frozen Input\n A successive approximation converter compares the input with a trial value one bit at a time, as explained in ADC working principle . If the input changes by more than half an LSB during those comparisons, the result can be wrong by many codes.\n For a 12 bit converter with a 10 V range, one LSB is 2.44 mV. A 1 kHz sine wave of full amplitude moves faster than that in under 100 nanoseconds near zero crossing, so the input must be frozen.\n 4 \u00b5s LF398 acquisition, 1000 pF to 0.1 percent \n 5 mV/min LF398 droop with 1 \u00b5F \n 10\u00b9\u2070 \u03a9 LF398 input impedance \n below 50 ps Typical SHA aperture jitter, ADI \n Modern SAR chips include the sample and hold inside, usually as a switched capacitor array. Even so, the external driver must charge that internal capacitor in time, which is why the same specifications still matter when reading a PLC analog input datasheet.\n How the Circuit Works, Step by Step\n Track Mode Switch closed, capacitor voltage follows the buffered input.\n Hold Command Logic edge opens the switch at the chosen instant.\n Aperture Delay Switch takes a short, slightly varying time to open.\n Hold Settling Output settles after the switching transient.\n Conversion ADC measures the steady held voltage.\n Reacquire Switch closes and the capacitor catches up with the input.\n The switch is usually a JFET or MOSFET, as Electronics Hub explains, and it can be placed in series or in shunt with the signal. The behaviour of such devices is covered in types of electronic switches .\n Quick Tip\n Drive the hold control from a clean, low jitter clock, not from a busy microcontroller pin. A noisy edge moves the sampling instant and shows up as extra noise on fast signals.\n 7 Essential Sample and Hold Specifications\n Specification\n Meaning\n Main Cause\n Acquisition time\n Time to track a new input to a stated accuracy\n Buffer slew, switch resistance, capacitor size\n Aperture time\n Delay for the switch to open after hold command\n Switch and driver speed\n Aperture jitter\n Sample to sample variation of that delay\n Clock and switch noise\n Hold mode settling\n Time for output to settle after switching\n Transient recovery of buffers\n Droop rate\n Change of held voltage per unit time\n Leakage and bias currents\n Hold step or pedestal\n Offset dumped onto capacitor at switch off\n Switch charge injection\n Feedthrough\n Input signal leaking to output during hold\n Stray capacitance across switch\n Analog Devices tutorial MT 090 defines acquisition time as the interval needed to reacquire the signal to the desired accuracy when switching from hold to track, usually quoted at 0.1 and 0.01 percent. It is measured from the 50 percent point of the sampling clock edge.\n The same tutorial explains that droop caused by reverse biased junction leakage roughly doubles for every 10 \u00b0C rise in temperature. A design that is fine on the bench can therefore fail inside a hot panel.\n MT 090 adds that typical devices show aperture jitter below 50 ps rms, while high speed devices reach below 5 ps rms. Feedthrough becomes a problem when it exceeds half an LSB at the input frequency of interest.\n Acquisition Time and Droop Formula\n A simple single pole model treats the switch and buffer output resistance R as charging the hold capacitor C. To settle within half an LSB of an N bit converter, the capacitor needs about RC times ln of 2 to the power N plus 1.\n Acquisition time t = R \u00d7 C \u00d7 ln(2^(N+1)) \n Droop voltage \u0394V = I leakage \u00d7 t hold \u00f7 C \n LSB = Full scale \u00f7 2^N \nExample:\nR = 200 \u03a9, C = 1 nF, N = 12 bits\nRC = 0.2 \u00b5s, ln(8192) = 9.01\n t = 0.2 \u00d7 9.01 = 1.80 \u00b5s \nI = 1 nA, hold 10 \u00b5s: \u0394V = 1 \u00d7 10 \u00f7 1 = 10 \u00b5V\nLSB = 10 V \u00f7 4096 = 2441 \u00b5V, so droop = 0.0041 LSB \r\n Real parts also need time for the buffer to slew, so treat this result as a minimum. The LF398 datasheet quotes about 4 \u00b5s to 0.1 percent with 1000 pF, which includes its own amplifier limits.\n Acquisition and Droop Calculator\n Acquisition Time and Hold Droop\n Switch plus source resistance R, \u03a9 \n Hold capacitor C, nF \n ADC resolution N, bits \n Leakage current, nA \n Hold time, \u00b5s \n Full scale range, volts \n 24||i Calculate \r\n Result\n Acquisition 1.80 \u00b5s to half LSB, droop 10.00 \u00b5V, 0.0041 LSB\n Advertisement \n Second Worked Example: Aperture Jitter Budget\n A sampling instant that wanders by tj seconds produces an error equal to tj times the slope of the signal. For a full scale sine wave of frequency f, keeping that error under half an LSB requires tj below 1 \u00f7 (2^(N+1) \u00d7 \u03c0 \u00d7 f).\n For a 12 bit system sampling a 100 kHz sine, tj must be below 1 \u00f7 (8192 \u00d7 3.1416 \u00d7 100000), which is about 389 ps. At 1 MHz the limit drops to about 39 ps, so clock quality starts to dominate.\n The same jitter also sets a ceiling on signal to noise ratio, equal to minus 20 log of 2\u03c0 f tj. Use the SNR calculator to compare that limit with the ideal 6.02 N plus 1.76 dB of the converter.\n Do You Know?\n Aperture jitter error grows with input frequency, not with sampling rate. A slow sampling system that captures fast signals, such as an undersampling receiver, still needs a very clean clock.\n Choosing the Hold Capacitor\n The hold capacitor sets the main trade off of every hold circuit design. A large value gives low droop and a small hold step, while a small value gives fast acquisition.\n Polystyrene\n Very low dielectric absorption and leakage.\n Best for: precision holds below 85 \u00b0C\n Best accuracy \n Polypropylene\n Low absorption, wide availability, good stability.\n Best for: general precision designs\n Recommended \n Teflon\n Lowest absorption and works at high temperature.\n Best for: high end and hot environments\n Premium \n C0G or NP0 Ceramic\n Stable small values with low absorption.\n Best for: fast acquisition, small hold capacitors\n Compact \n High K Ceramic and Electrolytic\n High absorption, leakage and voltage dependence.\n Best for: never as a hold capacitor\n Avoid \n The LF398 datasheet lists polystyrene, polypropylene and Teflon as dielectrics with very low hysteresis, and MT 090 recommends mica, polystyrene and polypropylene while warning against electrolytic and some high K ceramics. The reasons are explained in capacitor types and capacitor failure modes .\n Quick Tip\n Guard the hold capacitor node with a ring of copper driven by the output buffer, and keep it away from digital traces. Surface leakage on a dusty or humid board can exceed the leakage of the switch itself.\n The LF398 Monolithic Hold IC\n The Texas Instruments LF398 combines input buffer, switch and output buffer in one 8 pin package, needing only an external hold capacitor. It runs from \u00b15 V to \u00b118 V supplies, with \u00b115 V recommended.\n Its datasheet quotes acquisition of about 4 \u00b5s with 1000 pF and about 20 \u00b5s with 0.01 \u00b5F, both to 0.1 percent. With a 1 \u00b5F capacitor the droop rate is about 5 mV per minute.\n The hold step is typically 0.5 to 2.5 mV with 0.01 \u00b5F, and feedthrough rejection is 80 to 96 dB at 1 kHz depending on grade. Its 10\u00b9\u2070 \u03a9 input impedance suits high impedance sources and precision rectifier outputs.\n Advantages of a Sample and Hold Stage\n Freezes fast signals for accurate conversion.\n Lets one ADC serve many channels through a multiplexer.\n Allows simultaneous sampling of several channels.\n Captures peaks and transients at an exact instant.\n Limitations and Trade Offs\n Droop limits how long a value can be held.\n Hold step adds an offset that needs calibration.\n Aperture jitter limits high frequency accuracy.\n Capacitor choice trades speed against hold accuracy.\n Design and Selection Steps\n 1\n Define Accuracy\n Set resolution N and the error budget in LSB.\n 2\n Set Timing\n Find conversion time and required acquisition time.\n 3\n Size the Capacitor\n Balance acquisition speed against droop and hold step.\n 4\n Pick the Dielectric\n Use polypropylene, polystyrene, Teflon or C0G.\n 5\n Check Jitter\n Confirm aperture jitter against the highest input frequency.\n 6\n Verify on Hardware\n Measure droop, hold step and settling on a scope.\n In multichannel systems a multiplexer often feeds a single sample and hold, and switching transients from the multiplexer must settle before the hold command. Simultaneous sampling uses one stage per channel and holds them together, which keeps phase relationships correct.\n Myth: A bigger hold capacitor is always better.\n Fact: It lowers droop but slows acquisition and needs more drive current.\n Myth: Built in SAR sampling means the driver does not matter.\n Fact: The driver must still charge the internal capacitor within the acquisition window.\n Myth: Any capacitor of the right value will do.\n Fact: Dielectric absorption and leakage in poor dielectrics cause slow, hidden errors.\n Myth: Jitter matters only at high sample rates.\n Fact: Jitter error depends on the input frequency and slope.\n Advertisement \n Troubleshooting Hold Errors\n Measure droop by holding a known DC level and timing the change.\n Check the hold step with the input grounded.\n Confirm the hold capacitor dielectric and voltage rating.\n Clean flux residue around the hold node and guard ring.\n Verify the control edge is clean and fast.\n Check that the input buffer can drive the capacitor without oscillating.\n Watch for feedthrough with a large input during hold.\n A slow tail after each acquisition often points to dielectric absorption, while a steady offset points to hold step. Noise picked up on the hold node is reduced by a solid ground and by the measures in electromagnetic interference control .\n Where These Circuits Are Used\n ADC Front Ends\n Freezing the input of SAR and pipeline converters.\n Data Acquisition Systems\n Multiplexed and simultaneous sampling of many channels.\n Peak and Pulse Capture\n Holding the value of a short event for slow measurement.\n Protection Relays and IEDs\n Sampling currents and voltages in power systems.\n DAC Deglitching\n Holding the output while a DAC changes code.\n Analog Devices MT 090 Tutorial\n PDF\n MT 090 Tutorial: Sample and Hold Amplifiers\n Analog Devices tutorial on SHA specifications and design\n Op Amp Track and Hold Video\n Sample and Hold FAQ\n What is a sample and hold circuit?\n It is an analog stage that tracks an input voltage and then freezes it on a capacitor. The frozen value stays steady while a converter measures it.\n The basic parts are an analog switch, a hold capacitor and two buffers. The buffers let the source charge the capacitor quickly and stop the load from draining it.\n What is acquisition time?\n It is the time the stage needs to track a new input to a stated accuracy after switching from hold to track. Analog Devices usually quotes it at 0.1 and 0.01 percent.\n It depends on buffer slew rate, switch resistance and the hold capacitor value. A larger capacitor gives a longer acquisition time for the same circuit.\n What causes droop in the hold mode?\n Droop comes from leakage currents in the switch, the capacitor and the output buffer bias current. These small currents slowly charge or discharge the held voltage on the capacitor.\n Junction leakage roughly doubles with every 10 degree rise in temperature. Using a larger capacitor, a low leakage switch or a cooler location reduces the droop rate.\n What is aperture jitter?\n It is the random variation in the exact moment the switch opens from one sample to the next. The error it causes equals the jitter multiplied by the slope of the signal.\n Fast changing inputs therefore suffer more than slow ones. Typical parts show below 50 picoseconds rms, and high speed parts go below 5 picoseconds.\n Which capacitor is best for a hold capacitor?\n Polypropylene, polystyrene and Teflon film capacitors have very low dielectric absorption and very low leakage at normal temperatures. C0G ceramic types also work well for small values where fast acquisition matters.\n Avoid electrolytic and high K ceramic capacitors because they absorb charge and leak. Those effects create slow, drifting errors that are hard to trace later during commissioning.\n Is the LF398 still useful?\n Yes, it remains a simple choice for slow and medium speed hold circuits, teaching labs and peak capture. It needs only one external capacitor and runs from common supplies between plus and minus 5 and 18 volts.\n With 1000 picofarads it acquires in about 4 microseconds to 0.1 percent. With 1 microfarad its droop is only about 5 millivolts per minute.\n Do modern ADCs still need a sample and hold?\n Most SAR converters already include one as a switched capacitor array inside the chip. The function is still there, just hidden from the user inside the converter.\n The external driver must charge that internal capacitor within the acquisition window. A weak or slow driver amplifier therefore causes gain and linearity errors even with a perfect converter.\n Advertisement \n Related Articles\n Analog to Digital Conversion Explained \n ADC Working Principle Explained \n Voltage Follower Unity Gain Buffer \n Capacitor Types Explained \n Operational Amplifier Basics \n External References\n MT 090 Sample and Hold Amplifiers Tutorial, Analog Devices \n Basics of Sample and Hold Circuit, Electronics Hub \n Sample and Hold, Wikipedia \n What We Learn Today\n A sample and hold circuit tracks the input through a switch and capacitor, then freezes it so the ADC measures one steady voltage during conversion.\n Acquisition time, aperture jitter, droop rate, hold step and feedthrough are the key specifications, and each one links back to switch, buffer or capacitor behaviour.\n Choose polypropylene, polystyrene, Teflon or C0G hold capacitors, because electrolytic and high K ceramic types leak and show dielectric absorption errors.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy "
+}

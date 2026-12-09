@@ -1,0 +1,98 @@
+{
+ "id": 20181,
+ "slug": "substation-battery-sizing-ieee-485",
+ "mode": "elementor",
+ "title": "Battery Sizing: 7 Proven Steps for a Reliable Substation DC",
+ "focus": "battery sizing",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is Battery Sizing for a Substation?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Standards Behind Substation Battery Sizing",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Load Classes for Battery Sizing",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "7 Proven Steps of Battery Sizing With IEEE 485",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Cell Count and End Voltage per Cell",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Battery Sizing Formula and Correction Factors",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Battery Sizing Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Two Section Duty Cycle",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Temperature, Aging and Margin in Battery Sizing",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Lead Acid or NiCd for Substations",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Installation and Commissioning Checks",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Common Battery Sizing Mistakes",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "IEEE 485 Practical Paper PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Substation Battery Sizing Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Battery Sizing FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Electrical Design & Calculations\n Battery Sizing: 7 Proven Steps for a Reliable Substation DC\n When the AC supply fails, every relay, breaker coil and SCADA panel in a substation runs on the station battery. Correct sizing with the IEEE 485 duty cycle method makes sure that battery still trips the last breaker at the end of its life.\n IEEE 485 Duty Cycle \r\n Load Profile \r\n Temperature Factor \r\n Aging Factor 1.25 \r\n End Voltage per Cell \r\n A substation battery must carry trip coils, relays and emergency lighting for hours with no charger support. Proper battery sizing with a duty cycle, correction factors and the right cell count keeps protection working when it matters most.\n Hello everyone, today we are going to learn substation battery sizing with the IEEE 485 duty cycle method, including load profiles, temperature correction, design margin, aging factor, cell count and a worked calculator.\r\n Quick Answer\n How Do You Size a Substation Battery Using IEEE 485?\n Substation battery sizing calculates the ampere hour capacity and cell count needed to carry every DC load in the duty cycle down to an end voltage, at the lowest temperature and at end of life, with a 1.25 aging factor.\n Cells = Maximum bus voltage \u00f7 Charging voltage per cell \n Example, 110 V DC: 121 \u00f7 2.25 = 53.8, so use 53 cells. End voltage = 93.5 \u00f7 53 = 1.76 V per cell.\n What Is Battery Sizing for a Substation?\n Battery sizing is the calculation of the ampere hour capacity and the number of cells a stationary battery needs so it can supply every DC load in its duty cycle, down to a chosen end voltage, at the lowest expected temperature and at the end of its service life. In a substation this battery feeds protective relays , breaker trip and close coils, SCADA and emergency lights.\n The battery floats in parallel with a charger and the load, so on a normal day it does almost nothing. Once the charger loses AC input, it alone must hold the DC bus inside the voltage window of every device.\n Example battery duty cycle showing continuous, non continuous and momentary loads plotted against time \r\n The figure above shows a typical duty cycle, the backbone of every IEEE 485 calculation. The same thinking applies to a UPS bank, but there the load is a constant power inverter, as covered in UPS capacity kVA calculation .\n Advertisement \n Standards Behind Substation Battery Sizing\n IEEE Std 485 is the recommended practice for sizing lead acid batteries for stationary applications in full float operation. Nickel cadmium cells follow IEEE Std 1115, while IEEE 450 and IEEE 1188 cover maintenance and testing of vented and valve regulated lead acid batteries.\n In India, utility specifications usually call for tubular positive plate cells to IS 1651 or VRLA cells, with 220 V or 110 V DC for protection and control and 48 V for communication equipment. The battery sizing method stays the same at any voltage.\n 1.25 IEEE aging factor for lead acid \n 80% End of life capacity \n 1.75 V Common end voltage per cell \n 1 min Shortest battery sizing period \n Do You Know?\n Jim McDowall of Saft explains that the 1.25 aging factor exists because IEEE treats a lead acid battery as worn out at 80% of rated capacity. Since 80% \u00d7 125% = 100%, the bank still meets its duty on its last day.\n Load Classes for Battery Sizing\n Continuous Loads\n Energised for the whole duty cycle, such as relays, indication lamps, SCADA RTUs and inverters for communication.\n Best for: base load across all hours\n Steady \n Non Continuous Loads\n Run for part of the cycle, such as emergency lighting, fire pumps or motor operated isolators.\n Best for: known start and stop times\n Timed \n Momentary Loads\n Last one minute or less, such as breaker trip coils, closing coils and motor inrush.\n Best for: first and last minute peaks\n Short \n myElectrical notes that momentary loads are usually assumed to last a full minute in the calculation. Art Salander of C&D Technologies goes further and states that no event, for sizing purposes, is ever less than one minute when sizing lead acid cells.\n A typical 220 kV substation duty cycle has a heavy first minute when several breakers trip together, a long continuous section, and a last minute when breakers close again after restoration. Trip coil currents come from breaker data, as in ACB, VCB and SF6 circuit breakers .\n Quick Tip\n Collect real trip and close coil currents from breaker nameplates instead of guessing. Add every breaker that a busbar or breaker failure scheme can trip at the same time.\n 7 Proven Steps of Battery Sizing With IEEE 485\n 1\n List the DC Loads\n Record current, start time and duration of every load, including spare feeders.\n 2\n Draw the Duty Cycle\n Plot load against time and split it into periods of constant current.\n 3\n Fix the Cell Count\n Divide the maximum allowed bus voltage by the charging voltage per cell.\n 4\n Choose the End Voltage\n Divide the minimum bus voltage by the number of cells.\n 5\n Size Each Section\n Use manufacturer Kt factors to find the Ah needed for each section.\n 6\n Apply Correction Factors\n Multiply by temperature correction, design margin and the 1.25 aging factor.\n 7\n Select the Cell\n Pick the next larger standard cell and check it against the whole profile.\n These seven steps turn a list of currents into a real cell size. Battery sizing is iterative, because the cell type chosen in the last step may have slightly different Kt values from the ones you assumed first.\n Cell Count and End Voltage per Cell\n In battery sizing, the number of cells is limited by the highest voltage the loads can tolerate during boost or equalise charging. The end voltage per cell then follows from the lowest voltage the loads need while the battery discharges.\n Number of cells = Maximum bus voltage \u00f7 Charging voltage per cell \n End voltage per cell = Minimum bus voltage \u00f7 Number of cells \nExample, 110 V DC system:\nMaximum allowed = 121 V, equalise = 2.25 V per cell\nCells = 121 \u00f7 2.25 = 53.8, so use 53 cells\nMinimum allowed = 93.5 V\n End voltage = 93.5 \u00f7 53 = 1.76 V per cell \r\n Here the manufacturer table for 1.75 V per cell is used, which is slightly conservative. Remember to include cable voltage drop between the battery and the farthest panel, using the method in voltage drop calculation , because the relay sees the panel voltage, not the terminal voltage.\n Do You Know?\n A lower end voltage lets each cell deliver more ampere hours, so the bank gets smaller. The price is a lower bus voltage, which some old electromechanical relays and trip coils may not accept.\n Battery Sizing Formula and Correction Factors\n IEEE 485 sizes each section of the duty cycle separately and keeps the largest result. For one constant load the section reduces to the load current multiplied by a capacity rating factor Kt for that duration and end voltage.\n Section size F = \u03a3 (Ap minus Ap previous) \u00d7 Kt for the remaining time \n Required capacity = F max \u00d7 Temperature factor \u00d7 (1 + Design margin) \u00d7 Aging factor \nKt = rated Ah \u00f7 current a cell can supply for time t to the end voltage\nExample, single continuous load:\nLoad = 40 A for 8 hours, Kt = 8.5 from the cell table\nF = 40 \u00d7 8.5 = 340 Ah\n340 \u00d7 1.11 temperature factor = 377.4 Ah\n377.4 \u00d7 1.10 design margin = 415.14 Ah\n 415.14 \u00d7 1.25 aging factor = 518.93 Ah \r\n The temperature factor of 1.11 is an example value for a battery room near 16 \u00b0C, because capacity falls as the electrolyte cools. Always take the factor from IEEE 485 or the cell manufacturer for your lowest expected room temperature.\n myElectrical states that a design margin of 10% to 15% is common, to cover future loads, less than perfect maintenance and a battery that is not fully recharged. The final 518.93 Ah would lead you to the next standard size, for example a 600 Ah cell. For a fast answer with your own values, the battery bank size calculator does the math for you.\n Battery Sizing Calculator\n Corrected Capacity for a Constant Load Section\n Load current, A \n Kt factor for the duration, h \n Temperature correction factor \n Design margin, % \n Aging factor \n Calculate \r\n Result\n Required capacity 518.93 Ah, uncorrected 340.00 Ah\n Advertisement \n Second Worked Example: Two Section Duty Cycle\n For this battery sizing example, take 100 A for the first minute while breakers trip, then 40 A until 120 minutes. Assume a cell table gives Kt of 0.625 for 1 minute, 2.70 for 120 minutes and 2.69 for 119 minutes, all to 1.75 V per cell.\n Section\n Calculation\n Result\n Section 1, first minute\n 100 \u00d7 0.625\n 62.5 Ah\n Section 2, period 1\n 100 \u00d7 2.70\n 270.0 Ah\n Section 2, period 2\n (40 minus 100) \u00d7 2.69\n minus 161.4 Ah\n Section 2 total\n 270.0 minus 161.4\n 108.6 Ah\n Largest section\n Section 2\n 108.6 Ah\n Section 2 governs at 108.6 Ah. Applying 1.11 for temperature, 1.10 for design margin and 1.25 for aging gives 108.6 \u00d7 1.11 \u00d7 1.10 \u00d7 1.25 = 165.75 Ah, so a 200 Ah cell is the practical choice.\n The negative term simply removes the current that stops after the first minute. Salander places a random load, such as a fire pump, at the end of the worst section.\n Quick Tip\n Keep the full battery sizing sheet with the Kt table version you used. During a future load addition, the same sheet shows quickly whether the existing bank still has margin.\n Temperature, Aging and Margin in Battery Sizing\n Lead acid capacity is rated at 25 \u00b0C, and a cold battery room in a hill station or a winter night in north India gives noticeably less ampere hours. Hot rooms do not justify a smaller bank, since heat shortens life.\n The aging factor covers capacity loss through the years, and the C&D paper ties it to IEEE 450, where a battery is replaced once capacity falls to 80%. Common causes of early loss are discussed in causes of battery failure .\n Myth: A bigger margin always makes battery sizing safer.\n Fact: Oversized banks stay undercharged on float more easily and cost much more for little benefit.\n Myth: Aging factor and design margin are the same thing.\n Fact: Aging covers capacity loss over life, while design margin covers load growth and uncertainty.\n Myth: Nickel cadmium cells use the same 1.25 rule.\n Fact: IEEE 1115 covers NiCd cells, which age differently, so follow that standard and the maker data.\n Myth: Backup time alone is enough for battery sizing.\n Fact: Short high current trip loads often set the size, not the long continuous load.\n Lead Acid or NiCd for Substations\n Vented Lead Acid and VRLA\n Lower first cost per Ah.\n Familiar to most Indian utilities.\n Sized by IEEE 485 with the 1.25 aging factor.\n Easy to source as IS 1651 tubular cells.\n Nickel Cadmium\n Higher first cost per Ah.\n Better at low temperatures and high rates.\n Sized by IEEE 1115 with its own factors.\n Longer life in harsh, hot or remote sites.\n The battery does not work alone, because the charger must recharge it after an outage while still feeding the standing load. Charger output current and the inverter or UPS topology on the AC side are sized after the battery is fixed.\n Advertisement \n Installation and Commissioning Checks\n Battery room ventilated for hydrogen and kept near 25 \u00b0C.\n Cell count and connection polarity match the drawing.\n Intercell connectors torqued to the maker value.\n Float and boost voltages set per cell on the charger.\n Battery fuse or MCCB rated for the prospective fault current.\n DC earth fault monitoring tested on both poles.\n Initial discharge test recorded against the design sheet.\n Size the main fuse and cables for the highest duty cycle current and check selectivity with downstream fuses, following the fuse selection guide and cable size for load current . A battery short circuit can deliver many kiloamperes, so the protective device must break that current safely.\n For time based backup estimates on small systems, such as a panel UPS, the simpler rule in calculate battery backup time is fine. For protection DC in a substation, always use the full battery sizing method above.\n Common Battery Sizing Mistakes\n Ignoring the First Minute\n Trip coils of many breakers can exceed the continuous load several times.\n Using Ah Rating Directly\n The 10 hour Ah rating does not apply to a 1 minute or 2 hour discharge.\n Wrong End Voltage\n Using 1.75 V when the loads need 1.81 V leaves relays underpowered.\n No Cable Drop\n The far panel sees less voltage than the battery terminals.\n Forgetting Future Feeders\n Spare bays in a GIS or AIS yard will add trip coils later.\n The last point matters in India, where many substations add bays years after commissioning. Whether the yard is GIS or AIS , list the future breakers in the load table, and remember that IEC 61850 substation automation adds network switches and IEDs that draw continuous DC.\n IEEE 485 Practical Paper PDF\n PDF\n Practical Applications of IEEE Std 485 1997\n Battcon paper by Art Salander, C&D Technologies\n Substation Battery Sizing Video\n Battery Sizing FAQ\n What is battery sizing in a substation?\n It is the calculation of the ampere hour capacity and cell count that the station battery needs for its full duty cycle. The battery must reach the chosen end voltage only after supplying every load.\n The method also allows for low temperature, future loads and capacity loss with age. IEEE 485 is the usual reference for lead acid cells.\n Why is the aging factor 1.25?\n Lead acid batteries are normally replaced when capacity falls to 80% of rating. Multiplying the required capacity by 1.25 means the bank still delivers 100% of the duty at that point.\n Jim McDowall of Saft explains this logic in his Battcon paper on aging factors. It also raises cost and weight by roughly the same proportion.\n What end voltage per cell should I use?\n Divide the minimum allowed DC bus voltage by the number of cells in the string. Values near 1.75 V per cell are common for lead acid substation batteries.\n Check the lowest voltage that relays, trip coils and DC converters accept. A higher end voltage is safer for old devices but needs a bigger bank after battery sizing.\n How many cells does a 110 V battery need?\n Divide the highest voltage the loads accept by the equalise voltage per cell. With 121 V and 2.25 V per cell, the result is 53 cells.\n Utilities may choose a slightly different count to suit their charger float and boost settings. Always confirm the final count against both the maximum and minimum bus voltage of the system.\n Why does the first minute matter so much?\n Several breakers can trip at once during a bus fault, and each trip coil draws a large current. A short high current needs much more capacity than its ampere hours suggest.\n Many substation banks are therefore set by the first minute in battery sizing, not by the long continuous load. Salander treats every event as at least one minute long.\n How much design margin is normal?\n myElectrical reports that 10% to 15% is common in practice for station batteries. It covers future feeders, imperfect maintenance and a battery that is not fully charged after an outage.\n Do not confuse it with the aging factor, which covers the gradual loss of capacity with age. Both are applied together, one after the other, in good battery sizing.\n Is NiCd sized the same way as lead acid?\n Nickel cadmium cells are sized with IEEE 1115 rather than IEEE 485 used for lead acid. The duty cycle idea is similar, but correction factors and aging behaviour differ noticeably.\n McDowall notes that NiCd has no definite end of life point like lead acid, though many users still apply 80%. Follow the manufacturer data and the NiCd standard for those factors.\n Advertisement \n Related Articles\n Calculate Battery Backup Time \n Causes of Battery Failure \n UPS Capacity kVA Calculation \n Voltage Drop Calculation \n Fuse Selection Guide \n External References\n Practical Applications of IEEE Std 485, Battcon \n Battery Sizing Notes, myElectrical Engineering \n Lead Acid Battery, Wikipedia \n What We Learn Today\n Battery sizing with IEEE 485 splits the load profile into sections, multiplies currents by Kt factors and keeps the largest section re"
+}
