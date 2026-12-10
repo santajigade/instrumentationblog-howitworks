@@ -1,0 +1,68 @@
+{
+ "id": 13565,
+ "slug": "plc-analog-input-explained",
+ "mode": "elementor",
+ "title": "PLC Analog Input Simplified: 4 Essential Steps Every Beginner Must Master First",
+ "focus": "PLC analog input",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "PLC Analog Input: The 4-Step Signal Path Every Beginner Must Master",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How a PLC Analog Input Module Receives the Signal",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why 4-20 mA Is the Standard for PLC Analog Input Signals",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "4-20 mA Scale Explained for PLC Analog Input Programming",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Real-World PLC Analog Input Example: Tank Level to Siemens S7-1500",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Siemens S7-1500 Analog Input Wiring for 4-20 mA Transmitters",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "PLC Analog Input Scaling Reference Table (Siemens S7 Normalised Values)",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "PLC Analog Input Scaling Formula Used in Ladder Logic and TIA Portal",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "PLC Analog Input Scaling Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Quick FAQs: PLC Analog Input",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 0,
+ "text": "PLC Programming \u00b7 Analog Input \u00b7 4-20 mA \u00b7 Siemens S7-1500 \u00b7 Process Control\n PLC Analog Input Simplified: 4 Essential Steps Every Beginner Must Master First\n Most beginners struggle to understand how a real-world signal actually enters a PLC. A PLC analog input takes a continuous physical measurement, such as tank level or pressure, converts it to a 4-20 mA electrical signal, and reads it through an analog input module for control, monitoring and alarms. This guide breaks down the complete signal path from sensor to PLC logic, explains why 4-20 mA is the industry standard, and shows a real Siemens S7-1500 example with a live scaling calculator.\n 4-Step Signal Path \r\n Why 4-20 mA Explained \r\n S7-1500 Real Example \r\n Live Scaling Calculator \r\n Quick Answer\n How Does a PLC Analog Input Work?\n A PLC analog input reads a continuous process value through a 4 to 20 mA signal in four steps.\n A sensor measures level, pressure, flow or temperature.\n The transmitter converts it to 4 to 20 mA.\n The AI module ADC converts the current to a raw value, 0 to 27648 on Siemens.\n The PLC scales the raw value to engineering units for control and alarms.\n The 4 mA live zero lets a broken cable show as a fault.\n PLC Analog Input: The 4-Step Signal Path Every Beginner Must Master\n 1\n \ud83c\udf21 \r\n Sensor Measures\n A sensor (level, pressure, flow, temperature transmitter) measures the physical process variable continuously.\n \u2192 \r\n 2\n \u26a1 \r\n Converts to 4-20 mA\n The transmitter converts the measured value into a standardised 4-20 mA analog electrical signal.\n \u2192 \r\n 3\n \ud83d\udcbb \r\n PLC Reads via AI Module\n The PLC analog input (AI) module reads the current, converts it to a digital raw value (e.g. 0-27648 for Siemens).\n \u2192 \r\n 4\n \ud83c\udf9b \r\n Used for Control & Alarms\n The PLC scales the raw value to engineering units (m, bar, \u00b0C) and uses it for control, monitoring and safety logic.\n Advertisement\r\n Advertisement\r\n How a PLC Analog Input Module Receives the Signal\n Sensor to PLC Analog Input : Complete Signal Flow\n \ud83d\udcca \r\n Process Variable\n Level, pressure, flow, temperature\n \u2192 \r\n \ud83d\udce1 \r\n Transmitter\n Outputs 4-20 mA current loop\n \u2192 \r\n \ud83d\udd0c \r\n AI Module\n Converts mA to digital raw value\n \u2192 \r\n \ud83d\udda5 \r\n PLC CPU\n Scales value, runs control logic\n A PLC analog input module contains an Analog-to-Digital Converter (ADC) that samples the incoming 4-20 mA current at a fixed resolution, typically 12, 14 or 16 bits depending on the module. The PLC scan cycle reads this digital value every scan (typically every 10-100 ms) and the user program scales it from the raw integer to engineering units using linear scaling formulas .\n Why 4-20 mA Is the Standard for PLC Analog Input Signals\n \ud83d\udfe2 \r\n Live Zero : Fault Detection\n 4 mA represents 0% of range, not 0 mA. If the cable breaks or the sensor fails, the PLC reads 0 mA, which is clearly below the valid range, immediately flagging a fault rather than a false zero process value.\n \ud83d\udcf6 \r\n Noise Immunity\n Current signals are far less affected by electrical noise than voltage signals. In a plant full of VFDs, motors and switching equipment, 4-20 mA remains accurate over long cable runs without screening complications.\n \ud83d\udd0c \r\n Loop-Powered Simplicity\n Two-wire transmitters draw their own power from the same 4-20 mA loop. No separate power cable is needed to the field device, simplifying wiring and reducing the cabling cost in large plants.\n \ud83d\udccf \r\n Cable Length Independence\n Current does not drop with cable resistance the way voltage does. A 4-20 mA signal is just as accurate over 500 metres of cable as it is over 5 metres, making it ideal for field instruments far from the control room.\n 4-20 mA Scale Explained for PLC Analog Input Programming\n 4-20 mA Signal Range and Fault Zones\n 0 mA \r\n 4 mA \r\n 12 mA \r\n 20 mA \r\n 24 mA \r\n FAULT\n(below 4 mA)\n VALID RANGE: 4 mA = 0% \u00b7 12 mA = 50% \u00b7 20 mA = 100%\n FAULT\n(above 20 mA)\nAlways configure your PLC analog input module with diagnostic alarms for signal below 3.6 mA and above 20.5 mA per NAMUR NE43. This lets the PLC distinguish a genuine zero process reading from a broken wire or sensor failure, which is the entire reason 4-20 mA was chosen over 0-20 mA in the first place.\r\n Beginner Tip : Always Enable Wire-Break Detection \r\n Real-World PLC Analog Input Example: Tank Level to Siemens S7-1500\n Tank Level Control Example : Siemens S7-1500 PLC\n 1\n Level transmitter on the tank measures 0-5 metres and outputs 4-20 mA proportional to level (4 mA = 0 m, 20 mA = 5 m).\n 2\n 4-20 mA signal travels via a 2-wire shielded cable to the AI module terminal in the Siemens S7-1500 analog input card (e.g. SM 1231 AI 8xU/I HS).\n 3\n PLC reads raw value: 4 mA becomes a raw integer of 0, and 20 mA becomes a raw integer of 27648 (Siemens S7 normalised range).\n 4\n Scaled in engineering units: TIA Portal program uses the NORM_X and SCALE_X function blocks to convert the raw value into a level reading in metres (0.00 to 5.00 m).\n 5\n Used for pump control: The scaled level value triggers a pump START at 1.0 m (low level) and pump STOP at 4.5 m (high level), with high-high alarm logic at 4.8 m for overfill protection.\n Siemens S7-1500 Analog Input Wiring for 4-20 mA Transmitters\n Two-Wire 4-20 mA Transmitter to PLC Analog Input Module\n LEVEL TRANSMITTER\n 24V loop powered\n 2-wire, 4-20 mA\n S7-1500 AI MODULE\n Terminal: I+ / I-\n Internal 250 ohm shunt\n PLC CPU\n Reads raw value\n Scales every scan cycle\n The AI module's internal 250 ohm shunt resistor converts the 4-20 mA current into a 1-5 V signal that the ADC digitises. The PLC programmer never sees this voltage stage : TIA Portal presents it directly as a scaled raw integer.\n Advertisement\r\n Advertisement\r\n PLC Analog Input Scaling Reference Table (Siemens S7 Normalised Values)\n Input Current \r\n % of Range \r\n Raw Value (S7) \r\n Engineering Value (0-5m) \r\n 4.0 mA \r\n 0% \r\n 0 \r\n 0.00 m \r\n 8.0 mA \r\n 25% \r\n 6912 \r\n 1.25 m \r\n 12.0 mA \r\n 50% \r\n 13824 \r\n 2.50 m \r\n 16.0 mA \r\n 75% \r\n 20736 \r\n 3.75 m \r\n 20.0 mA \r\n 100% \r\n 27648 \r\n 5.00 m \r\n PLC Analog Input Scaling Formula Used in Ladder Logic and TIA Portal\n Linear scaling formula for PLC analog input (mA to engineering units): \r\nEU = LRV + [(mA - 4) / 16] x (URV - LRV)\nWhere:\n EU = engineering value (m, bar, \u00b0C etc.)\n LRV = Lower Range Value (process value at 4 mA)\n URV = Upper Range Value (process value at 20 mA)\n mA = measured current\n Siemens S7 raw value scaling (0-20mA card, normalised 0-27648): \r\nRaw value = (mA - 4) / 16 x 27648\nEU = LRV + (Raw value / 27648) x (URV - LRV)\n Example: mA = 16, LRV = 0 m, URV = 5 m\r\nEU = 0 + [(16-4)/16] x (5-0) = 0.75 x 5 = 3.75 m \r\n In TIA Portal, this scaling is built into the NORM_X (normalise 0.0-1.0)\r\nand SCALE_X (scale to engineering range) function blocks. The programmer\r\nconfigures LRV and URV once and the PLC performs this calculation automatically\r\non every scan cycle, typically every 10-100 milliseconds. \r\n PLC Analog Input Scaling Calculator\n Enter your transmitter range and measured current to calculate the engineering value and the Siemens S7 raw value, exactly as the PLC would compute it internally.\n \ud83d\udd22\n PLC Analog Input Scaling Calculator\n mA to engineering units \u00b7 mA to Siemens S7 raw value\n mA to Engineering\nUnits \r\n mA to S7\nRaw Value \r\n Measured current \r\n mA \n LRV (value at 4 mA) \r\n URV (value at 20 mA) \r\n Calculate engineering value \r\n Measured current \r\n mA \n Input range type \r\n 4-20 mA (raw 0-27648) \r\n 0-20 mA (raw 0-27648) \r\n Calculate S7 raw value \r\n \u2714 Result\n Advertisement\r\n Advertisement\r\n Quick FAQs: PLC Analog Input\n What is a PLC analog input and how does it work?\n A PLC analog input reads a continuous electrical signal, typically 4-20 mA, from a field sensor and converts it to a digital value the processor can use. The AI module's internal ADC samples the current and scales it to engineering units like metres or bar for use in control logic.\n Why is 4-20 mA used instead of 0-20 mA for PLC analog inputs?\n The 4 mA live zero lets the PLC distinguish a genuine zero reading from a fault. If the current drops to 0 mA, the PLC knows the wire is broken or the sensor failed, rather than incorrectly assuming the process value is actually zero.\n What is the Siemens S7 raw value range for an analog input?\n Siemens S7 PLCs normalise the analog input to a raw integer range of 0 to 27648 for the full input span (4-20 mA or 0-20 mA depending on configuration). The TIA Portal NORM_X and SCALE_X function blocks convert this raw value into engineering units automatically.\n How does a PLC use analog input for pump control?\n The PLC scales the analog input from the level transmitter into engineering units (metres), then compares this value against programmed setpoints to start or stop pumps. For example, START pump at 1.0 m and STOP at 4.5 m, with a separate high-high alarm for overfill protection.\n Related articles on this site\n 4-20 mA Current Loop: Complete Wiring and Troubleshooting Guide \n 4-20 mA Percentage to Current Conversion: Formula and Calculator \n Why 4-20 mA Is Still the Best Signal for Industrial Automation \n Ultrasonic Level Transmitter: Real Sensor Example for PLC Analog Input \n Process Variables: What Sensors Connect to PLC Analog Inputs \n External References\n Siemens: SIMATIC S7-1500 Analog Input Module Technical Specifications \n IEC 61131-3: PLC Programming Languages Standard \n NAMUR NE43: Fault Signal Levels for Analog Input Diagnostics \n What we learn today\n A PLC analog input follows 4 steps: sensor measures the process variable, transmitter converts it to 4-20 mA, the AI module reads the current and digitises it, and the PLC scales this to engineering units for control and alarm logic. The scaling formula is EU = LRV + [(mA-4)/16] x (URV-LRV), implemented in Siemens TIA Portal using NORM_X and SCALE_X function blocks.\n 4-20 mA is the standard because of the live zero (4 mA = 0%, enabling fault detection below 4 mA), noise immunity from using current instead of voltage, loop-powered simplicity (no separate power cable needed), and accuracy independent of cable length. Siemens S7 PLCs normalise the signal to a raw integer range of 0-27648.\n Real example: a tank level transmitter ranged 0-5 m outputs 4-20 mA to a Siemens S7-1500 AI module. The PLC scales the raw value (0-27648) into a level reading in metres, then uses this scaled value for pump start/stop control and high-high level alarm logic : exactly the kind of application every beginner should master before moving to more advanced PLC topics.\n PLC Analog Input \r\n 4-20 mA \r\n Siemens S7-1500 \r\n TIA Portal \r\n Analog Input Module \r\n PLC Scaling \r\n NORM_X SCALE_X \r\n Live Zero \r\n PLC Programming \r\n Process Control \r\n Pump Control Logic \r\n Industrial Automation"
+}

@@ -1,0 +1,78 @@
+{
+ "id": 18983,
+ "slug": "plc-interrupt-event-periodic-tasks",
+ "mode": "elementor",
+ "title": "PLC Interrupt Guide: 5 Essential Task Types for Smooth Logic",
+ "focus": "PLC interrupt",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is a PLC Interrupt?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "5 Essential Task Types",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Siemens Organisation Blocks",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How a PLC Interrupt Runs",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Rockwell Event and Periodic Tasks",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Good Interrupt Design Practices",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "CPU Load Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Task Load Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Rockwell Event Tasks White Paper",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "ControlLogix Tasks Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "PLC Interrupt FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "PLC\n PLC Interrupt Guide: 5 Essential Task Types for Smooth Logic\n Some signals cannot wait for the main scan to come around again, and some loops need an exact, repeatable time base. Interrupt driven tasks give both, as long as you keep them short and plan their priorities carefully.\n Event Tasks \r\n Periodic Tasks \r\n Cyclic OB \r\n Priorities \r\n A normal PLC program runs in a loop, but some logic must respond instantly or at a fixed rate. Interrupt tasks and organisation blocks make that possible without slowing the rest of the program.\n Hello everyone, today we are going to learn what a PLC interrupt is, how event and periodic tasks work in Siemens and Rockwell controllers, and how to calculate the CPU load they add.\r\n Quick Answer\n What Is a PLC Interrupt and How Does It Work?\n A PLC interrupt is a timer or signal that pauses the normal program, runs a separate block of logic immediately and then returns to where it stopped. Siemens uses organisation blocks, such as OB30 to OB38 cyclic and OB40 to OB47 hardware interrupts, while Rockwell uses periodic and event tasks.\n Example: a 10 ms periodic task runs five times during a 50 ms main scan. Keep interrupt code short, or the watchdog may fault the CPU.\n What Is a PLC Interrupt?\n A PLC interrupt is a signal or timer that pauses the normal program and runs a separate block of logic immediately, then returns to where it stopped. It lets critical code run faster or more regularly than the main PLC scan cycle allows.\n Siemens calls these blocks organisation blocks, or OBs, while Rockwell calls them tasks. The idea is the same in both families.\n Image credit: Contact and Coil \r\n In Studio 5000 each task has a type, a priority and a watchdog time. The image shows an event task set to run when a chosen trigger occurs.\n Advertisement\n 5 Essential Task Types\n Continuous\n Runs again and again in the background.\n Best for: general machine logic\n Main \n Periodic\n Runs at a fixed time interval.\n Best for: PID loops and filters\n Timed \n Event\n Runs when a trigger such as an input change occurs.\n Best for: fast registration marks\n Trigger \n Hardware Interrupt\n Siemens OB started by an input or counter.\n Best for: high speed counting\n Input \n Fault Handler\n Runs when an error is detected.\n Best for: safe recovery logic\n Error \n A fault routine is also a PLC interrupt of sorts, see PLC fault handling . The other types are the focus of this article.\n Siemens Organisation Blocks\n PLCblog explains that S7 CPUs support up to eight hardware interrupt OBs, numbered OB40 to OB47. Cyclic interrupt OBs run from OB30 to OB38, with default intervals from 5 s down to 10 ms.\n A higher priority PLC interrupt always pauses a lower priority one. OB1, the main cycle, has the lowest priority, so any interrupt can pause it.\n Block\n Purpose\n Typical Use\n OB1\n Main cyclic program\n Machine sequences\n OB30 to OB38\n Cyclic interrupt\n PID and sampling\n OB40 to OB47\n Hardware interrupt\n Fast inputs\n OB80 onwards\n Error handling\n Faults and diagnostics\n How a PLC Interrupt Runs\n Trigger Timer expires or input changes\n Suspend Current lower priority task pauses\n Execute Interrupt logic runs to completion\n Update Immediate I/O or tags are written\n Resume Paused task continues where it stopped\n AutomationPrimer gives a simple example of a 50 ms main scan with a 10 ms periodic task. The periodic task runs five times during each main scan, stretching that scan a little each time.\n If an interrupt runs too long, the watchdog may fault the CPU, as explained in PLC watchdog timer . Keep interrupt code short.\n Advertisement\n Rockwell Event and Periodic Tasks\n In ControlLogix and CompactLogix controllers, a periodic task runs at a set rate and priority. An event task runs on triggers such as module input changes, motion events or an EVENT instruction.\n Rockwell recommends limiting the number of tasks, since each PLC interrupt and task switch costs time. Newer platforms such as the ControlLogix 5590 handle more tasks but the rule still applies.\n Good Interrupt Design Practices\n 1\n Keep It Short\n Put only time critical logic inside the task.\n 2\n Set Priorities\n Faster tasks get higher priority.\n 3\n Avoid Overlaps\n Leave time for tasks to finish before the next trigger.\n 4\n Protect Shared Data\n Copy data once to avoid mid scan changes.\n 5\n Watch CPU Load\n Monitor task overlap and scan time statistics.\n Timers inside periodic tasks behave differently, see PLC timer instructions . Status bits for overlap counts are listed in PLC diagnostic status bits .\n CPU Load Formula\n Periodic load = \u03a3 (Execution time \u00f7 Period) \u00d7 100 \n Stretched scan = Continuous scan \u00f7 (1 minus Load) \nExample:\nTask A runs 2 ms every 10 ms, load 20 percent\nTask B runs 5 ms every 50 ms, load 10 percent\nTotal load 30 percent, continuous logic needs 40 ms\n Stretched scan = 40 \u00f7 0.7 \u2248 57.1 ms \r\n This is an average estimate that ignores task switching overhead. Check the real value in the controller diagnostics.\n Advertisement\n Task Load Calculator\n Periodic Task CPU Load\n Task A execution, ms \n Task A period, ms \n Task B execution, ms \n Task B period, ms \n Continuous logic time, ms \n =1){o.innerText='Load '+(l*100).toFixed(1)+' percent, the continuous task would never finish';}else{o.innerText='Periodic load '+(l*100).toFixed(1)+' percent, continuous scan stretches from '+s.toFixed(0)+' ms to '+(s/(1-l)).toFixed(1)+' ms';}}document.getElementById('pit-res').style.display='block';\">Calculate \r\n Result\n Periodic load 30.0 percent, continuous scan stretches from 40 ms to 57.1 ms\n Keep total PLC interrupt load well below 50 percent. Other ways to speed up programs are shared in how to increase PLC speed .\n Advantages\n Fast response to critical inputs.\n Exact timing for control loops.\n Less load than running everything often.\n Clear priority structure.\n Limitations\n Long interrupts stretch the main scan.\n Shared data can change mid logic.\n Harder to debug and trace.\n Too many tasks waste CPU time.\n PLC interrupt support should be part of controller selection, see how to select the right PLC .\n Rockwell Event Tasks White Paper\n PDF\n Using Event Tasks With Logix5000 Controllers\n Rockwell Automation white paper on triggers, priorities and timing\n ControlLogix Tasks Video\n Advertisement\n PLC Interrupt FAQ\n What is a PLC interrupt?\n It is a trigger that pauses the main program and runs a separate block of logic right away. The main program resumes when that block finishes.\n What is a periodic task?\n A periodic task runs at a fixed interval such as every 10 ms. It suits PID loops, filters and sampling that need steady timing.\n What is an event task?\n An event task runs only when a chosen trigger occurs, such as an input change. It gives fast response without running logic every scan.\n Which Siemens OBs are cyclic interrupts?\n PLCblog lists OB30 to OB38 as cyclic interrupt blocks. Their default intervals range from 5 s down to 10 ms, and each one can be changed.\n What happens if interrupts overlap?\n The controller counts an overlap and skips or delays the late execution. Frequent overlaps mean the task is too long or too frequent.\n Can interrupts cause a watchdog fault?\n Yes, long or frequent interrupts can stretch the main scan past its watchdog limit. Keep interrupt logic short and check scan statistics regularly.\n How many tasks should I use?\n Use as few as the application allows, usually one continuous and a few periodic tasks. Every extra task adds switching overhead and makes the program harder to follow.\n Related Articles\n How PLC Scan Cycle Works \n PLC Watchdog Timer Explained \n How to Increase PLC Speed \n PLC Diagnostic Status Bits \n PLC Programming Languages \n External References\n Using Event Tasks With Logix5000 Controllers, Rockwell Automation \n Organization Blocks in Siemens PLC, PLCblog \n Interrupt, Wikipedia \n What We Learn Today\n A PLC interrupt pauses the main scan to run urgent or timed logic.\n Periodic and event tasks each have priorities and watchdogs.\n Keep interrupt code short and total periodic load low.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

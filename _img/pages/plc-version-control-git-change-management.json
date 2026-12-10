@@ -1,0 +1,98 @@
+{
+ "id": 20048,
+ "slug": "plc-version-control-git-change-management",
+ "mode": "elementor",
+ "title": "PLC Version Control: 7 Smart Steps for Safe Code Changes",
+ "focus": "PLC version control",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is PLC Version Control?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why Plants Need a Version History for Controller Code",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Backups Versus Versions: Not the Same Thing",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Main Tools for PLC Version Control",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "7 Smart Steps to Set Up PLC Version Control",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How a Controlled Change Flows",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Storage Formula for PLC Version Control Archives",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Archive Storage Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: A Small Process Plant",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Commit Messages and Branches in PLC Version Control",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Common Mistakes With Controller Code History",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "PLC Version Control Audit Checklist",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "FactoryTalk AssetCentre Ordering Guide",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Automated PLC Backup Demonstration Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "PLC Version Control FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "PLC\n PLC Version Control: 7 Smart Steps for Safe Code Changes\n A night shift edit, a forgotten laptop copy and an old backup are all it takes to lose a working program and hours of production. A disciplined version history tells you exactly what changed, who changed it, why, and how to roll back safely.\n Git and L5X Export \r\n TIA Portal VCI \r\n FactoryTalk AssetCentre \r\n Management of Change \r\n Folders named final, final2 and really final are not a version history. Proper PLC version control records every edit with an author and a reason, compares it with the running controller and lets you restore a known good program in minutes.\n Hello everyone, today we are going to learn what PLC version control is, how Git, Siemens VCI and Rockwell AssetCentre handle program changes, and how to set up safe change management in a plant.\r\n Quick Answer\n What Is PLC Version Control?\n PLC version control is the practice of storing every saved revision of a controller program in a managed archive, with the author, date and reason for each change, so any two versions can be compared and an earlier one restored.\n Unlike a plain backup, a version records who changed what and why. Common tools are Git with XML or text export, Siemens TIA Portal Version Control Interface from V16, and Rockwell FactoryTalk AssetCentre with check out, check in and audit trail.\n What Is PLC Version Control?\n PLC version control is the practice of storing every saved revision of a controller program in a managed archive, together with the author, the date and a short reason for the change, so that any two versions can be compared and any earlier one restored. It applies to every programmable logic controller , HMI project and drive configuration that keeps a plant running.\n Without it, engineers keep copies on laptops, USB drives and shared folders with names like Line2_final_new. When a fault appears after a change made by online programming , nobody can say with confidence which program is running or what was edited last night.\n Advertisement \n Why Plants Need a Version History for Controller Code\n In a Control Engineering article, Matt Lee and Vaughn Varma of Copia Automation list eight common problems that Git based tools can address. They include losing code or using a backup that was too old, working off an outdated version and not knowing who changed what, when and why.\n 8 Common code problems listed by Copia \n 40% Onboarding cut cited from Forrester \n 85% Say Git helps write better code \n V16 TIA Portal release that added VCI \n The same article cites a Forrester report that Git cuts onboarding and training by 40 percent, and a survey in which 85 percent of respondents said Git helps them deploy better code. These figures come from general software teams, not plants.\n For maintenance teams in India, the practical gain is simpler. When a packing line stops at 2 a.m., the technician must know that the copy on the engineering station matches the controller, which is also the first question in any PLC fault recovery effort.\n Do You Know?\n A controller can run a program that exists nowhere else if someone edited it online and never saved the project. If that controller fails, the only true copy of the logic is lost with it.\n Backups Versus Versions: Not the Same Thing\n A backup is a snapshot that lets you recover after a hardware failure or a corrupted memory card. A version is a backup plus context: who saved it, which earlier version it came from, what changed and why.\n What a Plain Backup Gives You\n A copy you can download after a failure.\n Protection against lost memory cards.\n Simple to set up on a file server.\n Useful for disaster recovery drills.\n What It Does Not Give You\n No record of who changed what or why.\n No easy compare between two copies.\n Old copies get overwritten or mislabelled.\n No approval step before a download.\n Good PLC version control keeps both, with scheduled backups pulling the running program and the archive explaining how it evolved. This idea sits alongside wider cybersecurity standards for PLCs , which expect plants to know and protect their configured state.\n Main Tools for PLC Version Control\n Git With Text Export\n Programs exported as XML or structured text and committed to a Git repository.\n Best for: teams comfortable with software tools\n Free core \n Siemens TIA Portal VCI\n The Version Control Interface exports project elements to a workspace that Git can track.\n Best for: Siemens S7 1200 and S7 1500 projects\n Built in \n Rockwell FactoryTalk AssetCentre\n Central archive with check out, check in, audit trail and scheduled backups.\n Best for: large Rockwell plants, many vendors\n Enterprise \n Copia and Similar Platforms\n Git based service that renders ladder and other vendor formats for review.\n Best for: multi vendor teams wanting visual diffs\n Subscription \n DMC, a Siemens integrator, explains that Siemens released the Version Control Interface in TIA Portal V16. VCI imports and exports elements of a project as XML files in a workspace, which is just a folder on the PC that can sit inside a Git repository.\n Rockwell Automation describes FactoryTalk AssetCentre as a system that manages versions of programs, files and folders and controls who can access them. Its ordering guide also says it periodically queries Logix controllers for critical changes and reports any differences, which suits plants with many Allen Bradley PLCs .\n VCI only keeps the project and workspace in step, while Git commands do the commit. Studio 5000 projects can similarly be exported as L5X, which is XML text that Git can track, and platforms such as Copia render ladder rungs visually for review.\n Quick Tip\n Commit the exported text files and also the native project archive in the same commit. The text gives readable differences, while the archive is what you actually open and download in an emergency.\n 7 Smart Steps to Set Up PLC Version Control\n 1\n Build an Asset List\n Record every PLC, HMI, drive and robot with its firmware and software version.\n 2\n Choose the Tool\n Pick Git with exports, a vendor tool or a managed platform that fits your vendors.\n 3\n Define the Structure\n One repository or folder per line or area, with fixed naming rules.\n 4\n Set Commit Rules\n Every save needs an author, a ticket number and a one line reason.\n 5\n Link to MOC\n No download to a live controller without an approved change request.\n 6\n Automate Backup and Compare\n Schedule uploads from controllers and flag differences from the archive.\n 7\n Train and Test Restores\n Teach the team, audit monthly and restore a version in a drill.\n Step one is often the hardest, because many plants do not have a full list of their controllers. An OT asset inventory is the natural starting point, since it already lists device types, locations and firmware.\n Step four gives the most value later. A message such as fixed pump P101 restart delay, ticket 2318 tells the next engineer far more than updated logic.\n Step five ties the tool to your management of change process. The same discipline that governs OT patch management should govern logic changes, because both alter how the plant behaves.\n Do You Know?\n Rockwell lists disaster recovery add ons for Siemens TIA Portal, Schneider Control Expert and Mitsubishi GX Works as well as its own controllers. A single archive can therefore cover a mixed brand plant.\n How a Controlled Change Flows\n Request Operator or engineer raises a change request with the reason\n Approve Process, safety and maintenance leads review the risk\n Check Out Engineer takes the latest approved version from the archive\n Edit and Test Changes are made and tested offline or in simulation\n Commit New version saved with author, ticket and comment\n Download Approved version loaded to the controller in a planned window\n Verify Running program compared with the archive and the change closed\n The tested version is the one carried into a factory acceptance test , so the archive proves exactly what the client accepted.\n If the running program does not match the committed version after download, the change is not complete. Good PLC version control makes this final compare a routine step.\n Storage Formula for PLC Version Control Archives\n Vendor project files are binary, so many archives store a full copy for every version. Estimate the worst case before you size a PLC version control server.\n Storage (MB) = project size \u00d7 versions per month \u00d7 months kept \u00d7 number of controllers \n Storage (GB) = Storage (MB) \u00f7 1024 \nExample:\nProject size = 25 MB, 8 versions per month, 36 months, 40 controllers\nVersions = 8 \u00d7 36 \u00d7 40 = 11520\nStorage = 25 \u00d7 11520 = 288000 MB\n Storage = 288000 \u00f7 1024 = 281.25 GB \r\n Git and many archive tools compress files, so real use is usually lower. Treat the result as the ceiling for PLC version control storage.\n Archive Storage Calculator\n Worst Case Full Copy Archive Size\n Average project size, MB \n Versions saved per month per controller \n Months to keep \n Number of controllers \n Calculate \r\n Result\n Full copy storage 281.25 GB for 11520 archived versions\n Advertisement \n Second Worked Example: A Small Process Plant\n A small chemical unit in Gujarat has 12 controllers with project files of about 5 MB each. The team saves about 4 versions a month per controller and wants 5 years, or 60 months, of history.\n Versions = 4 \u00d7 60 \u00d7 12 = 2880, and storage = 5 \u00d7 2880 = 14400 MB, which is 14400 \u00f7 1024 = 14.06 GB. Even a modest server handles this, so storage is rarely the real barrier to good PLC version control.\n Commit Messages and Branches in PLC Version Control\n A commit is a saved version with a message. Branches let one engineer develop a new recipe feature while the main branch still holds the version that runs the plant, a pattern that suits modular code written in structured text .\n Main Branch\n Holds only versions approved for or running on the controller.\n Feature Branch\n Used for new logic until it is tested and approved.\n Tags\n Mark exact versions downloaded on a date, such as SAT accepted.\n Change Log\n Human readable list of changes for operators and auditors.\n Pull Request\n Peer review of logic before merging into main.\n Binary project files cannot be merged line by line, so most teams let only one person edit a given block at a time. Rockwell AssetCentre enforces this with check out and check in, and beginners can practise the workflow with free PLC programming software first.\n Quick Tip\n Tag the exact version you download during commissioning with the date and the word accepted. Months later, a single compare against that tag shows every change made since handover.\n Advertisement \n Common Mistakes With Controller Code History\n Myth: A nightly backup is the same as version control.\n Fact: A backup has no author, reason or easy comparison, so it cannot explain a change.\n Myth: Git cannot handle PLC projects.\n Fact: Exports such as L5X and TIA Portal VCI XML files work well in Git repositories.\n Myth: Version control is only for big plants.\n Fact: A plant with three controllers loses just as much production when the only good copy disappears.\n Myth: Online edits do not need records.\n Fact: Online edits are the changes most likely to be forgotten, so they need the strictest records.\n A common mistake is allowing remote downloads from vendor laptops that bypass the archive. Tight PLC remote access security closes that gap, because every connection then goes through a controlled engineering station.\n Another mistake is keeping the archive on the same server as the SCADA, so one failure removes both. Keep a second copy offsite, a principle explained in the Purdue model for ICS cybersecurity , where engineering data sits in a protected zone.\n PLC Version Control Audit Checklist\n Every controller appears in the asset list with firmware version.\n Each running program matches a committed version in the archive.\n Every commit has an author, a date, a ticket and a reason.\n Online edits are uploaded and committed the same day.\n Downloads happen only after an approved change request.\n Scheduled compare reports are reviewed by a named person.\n An offsite copy of the archive exists and is tested.\n A restore drill has been done in the last 12 months.\n Run this checklist every quarter and record the result, archiving PLC diagnostic status bits and fault logs with the program.\n FactoryTalk AssetCentre Ordering Guide\n PDF\n FactoryTalk AssetCentre Software Ordering Guide\n Rockwell Automation publication on version control, audit trail and disaster recovery\n Automated PLC Backup Demonstration Video\n PLC Version Control FAQ\n What is PLC version control?\n It is the managed storage of every saved revision of a controller program with its author, date and reason. Any two versions can then be compared, and any earlier one can be restored.\n It replaces scattered copies on laptops and USB drives with one trusted archive. The team always knows which version is running and what changed last.\n Is a nightly backup enough?\n A backup lets you recover after a hardware failure or a corrupted memory card, which is valuable on its own. It does not record who changed the logic, why they changed it or what exactly changed.\n Version control adds that history and makes comparison easy. Most plants need both, with scheduled backups feeding a properly managed archive.\n Can Git store Siemens and Rockwell projects?\n Yes, provided the project is exported to text first. Siemens TIA Portal V16 and later can export to XML through the Version Control Interface, and Studio 5000 can export L5X files.\n Git then tracks those files like any other source code. Keep the native project archive in the same commit so you can open it quickly.\n What does FactoryTalk AssetCentre do?\n It is a Rockwell Automation archive that manages versions of programs and files and controls who can access them. It keeps an audit trail of user actions in a central database.\n It can also schedule backups and query Logix controllers for changes. An optional add on brings an electronic signature workflow for check out and check in.\n How does version control support change management?\n The archive shows the approved version before a change and the new version after it. Reviewers in process, safety and maintenance can compare the two and confirm that only the requested logic was altered.\n Linking each commit to a change request number closes the loop. Auditors can then trace any edit back to its approval and its test record.\n How should online edits be handled?\n Upload the program from the controller as soon as the online edit is finished. Commit it the same day with a clear message and the related ticket number.\n Online edits are the most likely to be forgotten, so many sites run an automatic compare every night. Any difference is then reported to the engineer on duty.\n How much storage does an archive need?\n Multiply project size by versions per month, months kept and number of controllers. For 25 MB projects, 8 versions a month, 36 months and 40 controllers, the ceiling is about 281 gigabytes.\n Real use is usually lower because many tools compress files and store changes. Still plan for HMI and drive files in the total.\n Advertisement \n Related Articles\n PLC Online and Offline Programming \n OT Patch Management for ICS \n PLC Remote Access Security \n Cybersecurity Standards for PLCs \n OT Asset Inventory Guide \n External References\n FactoryTalk AssetCentre Software Ordering Guide, Rockwell Automation \n How to Simplify PLC Control Device Management With Git Version Control and Auto Backup, Control Engineering \n Version Control, Wikipedia \n What We Learn Today\n PLC version control stores every program revision with author, date and reason, so engineers can compare versions, trace edits and restore a known good program quickly.\n Siemens added the Version Control Interface in TIA Portal V16, and Studio 5000 exports L5X files, so both can be tracked in an ordinary Git repository.\n Link every commit to an approved change requ"
+}

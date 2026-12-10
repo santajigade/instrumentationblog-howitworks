@@ -1,0 +1,98 @@
+{
+ "id": 19123,
+ "slug": "solar-pv-system-sizing-calculation",
+ "mode": "elementor",
+ "title": "Solar PV System Sizing: 7 Proven Steps for Perfect Results",
+ "focus": "solar PV system sizing",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is Solar PV System Sizing?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Peak Sun Hours Across Indian Regions",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "7 Proven Solar PV System Sizing Steps",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Derating Factors That Shrink Your Output",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Solar PV System Sizing Formulas",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Solar Array and Battery Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Battery Sizing for Off Grid Homes",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Inverter and Charge Controller Sizing",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "On Grid vs Off Grid vs Hybrid",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "String Sizing at Low Temperature",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Protection, Earthing and Installation",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Common Mistakes and Troubleshooting",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Solar Plant Guidelines PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Off Grid Sizing Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Solar PV System Sizing FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Electrical Design & Calculations\n Solar PV System Sizing: 7 Proven Steps for Perfect Results\n A rooftop array that is too small leaves you buying grid power, while an oversized one wastes money and roof space. A few honest numbers about your load, your sunshine and your losses give a design that works every day.\n Daily kWh Load \r\n Peak Sun Hours \r\n Derating Factor \r\n Battery Ah \r\n String Voltage \r\n Every good solar design starts with the energy you actually use and the sunshine your site actually receives. From those two numbers, derating factors turn a rough guess into a reliable array, battery and inverter size.\n Hello everyone, today we are going to learn solar PV system sizing step by step, from the daily load and peak sun hours to derating, battery Ah, inverter rating and string voltage checks for Indian sites.\r\n Quick Answer\n How to Calculate Solar PV System Size?\n Solar PV system sizing starts from daily load in kWh and peak sun hours (PSH), then applies a derating factor: Array kWp = Daily kWh \u00f7 (PSH \u00d7 Derating) .\n Example: a 10 kWh per day load with 5 PSH and 0.75 derating needs 10 \u00f7 3.75 = 2.67 kWp, or five 540 Wp panels. Battery Ah = 10 \u00d7 1000 \u00f7 (48 V \u00d7 0.8) \u2248 260 Ah at 48 V for one day of autonomy.\n What Is Solar PV System Sizing?\n Solar PV system sizing is the process of calculating how many kilowatt peak of panels, how much battery storage and what inverter rating a site needs to meet its daily energy demand. It begins with a load list in kWh per day, as shown in electrical energy consumption calculation .\n Image credit: FIRGELLI . Diagram courtesy of FIRGELLI, shown here for educational reference. \r\n The inverter converts DC from panels or batteries into AC for the loads, as explained in power inverter working principle . Its efficiency and rating enter the calculation just like panel losses.\n Advertisement \n Peak Sun Hours Across Indian Regions\n Peak sun hours, or PSH, is the daily solar energy on a panel expressed as hours at 1000 W per square metre. A site receiving 5 kWh per square metre per day therefore has 5 peak sun hours.\n MNRE states that most parts of India receive about 4 to 7 kWh per square metre per day, with about 300 sunny days a year. That is excellent for solar, but the number varies strongly by region and season.\n Region\n Typical Annual PSH\n Design Note\n Rajasthan, Gujarat, Ladakh\n 5.5 to 6.5\n High yield, plan for dust and heat\n Maharashtra, Karnataka, Telangana\n 5.0 to 5.8\n Monsoon months drop to about 3.5\n Delhi, UP, Punjab plains\n 4.8 to 5.5\n Winter fog and smog lower output\n Kerala, coastal Tamil Nadu\n 4.5 to 5.3\n Long monsoon, salt corrosion\n Northeast, West Bengal\n 4.0 to 4.8\n Cloud cover, size with margin\n These are typical ranges, so use NASA POWER or PVGIS site data. For off grid solar PV system sizing, always use the worst month, not the annual average.\n Do You Know?\n A 1 kWp rooftop array in most of India produces roughly 4 to 4.5 kWh per day on average. That is why the Delhi solar guidelines cap incentive generation at 1500 kWh per kWp per year.\n 7 Proven Solar PV System Sizing Steps\n 1\n List the Loads\n Write each appliance with watts and hours to get kWh per day.\n 2\n Find Peak Sun Hours\n Take PSH for the site, worst month for off grid.\n 3\n Apply Derating\n Multiply losses for heat, dust, inverter and cables.\n 4\n Size the Array\n Array kWp = energy \u00f7 (PSH \u00d7 derating).\n 5\n Size the Battery\n Ah = kWh \u00d7 autonomy \u00f7 (V \u00d7 DoD).\n 6\n Size the Inverter\n Cover peak and surge load, check the DC to AC ratio.\n 7\n Check the Strings\n Voc at minimum temperature must stay below inverter limit.\n Step one decides everything else, so measure rather than guess. A month of electricity bills gives the real average, and a clamp meter or energy meter confirms individual loads, as in generator sizing for industrial load .\n Quick Tip\n Reduce the load before you size anything, because every kWh saved per day removes about 250 Wp of panels and a large slice of battery. Swap old fans, tube lights and refrigerators for efficient BEE star rated models first.\n Derating Factors That Shrink Your Output\n Firgelli notes that module power falls by about 0.4 to 0.5 percent for every degree Celsius above 25 \u00b0C. On an Indian roof in April, cell temperature easily reaches 60 \u00b0C or more, so heat alone can cost 15 percent.\n Temperature\n Cell heating above 25 \u00b0C cuts voltage and power.\n Best for: hot roofs and deserts\n 0.85 to 0.90 \n Dust and Soiling\n Dust, bird droppings and pollen block light.\n Best for: dry and dusty regions\n 0.93 to 0.97 \n Inverter\n Conversion loss in the inverter or charge controller.\n Best for: every system\n 0.94 to 0.97 \n Cabling\n Resistive loss in DC and AC cables.\n Best for: long roof runs\n 0.97 to 0.99 \n Firgelli also reports that soiling can reduce output by 3 to 8 percent, and that quality inverters reach 93 to 96 percent efficiency at optimal loading. Cable loss is kept small by following voltage drop calculation limits of about 1.5 to 2 percent on the DC side.\n Multiplying typical values such as 0.88 \u00d7 0.95 \u00d7 0.96 \u00d7 0.97 \u00d7 0.98 gives about 0.76. Most solar PV system sizing work therefore uses an overall derating factor between 0.75 and 0.80. Plug your own figures into this free calculator to check the result.\n Solar PV System Sizing Formulas\n Array kWp = Daily energy kWh \u00f7 (PSH \u00d7 Derating factor) \n Number of panels = Array Wp \u00f7 Panel Wp, rounded up \n Battery Ah = kWh \u00d7 Autonomy days \u00d7 1000 \u00f7 (Battery V \u00d7 DoD) \nExample, off grid home in Pune:\nDaily load 10 kWh, PSH 5, derating 0.75\nArray = 10 \u00f7 (5 \u00d7 0.75) = 2.67 kWp\nPanels = 2667 \u00f7 540 = 4.94, so 5 panels of 540 Wp\nBattery = 10 \u00d7 1 \u00d7 1000 \u00f7 (48 \u00d7 0.8) = 260.4 Ah\n Result: 2.67 kWp array, 5 panels, 260 Ah battery at 48 V \r\n For battery backup on a shorter scale, the same energy logic appears in battery backup time calculation . A UPS or inverter must also be rated in kVA, as shown in UPS capacity kVA calculation .\n Advertisement \n Solar Array and Battery Calculator\n Array kWp, Panel Count and Battery Ah\n Daily energy use, kWh \n Peak sun hours, h \n Overall derating factor \n Panel rating, Wp \n Battery bank voltage, V \n Days of autonomy \n Depth of discharge, % \n 1||w 100){o.innerText='Please enter valid positive values, derating between 0 and 1 and DoD up to 100';}else{var k=e/(h*d),n=Math.ceil(k*1000/w),ah=e*1000*a/(v*dd/100);o.innerText='Array '+k.toFixed(2)+' kWp, '+n+' panels of '+w+' Wp, battery '+ah.toFixed(0)+' Ah at '+v+' V';}document.getElementById('spv-res').style.display='block';\">Calculate \r\n Result\n Array 2.67 kWp, 5 panels of 540 Wp, battery 260 Ah at 48 V\n Battery Sizing for Off Grid Homes\n Depth of discharge, or DoD, is how much of the rated capacity you allow the battery to use each day. Firgelli points out that flooded lead acid batteries rated for 1200 cycles at 50 percent DoD may give only about 400 cycles at 80 percent DoD.\n That is why lead acid banks are usually sized at 50 percent DoD, while lithium iron phosphate banks are commonly used at 80 to 90 percent. The same 10 kWh load therefore needs a much larger lead acid bank in Ah.\n 4 to 7 kWh per square metre per day in India, MNRE \n 0.75 Typical overall derating factor \n 50 % Lead acid design DoD \n 10 to 12 m\u00b2 Roof area per kWp, Delhi guidelines \n Autonomy of one to two days suits most Indian homes with a grid backup, while remote telecom or instrument sites may need three to five days. Understand the ageing mechanisms in causes of battery failure before you trim the margin.\n Do You Know?\n Doubling the battery voltage from 24 V to 48 V halves the current for the same power. Resistive cable loss depends on current squared, so that loss drops to one quarter.\n Inverter and Charge Controller Sizing\n An off grid inverter must supply the largest simultaneous load continuously, with about 25 percent margin. Motors such as pumps and refrigerator compressors draw three to six times their running current at start, so check the surge rating as well.\n On grid inverters are sized against the array instead, and many designs use a DC to AC ratio of 1.1 to 1.3 because panels rarely reach full rating. Battery side current and cable selection follow cable size for load current .\n A PWM charge controller needs panel voltage matched to the battery, while an MPPT controller uses a DC converter to track the best operating point. The converter stage is similar to the one in boost converter working principle .\n On Grid vs Off Grid vs Hybrid\n Feature\n On Grid\n Off Grid\n Hybrid\n Battery\n None\n Essential\n Partial backup\n Works in power cut\n No, shuts down for safety\n Yes\n Yes, for backed loads\n Sizing basis\n Annual kWh and roof area\n Worst month kWh and autonomy\n Critical load kWh plus bill saving\n On grid systems use net metering, where the utility meter records both import and export and bills only the difference. Rules for capacity limits and settlement periods are set by each State Electricity Regulatory Commission.\n MNRE runs the grid connected rooftop programme, and residential users can apply for central financial assistance under PM Surya Ghar Muft Bijli Yojana through the national rooftop portal. Check the current subsidy slabs on the portal, since they are revised from time to time.\n Quick Tip\n For an on grid rooftop, size the array to your yearly consumption and not above your sanctioned load limit. Exported surplus is often credited at a low rate, so a bigger array does not always pay back.\n Advertisement \n String Sizing at Low Temperature\n Panel open circuit voltage rises as temperature falls, so the coldest morning gives the highest string voltage. A typical 540 Wp module has Voc near 49.5 V and a temperature coefficient of about 0.27 percent per \u00b0C, with voltage increasing as the cell cools.\n Voc max = Voc STC \u00d7 (1 + coefficient \u00d7 (25 minus Tmin)) \nExample: Voc 49.5 V, coefficient 0.0027 per \u00b0C, Tmin 5 \u00b0C\nVoc max = 49.5 \u00d7 (1 + 0.0027 \u00d7 20) = 52.17 V\nInverter maximum DC input 1000 V\n Maximum modules per string = 1000 \u00f7 52.17 = 19.2, so 19 \r\n Also check the minimum string voltage at the hottest cell temperature against the lowest MPPT voltage. If the string falls below that window on a hot afternoon, the inverter loses tracking and output collapses.\n Protection, Earthing and Installation\n Every array needs DC isolators, string fuses where three or more strings run in parallel, and surge protection on both DC and AC sides. The device types are compared in surge protector types and MCB vs MCCB vs ELCB vs RCCB .\n Module frames and mounting structures must be bonded to a proper earth pit with low resistance. Verify it using earthing resistance calculation , and add a lightning arrester on exposed rooftops.\n Load list signed off in kWh per day with day and night split.\n Inverter surge rating checked against motor loads.\n Cold weather Voc per string below inverter maximum.\n DC SPD, isolator and string fuses installed and labelled.\n Myth: More panels always fix a weak system.\n Fact: If the battery or inverter is undersized, extra panels only waste energy on sunny days.\n Myth: Panels give their full rated watts all day.\n Fact: Rated power applies only at 1000 W per square metre and 25 \u00b0C, so real output is lower.\n Myth: Solar works fine without cleaning in India.\n Fact: Dust can cut output by several percent, so regular washing pays back quickly.\n Common Mistakes and Troubleshooting\n Low Generation\n Check shading, soiling and string voltage, then compare with expected kWh per kWp.\n Battery Never Full\n Array too small for the load, or controller set to the wrong absorption voltage.\n Inverter Trips at Start\n Motor surge exceeds inverter peak rating, so upgrade or add a soft starter.\n Benefits of Careful Solar PV System Sizing\n Meets load in the worst month.\n Avoids wasted panels and batteries.\n Longer battery life at correct DoD.\n Safe string voltage on cold days.\n Limitations\n Depends on accurate load data.\n PSH varies year to year.\n Needs local temperature records.\n Tariff and subsidy rules keep changing.\n Solar Plant Guidelines PDF\n PDF\n Guidelines for Installing Solar Photovoltaic Power Plant\n Department of Power, Government of NCT of Delhi\n The Delhi guidelines state that a minimum vacant roof area of about 10 to 12 square metres is needed for each kWp. Use that figure to check early whether the roof can hold the array you calculated.\n Off Grid Sizing Video\n Solar PV System Sizing FAQ\n What is solar PV system sizing?\n It is the calculation of array kWp, battery capacity and inverter rating from the measured daily energy demand of a building. The result depends on the site sunshine, the season chosen for design and the total system losses.\n A correct size meets the load in the design month without wasting money on idle panels. It also keeps battery depth of discharge and string voltage inside safe limits.\n How many peak sun hours should I use in India?\n Most Indian sites fall between about 4.5 and 6 peak sun hours on an annual average basis. Western desert regions such as Rajasthan are highest, while the cloudy northeast is lower.\n For off grid systems, use the worst month value, which often falls in the monsoon. Local data from PVGIS or NASA POWER is always better than a single national average figure.\n What derating factor is typical?\n An overall factor of 0.75 to 0.80 is common for rooftop systems in India. It combines temperature, dust, inverter, cable and module mismatch losses into one simple multiplier.\n Hot and dusty sites with poor cleaning should use the lower end of this range. Well ventilated, regularly washed arrays on cooler sites can justify the higher end.\n How do I calculate battery Ah?\n Multiply daily kWh by the days of autonomy and by 1000 to get watt hours of storage. Divide that figure by battery voltage times the allowed depth of discharge as a fraction.\n For 10 kWh, one day, 48 V and 80 percent DoD, the result is about 260 Ah. A lead acid bank limited to 50 percent DoD would need roughly 417 Ah instead.\n How big should the inverter be?\n An off grid inverter should carry the largest simultaneous load with about 25 percent spare margin. It must also handle the starting surge of pumps, compressors and other motor loads without tripping.\n On grid inverters are matched to the array rating rather than to the load. A DC to AC ratio of about 1.1 to 1.3 is widely used for Indian rooftops.\n Why check string voltage at low temperature?\n Open circuit voltage of a panel rises as the cells get colder. The coldest clear morning of the year therefore produces the highest string voltage on the inverter input.\n If that value exceeds the inverter maximum, the inverter can be damaged or will refuse to start. Always use the local record low temperature, not the 25 \u00b0C datasheet value.\n Is net metering available for homes in India?\n Yes, net metering for rooftop solar is offered under state electricity regulations across India. A bidirectional meter records import and export, and you pay only for the net energy used.\n Capacity limits, banking periods and settlement rules differ from state to state. Check with your DISCOM and the national rooftop portal before finalising the solar PV system sizing.\n Advertisement \n Related Articles\n Electrical Energy Consumption Calculation \n Calculate Battery Backup Time \n Power Inverter Working Principle \n Cable Size for Load Current \n Surge Protector Types and Working \n External References\n Guidelines for Installing Solar Photovoltaic Power Plant, Government of NCT of Delhi \n Solar PV System Sizing Interactive Calculator, FIRGELLI \n Photovoltaic System, Wikipedia \n What We Learn Today\n Solar PV system sizing starts with a measured daily kWh load and the peak sun hours of the site, using the worst month for off grid designs.\n Array kWp equals daily energy divided by peak sun hours times a derating factor of about 0.75, then panels are rounded up.\n Battery Ah depends on autonomy, voltage and depth of discharge, while strings must be checked for Voc at the coldest temperature.\n Advertisement \n I hope you like above blog. There is n"
+}

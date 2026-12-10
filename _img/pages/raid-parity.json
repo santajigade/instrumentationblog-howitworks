@@ -1,0 +1,48 @@
+{
+ "id": 17864,
+ "slug": "raid-parity",
+ "mode": "elementor",
+ "title": "RAID Parity: 3 Levels Every Historian Server Uses",
+ "focus": "RAID Parity",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "How the Parity Value Actually Gets Calculated",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "3 RAID Levels That Use Parity",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Minimum Drives and Usable Capacity",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why RAID 6 Overtook RAID 5 on Large Drives",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where This Matters on a DCS or SCADA Historian",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Watch: What Is RAID Parity",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "RAID Parity Questions Engineers Ask",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 1,
+ "text": "Instrumentation\n RAID Parity: 3 Levels Every Historian Server Uses\n A single failed hard drive in a plant historian server should never mean lost trend data, and RAID parity is the quiet math that makes that promise true.\n Understanding how that math actually works helps an engineer pick the right RAID level instead of just trusting a default setting.\n RAID Parity \r\n RAID 5 \r\n RAID 6 \r\n Historian Server \r\n RAID Parity stores an extra calculated value alongside real data so that a failed drive can be reconstructed from the drives that survive, without needing a full backup restore.\n Hello everyone, today we are going to walk through how parity actually gets calculated, which RAID levels rely on it, and why RAID 6 has become the safer default as drives keep growing larger.\n We will also cover a worked example, real capacity numbers, and where this matters for a DCS or SCADA historian server in a plant control room.\r\n Advertisement \n Quick Answer\n What Is RAID Parity and How Does It Work?\n RAID parity is an extra value calculated with XOR across the data drives so a failed drive can be rebuilt from the surviving drives. Example: 1 XOR 1 XOR 0 = parity 0.\n RAID level\n Minimum drives\n Survives\n RAID 4\n 3\n 1 failure, dedicated parity disk\n RAID 5\n 3\n 1 failure, distributed parity\n RAID 6\n 4\n 2 simultaneous failures\n Four 2 TB drives give 6 TB usable in RAID 5 and 4 TB in RAID 6.\n How the Parity Value Actually Gets Calculated\n Most RAID parity relies on a simple logic operation called XOR, applied across the corresponding bits of every data drive in the array.\nDisk 1 bit: 1\nDisk 2 bit: 1\nDisk 3 bit: 0\nParity bit: 1 XOR 1 XOR 0 = 0\nIf Disk 2 fails, its bit is recovered as:\nDisk 1 bit XOR Disk 3 bit XOR Parity bit = 1 XOR 0 XOR 0 = 1\r\n That same operation repeats across every bit in every stripe, which is why rebuilding a failed drive means reading the entire surviving array from end to end.\n 3 RAID Levels That Use Parity\n 1\n RAID 4\n A single dedicated parity disk holds every parity block, which makes that one disk a write bottleneck over time.\n 2\n RAID 5\n Single parity spread across every disk in the array, tolerating exactly one drive failure at a time.\n 3\n RAID 6\n Double parity using two independent calculations, tolerating two simultaneous drive failures instead of one.\n Advertisement \n Minimum Drives and Usable Capacity\n RAID Level\n Minimum Drives\n Fault Tolerance\n RAID 4\n 3\n 1 drive failure\n RAID 5\n 3\n 1 drive failure\n RAID 6\n 4\n 2 simultaneous drive failures\n 4 x 2TB in RAID 5\n 6TB usable, 1 drive spent on parity\n 4 x 2TB in RAID 6\n 4TB usable, 2 drives spent on parity\n 8 x 4TB in RAID 5\n 28TB usable out of 32TB raw\n 8 x 4TB in RAID 6\n 24TB usable out of 32TB raw\n Why RAID 6 Overtook RAID 5 on Large Drives\n RAID 5\n Loses only one drive's capacity to parity, but a second failure during a long rebuild wipes out the whole array with no recovery left.\n RAID 6\n Spends a second drive on parity, but survives a failure that happens during the rebuild itself, a real risk on today's larger drives.\n Did You Know\n Rebuilding a failed RAID 5 drive means reading every remaining disk in full. On modern drives of 8TB and larger, the odds of hitting a single unreadable sector somewhere in that read climb high enough that some estimates put the failure chance above fifty percent, which is exactly why RAID 6 became the safer default.\n Advertisement \n Where This Matters on a DCS or SCADA Historian\n 1\n RAID protects against a single hardware failure, but it is never a substitute for a real independent backup.\n 2\n A historian logging continuously benefits from a controller with battery backed cache, protecting writes during a power loss.\n 3\n Larger arrays with modern high capacity drives lean toward RAID 6 rather than plain RAID 5 for that extra safety margin.\n 4\n RAID 10 is often preferred where write speed matters most, at the cost of losing half the raw capacity to mirroring.\n Tip\n If a power interruption happens mid write, data and its parity value can fall out of sync, an issue known as the write hole. A dedicated hardware RAID controller with a battery backed cache protects against exactly this scenario, which matters in a plant where a clean shutdown is never guaranteed.\n Watch: What Is RAID Parity\n RAID Parity Questions Engineers Ask\n How is a parity bit actually calculated?\n Through an XOR operation across corresponding bits on every data drive, producing a value that can rebuild any single missing bit.\n How many drives can RAID 5 lose before data is gone?\n Only one at a time, since a second failure before the rebuild finishes leaves no parity left to reconstruct anything.\n Why does RAID 6 need a minimum of four drives?\n Two full drives worth of capacity go to its dual parity calculation, leaving at least two drives for actual data.\n Is RAID a replacement for backups on a historian server?\n No, RAID only protects against a hardware failure, so a separate independent backup is still required for real recovery.\n Why do rebuilds take so long on large arrays?\n Every surviving disk must be read in full to reconstruct the failed one, and that read grows with drive size.\n You May Also Like\n DCS Historian Explained, Data Storage\n A closer look at how a plant historian actually stores its trend data, the layer sitting directly on top of the RAID array covered here.\n Read Full Article \u2192 \r\n Related Articles on This Site\n DCS Historian Explained, Data Storage \n What Is a Process Historian \n SCADA Historian Integration, OSIsoft PI and AVEVA Architecture \n SCADA Redundancy Architecture \n DCS Controller Redundancy Types \n External References\n RAID Level Selection for Industrial SCADA Historian Servers \n RAID 5 vs RAID 6 \n Advertisement \n What We Learn Today\n RAID Parity uses an XOR calculation across every data drive so a single failed drive can be rebuilt without a backup.\n RAID 5 spends one drive on parity while RAID 6 spends two, buying survival through a second failure during rebuild.\n RAID always needs a real backup behind it, since it only protects against hardware failure, not deletion or corruption.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

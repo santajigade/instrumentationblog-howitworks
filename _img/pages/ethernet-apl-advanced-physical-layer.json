@@ -1,0 +1,73 @@
+{
+ "id": 19039,
+ "slug": "ethernet-apl-advanced-physical-layer",
+ "mode": "elementor",
+ "title": "Ethernet APL Guide: 5 Powerful Benefits for Better Plants",
+ "focus": "Ethernet APL",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is Ethernet APL?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How the Trunk and Spur Layout Works",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Intrinsic Safety with 2 WISE",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "5 Powerful Benefits of Ethernet APL",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Transfer Time Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Data Transfer Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Ethernet APL Pros and Cons",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "APL Project Technology PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Endress+Hauser Introduction Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Ethernet APL FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Communication\n Ethernet APL Guide: 5 Powerful Benefits for Better Plants\n Field instruments have long talked through slow fieldbus links or a 4 to 20 mA signal with a little HART on top. A new two wire physical layer now carries full Ethernet, power and intrinsic safety all the way to the transmitter.\n 10BASE T1L \r\n 2 WISE \r\n Trunk and Spur \r\n PROFINET over APL \r\n Process plants need long cables, loop power and hazardous area protection, which ordinary Ethernet cannot provide. The Advanced Physical Layer solves all three on a single twisted pair.\n Hello everyone, today we are going to learn what Ethernet APL is, how its trunk and spur topology works, how it achieves intrinsic safety and how much faster it is than fieldbus and HART.\r\n Quick Answer\n What Is Ethernet APL and How Does It Work?\n Ethernet APL, the Advanced Physical Layer, is a two wire Ethernet standard based on IEEE 802.3cg (10BASE T1L) that carries data and power to field instruments over long distances, including hazardous areas using the 2 WISE intrinsic safety concept.\n It runs at 10 Mbit/s, over 300 times faster than FOUNDATION fieldbus H1 at 31.25 kbit/s. A trunk reaches up to 1000 m and each spur up to 200 m on one twisted pair, carrying PROFINET, EtherNet/IP, HART IP or OPC UA.\n What Is Ethernet APL?\n Ethernet APL, the Ethernet Advanced Physical Layer, is a two wire Ethernet standard that carries data and power to field instruments over long distances, including hazardous areas. It lets transmitters and valves join the same IP network as controllers, instead of using FOUNDATION fieldbus or analog signals.\n It is based on IEEE 802.3cg, known as 10BASE T1L, with extra rules for process plants. The protocols above it can be PROFINET, EtherNet/IP, HART IP or OPC UA.\n Image credit: Control Global \r\n Control Global reports a speed of 10 Mbit/s, over 300 times faster than FOUNDATION fieldbus H1 at 31.25 kbit/s. It also notes backing from 12 automation companies plus several standards bodies.\n Compared with the 4 to 20 mA signal , one cable now carries many variables and diagnostics at once.\n Advertisement\n How the Trunk and Spur Layout Works\n Control System Controller on standard industrial Ethernet\n Power Switch Feeds power and data onto the trunk\n Trunk Cable Up to 1000 m on one twisted pair\n Field Switch Splits the trunk into intrinsically safe spurs\n Spur to Device Up to 200 m to each transmitter or valve\n Control Global gives the trunk limit as 1000 m and each spur as up to 200 m, all on a single pair. Pepperl+Fuchs states the trunk can carry up to 92 W to power field switches and devices.\n Standard office Ethernet stops at 100 m per segment, as explained in Ethernet cable length and types . The long reach is a major reason plants choose this technology.\n Intrinsic Safety with 2 WISE\n 2 WISE, the two wire intrinsically safe Ethernet concept, defines simple rules for connecting devices in hazardous zones. Engineers compare port and device parameters instead of doing a full loop calculation, much like the approach in intrinsically safe instruments .\n Trunks usually run with increased safety protection into Zone 1, while spurs are intrinsically safe and can reach Zone 0. Area rules are covered in hazardous area classification .\n Item\n Ethernet APL\n FOUNDATION Fieldbus H1\n HART\n Data rate\n 10 Mbit/s\n 31.25 kbit/s\n 1.2 kbit/s\n Trunk length\n Up to 1000 m\n Up to 1900 m\n Loop based\n Protocols\n PROFINET, EtherNet/IP, OPC UA\n FF only\n HART only\n IP addressing\n Yes\n No\n Only with HART IP\n 5 Powerful Benefits of Ethernet APL\n Higher Speed\n 10 Mbit/s moves diagnostics and configuration fast.\n One Network\n Same IP network from cloud to field device.\n Loop Power\n Devices powered over the same two wires.\n Hazardous Areas\n Intrinsic safety to Zone 0 with 2 WISE.\n Reuse Cable\n Existing fieldbus cable can often be reused.\n Because devices speak PROFINET or EtherNet/IP directly, no gateway is needed. Asset tools reach every instrument over the network.\n Higher layers such as OPC UA can read rich device data for maintenance and analytics.\n Advertisement\n Transfer Time Formula\n Transfer time = Data size in bits \u00f7 Data rate \n Bits = kB \u00d7 8000 \nExample, 100 kB of device configuration:\n800000 bits \u00f7 10000000 bit/s = 0.080 s with Ethernet APL\n800000 \u00f7 31250 = 25.6 s with H1\n 800000 \u00f7 1200 = 666.7 s with HART \r\n Real links add protocol overhead, so treat these as best case figures. The ratio between them stays about the same.\n Data Transfer Calculator\n APL vs H1 vs HART Transfer Time\n Data size, kB \n Calculate \r\n Result\n APL 0.080 s, H1 25.6 s, HART 666.7 s\n Uploading a full device configuration or a valve signature shows the difference most clearly. Faster uploads save time in commissioning.\n Advertisement\n Ethernet APL Pros and Cons\n Advantages\n Full Ethernet speed at field level.\n Long trunk and spur distances.\n Intrinsic safety built into the design.\n Direct IP access to every device.\n Limitations\n New devices and switches needed.\n Engineers need Ethernet skills.\n Cyber security reaches the field.\n Device range still growing.\n Migration can be gradual, with existing HART loops kept alongside new Ethernet APL devices. Integration choices are discussed in DCS fieldbus integration .\n APL Project Technology PDF\n PDF\n Technology for Ethernet to the Field of Process Plants\n APL Project white paper\n Endress+Hauser Introduction Video\n Advertisement\n Ethernet APL FAQ\n What is Ethernet APL?\n It is a two wire Ethernet physical layer for process instruments based on 10BASE T1L. It carries data and power over long cables and into hazardous areas.\n How fast is it?\n It runs at 10 Mbit/s on a single twisted pair. Control Global notes this is over 300 times faster than FOUNDATION fieldbus H1.\n How long can the cables be?\n The trunk can reach up to 1000 m and each spur up to 200 m. Both use one shielded twisted pair cable.\n What is 2 WISE?\n It is the two wire intrinsically safe Ethernet concept for hazardous areas. It lets engineers check safety by comparing simple port and device parameters.\n Which protocols run on it?\n PROFINET, EtherNet/IP, HART IP and OPC UA can all run over it. The physical layer is independent of the application protocol used.\n Can old fieldbus cable be reused?\n Existing FOUNDATION fieldbus or PROFIBUS PA cable can often be reused. The cable must still meet the required cable type, shielding and length limits for the segment.\n Does it replace 4 to 20 mA?\n It will replace many analog loops in new plants over time. Most existing sites will run both technologies side by side for years.\n Related Articles\n FOUNDATION Fieldbus Explained \n PROFINET Communication Guide \n How HART Protocol Works \n OPC UA Explained \n Hazardous Area Classification \n External References\n Technology for Ethernet to the Field of Process Plants, APL Project \n Advanced Physical Layer Standard, Control Global \n Ethernet over Twisted Pair, Wikipedia \n What We Learn Today\n Ethernet APL brings 10 Mbit/s Ethernet to field devices on two wires.\n Trunks reach 1000 m and spurs 200 m with loop power.\n 2 WISE rules make intrinsic safety simple in hazardous areas.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

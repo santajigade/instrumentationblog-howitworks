@@ -1,0 +1,73 @@
+{
+ "id": 19099,
+ "slug": "safety-requirements-specification-iec-61511",
+ "mode": "elementor",
+ "title": "Safety Requirements Specification: 9 Vital Items Done Right",
+ "focus": "safety requirements specification",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is a Safety Requirements Specification?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where the SRS Fits",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Two Kinds of Requirements",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "9 Vital SRS Contents",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Good and Bad Specification Habits",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Process Safety Time Check",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Response Time Checker",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "ABB SRS Factsheet PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Writing the Specification Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Safety Requirements Specification FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Safety Systems\n Safety Requirements Specification: 9 Vital Items Done Right\n Many safety system failures trace back not to broken hardware but to a document that asked for the wrong thing. A clear, complete specification tells designers exactly what each protective function must do and how well.\n IEC 61511 \r\n SIF Requirements \r\n Process Safety Time \r\n Bypass and Reset \r\n Between hazard analysis and detailed design sits one document that shapes every safety function in a plant. This guide explains what it must contain and how to check response time against process safety time.\n Hello everyone, today we are going to learn what a safety requirements specification is, what IEC 61511 expects it to contain and how to check a safety function response time.\r\n Quick Answer\n What Is a Safety Requirements Specification in IEC 61511?\n A safety requirements specification, or SRS, is the IEC 61511 document that defines what each safety instrumented function must do and how reliably. It is written after hazard and risk assessment and before design.\n It covers safe state, trip points, response time, bypass rules, reset method, proof testing, spurious trip limits, manual shutdown and environment. A common check is sensor + logic + valve time \u2264 50 percent of process safety time , for example 7.5 s against a 20 s process safety time.\n What Is a Safety Requirements Specification?\n A safety requirements specification, or SRS, is the IEC 61511 document that defines, for every safety instrumented function, what it must do and how reliably it must do it. It is written after hazard and risk assessment and before design in the SIS safety lifecycle .\n Think of it as the contract between the process safety team and the instrument engineers. If a requirement is missing here, it will usually be missing in the finished system.\n Image credit: exida \r\n exida highlights a UK HSE study from 2003 which found that 44 percent of control system accident causes were specification issues. No other lifecycle phase contributed more.\n Advertisement\n Where the SRS Fits\n HAZOP Hazards and causes identified\n SIL Assessment LOPA or risk graph sets targets\n SRS Functional and integrity requirements\n Design Hardware, software and voting\n Validation Tests prove the SRS is met\n Inputs come from the HAZOP study and from LOPA or other SIL determination methods . The output feeds design and later validation.\n exida notes that IEC 61511 calls for both a process safety SRS and a design SRS. The first states the need from the process view, while the second adds engineering detail for each device.\n Two Kinds of Requirements\n Functional Requirements\n What process condition triggers action.\n Trip point and measurement.\n Safe state and final elements.\n Response time and sequence.\n Integrity Requirements\n Target SIL or risk reduction.\n Proof test interval.\n Allowed spurious trip rate.\n Architecture and diagnostics.\n Every safety instrumented function needs both columns filled. A function with a SIL but no clear trip logic cannot be designed properly, and vice versa.\n 9 Vital SRS Contents\n 1\n Safe State\n Define the safe condition for each function.\n 2\n Trip Points\n Setpoints, units and measurement ranges.\n 3\n Response Time\n Maximum time to reach the safe state.\n 4\n Bypass Rules\n Who may bypass, how long and with what alarms.\n 5\n Reset Method\n Manual or automatic reset after a trip.\n 6\n Proof Test\n Interval, method and required coverage.\n 7\n Spurious Trip Limits\n Maximum acceptable false trip frequency.\n 8\n Manual Shutdown\n Hand switches and their independence.\n 9\n Environment\n Temperature, hazardous area, EMC and corrosion.\n The SIL target for each item must match the result in SIL assessment . Cause and effect logic is often attached as a cause and effect matrix .\n Proof test intervals written here drive the numbers in later calculations, see proof test interval and coverage .\n Advertisement\n Good and Bad Specification Habits\n Aspect\n Good SRS\n Bad SRS\n Trip logic\n Clear setpoints and voting\n Vague phrases like high pressure\n Traceability\n Each SIF linked to a hazard\n No link to HAZOP or LOPA\n Timing\n Response time stated\n Timing left to the vendor\n Testing\n Proof test method defined\n Testing not mentioned\n Ownership\n Reviewed and approved\n Copied from an old project\n Copying a previous project SRS is a common shortcut that carries old assumptions into a new plant. Each function should be written from its own hazard scenario.\n Process Safety Time Check\n Total response = Sensor response + Logic solver time + Valve stroke time \n Pass if Total response \u2264 50 percent of process safety time \nExample:\nSensor 1 s, logic 0.5 s, valve stroke 6 s\nTotal response = 7.5 s\nProcess safety time = 20 s, allowed = 10 s\n Pass with 2.5 s margin \r\n The 50 percent rule is a common engineering practice, not a fixed rule of the standard. Some companies use other margins, so follow your own design basis.\n Advertisement\n Response Time Checker\n SIF Response vs Process Safety Time\n Sensor response, s \n Logic solver time, s \n Valve stroke time, s \n Process safety time, s \n =0?'Pass with '+m.toFixed(1)+' s margin':'Fail, exceeds by '+Math.abs(m).toFixed(1)+' s');}document.getElementById('srs-res').style.display='block';\">Calculate \r\n Result\n Total response 7.5 s, allowed 10.0 s, Pass with 2.5 s margin\n Valve stroke time usually dominates, so large valves may need faster actuators or quick exhaust solenoids. Record the tested stroke time during validation.\n Benefits of a Strong SRS\n Fewer design errors and rework.\n Clear basis for validation tests.\n Consistent bypass and reset rules.\n Easier audits and assessments.\n Common Pitfalls\n Missing response times.\n Vague or copied text.\n No spurious trip target.\n Not updated after changes.\n The specification is the benchmark for SIL verification and validation . Assessors also check it during a functional safety assessment .\n ABB SRS Factsheet PDF\n PDF\n Safety Requirements Specification Factsheet\n ABB functional safety management factsheet\n Writing the Specification Video\n Advertisement\n Safety Requirements Specification FAQ\n What is a safety requirements specification?\n It is the IEC 61511 document that defines what each safety function must do and how reliably. Designers build and test the system against it.\n When is the SRS written?\n It is written after hazard analysis and SIL assessment are complete. It must be approved before detailed design starts.\n What are process and design SRS?\n The process SRS states the safety need from the process view. The design SRS adds device, architecture and software detail for engineers.\n Why do specifications cause accidents?\n exida cites a UK HSE study where 44 percent of control system accident causes were specification issues. Missing or vague requirements lead directly to unsafe designs.\n What is process safety time?\n It is the time between a failure starting and the hazardous event occurring without action. The safety function must reach the safe state well within it.\n Should the SRS include spurious trip limits?\n Yes, a maximum acceptable false trip rate helps designers choose voting and devices. It protects availability as well as safety.\n Who approves the SRS?\n Process safety, operations and instrument engineering usually review and approve it together. It is placed under change control after approval.\n Related Articles\n SIS Safety Lifecycle Stages \n SIF Design \n LOPA for SIL Assessment \n SIL Verification vs SIL Validation \n What Is Functional Safety Assessment \n External References\n SRS Factsheet, ABB \n SRS, The Good and the Bad, exida \n IEC 61511, Wikipedia \n What We Learn Today\n A safety requirements specification defines function and integrity for every SIF.\n Include safe state, trip points, timing, bypass, reset and testing.\n Check response time against process safety time with a clear margin.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

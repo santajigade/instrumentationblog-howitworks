@@ -1,0 +1,99 @@
+{
+ "id": 19196,
+ "slug": "supercapacitor-working-principle",
+ "mode": "elementor",
+ "title": "Supercapacitor Working Principle: 5 Smart Uses That Shine",
+ "focus": "supercapacitor",
+ "queries": [
+  "igbt working principle",
+  "rtd working principle",
+  "rtd working principle in hindi",
+  "potentiometer working principle",
+  "differential pressure transmitter working principle"
+ ],
+ "h2s": [
+  {
+   "text": "What Is a Supercapacitor?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How a Supercapacitor Stores Energy",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Types: EDLC, Pseudocapacitor and Hybrid",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Supercapacitor Energy and Usable Energy Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Supercapacitor Backup Time Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Example: RTC and Memory Backup",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "ESR, Peak Power and Leakage",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Supercapacitor vs Battery vs Electrolytic Capacitor",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Series Strings and Cell Balancing",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "5 Smart Supercapacitor Applications",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Selecting and Installing a Supercapacitor",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Cornell Dubilier Technical Guide PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Double Layer Animation Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Supercapacitor FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Electronic Components\n Supercapacitor Working Principle: 5 Smart Uses That Shine\n A supercapacitor stores charge in an electric double layer only a molecule thick, giving thousands of farads in a small can. It charges in seconds, survives huge numbers of cycles and bridges short power gaps that would stress a battery.\n EDLC \r\n E = \u00bdCV\u00b2 \r\n 2.7 V Cell \r\n Backup Time \r\n Between the fast electrolytic capacitor and the energy dense battery sits a third device that stores far more charge than one and delivers far more power than the other. Knowing how it works helps you size backup circuits correctly.\n Hello everyone, today we are going to learn the supercapacitor working principle, its main types, energy and ESR calculations, cell balancing and how to size a backup supply.\r\n Quick Answer\n How Does a Supercapacitor Work?\n A supercapacitor works by storing charge in an electric double layer, less than 1 nm thick, on porous activated carbon electrodes, giving capacitance in farads. No chemical reaction occurs, so it charges in seconds and lasts about a million cycles. A typical EDLC cell is rated 2.7 V.\n E = \u00bd \u00d7 C \u00d7 V\u00b2 \n Example: a 10 F module discharged from 5.0 V to 3.0 V gives \u00bd \u00d7 10 \u00d7 (25 \u2212 9) = 80 J usable.\n What Is a Supercapacitor?\n A supercapacitor is an electrochemical capacitor that stores energy in an electric double layer at the surface of porous carbon electrodes. It follows the same basic law as the ordinary device described in capacitor working principle , but with capacitance measured in farads instead of microfarads.\n Explain that Stuff notes that the largest commercial units reach several thousand farads. It also reports that datasheets suggest you can cycle a supercapacitor perhaps a million times, far beyond any rechargeable battery.\n Image credit: Explain that Stuff . Diagram courtesy of Explain that Stuff, shown here for educational reference. \r\n Other common names are ultracapacitor, EDLC and gold capacitor. All of them describe the same idea of a very large electrode area separated from its ions by an extremely thin layer.\n 2.7 V Typical EDLC cell voltage \n 1000s F Largest single cells \n About 10\u2076 Rated charge cycles \n Below 1 nm Double layer thickness \n Advertisement \n How a Supercapacitor Stores Energy\n Each supercapacitor cell has two activated carbon electrodes, a porous separator and a liquid electrolyte full of ions. When voltage is applied, positive ions gather at the negative electrode and negative ions at the positive electrode.\n Voltage Applied Charger raises cell voltage\n Ions Move Ions drift through the separator\n Double Layer Ions pack at each carbon surface\n Charge Stored Two capacitors form in series\n Discharge Ions return as current flows out\n The charge separation distance is about one molecule, and activated carbon offers a surface area around 1000 square metres per gram. Tiny distance and huge area together explain why a supercapacitor reaches such high capacitance.\n No chemical reaction changes the electrode material in a pure double layer device. That is why a supercapacitor charges quickly and ages slowly compared with a battery.\n Do You Know?\n The electrolyte decomposes if the cell voltage rises too far, which is why a single organic electrolyte supercapacitor cell is limited to about 2.7 to 3.0 V. Higher voltages need several cells in series.\n Types: EDLC, Pseudocapacitor and Hybrid\n EDLC\n Pure double layer storage on activated carbon.\n Best for: backup, pulse power and long cycle life\n Most common \n Pseudocapacitor\n Fast surface redox reactions on metal oxides or conducting polymers.\n Best for: higher energy density research and niche parts\n Faradaic \n Hybrid LIC\n One carbon electrode and one lithium doped electrode.\n Best for: higher voltage and energy in a small size\n Lithium ion capacitor \n A lithium ion capacitor typically works between about 2.2 and 3.8 V, and it must not be discharged fully like an EDLC. It offers more energy per cell but gives up some cycle life and low temperature performance.\n For comparison with ordinary parts, read our overview of capacitor types . The supercapacitor sits at the far high capacitance end of that family.\n Supercapacitor Energy and Usable Energy Formula\n The energy stored in any capacitor is half the capacitance times voltage squared. A supercapacitor rarely discharges to zero, because the load stops working below some minimum voltage, so only part of the energy is usable.\n Stored energy E = \u00bd \u00d7 C \u00d7 V\u00b2 \n Usable energy E = \u00bd \u00d7 C \u00d7 (Vmax\u00b2 minus Vmin\u00b2) \n Backup time t = E \u00f7 P \nExample: 10 F module, 5.0 V to 3.0 V, 0.5 W load\nStored = \u00bd \u00d7 10 \u00d7 5.0\u00b2 = 125 J\nUsable = \u00bd \u00d7 10 \u00d7 (25 minus 9) = 80 J\n t = 80 \u00f7 0.5 = 160 s, 2.67 min \r\n Only 64 percent of the stored energy is usable in this example, because the last 45 J stay below 3.0 V. A boost converter can extract more energy by running the supercapacitor down to a lower voltage.\n Supercapacitor Backup Time Calculator\n Usable Energy and Backup Time\n Capacitance, F \n Maximum voltage Vmax, V \n Minimum voltage Vmin, V \n Load power, W \n =a){o.innerText='Please enter positive values with Vmin lower than Vmax';}else{var e=0.5*c*(a*a-b*b),t=e/w,f=e/(0.5*c*a*a)*100;o.innerText='Usable energy '+e.toFixed(1)+' J, backup time '+t.toFixed(1)+' s, '+(t/60).toFixed(2)+' min, '+f.toFixed(1)+' percent of stored energy';}document.getElementById('scp-res').style.display='block';\">Calculate \r\n Result\n Usable energy 80.0 J, backup time 160.0 s, 2.67 min, 64.0 percent of stored energy\n The calculator assumes constant power and a lossless converter. In practice, reduce the result by the converter efficiency and allow for capacitance falling as the part ages.\n Quick Tip\n Size a supercapacitor bank for its end of life capacitance, which is often specified at 70 to 80 percent of the initial value. A design that only just works when new will fail after a few years.\n Second Example: RTC and Memory Backup\n A real time clock chip drawing 2 \u00b5A at 3.3 V needs only about 6.6 \u00b5W. A 0.1 F supercapacitor charged to 3.3 V and allowed to drop to 1.8 V stores about 0.38 J usable, enough for roughly 16 hours at that load.\n This is why a small coin style supercapacitor often replaces a lithium coin cell in meters and controllers. Compare it with the method in how to calculate battery backup time , which uses ampere hours instead of joules.\n Advertisement \n ESR, Peak Power and Leakage\n Every supercapacitor has an equivalent series resistance that causes an instant voltage step when load current starts. The Cornell Dubilier guide explains that ESR is measured at 1 kHz with a 4 probe method, and our article on capacitor ESR covers the basics.\n Voltage step \u0394V = I \u00d7 ESR \n Maximum matched power Pmax = V\u00b2 \u00f7 (4 \u00d7 ESR) \nExample: 2.7 V cell, ESR 20 m\u03a9\nPmax = 2.7\u00b2 \u00f7 (4 \u00d7 0.020)\n Pmax = 91.1 W \r\n Matched power is a theoretical peak, because half of it heats the ESR. Real designs run far below it to limit heating and voltage sag.\n Leakage current and self discharge are higher than in a battery, so a supercapacitor slowly loses voltage over days or weeks when left unused. Check the leakage figure after 72 hours in the datasheet for long standby designs.\n Supercapacitor vs Battery vs Electrolytic Capacitor\n Property\n Electrolytic Capacitor\n Supercapacitor\n Lithium Ion Battery\n Capacitance or capacity\n \u00b5F to mF\n 0.1 F to thousands of F\n Ampere hours\n Energy density\n Very low\n About 5 to 10 Wh/kg\n Over 100 Wh/kg\n Power density\n Very high\n High\n Moderate\n Charge time\n Milliseconds\n Seconds\n Hours\n Cycle life\n Very high\n About a million\n Hundreds to thousands\n Cell voltage\n Up to hundreds of V\n About 2.7 V\n About 3.6 V\n A supercapacitor fills the gap between the two, and it avoids many ageing mechanisms described in causes of battery failure . Its weakness is energy density, so it bridges seconds to minutes rather than hours.\n Electrolytic parts still dominate filtering and ripple duty, as shown in electrolytic, ceramic and tantalum failure modes . The supercapacitor is a storage part, not a replacement for a fast decoupling capacitor.\n Do You Know?\n Cornell Dubilier states that supercapacitor life roughly doubles for every 10 \u00b0C drop in temperature or 0.1 V drop in applied voltage. A small derating therefore buys years of extra service.\n Series Strings and Cell Balancing\n Because one cell only handles about 2.7 V, a 16 V module uses six cells in series for 16.2 V total. Tolerances in capacitance and leakage make the cells share voltage unevenly, so one cell can be overcharged.\n 1\n Match Cells\n Buy cells from one batch with similar capacitance.\n 2\n Add Balancing\n Fit resistors or an active balancing IC.\n 3\n Limit Charge\n Set the charger below the string rating.\n 4\n Monitor\n Check each cell voltage during testing.\n Cornell Dubilier describes passive balancing with a resistor across each cell and active balancing circuits that regulate cell voltages more efficiently. Passive resistors are cheap but drain the string continuously, while active ICs draw only microamps.\n Myth: A supercapacitor can replace any battery.\n Fact: It stores far less energy, so it suits seconds to minutes of backup.\n Myth: Series cells share voltage equally.\n Fact: Leakage and tolerance differences need balancing.\n Myth: A supercapacitor lasts forever.\n Fact: Capacitance falls and ESR rises with heat and voltage stress.\n Myth: Any charger can fill it.\n Fact: An empty cell looks like a short, so current limiting is essential.\n 5 Smart Supercapacitor Applications\n RTC Backup\n Keeps clocks running through hours of mains loss.\n UPS Bridging\n Holds the bus while a generator or battery takes over.\n Regenerative Braking\n Captures braking energy in cranes, lifts and buses.\n PLC Memory Backup\n Saves retentive data during short outages.\n Smart Meters\n Powers the radio burst and final data save.\n In a UPS a supercapacitor bank can ride through short dips that would otherwise start battery cycling. Controllers use a similar bank to hold up the logic supply described in redundant PLC power supplies .\n Power supply designers use them to extend hold up time, which slows the wear discussed in power supply ageing in automation . A buck converter or linear regulator then turns the falling bank voltage into a steady rail.\n Quick Tip\n Always limit inrush current when a discharged supercapacitor bank is connected to a live bus. A current limited charger or a series resistor with bypass prevents fuse blowing and contact welding.\n Selecting and Installing a Supercapacitor\n Required usable energy calculated between Vmax and Vmin.\n End of life capacitance and ESR used in the sizing.\n Cell voltage derated for the maximum ambient temperature.\n Balancing method chosen for series strings.\n Charger current limited and voltage clamped.\n Leakage current acceptable for the standby period.\n Polarity marked clearly on the board and case.\n Mount the parts away from hot resistors and heatsinks, because heat is the main enemy of electrolyte life. For small decoupling duties, read how decoupling capacitors work instead, since a supercapacitor has too much ESR for high frequency noise.\n Advertisement \n Advantages\n Very high power density.\n Charges in seconds.\n About a million cycles.\n Wide temperature range.\n No thermal runaway like lithium cells.\n Limitations\n Low energy density.\n Low cell voltage needs series strings.\n Higher self discharge.\n Voltage falls linearly during discharge.\n Needs balancing and inrush control.\n Cornell Dubilier Technical Guide PDF\n PDF\n Supercapacitor Technical Guide\n Cornell Dubilier application and design guide\n Double Layer Animation Video\n Supercapacitor FAQ\n What is a supercapacitor?\n A supercapacitor is a capacitor that stores charge in an electric double layer on porous carbon electrodes. It offers capacitance from a fraction of a farad to thousands of farads in a compact package.\n It sits between electrolytic capacitors and batteries in energy and power. Typical uses are backup power, pulse loads and energy recovery in machines and vehicles.\n How does a supercapacitor differ from a battery?\n A battery stores energy through chemical reactions, while an EDLC supercapacitor stores it electrostatically in the double layer. That difference allows much faster charging and far longer cycle life.\n The trade off is energy density, which is roughly ten times lower or more. So the supercapacitor bridges seconds to minutes, while the battery covers hours.\n Why is the cell voltage only 2.7 V?\n The organic electrolyte breaks down if the voltage across the double layer rises too high. Makers therefore rate most EDLC cells around 2.7 to 3.0 V at normal room temperature, with lower limits when hot.\n Higher voltages therefore need several cells in series with balancing. A 16 V supercapacitor module, for example, uses six cells of 2.7 V each.\n How do I calculate usable energy?\n Use E equals half C times the difference of Vmax squared and Vmin squared. The result is in joules when C is in farads and voltages are in volts.\n Divide that energy by the load power in watts to get the backup time in seconds. Allow extra margin for converter losses, ESR drop and capacitance loss with ageing.\n What is ESR in a supercapacitor?\n ESR is the internal series resistance of the electrodes, electrolyte and terminals. It causes an immediate voltage drop equal to current times ESR when a load is applied.\n Low ESR allows higher peak power and less heating during pulse loads. It rises slowly over the life of the part, so always check the end of life values in the datasheet.\n Why do series supercapacitor strings need balancing?\n Cells have slightly different capacitance and leakage, so they do not share the total voltage equally. The weakest cell can then exceed its rating and age rapidly.\n Passive resistors or active balancing ICs keep each cell voltage within safe limits. Cornell Dubilier notes that active balancing regulates cell voltage more efficiently during repeated cycling.\n Can a supercapacitor back up a PLC?\n Yes, many controllers use a supercapacitor to keep the clock and retentive memory alive during short outages. It avoids replacing a backup battery every few years.\n The hold time is usually hours to days, depending on supercapacitor size, load current and leakage. For longer outages or full process control, a battery backed supply is still required.\n Advertisement \n Related Articles\n Capacitor Working Principle \n Capacitor Types Explained \n Capacitor ESR Explained \n How to Calculate Battery Backup Time \n UPS Working Principle \n External References\n Supercapacitor Technical Guide, Cornell Dubilier \n How Do Supercapacitors Work, Explain that Stuff \n Supercapacitor, Wikipedia \n What We Learn Today\n A supercapacitor stores charge in a double layer on porous carbon, giving farads of capacitance, fast charging and about a million cycles.\n Usable energy equals half C times the difference of Vmax squared and Vmin squared, and backup time equals that energy divided by load power.\n Low cell voltage, ESR, self discharge and balancing in series strings must all be considered when sizing a backup bank.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

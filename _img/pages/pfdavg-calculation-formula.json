@@ -1,0 +1,102 @@
+{
+ "id": 20427,
+ "slug": "pfdavg-calculation-formula",
+ "mode": "elementor",
+ "title": "PFDavg Calculation: 1oo1, 1oo2 & 2oo3 Formula, Calculator",
+ "focus": "PFDavg calculation",
+ "queries": [
+  "lux calculation formula",
+  "lux level calculation formula excel",
+  "lux level calculation formula"
+ ],
+ "h2s": [
+  {
+   "text": "What Is PFDavg Calculation?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "PFDavg Formula for 1oo1, 1oo2 and 2oo3",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "PFDavg Calculation Result and SIL Band Table",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Step by Step PFDavg Calculation Method",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Solved Example: PFDavg Calculation for a Pressure Trip",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "PFDavg Calculator for 1oo1, 1oo2 and 2oo3",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How Proof Test Interval Changes PFDavg",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Proof Test Coverage and Mission Time",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Common Cause Beta Factor in PFDavg Calculation",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Choosing 1oo1, 1oo2 or 2oo3 for a Safety Loop",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Common PFDavg Calculation Mistakes and Field Fixes",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "PFDavg Calculation Is Only Half of SIL Verification",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "61508 Association SIL Calculations Workshop PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Video: It Is All About PFDavg",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "PFDavg Calculation FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 3,
+ "text": "Safety Systems\n PFDavg Calculation: 1oo1, 1oo2 and 2oo3 Formulas, Proof Test Interval, Beta Factor and a Solved SIL Example\n A safety function only earns its SIL when the numbers say so, and that number is the average probability of failure on demand. This guide walks through the simplified formulas, a solved trip example and the field factors that quietly push a design out of its band.\n PFDavg Formula \r\n 1oo1, 1oo2, 2oo3 \r\n Proof Test Interval \r\n Beta Factor \r\n SIL Bands \r\n PFDavg tells you how likely a safety function is to be dead when the process needs it. Here we work through the 1oo1, 1oo2 and 2oo3 formulas with real numbers and show how proof testing and common cause change the answer.\n Hello everyone, today we are going to learn PFDavg calculation for single and redundant safety functions, how to read the SIL band from the result and which field factors make the number better or worse.\r\n What Is PFDavg Calculation?\n PFDavg calculation finds the average probability that a safety instrumented function will fail to act on demand, averaged over its proof test interval. For a single channel the simplified answer is PFDavg = \u03bbDU \u00d7 TI \u00f7 2, and that result decides which SIL band the function can claim.\n Quick Answer\n 1oo1: PFDavg = \u03bbDU \u00d7 TI \u00f7 2\n 1oo2: PFDavg = (\u03bbDU \u00d7 TI)\u00b2 \u00f7 3 + \u03b2 \u00d7 \u03bbDU \u00d7 TI \u00f7 2\n 2oo3: PFDavg = (\u03bbDU \u00d7 TI)\u00b2 + \u03b2 \u00d7 \u03bbDU \u00d7 TI \u00f7 2\n SIL 1 = 0.01 to 0.1, SIL 2 = 0.001 to 0.01, SIL 3 = 0.0001 to 0.001\n Risk reduction factor RRF = 1 \u00f7 PFDavg, so SIL 2 needs RRF above 100\n In the IEC 61511 lifecycle, PFDavg calculation sits inside the SIL verification step, where the designed loop is checked against the target from the hazard study. If the target itself is still unclear, start with our basics on what SIL means and come back to the numbers here.\n Engineers in Indian refineries and fertiliser plants often meet PFD first in a vendor report. Once you can do a PFDavg calculation by hand, such reports become easy to check. For a fast answer with your own values, the PFDavg calculator does the math for you.\n Image credit: Control Global . Graph courtesy of Control Global, shown here for educational reference. \r\n The Control Global graph plots PFDavg against proof test interval, and longer intervals let hidden failures sit longer.\n Advertisement \n PFDavg Formula for 1oo1, 1oo2 and 2oo3\n \u03bbDU is the dangerous undetected failure rate per hour, taken from the FMEDA or the safety manual, and TI is the proof test interval in hours. Only undetected dangerous failures matter here, because detected ones are flagged by diagnostics, as explained in safe failure fraction .\n 1oo1: PFDavg = \u03bbDU \u00d7 TI \u00f7 2 \n 1oo2: PFDavg = (\u03bbDU \u00d7 TI)\u00b2 \u00f7 3 + \u03b2 \u00d7 \u03bbDU \u00d7 TI \u00f7 2 \n 2oo3: PFDavg = (\u03bbDU \u00d7 TI)\u00b2 + \u03b2 \u00d7 \u03bbDU \u00d7 TI \u00f7 2 \n2oo2: PFDavg = \u03bbDU \u00d7 TI\n\u03b2 = common cause fraction, 0.1 = 10 %\r\n In the redundant formulas the squared term covers two independent failures, while the \u03b2 term covers one shared cause that kills every channel at once. The voting logic itself is described in voting architectures for safety systems and in our note on 2oo3 voting logic .\n These simplified equations in the style of IEC 61508 Part 6 ignore repair time, diagnostics and imperfect testing. Use them for a first PFDavg calculation, then confirm with the full method.\n Do You Know?\n In most real 1oo2 designs the \u03b2 term is larger than the independent squared term. That is why adding a second identical transmitter rarely gives the full tenfold gain people expect.\n PFDavg Calculation Result and SIL Band Table\n SIL\n PFDavg (low demand)\n RRF\n PFH per hour (high demand)\n SIL 4\n 0.00001 to 0.0001\n 10,000 to 100,000\n 0.000000001 to 0.00000001\n SIL 3\n 0.0001 to 0.001\n 1,000 to 10,000\n 0.00000001 to 0.0000001\n SIL 2\n 0.001 to 0.01\n 100 to 1,000\n 0.0000001 to 0.000001\n SIL 1\n 0.01 to 0.1\n 10 to 100\n 0.000001 to 0.00001\n The same table appears in the 61508 Association workshop on SIL calculations by Ian Dolan of Sella Controls. Low demand mode uses PFDavg, while a function demanded more than once a year uses PFH, and the target band normally comes from a LOPA study .\n Step by Step PFDavg Calculation Method\n 1\n Define the SIF\n List the sensor, logic solver and final element subsystems.\n 2\n Collect Failure Data\n Take \u03bbDU, \u03b2 and test coverage from FMEDA reports or safety manuals.\n 3\n Fix the Intervals\n Set the real proof test interval, mission time and repair time.\n 4\n Calculate Each Subsystem\n Apply the right voting formula to each subsystem.\n 5\n Add the Subsystems\n Sum the subsystem values to get the total PFDavg for the function.\n 6\n Check the Band\n Compare the total and RRF with the target SIL.\n The final element usually carries the largest share, so look closely at the valve, actuator and solenoid data in SIS final element reliability . Sensors and a certified logic solver normally add a much smaller part of the PFDavg calculation.\n Solved Example: PFDavg Calculation for a Pressure Trip\n Take a high pressure trip where each transmitter has \u03bbDU = 2 per million hours, a one year proof test interval of 8760 hours and \u03b2 of 10 percent. We run the PFDavg calculation for the sensor subsystem in all three architectures.\n\u03bbDU \u00d7 TI = 0.000002 \u00d7 8760 = 0.01752\n 1oo1 = 0.01752 \u00f7 2 = 0.00876 \nRRF = 114, SIL 2 band\nSquared term = 0.01752\u00b2 \u00f7 3 = 0.000102\n\u03b2 term = 0.1 \u00d7 0.01752 \u00f7 2 = 0.000876\n 1oo2 = 0.000978 , RRF 1022, SIL 3 band\n 2oo3 = 0.000307 + 0.000876 = 0.00118 \nRRF 845, SIL 2 band\r\n The single transmitter sits in SIL 2, while 1oo2 just crosses into the SIL 3 band. 2oo3 is slightly worse than 1oo2 on PFD, but it trips falsely far less often, which is why many furnace and compressor trips still use it.\n The \u03b2 term of 0.000876 is about 90 percent of the 1oo2 PFDavg calculation result, so halving \u03b2 helps far more than a better transmitter.\n Advertisement \n PFDavg Calculator for 1oo1, 1oo2 and 2oo3\n PFDavg, RRF and SIL Band for Three Architectures\n \u03bbDU, failures per million hours \n Proof test interval, years \n Common cause \u03b2, % \n 100){o.innerText='Please enter a positive failure rate, a positive test interval and a beta between 0 and 100';}else{var x=l/1000000*t*8760;var bb=b/100;var f=function(p){if(p Calculate \r\n Result\n 1oo1: PFDavg 0.00876, RRF 114, SIL 2 band; 1oo2: PFDavg 0.000978, RRF 1022, SIL 3 band; 2oo3: PFDavg 0.00118, RRF 845, SIL 2 band\n This PFDavg calculation tool uses the simplified formulas for quick checks and student practice. Repair time, diagnostics and imperfect testing are added by hand in the next sections.\n Quick Tip\n Always state the \u03bbDU unit on your calculation sheet, because vendors quote per hour, per year or in FIT. One FIT is one failure per billion hours, so 2000 FIT equals 2 per million hours.\n How Proof Test Interval Changes PFDavg\n For a 1oo1 channel PFDavg rises in a straight line with TI, so doubling the interval doubles the result. The table uses \u03bbDU = 2 per million hours, the same transmitter as the solved example, and our article on proof test interval and coverage covers how to plan the tests.\n Proof Test Interval\n 1oo1 PFDavg\n RRF\n Band\n 6 months\n 0.00438\n 228\n SIL 2\n 1 year\n 0.00876\n 114\n SIL 2\n 2 years\n 0.01752\n 57\n SIL 1\n 3 years\n 0.02628\n 38\n SIL 1\n 4 years\n 0.03504\n 29\n SIL 1\n Control Global author Bill Mostia notes that, in his example, the SIL 1 limit can be exceeded once the proof test interval passes about three to four years. That is a real risk when a plant stretches tests to match a four or five year turnaround cycle.\n If the turnaround cannot be shortened, online tests can help. Partial stroke testing of ESD valves catches part of the valve failures between full tests and lowers the effective \u03bbDU in the PFDavg calculation.\n Proof Test Coverage and Mission Time\n Real proof tests never find every hidden failure, and Bill Mostia defines proof test coverage as the fraction of dangerous undetected failures a user test can detect. He also notes that 100 percent coverage was long assumed, while good practice aims for typically greater than 95 percent.\n PFDavg \u2248 PTC \u00d7 \u03bbDU \u00d7 TI \u00f7 2 + (1 minus PTC) \u00d7 \u03bbDU \u00d7 MT \u00f7 2 \nPTC = 0.9, TI = 8760 h, MT = 15 years = 131400 h\nTested part = 0.9 \u00d7 0.00876 = 0.00788\nUntested part = 0.1 \u00d7 0.000002 \u00d7 131400 \u00f7 2 = 0.01314\n PFDavg \u2248 0.0210, SIL 1 band \r\n The untested 10 percent stays hidden for the whole mission time, so a transmitter that looked SIL 2 in the simple PFDavg calculation drops to SIL 1.\n The 61508 Association workshop shows the same effect at system level. With a valve test coverage of 85 percent and the \u03b2 multipliers applied, the example total moves from 0.00129 to 0.00339, and the RRF falls from 777 to 295.\n Do You Know?\n The mission time in this formula is the time until the device is fully overhauled or replaced to an as new condition. It is often tied to the planned device or plant life, so it must be written in the safety requirements specification.\n Common Cause Beta Factor in PFDavg Calculation\n Common cause failures hit redundant channels together, for example a shared plugged impulse tap, wrong calibration by the same technician or a single power supply. exida, in a blog by Dr Steve Gandy, defines the common cause rate as \u03bbcc = \u03b2 \u00d7 \u03bb.\n Gandy quotes IEC 61508 Part 6 ranges of 0.005 to 0.05 for programmable electronics and 0.01 to 0.1 for field equipment. He adds that the exSILentia tool uses 10 percent as its default when no better data exists.\n \u03b2 for 1oo2\n Squared Term\n \u03b2 Term\n 1oo2 PFDavg\n 2 %\n 0.000102\n 0.000175\n 0.000277\n 5 %\n 0.000102\n 0.000438\n 0.000540\n 10 %\n 0.000102\n 0.000876\n 0.000978\n Cutting \u03b2 from 10 to 2 percent improves this 1oo2 PFDavg calculation about three and a half times, a gain no transmitter upgrade can match.\n Quick Tip\n Use separate process taps, separate impulse lines and if possible two different measuring principles for redundant trip sensors. Stagger calibration so one technician error cannot reach both channels on the same day.\n Choosing 1oo1, 1oo2 or 2oo3 for a Safety Loop\n 1oo1\n One channel, any failure to act is a failure on demand and any safe fault trips the plant.\n Best for: SIL 1 and many SIL 2 loops with good data\n Simple \n 1oo2\n Either of two channels can trip, so dangerous failures are covered but false trips double.\n Best for: SIL 2 and SIL 3 where uptime is less critical\n Safest \n 2oo3\n Any two of three channels must agree, giving low PFD and high availability together.\n Best for: compressor, furnace and turbine trips\n Balanced \n Architecture choice is not only about PFD, since a nuisance trip on a cracker or boiler has its own safety and cost penalty. Our page on the emergency shutdown system shows how these votes are built in a real ESD, and SIS and BPCS differences explains why sensors must stay independent.\n Advertisement \n Common PFDavg Calculation Mistakes and Field Fixes\n Symptom\n Likely Cause\n Fix\n Result looks too good\n \u03bbD used instead of \u03bbDU\n Take only the dangerous undetected rate\n SIL 3 from two cheap sensors\n \u03b2 set to zero\n Use 5 to 10 percent unless data proves less\n Valve dominates total\n Long test interval, low coverage\n Add partial stroke tests, shorten TI\n Paper SIL never matches site\n Tests not done on schedule\n Track actual test dates in the CMMS\n Myth: A SIL 3 certified transmitter makes the loop SIL 3.\n Fact: The whole function, including logic and valve, sets the PFDavg and the SIL.\n Myth: Redundancy always gives ten times better PFD.\n Fact: Common cause usually limits the gain to much less than ten.\n Myth: Proof tests find every failure.\n Fact: Coverage is below 100 percent in practice, and the 61508 Association example uses 85 percent for the valve.\n \u03bbDU taken from a certified FMEDA or proven in use data, with units stated.\n Proof test interval matches the actual turnaround and maintenance plan.\n Proof test coverage and mission time entered for every device.\n \u03b2 chosen for each redundant group and justified in writing.\n Architectural constraints and systematic capability also checked.\n Advantages of Simplified Equations\n Quick hand check of vendor reports.\n Shows which term dominates.\n Easy to audit in a spreadsheet.\n Limitations to Watch\n Ignore repair time and diagnostics.\n Assume perfect proof testing.\n Optimistic for long mission times.\n exida warns that simplified equations can omit variables and give an optimistic result. In its example, two sets of variables gave a full SIL level of difference in the PFDavg calculation.\n PFDavg Calculation Is Only Half of SIL Verification\n A good PFDavg calculation is not enough, since the loop must also meet hardware fault tolerance and systematic capability limits. Verification checks the design on paper, while validation proves it on site, a difference covered in SIL verification vs SIL validation .\n Feed each PFDavg calculation back into the SIF design before purchase orders are placed, because changes after FAT cost far more.\n 61508 Association SIL Calculations Workshop PDF\n PDF\n SIL Calculations: Practical Guidance in the Use of IEC 61508 Part 6\n 61508 Association workshop slides by Ian Dolan with a full worked SIF example\n Video: It Is All About PFDavg\n PFDavg Calculation FAQ\n How do you do a PFDavg calculation?\n For one channel, multiply the dangerous undetected failure rate per hour by the proof test interval in hours and divide by 2. For redundant channels, use the 1oo2 or 2oo3 formula with a common cause term.\n Calculate the sensors, logic solver and final elements separately. Then add them to get the total for the safety function.\n What PFDavg is required for SIL 2?\n A SIL 2 function in low demand mode needs a PFDavg from 0.001 up to below 0.01. That equals a risk reduction factor above 100 and up to 1000.\n The value must cover the whole loop, not one device. Hardware fault tolerance and systematic capability must also meet the SIL 2 rules of the standard.\n What is the difference between PFD and PFDavg?\n PFD is the probability of being failed at a given moment, and it rises after each proof test until the next one. It looks like a sawtooth over the life of the device.\n PFDavg is the average of that sawtooth over the test interval. It is the single number used to compare a function against its target band.\n How does the proof test interval affect PFDavg?\n For a single channel PFDavg rises in direct proportion to the test interval. Doubling the interval from one to two years doubles the average probability of failure.\n In redundant systems the effect is even stronger for the squared term. Long turnarounds are a common reason why a design slips from one band to the next.\n What is the beta factor in a PFDavg calculation?\n Beta is the fraction of failures that strike all redundant channels at the same time from one shared cause. Typical values range from 1 to 10 percent for field devices.\n A value of 10 percent is a common default when no better data is available. Separate taps, diverse sensors and staggered testing are the usual ways to lower it.\n Can a PFDavg calculation be done in Excel?\n Yes, the simplified formulas work well in a spreadsheet and are ideal for quick checks, training and comparing several designs. Keep every rate in per hour units and every time in hours.\n For a formal report, use full equations with repair time and test coverage. Many companies use validated tools such as exSILentia for that final step.\n Advertisement \n Related Articles\n SIL Verification \n What Is SIL Safety Integrity Level \n Proof Test Interval and Coverage for Safety Transmitters \n Voting Architectures in Safety Systems \n SIS Final Element Reliability \n External References\n SIL Calculations and Use of IEC 61508 Part 6, 61508 Association \n SIS: How Testing Impacts Reliability, Control Global \n Safety Integrity Level, Wikipedia \n What We Learn Today\n PFDavg calculation for one channel is \u03bbDU \u00d7 TI \u00f7 2, and the result maps directly to a SIL band and a risk reduction factor.\n In redundant 1oo2 and 2oo3 designs the common cause beta term usually dominates, so independence and diversity matter more than device brand.\n Long proof test intervals, low test coverage and long mission times can "
+}

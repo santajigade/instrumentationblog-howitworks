@@ -1,0 +1,93 @@
+{
+ "id": 19886,
+ "slug": "plc-sequencer-instruction-sqo-sqi",
+ "mode": "elementor",
+ "title": "PLC Sequencer Instruction: 6 Powerful Steps to Smooth Cycles",
+ "focus": "PLC sequencer instruction",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is a PLC Sequencer Instruction?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "SQO, SQI and SQL Explained",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "The Six Operands of SQO",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How the Mask Works",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Sequencer Mask Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "6 Powerful Steps to Build a Sequencer Program",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Worked Example: Two Way Traffic Light",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Example: Washing Machine Cycle",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "PLC Sequencer Instruction vs SFC and Step Counters",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Commissioning Checklist for Sequencers",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Troubleshooting Common Sequencer Faults",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "SLC 500 Instruction Set Reference Manual",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "SQI and SQO Ladder Tutorial Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "PLC Sequencer Instruction FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 3,
+ "text": "PLC\n PLC Sequencer Instruction: 6 Powerful Steps to Smooth Cycles\n Many machines repeat the same pattern of outputs in a fixed order, cycle after cycle. A sequencer stores each step as one word in a table and steps through it, so a whole cycle needs only a few rungs of ladder logic.\n SQO Output \r\n SQI Input \r\n SQL Load \r\n Mask and Position \r\n Traffic lights, wash cycles and indexing tables all follow a fixed list of output patterns. A PLC sequencer instruction drives that list from a data table, which keeps the ladder short and the step data easy to change.\n Hello everyone, today we are going to learn how a PLC sequencer instruction works, what the SQO, SQI and SQL instructions do, how masks and position work and how to build a traffic light and a wash cycle sequence.\r\n Quick Answer\n What Is a PLC Sequencer Instruction (SQO, SQI, SQL)?\n A PLC sequencer instruction is a table driven instruction that copies one step word from an array to an output word each time its rung goes true, then moves to the next step.\n Instruction\n Function\n SQO\n Sends the masked step word to outputs\n SQI (SQC in SLC 500)\n Compares masked inputs with the current step and sets a match bit\n SQL\n Loads a source word into the array at the current position\n All three share one CONTROL tag so they use the same position.\n What Is a PLC Sequencer Instruction?\n A PLC sequencer instruction is a table driven instruction that copies one word from an array of step patterns to an output word each time it is triggered, then moves its position pointer to the next step. It replaces long chains of contacts and coils, much as a drum switch once did in relay panels, and works best alongside the basics in ladder logic for beginners .\n Control.com describes sequencing as running the same steps in a fixed order for every new batch, which is why it is common in batch work. The same article notes that a sequencer takes far less memory than building the same result from separate timers and counters.\n Image credit: Rockwell Automation . Diagram courtesy of Rockwell Automation, shown here for educational reference. \r\n Each word in the array holds one step, and each bit in that word maps to one output, such as a lamp, valve or motor starter. Reading those patterns comfortably needs the binary basics in number systems .\n Advertisement \n SQO, SQI and SQL Explained\n SQO Sequencer Output\n Moves the masked word at the current position to a destination, usually an output word.\n Best for: driving lamps, valves and motors\n Most used \n SQI or SQC Sequencer Input\n Compares masked input data with the word at the current position and sets a match bit.\n Best for: checking that a step is complete\n Feedback \n SQL Sequencer Load\n Copies a source word into the array at the current position.\n Best for: teaching or recording patterns\n Recording \n In the Logix 5000 PLC sequencer instruction set, SQI is the input compare, while the older SLC 500 family calls it SQC, the sequencer compare. Rockwell asks you to use the same control tag for an SQO, SQI and SQL that work on the same array, so all three share one position pointer.\n You can find the instructions in the application specific chapter of the SLC 500 manual and in the Logix instruction help. The controller families are compared in types of Allen Bradley PLCs .\n Do You Know?\n Electromechanical drum sequencers used a rotating drum with pegs that pushed contacts open and closed. A PLC sequencer instruction does the same job, with each array word playing the part of one peg row on that drum.\n The Six Operands of SQO\n Every PLC sequencer instruction in the Rockwell family uses the same set of operands, so learning SQO once makes SQI and SQL easy to read.\n Operand\n What It Holds\n Practical Note\n Array or File\n First element of the step table\n Step 0 is a spare, real steps start at 1\n Mask\n Bits that are passed (1) or blocked (0)\n Use a tag to change it at run time\n Destination\n Word that receives the step data\n Often an output word or a buffer tag\n Control\n CONTROL tag with EN, DN, ER, LEN and POS\n Share it with matching SQI and SQL\n Length\n Number of steps in the sequence\n Set to the last step number used\n Position\n Current step pointer\n Starts at 0, wraps back to 1\n In the SLC 500, the control element lives in an R6 file and is three words long. Word 1 holds the length and word 2 holds the position, which is the same pointer idea used in bit shift and rotate instructions .\n Rockwell explains that the position increments each time the rung goes from false to true. When the position becomes greater than or equal to the length, it returns to 1, not 0, and the DN bit is set when the position equals the length.\n Quick Tip\n Leave array element 0 empty or fill it with a safe all off pattern. Because the pointer wraps to 1, element 0 is used only after a reset, which makes it a natural home state.\n How the Mask Works\n The mask lets one PLC sequencer instruction control only some bits of a word, while other logic keeps control of the rest. Rockwell states that the mask is ANDed with the array word, the inverse of the mask is ANDed with the existing destination, and the two results are ORed together.\n Destination = (Step AND Mask) OR (Destination AND NOT Mask) \nExample, 8 bit view:\nStep word = 12 = 0000 1100\nMask = 63 = 0011 1111\nOld destination = 192 = 1100 0000\nStep AND Mask = 0000 1100 = 12\nDestination AND NOT Mask = 1100 0000 = 192\n New destination = 12 OR 192 = 204 = 1100 1100 \r\n In this example, bits 6 and 7 belong to other logic and stay on, while bits 0 to 5 follow the step table. This is the same AND and OR logic you use with compare instructions and masked moves.\n Sequencer Mask Calculator\n Masked SQO Output Word\n Step word at current position, decimal \n Mask, decimal \n Old destination value, decimal \n =0&&x Calculate \r\n Result\n New destination 204, binary 11001100\n Advertisement \n 6 Powerful Steps to Build a Sequencer Program\n 1\n Draw the Step Table\n List each step and mark which outputs are on.\n 2\n Assign Bits\n Map every output to one bit of a word.\n 3\n Enter the Array\n Convert each row to a decimal or hex value.\n 4\n Set Mask and Length\n Mask only the bits you own, set the step count.\n 5\n Add a Step Trigger\n Use a timer done bit or a sensor to advance.\n 6\n Add Reset and First Scan\n Reset the control tag to return to a safe step.\n The trigger is usually a timer done bit, so each step lasts a fixed time, as covered in TON, TOF and RTO timers . You can also advance on a sensor, a counter or a push button so the sequence follows the real process.\n Because the PLC sequencer instruction acts on a false to true transition, the trigger rung must go false again before the next step. A self resetting timer or a one shot from ONS, OSR and OSF handles this neatly.\n Worked Example: Two Way Traffic Light\n Take a crossing with two roads. Bits 0, 1 and 2 drive red, yellow and green for road A, and bits 3, 4 and 5 drive red, yellow and green for road B, so the mask is 63.\n Step\n Road A\n Road B\n Binary\n Decimal\n Time\n 1\n Green\n Red\n 0000 1100\n 12\n 30 s\n 2\n Yellow\n Red\n 0000 1010\n 10\n 4 s\n 3\n Red\n Red\n 0000 1001\n 9\n 2 s\n 4\n Red\n Green\n 0010 0001\n 33\n 30 s\n 5\n Red\n Yellow\n 0001 0001\n 17\n 4 s\n 6\n Red\n Red\n 0000 1001\n 9\n 2 s\n For this PLC sequencer instruction, set the length to 6 and the position to 0, and load the step times into a second array indexed by the same position. A timer preset fed from that array gives each step its own duration, a trick that relies on data move instructions .\n Do You Know?\n The two all red steps in the table are a real traffic engineering practice called the clearance interval. They let vehicles already inside the junction leave before the other road gets a green light.\n Second Example: Washing Machine Cycle\n A small industrial washer has a fill valve on bit 0, a drum motor on bit 1, a heater on bit 2, a drain valve on bit 3 and a spin command on bit 4. The steps fill (1), heat and wash (6), drain (8), rinse fill (1), rinse (2), drain (8) and spin (24).\n Here the step should not advance only on time. Use an SQI to compare level and temperature switches with an input pattern table, and advance only when the match bit is true, a pattern that also suits ISA 88 batch control phases.\n Quick Tip\n Always build a hold step into a wash or batch sequencer. When a door switch opens or a level is lost, move to a safe pattern and keep the position so the cycle can resume from the same step.\n PLC Sequencer Instruction vs SFC and Step Counters\n Where Sequencers Shine\n Very short ladder for long fixed cycles.\n Step patterns change by editing data, not code.\n Low memory use, as Control.com notes.\n Easy to add SQI feedback for each step.\n Where They Struggle\n Branching and parallel paths are awkward.\n Maintenance staff find bit patterns hard to read.\n Mask mistakes can switch the wrong outputs.\n Online troubleshooting needs a bit table.\n For sequences with branches, parallel paths and many conditions, a sequential function chart is clearer. Many engineers also use a simple step number with compare instructions or a CASE statement in structured text programming .\n Myth: Position starts and ends at 0.\n Fact: Rockwell resets the position to 1 when it reaches the length, so 0 is used only after a reset.\n Myth: The mask is only for convenience.\n Fact: Without a mask, the PLC sequencer instruction overwrites every bit of the destination word, including bits owned by other logic.\n Myth: Sequencers are obsolete.\n Fact: They are still a compact choice for fixed, repeating output patterns such as lamps and indexers.\n Myth: SQO steps itself on a timer.\n Fact: It advances only on a false to true rung transition, so you must supply the trigger.\n Advertisement \n Commissioning Checklist for Sequencers\n Confirm the length matches the last used step.\n Check that element 0 holds a safe all off pattern.\n Verify the mask covers only the bits this sequencer owns.\n Make the trigger rung go false between steps.\n Add a first scan reset of the control tag.\n Test the hold and resume behaviour with the real interlocks.\n Print the step table and tape it inside the panel door.\n During testing, force the inputs, watch the position value step by step and compare each output with the printed table. Hardwired safety interlocks must stay outside the sequencer logic, just like the trip logic in first out alarm logic .\n Troubleshooting Common Sequencer Faults\n If the PLC sequencer instruction jumps two steps at once, the trigger is probably staying true or a second rung also drives the control tag. If outputs never change, check that the destination is not overwritten later in the scan by another move or an OTE.\n An ER bit usually means the length or position points outside the array. A wrong order of rungs inside a routine called by JSR and JMP can also make the PLC sequencer instruction appear to skip, so check the scan order.\n Traffic and Signal Lamps\n Fixed light patterns with timed steps.\n Washers and Dryers\n Fill, wash, drain and spin cycles.\n Indexing Tables\n Clamp, drill and unclamp in a fixed order.\n Lubrication Systems\n Timed pulses to several lube points.\n Demonstration Panels\n Training kits in Indian polytechnic labs.\n SLC 500 Instruction Set Reference Manual\n PDF\n SLC 500 Instruction Set Reference Manual\n Rockwell Automation publication 1747 RM001, sequencer instructions in chapter 7\n SQI and SQO Ladder Tutorial Video\n PLC Sequencer Instruction FAQ\n What does a PLC sequencer instruction do?\n It copies one step pattern from a data array to an output word each time its rung goes true. It then advances a position pointer to the next step in the table.\n This lets one instruction run a whole repeating cycle of outputs. Changing the cycle only means editing the array values, not rewriting the ladder rungs.\n What is the difference between SQO and SQI?\n SQO sends a masked step word to a destination, usually a group of outputs. SQI compares masked input data with the word at the current position.\n The SQI match bit tells the program that the current step has really finished in the field. Using both together with one control tag gives a sequence with real feedback.\n Why does the position return to 1 and not 0?\n Rockwell designed the instruction so the pointer wraps to 1 once it reaches the length. Element 0 is used only after a reset of the control tag.\n Engineers therefore keep element 0 as a safe home pattern with every output off. A first scan reset then puts the machine into that home state at power up.\n How do I calculate the mask value?\n Write a 1 for every bit the sequencer should control and a 0 for every other bit. Convert that binary pattern to decimal or hex and enter it as the mask.\n For six outputs on bits 0 to 5 the mask is binary 111111, which is 63. Bits 6 and above then remain under the control of other logic.\n What triggers the next step?\n The position advances only when the rung goes from false to true. A timer done bit, a sensor, a counter or a push button can supply that transition.\n The rung must go false again before the next step can happen. A self resetting timer or a one shot makes sure the sequence moves one step at a time.\n When should I use SFC instead?\n Choose SFC when the sequence has branches, parallel paths or many step conditions to check. Its graphical layout is much easier for maintenance staff to follow when the machine is running online.\n A sequencer suits a fixed, repeating list of output patterns with simple timing. Many plants mix both methods and pick the one that fits each machine.\n Which controllers support sequencer instructions?\n Rockwell lists SQO for CompactLogix, ControlLogix and GuardLogix families in its Logix instruction help. The SLC 500 and MicroLogix families provide SQO, SQC and SQL in ladder logic.\n Other brands offer drum or sequencer function blocks with similar behaviour. Always check the maximum length limit and the bit width in the manual for your own controller model.\n Advertisement \n Related Articles\n Sequential Function Chart SFC in PLC \n PLC Bit Shift and Rotate Instructions \n PLC Shift Register SHL and SHR \n PLC Timer Instructions TON, TOF and RTO \n PLC Data Move Instructions \n External References\n SLC 500 Instruction Set Reference Manual, Rockwell Automation \n Sequencer Output SQO, Rockwell Automation \n Programmable Logic Controller, Wikipedia \n What We Learn Today\n A PLC sequencer instruction copies one step word from an array to an output word on each false to true rung transition, then advances its position.\n SQO drives outputs, SQI or SQC checks inputs and SQL loads data, and all three share one control tag holding length and position.\n The mask passes only chosen bits, so Destination equals Step AND Mask OR Destination AND NOT Mask, which protects bits used by other logic.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n Author \u00b7 instrumentationblog.in \r\n Sunayana Gadepatil \n Ms. Sunayana Gadepatil is an instrumentation professional, technical writer, and the author behind Instrumentation Blog. With a strong interest in industrial instrumentation, process measurement, and automation, she specializes in simplifying complex technical concepts into clear, practical, and easy to understand insights. Through her articles, Ms. Sunayana shares valuable knowledge on flow, pressure, level, temperature, control systems, and industrial automation for engineers, students, technicians, and industry professionals.\n Technically reviewed on 8 October 2026 \n Connect On LinkedIn About Author Read Her Articles \u2192 \n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

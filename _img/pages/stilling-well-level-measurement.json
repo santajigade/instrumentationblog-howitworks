@@ -1,0 +1,104 @@
+{
+ "id": 19700,
+ "slug": "stilling-well-level-measurement",
+ "mode": "elementor",
+ "title": "Stilling Well Guide: 8 Proven Rules for Reliable Level",
+ "focus": "stilling well",
+ "queries": [
+  "level measurement",
+  "open tank level measurement",
+  "nuclear level measurement",
+  "zero suppression and elevation in level measurement",
+  "capacitance level measurement"
+ ],
+ "h2s": [
+  {
+   "text": "What Is a Stilling Well?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why Radar Needs a Calm Surface",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Stilling Well vs Bypass Chamber vs Open Tank",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Types of Stilling Well Arrangements",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "8 Proven Stilling Well Design Rules",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Radar Speed Inside a Stilling Well",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Stilling Well Radar Correction Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Small Pipe, Low Frequency",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Guided Wave Radar as an Alternative",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Stilling Well Designs Are Used",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Installation and Commissioning Checklist",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Troubleshooting Stilling Well Readings",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Radar Gauging Applications Guide",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Stilling Well With Guided Wave Radar Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Stilling Well FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Level\n Stilling Well Guide: 8 Proven Rules for Reliable Level\n A turbulent, foaming or low dielectric liquid surface can scatter radar signals until the level reading jumps or vanishes completely. A properly designed pipe around the beam calms the surface, guides the microwaves and turns a difficult tank into an easy one.\n Radar in Pipes \r\n Holes and Slots \r\n Bypass Chambers \r\n GWR Alternative \r\n A stilling well is a vertical pipe that isolates a calm liquid surface from turbulence, foam and agitation inside a tank. Its diameter, slots and finish decide whether a radar or guided wave radar reading stays stable and accurate.\n Hello everyone, today we are going to learn what a stilling well is, why radar level transmitters often need one and how to design its diameter, holes and slots correctly.\r\n Quick Answer\n What Is a Stilling Well in Level Measurement?\n A stilling well is a vertical metal pipe inside a tank, open to the liquid through holes or slots, that keeps the surface inside it calm while the main liquid moves. A radar level transmitter looking down the pipe then sees a steady, flat target, and the pipe acts as a waveguide that strengthens weak echoes from low dielectric liquids.\n Keep the diameter constant, slots narrower than one tenth of the diameter and joints smooth.\n What Is a Stilling Well?\n A stilling well is a vertical pipe installed inside a tank, sump or channel, open to the liquid through holes or slots, so that the surface inside the pipe stays calm while the main liquid moves. Any level sensor that looks down the pipe, such as a radar level transmitter , then sees a steady, flat target.\n The idea is old and simple, borrowed from river gauging, where a float inside a pipe ignores waves while still following the true water level. In process plants the same pipe is called a still pipe, sounding pipe or guide pipe, and it is closely related to the external chamber used by a bypass level indicator .\n Image credit: Chemical Processing . Figure courtesy of Chemical Processing, shown here for educational reference. \r\n Chemical Processing explains, in an article by Emerson level specialist Sarah Parker, that external chambers cope with turbulence and allow easier servicing of the device. The same article recommends multiple holes or slots on one side of the pipe so that liquid flows through freely.\n Do You Know?\n A metal pipe acts as a waveguide for microwaves. Inside it, radar energy cannot spread out, so even a weak echo from a low dielectric liquid comes back strong.\n Advertisement \n Why Radar Needs a Calm Surface\n Free space radar relies on a reflection from the liquid surface. Turbulence tilts that surface and scatters the echo, while foam absorbs energy, as explained in why foam affects level sensors .\n Liquids with low dielectric constant, such as hydrocarbons, LPG and solvents, reflect only a small part of the signal in the first place. Mixers, inlet jets and internal structures add false echoes that the transmitter must reject, a topic covered in radar level transmitter false echo handling .\n 75 to 100 mm Chamber size suggested by Emerson \n Under D \u00f7 10 Slot width rule from Varec \n 1 mm Maximum gap at pipe joints \n 180\u00b0 Offset between slot rows \n The pipe solves all three problems at once, because it blocks agitation, keeps most foam outside and concentrates the radar energy. Plants with mixers should compare it with the options in level measurement in agitated vessels .\n Stilling Well vs Bypass Chamber vs Open Tank\n Arrangement\n Location\n Main Benefit\n Main Drawback\n Stilling well inside the tank\n Hangs from a top nozzle\n No extra process connections\n Hard to remove for cleaning\n Bypass chamber outside\n Side nozzles top and bottom\n Isolation valves allow service in run\n Liquid can cool or settle\n Open tank, no pipe\n Direct view of surface\n Simple, no buildup in a pipe\n Sensitive to foam and turbulence\n A stilling well inside the vessel follows the process temperature, which avoids density differences between the pipe and the tank. A bypass chamber, by contrast, can be isolated and drained while the tank stays in service.\n Quick Tip\n When a bypass chamber carries a hot or viscous liquid, add insulation or heat tracing so the liquid inside matches the tank. A cooler chamber column reads a different level from the vessel.\n Types of Stilling Well Arrangements\n Slotted Full Length Pipe\n Vertical slots along the whole pipe let liquid enter at every height.\n Best for: clean liquids, tank gauging\n Fast response \n Holed Pipe\n Rows of round holes drilled along one side.\n Best for: general process tanks\n Easy to make \n Bottom Open Pipe\n Pipe open at the bottom with a vent hole near the top.\n Best for: water sumps, rivers\n Strong damping \n External Chamber\n Pipe outside the vessel joined by two nozzles.\n Best for: boilers, separators, service in run\n Isolatable \n Water utilities and irrigation channels use a bottom open stilling well with a pressure or float sensor, as part of the open channel flow measurement station. Refinery tank farms use slotted full length pipes for radar tank gauging, described in automatic tank gauging explained .\n 8 Proven Stilling Well Design Rules\n 1\n Use Metal Pipe\n Choose stainless or carbon steel, since plastic pipe does not guide microwaves.\n 2\n Keep Diameter Constant\n Avoid steps or reducers; Varec says the diameter should not exceed the antenna size.\n 3\n Size the Pipe\n Emerson suggests 75 or 100 mm for chambers to avoid buildup.\n 4\n Limit Slot Width\n Keep slots narrower than one tenth of the pipe diameter.\n 5\n Offset Slot Rows\n Place rows 180\u00b0 apart, never 90\u00b0, and keep them on one plane.\n 6\n Make Joints Smooth\n Gaps at joints must stay under 1 mm and inside welds must be ground flush.\n 7\n Vent the Top\n Drill an equalising hole above the maximum level so vapour pressure matches.\n 8\n Deburr and Support\n Remove burrs inside and brace long pipes against mixer forces.\n Varec, in its radar gauging application guide, adds that the welding seam should be as smooth as possible and on the same axis as the slots. It also warns that a horn antenna in a pipe gives lower accuracy than in free space unless the well is built carefully.\n The antenna must match the pipe, so check the options in radar level selection, non contact vs guided wave before ordering. Many suppliers sell a dedicated still pipe antenna that fits the pipe bore exactly.\n Do You Know?\n Slots arranged 180\u00b0 apart keep the inside of the pipe electrically symmetrical. Slots at 90\u00b0 disturb the polarisation of the radar wave and create spurious echoes.\n Radar Speed Inside a Stilling Well\n Inside a metal pipe, microwaves travel at a group velocity lower than in free space, so the radar must know the pipe inner diameter to correct the distance. For the basic TE11 mode in a round pipe, the cutoff frequency depends only on the diameter.\n Cutoff frequency: fc = c \u00f7 (1.706 \u00d7 D) \n Distance factor: k = 1 \u00f7 \u221a(1 minus (fc \u00f7 f)\u00b2) \n Uncorrected error = (k minus 1) \u00d7 L \nc = 299792458 m/s, D = inner diameter, f = radar frequency, L = distance\nExample:\nD = 100 mm, f = 26 GHz, L = 5 m\nfc = 299792458 \u00f7 0.1706 = 1.76 GHz\nfc \u00f7 f = 0.0676, squared = 0.00457\nk = 1 \u00f7 \u221a0.99543 = 1.00229\n Error = 0.00229 \u00d7 5000 mm = 11.5 mm \r\n The transmitter applies this correction automatically once you enter the pipe diameter in its setup menu. Forgetting the setting is a common reason for a steady offset that grows with distance from the antenna.\n Stilling Well Radar Correction Calculator\n Pipe Effect on Radar Distance\n Pipe inner diameter D, mm \n Radar frequency f, GHz \n Distance to surface L, m \n =f){o.innerText='Frequency is below pipe cutoff '+fc.toFixed(2)+' GHz, choose a larger pipe';}else{var k=1/Math.sqrt(1-Math.pow(fc/f,2));o.innerText='Cutoff '+fc.toFixed(2)+' GHz, uncorrected error '+((k-1)*l*1000).toFixed(1)+' mm, max slot width '+(d/10).toFixed(1)+' mm';}}document.getElementById('stw-res').style.display='block';\">Calculate \r\n Result\n Cutoff 1.76 GHz, uncorrected error 11.5 mm, max slot width 10.0 mm\n Advertisement \n Second Worked Example: Small Pipe, Low Frequency\n Now take a 50 mm pipe with an older 6 GHz radar and the same 5 m distance. The cutoff becomes 3.51 GHz, the ratio fc \u00f7 f is 0.586 and k rises to 1.234.\n Without correction the radar would read about 6.17 m instead of 5 m, an error of nearly 1.17 m. This is why low frequency radars need larger pipes, while 26 GHz and 80 GHz units suit compact pipes much better.\n Guided Wave Radar as an Alternative\n A guided wave radar level transmitter sends pulses down a rod or cable, and inside a stilling well or chamber the pipe forms a coaxial path around the probe. Chemical Processing notes that GWR in chambers is simpler to install and keeps its accuracy independent of pipe dimensions.\n The same article prefers single rod probes, because they resist buildup, and says the probe must hang vertically without touching the chamber wall. The trade offs between the two radar families are compared in guided wave radar vs non contact radar .\n Benefits of a Stilling Well\n Calms turbulence from mixers and inlets.\n Keeps most surface foam away from the beam.\n Strengthens echoes from low dielectric liquids.\n Blocks false echoes from tank internals.\n Allows radar on floating roof tanks.\n Limitations\n Sticky or crystallising liquids can plug holes.\n Long pipes need supports and careful welding.\n Cleaning needs tank access unless a bypass is used.\n Level lags slightly behind fast level changes.\n Quick Tip\n For a liquid that coats surfaces, prefer a larger pipe and a flushing connection near the top. Schedule flushing with the cleaning of the tank so buildup never closes the slots.\n Where Stilling Well Designs Are Used\n Floating Roof Tanks\n Radar tank gauging through a slotted guide pole.\n Mixing Reactors\n Calm reading beside agitator blades.\n LPG and Solvent Spheres\n Strong echo from low dielectric liquids.\n River and Canal Gauging\n Wave free water level for flow records.\n Effluent Sumps\n Protection from inlet turbulence and floating debris.\n Separators and Boilers\n External chambers with isolation valves.\n Floating roof tanks already carry a guide pole for the roof, and that pole is often slotted and reused as the still pipe for custody transfer radar. Where precision is everything, compare radar with the servo level gauge , which also runs inside a pipe.\n Myth: Any plastic pipe works as a stilling well.\n Fact: Radar needs a metal pipe that guides the microwaves.\n Myth: Bigger slots let the level follow faster, so they are better.\n Fact: Wide slots leak radar energy and create false echoes.\n Myth: A stilling well removes all foam problems.\n Fact: Heavy foam can still enter the pipe, so placement and flushing matter.\n Myth: The pipe diameter setting is optional.\n Fact: Without it the radar shows an offset that grows with distance.\n Advertisement \n Installation and Commissioning Checklist\n Pipe is metal, straight, vertical and of constant bore.\n Slot width below D \u00f7 10 and rows 180\u00b0 apart.\n Joints have gaps under 1 mm and smooth inner welds.\n Vent hole above maximum level is open.\n Antenna type matches the pipe diameter.\n Pipe inner diameter entered in the transmitter setup.\n Echo curve checked at empty, mid and high level.\n Supports fitted on long pipes in agitated tanks.\n After installation, record the echo curve at several levels and verify the reading with a manual dip, following the approach in level transmitter 5 point calibration . A clean echo curve with one strong peak is the best sign that the pipe works as intended.\n Troubleshooting Stilling Well Readings\n A reading that stays fixed while the tank level changes usually means the slots or bottom opening are blocked. A reading that jumps between two values often points to a weld bead, a burr or a joint gap that reflects part of the signal.\n If the pipe works at low level but fails near the top, check whether the antenna sits too close to the first slot or the vent hole. For new projects, the broader guidance in how to select the right level sensor helps decide whether a pipe is needed at all.\n Radar Gauging Applications Guide\n PDF\n Radar Gauging Applications Guide\n Varec application guide with stilling well construction rules\n Stilling Well With Guided Wave Radar Video\n Stilling Well FAQ\n What is a stilling well in level measurement?\n It is a vertical metal pipe inside or beside a tank that connects to the liquid through holes or slots. The liquid surface inside the pipe stays calm even when the tank is turbulent.\n A radar or float sensor then measures that calm surface. The reading follows the true tank level without the noise caused by waves, mixers and foam.\n Why does radar work better in a pipe?\n The metal pipe acts as a waveguide, so microwave energy cannot spread out and get lost. Even a weak reflection from a low dielectric liquid returns to the antenna strongly.\n The pipe also hides internal structures such as heating coils and ladders. These would otherwise create strong false echoes that confuse the transmitter during normal operation.\n What pipe size should I choose?\n Chemical Processing, quoting Emerson, recommends 75 mm or 100 mm chambers because smaller pipes raise the risk of buildup. The antenna must also match the pipe bore closely.\n Varec advises a constant diameter that is not larger than the antenna. Avoid reducers or sudden steps, since each one creates an unwanted echo inside the pipe.\n How wide should the slots be?\n Varec recommends slot widths below one tenth of the pipe diameter so that little radar energy leaks out. In a 100 mm pipe that means every slot must be narrower than 10 mm.\n Place slot rows 180\u00b0 apart rather than 90\u00b0 apart. Keep the inner surface fully deburred and the weld seam ground smooth and aligned with the slots.\n Why must I enter the pipe diameter in the radar?\n Microwaves travel more slowly inside a pipe than in free space, so the measured distance would read too long. The amount depends on the pipe diameter and the radar frequency.\n In a 100 mm pipe at 26 GHz the error is about 11.5 mm at 5 m. In a 50 mm pipe at 6 GHz the same distance could read more than a metre too long.\n Is guided wave radar a good alternative?\n Yes, guided wave radar works very well inside a stilling well or external chamber. The pipe and probe form a coaxial path, which gives a strong echo even from difficult liquids.\n Use a single rod probe kept vertical and away from the wall. Rigid probes suit short chambers, while flexible probes must stay taut in longer ones.\n Does a stilling well stop foam problems completely?\n No, heavy foam can still enter through the slots and sit on the surface inside the pipe. The pipe usually reduces foam thickness but does not remove it entirely.\n Place the stilling well away from foam sources such as inlet jets. Add a flushing connection if foam or buildup tends to collect inside the pipe.\n Advertisement \n Related Articles\n Radar Type Level Transmitter \n Guided Wave Radar Level Transmitter \n How Bypass Level Indicators Work \n Why Foam Affects Level Sensors \n Automatic Tank Gauging Explained \n External References\n Radar Gauging Applications Guide, Varec \n Make the Most of Radar, Chemical Processing \n Level Sensor, Wikipedia \n What We Learn Today\n A stilling well is a slotted metal pipe that calms turbulence and foam so a radar sees a steady surface and a strong echo from low dielectric liquids.\n Good design keeps a constant bore, slots narrower than D \u00f7 10, rows 180\u00b0 apart, joint gaps under 1 mm and smooth, deburred inner welds.\n Radar must know the pipe diameter because microwaves travel slower inside a pipe; at 26 GHz in 100 mm pipe the error is 11.5 mm at 5 m.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

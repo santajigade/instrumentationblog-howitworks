@@ -1,0 +1,68 @@
+{
+ "id": 16634,
+ "slug": "plc-timer-instructions-ton-tof-rto",
+ "mode": "elementor",
+ "title": "PLC Timer Instructions TON/TOF/RTO: 4 Critical Uses",
+ "focus": "PLC Timer Instructions",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "How TON, On Delay, Actually Works",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How TOF, Off Delay, Actually Works",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How RTO, Retentive On Delay, Actually Works",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Timer Instruction Parameters Compared",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "TON / TOF / RTO Timer Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Three Timer Scenarios Worked Through",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Four Real Timer Instruction Applications",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "PLC Timer Instruction Do's and Don'ts",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Resources on PLC Timer Instructions",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "PLC Timer Instructions Questions Engineers Ask",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "DCS & Automation\n PLC Timer Instructions: TON, TOF and RTO\n TON delays turning something on. TOF delays turning something off. RTO remembers time even when nothing is running, adding it all up across many separate runs.\n All three instructions share the same preset and accumulated time parameters, yet each one treats the accumulated value completely differently once the input goes false.\n Picking the wrong one of the three is a quiet mistake, since the logic often looks correct until a real machine cycle exposes the difference.\n This guide breaks down all three timers, then hands over a calculator that runs the timing math for any of them.\n TON / TOF / RTO Timer Calculator \r\n Accumulated Time Behavior \r\n Real Machine Examples \r\n PLC timer instructions TON, TOF and RTO each measure elapsed time against a preset, but differ in exactly what triggers timing and what happens to the accumulated value: TON delays an output turning on, TOF delays an output turning off, and RTO keeps its accumulated time even after the input goes false, resetting only with a separate RES instruction.\n Almost every PLC program needs to delay something, whether that is waiting before a motor starts, keeping a fan running a little longer after shutdown, or tracking total run hours for maintenance.\n TON, TOF and RTO cover those three needs, and mixing them up produces logic that compiles fine but behaves wrong the first time a real cycle interrupts it.\n This article works through how each timer actually behaves, their shared parameters, and a calculator for running the timing math on any of the three.\n Quick Answer\n What Is the Difference Between TON, TOF and RTO Timers?\n PLC timer instructions TON, TOF and RTO all time against a preset but treat the accumulated value differently.\n Timer\n What it does\n When input goes false\n TON\n Delays the output turning on\n Accumulated time resets to zero\n TOF\n Delays the output turning off\n Output stays on for the preset, then off\n RTO\n Retentive on delay\n Time is kept, cleared only by RES\n Use RTO to total run hours across many cycles.\n How TON, On Delay, Actually Works\n TON starts counting the moment its input goes true, and its done bit turns on once the accumulated time reaches the preset.\n If the input drops false before the preset is reached, the accumulated value resets straight back to zero, and the whole delay has to start over from the beginning next time.\n TON is the timer to reach for whenever an action needs to wait a fixed amount of time after a condition becomes true, like a warning horn before a conveyor starts moving.\n Advertisement \r\n Advertisement \r\n How TOF, Off Delay, Actually Works\n PLC On Delay Timer (TON) animation. Numbered parts: Input contact I0.0 from a switch or sensor\n TON instruction block\n Preset time PT\n Elapsed time ET counting up\n Timer output Q driving coil Q0.0\n Timing diagram of IN, ET and Q\n Change the values yourself in the interactive PLC On Delay Timer (TON) simulator . \r\n TOF is the mirror instruction. Its output turns on immediately when the input goes true, no delay at all on the way in.\n Once the input drops false, TOF starts counting, and the output stays on for the full preset duration before finally turning off.\n TOF fits perfectly wherever something needs to keep running briefly after a stop signal, like a cooling fan continuing after a motor shuts down.\n TON holds the output back until the preset elapses after the input turns true. TOF holds the output on for the preset duration after the input turns false.\n How RTO, Retentive On Delay, Actually Works\n RTO behaves like TON in one way, timing toward a preset before its done bit turns on, but with one critical difference: the accumulated value never resets on its own.\n When the input drops false, RTO simply pauses. The next time the input goes true, timing resumes exactly where it left off, adding to the same accumulated total.\n Only a separate RES instruction clears an RTO's accumulated value back to zero, which makes it the right choice for tracking total run time across many separate on and off cycles.\n Timer Instruction Parameters Compared\n Parameter\n Full Name\n What It Does\n PRE / PT\n Preset Time\n The target duration the instruction times toward\n ACC / ET\n Accumulated Time\n The running elapsed time, behavior differs by timer type\n DN / Q\n Done Bit\n Turns on once the timed condition for that instruction is met\n RES\n Reset Instruction\n Clears an RTO's accumulated value back to zero when true\n Advertisement \r\n Advertisement \r\n TON / TOF / RTO Timer Calculator\n Pick a timer type, set a preset, and enter the relevant elapsed time to see the resulting accumulated value and output state.\n \u23f1\n TON / TOF / RTO Timer Calculator\n Runs the timing math for any of the three timer types\n Timer Type \r\n TON (On Delay) \r\n TOF (Off Delay) \r\n RTO (Retentive On Delay) \r\n Preset Time (seconds) \r\n Elapsed Time (seconds) \r\n Run Timer \r\n -\n -\n Three Timer Scenarios Worked Through\n A TON with a 5 second preset that has seen 3 continuous seconds of true input is still short of its target, and if the input drops now, that 3 seconds is lost entirely.\nType = TON, Preset = 5s, Elapsed = 3s\nDone Bit = OFF , resets to 0 if input drops now\r\n A TOF with a 3 second preset that has been false for 4 seconds has already timed out, the output turned off 1 second ago.\nType = TOF, Preset = 3s, Elapsed since input false = 4s\nOutput = OFF \r\n An RTO with a 10 second preset that has accumulated 7 seconds across several separate on periods still needs 3 more seconds of true input, whenever it next arrives, since nothing was lost when the input went false in between.\nType = RTO, Preset = 10s, Cumulative elapsed = 7s\nDone Bit = OFF , 7s preserved until reset\r\n Advertisement \r\n Advertisement \r\n Four Real Timer Instruction Applications\n TON: Startup Warning Horn\n A horn sounds for a preset duration before a conveyor motor actually starts moving, giving people nearby time to clear the area.\n TOF: Cooling Fan Overrun\n A fan keeps running for a preset duration after the main motor stops, letting heat dissipate before the fan finally shuts off.\n RTO: Maintenance Hour Tracking\n Cumulative run time accumulates across every start and stop, triggering a service alert once total hours cross a preset threshold.\n TON: Alarm Debounce Delay\n A pressure alarm only trips after a condition holds true for several continuous seconds, filtering out brief harmless spikes.\n PLC Timer Instruction Do's and Don'ts\n \u2713 Do\n Use RTO specifically when a total needs to survive the input going false repeatedly\n Pair every RTO with an explicit RES instruction somewhere in the program\n Use TOF whenever an output genuinely needs to outlast its triggering input\n Confirm the timer base, seconds or milliseconds, matches what the preset value assumes\n \u2717 Don't\n Use a plain TON where cumulative time across interruptions actually matters, it will reset every time\n Forget that TOF's output turns on immediately, with no delay, the delay only applies going off\n Assume every platform names timer parameters the same way, PRE and ACC versus PT and ET\n Leave an RTO without any reset path, its accumulated value will only ever grow\n Resources on PLC Timer Instructions\n DOC\n PLC Timer Explained: TON, TOF, RTO, TP Plus Examples\n controlsystemguide.com\n \u2192\n DOC\n PLC Timers Explained: TON, TOF, RTO with Ladder Logic Examples\n plcblog.in\n \u2192\n Advertisement \r\n Advertisement \r\n PLC Timer Instructions Questions Engineers Ask\n What is the main difference between TON and RTO?\n Both count toward a preset while their input is true, but TON resets its accumulated value to zero the instant the input goes false, while RTO simply pauses and keeps its accumulated value until a separate RES instruction clears it.\n Does TOF delay the output turning on or turning off?\n Only turning off. TOF's output activates immediately when the input goes true, with no delay at all. The delay only applies after the input goes false, keeping the output on for the preset duration before it finally switches off.\n Why does an RTO need a separate reset instruction?\n Because RTO is designed to accumulate time across many separate on periods without losing progress. Without an explicit RES instruction somewhere in the program, that accumulated value would only ever grow and never return to zero on its own.\n Can a timer preset be set in milliseconds instead of seconds?\n Yes, most platforms let the timer base be configured, commonly milliseconds or seconds, and the preset value is interpreted according to whatever base is selected. Mismatching the base against the intended preset is a common source of timing bugs.\n What happens to a TON's accumulated value if the input flickers true and false rapidly?\n Every time the input drops false, TON resets its accumulated value to zero. Rapid flickering means the timer keeps restarting from zero and the done bit may never actually turn on.\n Is a PLC timer instruction different from a 555 timer IC circuit?\n Yes, a 555 timer IC is a physical analog and digital hybrid chip generating timing pulses through resistor and capacitor charging. A PLC timer instruction is software logic evaluated once per scan cycle, counting elapsed scan time against a programmed preset.\n You May Also Like\n DCS & Automation\n PLC Counter Instructions: CTU and CTD\n \u2192\n Related Articles\n PLC Shift Register: SHL and SHR \n PLC Watchdog Timer Explained \n PLC Memory Addressing Explained \n Communication Protocols in PLC \n 555 Timer IC Explained \n External References\n Control System Guide: PLC Timer Explained, TON, TOF, RTO, TP Plus Examples \n PLC Blog: PLC Timers Explained, TON, TOF, RTO with Ladder Logic Examples \n What We Learn Today\n TON delays an output turning on, and its accumulated value resets to zero if the input goes false early.\n TOF turns its output on immediately, then delays turning it off once the input goes false.\n RTO times toward a preset like TON but never resets its accumulated value on its own, only a RES instruction clears it.\n Choosing the right timer type depends entirely on whether interrupted time should be lost or preserved.\n Advertisement \n \"TON makes you wait to start. TOF makes you wait to stop. RTO never lets you forget how long you already waited.\"\n WhatsApp Channel \r\n Telegram \r\n Buy Me a Coffee"
+}
