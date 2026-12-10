@@ -20,6 +20,20 @@ for slug in open('_patch/wp/slugs.txt').read().split():
     posts = call(f'/posts?slug={slug}&context=edit&status=publish,draft,pending,future')
     if not posts: print('NOTFOUND', slug); continue
     p = posts[0]; raw = p['content']['raw']
+    if mode == 'imgswap':
+        import re, glob
+        for fp in sorted(glob.glob(f'_patch/wp/img/{slug}/*.webp')):
+            fn = os.path.basename(fp)
+            m = re.search(r'https://[^"\s]+/' + re.escape(fn[:-5]) + r'(?:-\d+)?\.webp', raw)
+            if not m: print('IMG_NOT_IN_POST', slug, fn); continue
+            old = m.group(0)
+            rq = urllib.request.Request(B + '/media', data=open(fp, 'rb').read(), method='POST', headers={'Authorization': AUTH, 'User-Agent': 'ib-patch/1.0', 'Content-Type': 'image/webp', 'Content-Disposition': f'attachment; filename="{fn}"'})
+            with urllib.request.urlopen(rq, timeout=120) as rr: med = json.loads(rr.read())
+            new = med['source_url']
+            call(f"/posts/{p['id']}", {'content': raw.replace(old, new)}); raw = raw.replace(old, new)
+            rq = urllib.request.Request('https://www.instrumentationblog.in/wp-json/ib/v1/patch', data=json.dumps({'id': p['id'], 'ops': [{'find': old, 'mode': 'replace', 'html': new}]}).encode(), method='POST', headers={'Authorization': AUTH, 'User-Agent': 'ib-patch/1.0', 'Content-Type': 'application/json'})
+            with urllib.request.urlopen(rq, timeout=120) as rr: print('IMGSWAP', slug, old, '->', new, rr.read()[:120])
+        continue
     if mode in ('replace', 'elpatch'):
         mode_el = mode == 'elpatch'
         of, nf = f'_patch/wp/{slug}.old.html', f'_patch/wp/{slug}.new.html'
