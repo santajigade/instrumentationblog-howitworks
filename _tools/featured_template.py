@@ -102,10 +102,10 @@ HUB_OF = {
 }
 
 POSTS = [
-    ('drum-level-shrink-and-swell', 'Shrink and Swell', 'Why Drum Level Lies on Load Jumps', 'Level Measurement', ['Drum level', 'Steam load', '3 element'], 'tank', None),
-    ('temperature-transmitter-troubleshooting', 'Temperature Transmitter Troubleshooting', 'Fault Table & Fixes', 'Temperature Measurement', ['NAMUR NE43', 'RTD', 'Thermocouple'], 'rtd', None),
-    ('dissolved-oxygen-saturation-table', 'Dissolved Oxygen Saturation', 'Table & Formula by Temperature', 'Analytical Measurements', ['DO table', 'mg/L to %', 'Altitude'], 'ph', None),
-    ('set-reset-coil-ladder-logic', 'Set Reset Coil Ladder Logic', 'Solved Example & Scan Table', 'PLC Tutorials', ['S coil', 'R coil', 'OpenPLC'], 'ladder', None),
+    ('limit-switch-failure-causes', 'Limit Switch Failure', '7 Causes Behind False Position Signals', 'Switches', ['Limit Switch', 'Valve Cam', 'NO/NC Wiring'], 'switch', None),
+    ('servo-valve-working-principle', 'Servo Valve Working Principle', 'Diagram & Flow Formula', 'Control Valves', ['Torque motor', 'Flapper', 'Spool'], 'valve', None),
+    ('instrument-resolution-accuracy-range', 'Instrument Resolution', 'vs Accuracy & Range: Comparison Table', 'Calibration', ['Resolution', 'Accuracy', 'TUR 4:1'], 'gauge', None),
+    ('forward-reverse-motor-plc-program', 'Forward Reverse Motor PLC Program', 'Ladder Diagram & Test', 'PLC Tutorials', ['Interlock', 'Ladder', 'OpenPLC'], 'ladder', None),
 ]
 
 if __name__ == '__main__':
