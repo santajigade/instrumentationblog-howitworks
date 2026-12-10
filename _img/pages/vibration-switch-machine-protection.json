@@ -1,0 +1,78 @@
+{
+ "id": 18933,
+ "slug": "vibration-switch-machine-protection",
+ "mode": "elementor",
+ "title": "Vibration Switch: 6 Vital Tips for Safer Machine Protection",
+ "focus": "vibration switch",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is a Vibration Switch?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Mechanical Inertia Switches",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Electronic Switches with Accelerometers",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Velocity RMS and ISO Zones",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Converting g to mm/s",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Acceleration to Velocity Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "6 Vital Tips for Setting a Vibration Switch",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Cooling Towers, Pumps and Motors",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "PCB Piezotronics White Paper PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Field Testing Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Vibration Switch FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Switches\n Vibration Switch: 6 Vital Tips for Safer Machine Protection\n A cracked fan blade or a loose bolt can shake a machine apart in minutes, long before anyone walks past it. A simple trip device mounted on the bearing housing can sense that shaking and stop the motor automatically.\n Mechanical Latch \r\n Accelerometer \r\n mm/s RMS \r\n ISO 20816 \r\n Rotating machines always vibrate a little, but a sudden rise signals imbalance, looseness or failure. Trip devices compare the vibration level with a set point and open a contact to alarm or shut down the drive.\n Hello everyone, today we are going to learn how a vibration switch protects rotating machines, the difference between mechanical and electronic types, and how to set trip levels using ISO velocity zones.\r\n Quick Answer\n What Is a Vibration Switch and How Does It Work?\n A vibration switch is a protective device mounted on a machine that changes its contact state when vibration exceeds a set level, to alarm or trip the motor starter or signal a PLC.\n Type\n How it trips\n Mechanical inertia\n Acceleration overcomes a magnet or spring latch; manual reset\n Electronic\n Accelerometer signal integrated to velocity and compared with a set point\n Trip levels follow ISO 20816 zones; for Group 2 rigid machines, zone D starts above 4.5 mm/s RMS.\n What Is a Vibration Switch?\n A vibration switch is a protective device mounted on a machine that changes a contact state when vibration exceeds a set level. It is simpler than the continuous monitoring covered in vibration sensor working , but it acts directly to alarm or trip.\n A vibration switch is widely fitted to cooling tower fans, pumps, blowers, compressors and motors where a sudden failure could cause severe damage. The contact usually opens the motor starter circuit or signals a PLC.\n Image credit: SPX Cooling Tech . Image courtesy of SPX Cooling Tech, shown here for educational reference. \r\n Advertisement\n Mechanical Inertia Switches\n A mechanical vibration switch holds an armature in place with a magnet or spring latch. A strong enough acceleration overcomes the holding force, the armature moves and a snap action contact trips and stays latched.\n SPX Cooling Tech states that mechanical switches cover about 0 to 60 Hz with amplitude ranges up to 16 g peak. They cost roughly one fifth of electronic units, but they are the least accurate option.\n Reset of a latched vibration switch is manual, either by a button on the housing or a remote reset coil. The contact behaves much like a limit switch , but it is triggered by force rather than position.\n Electronic Switches with Accelerometers\n An electronic vibration switch uses a sensor, usually a piezoelectric or MEMS accelerometer , integrates the signal to velocity and compares it with a set point. The output is a relay or a solid state contact, of the kind listed in types of electronic switches .\n SPX notes that an electronic vibration switch measures velocity from about 2 to 1000 Hz and often provide a 4 to 20 mA output. Smart versions sit in hermetically sealed stainless housings rated NEMA 4X or IP68.\n The PCB Piezotronics white paper explains that electronic units support start up delays and alarm delays that mechanical types cannot offer. It adds that potentiometer set points carry uncertainty of 10 percent or more, while programmable units set thresholds precisely.\n Velocity RMS and ISO Zones\n Machine condition is judged mainly by broadband vibration velocity in mm/s RMS measured on bearing housings. ISO 10816 part 3, now revised as ISO 20816 part 3, groups industrial machines and defines zones A to D.\n Zone\n Group 2 Rigid, mm/s RMS\n Group 1 Rigid, mm/s RMS\n Meaning\n A\n Up to 1.4\n Up to 2.3\n New machine condition\n B\n 1.4 to 2.8\n 2.3 to 4.5\n Acceptable for long running\n C\n 2.8 to 4.5\n 4.5 to 7.1\n Alarm, plan repair\n D\n Above 4.5\n Above 7.1\n Damage likely, trip\n Group 2 covers machines from 15 to 300 kW and Group 1 covers machines above 300 kW. Flexible foundations have higher limits, so always confirm the table for your machine type.\n Advertisement\n Converting g to mm/s\n Velocity peak v = a \u00f7 (2 \u00d7 \u03c0 \u00d7 f) \n Velocity RMS = v peak \u00d7 0.707 \nValid for a single sinusoidal frequency\nExample:\na = 0.1 g peak = 0.981 m/s\u00b2, f = 50 Hz\nv peak = 0.981 \u00f7 314.16 = 0.00312 m/s = 3.12 mm/s\nv RMS = 3.12 \u00d7 0.707 = 2.21 mm/s\n Zone B for Group 2 rigid, acceptable \r\n At low speeds a small acceleration corresponds to a large velocity, which is why slow cooling tower fans need sensitive velocity measurement. The same acceleration at a higher frequency gives a much lower velocity.\n Acceleration to Velocity Calculator\n Vibration Level and ISO Zone Check\n Acceleration, g peak \n Frequency, Hz \n Calculate \r\n Result\n Velocity 3.12 mm/s peak, 2.21 mm/s RMS, Zone B for Group 2 rigid\n 6 Vital Tips for Setting a Vibration Switch\n 1\n Mount Rigidly\n Bolt to the bearing housing, not to a guard or thin cover.\n 2\n Align the Axis\n Point the sensitive axis in the direction of worst vibration.\n 3\n Baseline First\n Record normal running vibration before choosing a set point.\n 4\n Use Start Delay\n Ignore high vibration while the machine starts.\n 5\n Add Alarm Delay\n Avoid trips from brief shocks and transients.\n 6\n Test the Trip\n Check the complete shutdown circuit at each outage.\n Set the alarm above the running baseline and the trip near the zone C to D boundary. Wire the trip through the starter or a safety relay , alongside the thermal and overload functions described in motor protection relay types .\n Advertisement\n Cooling Towers, Pumps and Motors\n Cooling Tower Fans\n Blade damage and imbalance.\n Centrifugal Pumps\n Cavitation and bearing wear.\n Induction Motors\n Looseness and bearing damage.\n Blowers\n Imbalance from dirt build up.\n Crushers\n Abnormal shock loads.\n Compressors\n Severe mechanical faults.\n PCB Piezotronics notes that electronic switches can detect fan imbalance per CTI Standard 163 at accelerations as low as 0.001 g at 70 RPM. A mechanical vibration switch lacks the inertial force to react to such pure imbalance.\n Pump vibration patterns differ between the designs compared in centrifugal vs positive displacement pump . Motor related frequencies are easier to interpret once you know how an AC induction motor works .\n Advantages\n Direct protection with no controller needed.\n Low cost compared with full monitoring.\n Simple to install and wire.\n Electronic units offer delays and 4 to 20 mA.\n Limitations\n No diagnosis of the fault type.\n Mechanical units are coarse and unrepeatable.\n Poor mounting gives false readings.\n Needs regular trip testing.\n A trip device only says that something is wrong. Trend data and spectra for predictive maintenance and AI based vibration analysis explain why.\n PCB Piezotronics White Paper PDF\n PDF\n Vibration Switch Basics, Understanding the Designs\n PCB Piezotronics white paper on mechanical and electronic switch design\n Field Testing Video\n Advertisement\n Vibration Switch FAQ\n What does a vibration switch do?\n It watches the vibration level of a machine and changes a contact when a set point is exceeded. The contact can raise an alarm in the control room or stop the drive directly.\n It protects fans, pumps and motors from severe damage after sudden mechanical faults. It is also simpler and cheaper than a full online monitoring system.\n How does a mechanical type work?\n A magnet or spring holds an armature in a latched position inside the housing. A strong enough shock overcomes that holding force and snaps the contact open.\n The switch then stays tripped until someone resets it by hand or remotely. Sensitivity is set by adjusting the holding force with a screw on the unit.\n Why measure velocity in mm/s RMS?\n Velocity relates well to the energy and damage potential of vibration across common machine speeds. ISO machine vibration standards are therefore written in mm/s RMS.\n Acceleration favours high frequencies, while displacement favours very low ones. Velocity gives a balanced view for general machinery running from about 10 to 1000 Hz.\n What are ISO zones A to D?\n They grade vibration severity from new machine condition up to likely damage. Zone B is acceptable for long running, while zone C needs attention and planned repair.\n Zone D means damage is likely and the machine should be stopped. The exact limits depend on machine size, power and the type of foundation.\n Why add a start up delay?\n Machines often vibrate strongly for a few seconds while accelerating through resonance. Without a delay, the switch could trip the drive on every single start.\n Electronic switches suppress the trip for a set time after the motor starts. An additional alarm delay also ignores short knocks and electrical transients.\n Where should a vibration switch be mounted?\n Mount it rigidly on the bearing housing closest to the most likely fault. Avoid guards, thin sheet metal covers and flexible brackets that resonate on their own.\n Align its sensitive axis with the direction of highest vibration on that machine. For most fans this direction is horizontal and perpendicular to the shaft.\n Mechanical or electronic, which should I choose?\n Mechanical switches are low cost and need no power supply, but their set points are coarse. They suit simple shock protection on less critical equipment such as small fans.\n Electronic switches give accurate velocity set points, start delays and analogue outputs. Choose them for critical pumps, large motors and slow cooling tower fans.\n Related Articles\n Vibration Sensor Working \n MEMS Accelerometer Working Principle \n Predictive vs Preventive Maintenance \n Motor Protection Relay Types \n Centrifugal vs Positive Displacement Pump \n External References\n Vibration Switch White Paper, PCB Piezotronics \n Cooling Tower Switch Options, SPX Cooling Tech \n Condition Monitoring, Wikipedia \n What We Learn Today\n A vibration switch trips an alarm or motor when vibration exceeds a set point, using either a mechanical latch or an electronic accelerometer.\n Velocity in mm/s RMS is compared with ISO 10816 or ISO 20816 zones, and acceleration converts to velocity by dividing by 2\u03c0f.\n Rigid mounting, the correct sensing axis, start up delays and regular trip tests make protection on fans, pumps and motors truly dependable.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

@@ -1,0 +1,100 @@
+{
+ "id": 19396,
+ "slug": "differential-pair-routing-pcb",
+ "mode": "elementor",
+ "title": "Differential Pair Routing: 7 Smart Rules for Clean Signals",
+ "focus": "differential pair routing",
+ "queries": [
+  "differential pair routing guidelines"
+ ],
+ "h2s": [
+  {
+   "text": "What Is Differential Pair Routing?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why Two Traces Beat One",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Impedance Targets for Common Interfaces",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "7 Smart Differential Pair Routing Rules",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Length Matching in Differential Pair Routing",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Differential Skew Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: USB 2.0 High Speed",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Spacing and Coupling Choices",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Via Transitions During Differential Pair Routing",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Step by Step Layout Workflow",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Differential Pairs Are Used",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Troubleshooting Checklist",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "TI High Speed Interface Layout Guidelines",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Do Differential Pairs Need Ground? Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Differential Pair Routing FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "PCB Design & Signal Integrity\n Differential Pair Routing: 7 Smart Rules for Clean Signals\n Two traces that carry equal and opposite signals can shrug off noise and radiate very little, but only when they are routed as a true matched pair. A few layout rules for impedance, spacing, length and vias decide whether a fast link works first time.\n 90 and 100 \u03a9 \r\n Length Matching \r\n Spacing and Coupling \r\n Via Transitions \r\n USB, Ethernet, LVDS \r\n USB, Ethernet, HDMI and LVDS all send data on two traces instead of one. Good differential pair routing keeps those two traces balanced so the receiver sees a clean difference signal and the noise cancels out.\n Hello everyone, today we are going to learn differential pair routing on a PCB, including impedance targets, length matching, trace spacing, via transitions and the layout rules used for USB, Ethernet and LVDS.\r\n Quick Answer\n What Are the Rules for Differential Pair Routing on a PCB?\n Differential pair routing is the PCB practice of running two complementary traces side by side with controlled impedance, equal length and constant spacing, so the receiver reads only their difference and rejects common mode noise.\n Interface\n Differential impedance\n USB 2.0\n 90 \u03a9\n USB 3.x\n 90 \u03a9\n Ethernet, LVDS\n 100 \u03a9\n HDMI TMDS\n 100 \u03a9\n Match lengths within the pair, keep spacing constant and limit via transitions.\n What Is Differential Pair Routing?\n Differential pair routing is the PCB layout practice of running two traces that carry complementary signals side by side, with controlled impedance, equal length and constant spacing, so the receiver reads only the voltage difference between them. It is a core topic in signal integrity for high speed PCB design and applies to nearly every modern serial interface.\n The receiver is basically a differential amplifier with high CMRR . Noise that couples equally onto both traces appears as common mode voltage and is rejected, while the wanted signal appears as the difference and is amplified.\n Image credit: Altium . Layout image courtesy of Altium, shown here for educational reference. \r\n Altium uses this Arduino Mega board to show a practical rule: place the USB controller close to its connector so the pair stays short. A short route leaves fewer places for skew, crosstalk and impedance breaks to creep in.\n Advertisement \n Why Two Traces Beat One\n A single ended signal uses the ground plane as its return, so any ground noise or ground bounce adds straight to the signal. A differential link carries its own return on the partner trace, which is why it tolerates lower voltage swings and faster edges.\n The opposite currents also produce opposite magnetic fields that largely cancel at a distance, so a well balanced pair radiates less electromagnetic interference . The same principle is used in cables, as explained in shielded cable and twisted pair .\n 90 \u03a9 USB differential target \n 100 \u03a9 Ethernet and LVDS target \n 5 mils TI skew limit for USB 3 pairs \n 5W Pair to pair spacing rule \n Do You Know?\n LVDS, defined in the TIA/EIA 644 standard, swings only about 350 mV across a 100 \u03a9 termination. Such a small swing works only because the receiver looks at the difference, not at the voltage to ground.\n Impedance Targets for Common Interfaces\n Interface\n Differential Impedance\n Typical Skew Rule\n Notes\n USB 2.0\n 90 \u03a9, TI window 81 to 99 \u03a9\n 50 mils within pair\n Up to 4 vias per trace per TI\n USB 3.x, PCIe\n 90 \u03a9 USB 3, about 85 \u03a9 PCIe\n 5 mils within pair\n USB 3 limited to 2 vias\n HDMI TMDS\n 100 \u03a9, TI window 90 to 110 \u03a9\n 5 mils within pair\n No vias preferred\n Ethernet 100 and 1000BASE T\n 100 \u03a9\n Tight within pair\n Short run to magnetics\n LVDS\n 100 \u03a9\n Tight within pair\n Terminate at receiver\n CAN and RS 485\n About 120 \u03a9\n Relaxed\n Low speed, long cables\n The differential impedance depends on trace width, the gap between the two traces, dielectric height and material. Setting these values is explained in controlled impedance PCB traces , and your fabricator will tune the final geometry for its own stackup.\n Slower buses such as CAN and RS 485 are differential too, but their long cables matter more than the board. The termination side of those networks is covered in RS 485 termination and biasing resistors .\n Quick Tip\n Ask the PCB fabricator for an impedance controlled stackup before you start differential pair routing. Their calculated width and gap, based on the real prepreg and copper, is more accurate than any generic online calculator.\n 7 Smart Differential Pair Routing Rules\n 1\n Set Impedance\n Use the width and gap from the stackup for 90 or 100 \u03a9.\n 2\n Keep Gap Constant\n Hold the same spacing along the whole route.\n 3\n Match Length\n Tune the shorter trace to meet the skew budget.\n 4\n Reference a Solid Plane\n Route over unbroken ground with no splits.\n 5\n Limit Vias\n Use few vias, placed as a symmetric pair.\n 6\n Keep Other Signals Away\n Apply 5W spacing to neighbours and pairs.\n 7\n Route Pairs Together\n Never split the pair around pads or other nets.\n Texas Instruments recommends in its high speed layout guide that the space between one pair and any other signal is at least 5 times the trace width. It also asks for a 30 mil keep out from other signals and 50 mils from periodic or clock lines.\n Changing the gap is the most common mistake, because every change in spacing changes the impedance and converts some differential signal into common mode noise. General layout advice in essential PCB design rules also applies, but the pair rules take priority on high speed nets.\n Length Matching in Differential Pair Routing\n Skew is the difference in arrival time of the two halves of the pair. If one trace is longer, its edge arrives late, the difference signal gets a slow step in the middle, and part of the energy turns into common mode noise that radiates.\n Signals on FR4 travel at roughly 140 to 180 ps per inch depending on the effective dielectric constant. The delay per inch equals 84.7 ps multiplied by the square root of the effective dielectric constant, which is the basis of the calculator below.\n Delay per inch = 84.7 \u00d7 \u221a(Dk effective) ps \n Skew = Length mismatch in inches \u00d7 Delay per inch \n Unit interval UI = 1000 \u00f7 Data rate in Gbps ps \nExample:\nMismatch = 50 mils = 0.05 inch, Dk effective = 3.4, data rate = 5 Gbps\nDelay = 84.7 \u00d7 1.844 = 156.2 ps per inch\nSkew = 0.05 \u00d7 156.2 = 7.81 ps\nUI = 1000 \u00f7 5 = 200.0 ps\n Skew as share of UI = 7.81 \u00f7 200 = 3.9 percent \r\n Match length close to where the mismatch occurs, usually near the bend or the pin that caused it, using small serpentine bumps on the shorter trace. Keep the bump height below about twice the pair gap so the coupling does not change too much.\n Differential Skew Calculator\n Intra Pair Skew and Unit Interval Share\n Length mismatch, mils \n Effective dielectric constant \n Data rate, Gbps \n Calculate \r\n Result\n Skew 7.81 ps, delay 156.2 ps per inch, 3.9 percent of the 200.0 ps unit interval\n Advertisement \n Second Worked Example: USB 2.0 High Speed\n Altium explains that USB 2.0 High Speed allows a maximum intra pair skew of 100 ps, with rise times of at least 500 ps. At about 156 ps per inch, 100 ps corresponds to roughly 0.64 inch, and Altium quotes a round figure of 0.6 inch.\n Altium also gives an example coplanar geometry for 90 \u03a9 on a two layer board, with 9.5 mil traces, a 5 mil gap and 5 mil spacing to ground. That shows USB 2.0 is forgiving, although TI still asks for 50 mils or less of skew as a safe design target.\n Spacing and Coupling Choices\n Tightly Coupled\n Gap about equal to trace width; strong field sharing between the two traces.\n Best for: dense boards, good noise rejection\n Common \n Loosely Coupled\n Gap two or more times the width; each trace behaves more like single ended.\n Best for: easier impedance control on thick boards\n Flexible \n Edge Coupled Stripline\n Pair buried between two planes on an inner layer.\n Best for: long runs needing low EMI\n Shielded \n Eric Bogatin points out that the coupling within the pair matters less than many people think, because most of the return current still flows in the nearby plane. What matters most is a constant geometry, which is why a solid reference from ground plane PCB design is so important.\n Coupling to other nets is a bigger risk, so keep pairs apart and avoid long parallel runs with aggressors. The methods described in PCB crosstalk reduction apply fully to differential pair routing.\n Myth: The two traces must be very tightly coupled.\n Fact: Constant spacing and a solid plane matter more than the tightest possible gap.\n Myth: Differential signals do not need a ground plane.\n Fact: Return current still flows in the plane, so a split under the pair causes trouble.\n Myth: Length matching can be done anywhere on the route.\n Fact: Tune near the source of mismatch so the pair stays balanced along its length.\n Myth: Any 100 \u03a9 pair works for USB.\n Fact: USB expects about 90 \u03a9, and a wrong target adds reflections.\n Via Transitions During Differential Pair Routing\n Every via is an impedance discontinuity and a possible stub. Use a symmetric pair of vias for the two traces, and choose the right via style from through hole, blind and buried vias for your layer count.\n TI limits USB 3 pairs to two vias in total and asks designers to keep via stubs below about 15 mils, using back drilling on thick boards. Place a ground via next to each signal via so the return current can change planes with the signal.\n When the pair moves between layers, check that both reference planes are ground, or stitch them with a capacitor if one is power. The layer order that makes this easy is covered in PCB layer stackup design .\n Do You Know?\n TI guidance allows no stubs and no test points on high speed differential pairs. If you need probing, add test pads in line with the traces instead of branching off them.\n Step by Step Layout Workflow\n Define Nets Mark D plus and D minus as a pair in the schematic tool.\n Set Rules Enter width, gap, impedance and skew limits.\n Place Parts Put connector, ESD parts and IC close together.\n Route Pair Route both traces together with the pair router.\n Tune Length Add small serpentines near the mismatch.\n Run Checks Use DRC and length reports before release.\n In differential pair routing, protection parts such as a TVS diode should sit right at the connector with the pair passing straight through their pads. Pick low capacitance parts, since a few picofarads can upset the impedance of a fast link.\n Quick Tip\n Do differential pair routing first, before the general signals, while the board still has clean space. Fixing a pair later usually forces extra vias and bends that eat the skew budget.\n Benefits of Proper Differential Pair Routing\n Strong rejection of common mode noise.\n Lower EMI from cancelling fields.\n Supports low voltage swing and high data rates.\n Predictable impedance and fewer reflections.\n Challenges and Trade Offs\n Needs impedance controlled fabrication.\n Uses more routing space than single traces.\n Length tuning adds design time.\n Vias and connectors still break symmetry.\n Advertisement \n Where Differential Pairs Are Used\n USB\n Data lines D plus and D minus at 90 \u03a9.\n Ethernet\n Transmit and receive pairs to the magnetics at 100 \u03a9.\n LVDS and Displays\n Camera and display links with low swing.\n PCIe and SATA\n Multi gigabit serial lanes in computers.\n CAN and RS 485\n Industrial field buses on PLC and drive boards.\n On industrial boards the CAN bus transceiver pair is slow enough that tight skew rules do not apply, yet a matched route still helps EMC. For Ethernet ports, keep the pair short to the magnetics, since the cable itself follows the limits in Ethernet cable length and types .\n Troubleshooting Checklist\n Confirm the fabricator impedance report matches the target.\n Check that no split or slot sits under the pair.\n Review the length report for intra pair skew.\n Count vias and confirm ground vias sit beside them.\n Verify 5W spacing to neighbouring nets.\n Check ESD and common mode choke footprints for symmetry.\n Measure eye diagrams or TDR on a prototype when possible.\n Most differential pair routing failures come from a plane split, a missing return via or a connector breakout that changes the gap. A time domain reflectometer quickly shows where the impedance jumps, as described in what is signal integrity .\n TI High Speed Interface Layout Guidelines\n PDF\n High Speed Interface Layout Guidelines, SPRAAR7J\n Texas Instruments application report with USB, PCIe, HDMI and SATA pair rules\n Do Differential Pairs Need Ground? Video\n Differential Pair Routing FAQ\n What is differential pair routing?\n It is the layout method of running two complementary signal traces together with controlled impedance, equal length and constant spacing. The receiver then reads only the voltage difference between the two traces.\n Noise that reaches both traces equally is rejected as common mode. The result is a fast and robust link that also radiates very little noise.\n What impedance should a differential pair have?\n USB designs target about 90 ohms differential, while Ethernet, LVDS and HDMI usually target 100 ohms. CAN and RS 485 networks work near 120 ohms, although their long cables matter more than the board layout.\n The exact width and gap depend on the stackup and material. Ask your fabricator to calculate them and to test impedance coupons on the panel.\n How closely must the two traces be length matched?\n It depends on the data rate and the rise time of the interface in use. TI suggests 50 mils within a USB 2.0 pair and 5 mils for USB 3, PCIe, SATA and HDMI pairs.\n Convert the mismatch into picoseconds using about 150 to 160 ps per inch on FR4. Keep that skew a small share of the unit interval.\n Do differential pairs need a ground plane?\n Yes, in practice they almost always do on a printed circuit board. Much of the return current still flows in the nearest plane under the traces.\n A split or slot under the pair forces that current to detour and creates common mode noise. Good differential pair routing runs over solid ground and stitches planes with vias at every layer change.\n How many vias are allowed in a differential pair?\n TI limits USB 3 pairs to two vias and USB 2.0 traces to four per trace. PCIe, SATA and HDMI pairs are best routed with no vias at all.\n When vias are unavoidable, place them symmetrically for both traces. Add a ground via next to each one and keep every via stub as short as the board allows.\n What is tight versus loose coupling?\n Tight coupling uses a gap close to the trace width, so the two traces share much of their field. Loose coupling uses a wider gap, and each trace behaves more like a single ended line.\n Both can work well in real designs. The key rule in differential pair routing is to keep the chosen gap constant along the whole length.\n Where should length tuning be added?\n Add serpentine tuning close to the point that created the mismatch, usually at a bend or at a connector pin. That keeps the two halves balanced for most of the route.\n Keep each bump low and gentle so coupling does not change much. Avoid tuning inside the connector breakout where space and symmetry are already tight.\n Advertisement \n Related Articles\n Controlled Impedance PCB Traces \n Signal Integrity in High Speed PCB Design \n PCB Crosstalk Reduction \n PCB Layer Stackup Design \n Ground Plane PCB Design \n External References\n High Speed Interface Layout Guidelines, Texas Instruments \n Routing Requirements for a USB Interface on a 2 Layer PCB, Altium \n Differential Signalling, Wikipedia \n What We Learn Today\n Differential pair routing keeps two complementary traces at constant spacing and controlled impedance, usually 90 \u03a9 for USB and 100 \u03a9 for Ethernet and LVDS.\n Length mismatch becomes skew at roughly 150 to 160 ps per inch on FR4, so fast links need tight matching near the source of mismatch.\n Solid ground planes, few symmetric vias with nearby ground vias, and 5W spacing to other nets keep the pair balanced and quiet.\n Adverti"
+}

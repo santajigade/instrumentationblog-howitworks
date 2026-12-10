@@ -1,0 +1,108 @@
+{
+ "id": 20260,
+ "slug": "soil-moisture-sensor-capacitive-resistive",
+ "mode": "elementor",
+ "title": "Soil Moisture Sensor: 4 Proven Types for Accurate Irrigation",
+ "focus": "soil moisture sensor",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is a Soil Moisture Sensor?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Volumetric and Gravimetric Water Content",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How a Soil Moisture Sensor Detects Water",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "4 Soil Moisture Sensor Types Compared",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Resistive Probe: Simple but Short Lived",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Capacitive Soil Moisture Sensor Working",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Converting ADC Counts to Percent Moisture",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Soil Moisture Sensor Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Real Volumetric Water Content",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Calibrating Your Probe Step by Step",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Industrial FDR and TDR Probes",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Building a Farm IoT Node in India",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Soil Moisture Probes Are Used",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Troubleshooting Wrong Moisture Readings",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "METER Group Application Note on Dielectric Probes",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Capacitive Probe Teardown Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Soil Moisture Sensor FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 3,
+ "text": "Electronic Sensors\n Soil Moisture Sensor: 4 Proven Types for Accurate Irrigation\n Water in soil changes both its conductivity and its dielectric constant, and every probe in a garden kit or a farm IoT node reads one of these two effects. Pick the right type, calibrate it in your own soil and the readings become a reliable guide for irrigation.\n Resistive vs Capacitive \r\n Dielectric Principle \r\n Dry and Wet Calibration \r\n FDR and TDR Probes \r\n A soil moisture sensor turns the water held in soil into a voltage that a microcontroller or logger can read. This guide explains resistive, capacitive, FDR and TDR probes, calibration and practical irrigation use in India.\n Hello everyone, today we are going to learn how a soil moisture sensor works, why resistive and capacitive probes behave so differently, how to calibrate one and how to convert its ADC reading into percent moisture.\r\n Quick Answer\n How Does a Soil Moisture Sensor Work?\n A soil moisture sensor measures how much water the soil holds and turns it into a voltage, frequency or digital value. Wet soil conducts better and has a much higher dielectric constant, since water is about 80 against 3 to 5 for dry minerals.\n Type\n Measures\n Life in soil\n Resistive\n Conductivity\n Days to weeks\n Capacitive\n Permittivity\n Months to years\n FDR\n Permittivity\n Years\n TDR\n Pulse travel time\n Years\n Calibrate in your own soil.\n What Is a Soil Moisture Sensor?\n A soil moisture sensor is a probe that measures how much water the soil holds and converts it into an electrical signal, usually an analog voltage, a frequency or a digital value. Hobby modules connect to an ADC input of a board, while industrial probes report volumetric water content directly.\n Two effects make this possible: wet soil conducts better than dry soil, and it has a much higher dielectric constant because water molecules are strongly polar.\n Image credit: Arduino Get Started . Photo courtesy of Arduino Get Started, shown here for educational reference. \r\n Resistive probes read conductivity through two bare metal prongs. Capacitive probes read the dielectric effect through a coated copper plate that acts as one side of a capacitor , with the surrounding soil as the dielectric.\n Advertisement \n Volumetric and Gravimetric Water Content\n Soil scientists express moisture in two ways. Gravimetric water content, or GWC, is the mass of water divided by the mass of dry soil, while volumetric water content, or VWC, is the volume of water divided by the total soil volume.\n Field probes and irrigation schedules almost always use VWC in percent.\n How a Soil Moisture Sensor Detects Water\n Relative permittivity, also called the dielectric constant, decides how much charge a capacitor stores for a given voltage. The idea is covered in what is capacitance , and it is the same principle used in capacitance level measurement of tanks.\n About 80 Dielectric constant of water \n 3 to 5 Dry soil minerals \n 1 Air in soil pores \n 3.3 to 5.5 V DFRobot SEN0193 supply \n Because water is about 80 and dry minerals only 3 to 5, even a small rise in water content raises the bulk permittivity of soil sharply. The probe capacitance rises with it, and the electronics convert that change into a voltage or a frequency.\n Resistive probes work differently. Dissolved salts make soil water conductive, so the resistance between the prongs falls as moisture rises, and a voltage divider turns that resistance into a voltage.\n Do You Know?\n Pure distilled water barely conducts, so a resistive probe dipped in it shows almost no change. Soil water reads well only because it carries dissolved salts and minerals.\n 4 Soil Moisture Sensor Types Compared\n Resistive Probe\n Two bare prongs and an LM393 comparator board measure soil conductivity.\n Best for: short tests, school projects\n Lowest cost \n Capacitive Probe\n A coated PCB plate with a 555 or TLC555 oscillator senses permittivity.\n Best for: gardens, long term IoT nodes\n No exposed metal \n FDR Probe\n Frequency domain reflectometry measures the resonant frequency of a probe circuit.\n Best for: farms, research plots\n Factory calibrated \n TDR Probe\n Time domain reflectometry times a pulse travelling along steel rods.\n Best for: research, reference checks\n Highest accuracy \n Type\n Measures\n Typical Output\n Life in Soil\n Resistive\n Conductivity\n Analog plus digital\n Days to weeks\n Capacitive\n Permittivity\n Analog voltage\n Months to years\n FDR\n Permittivity\n VWC, SDI 12, Modbus\n Years\n TDR\n Pulse travel time\n VWC, digital\n Years\n Resistive Probe: Simple but Short Lived\n The common resistive module has a fork shaped probe and a small board carrying an LM393 comparator . The analog pin gives the divider voltage and the digital pin switches when moisture crosses a level set by the onboard trimmer.\n A direct current flows through the prongs whenever the module is powered. Electrolysis then eats the positive prong, deposits form on the metal and readings drift upward within days or weeks.\n A study by researchers at IIT Delhi, published on arXiv as a comparative analysis of low cost resistive and capacitive sensors, saw this clearly. Their exposed resistive probes corroded and stopped working after roughly 5 to 6 short measurement sessions.\n The same study, using clay soil from the IIT Delhi campus, found the resistive soil moisture sensor gave a tighter calibration fit, with R squared near 0.92 to 0.93 against gravimetric water content. Its readings were still less consistent on dry soil, so the authors suggested resistive probes only for instant spot checks.\n Quick Tip\n If you must use a resistive probe, power it from a digital pin only for the moment of reading, then switch it off. Less current time means much slower electrolysis of the prongs.\n Capacitive Soil Moisture Sensor Working\n The popular capacitive soil moisture sensor, sold as v1.2 or v2.0, carries a 555 timer oscillator and a coated copper trace along the probe blade. The trace and the ground plane form a capacitor whose value rises with soil water.\n The oscillator square wave passes through a resistor into this capacitor, which acts as a low pass filter. A diode and a smoothing capacitor then convert the remaining ripple into a DC level, so more water gives a lower output voltage.\n DFRobot lists its SEN0193 module with a 3.3 to 5.5 V supply and an analog output of 0 to 3.0 V. The same capacitive idea is used in capacitive humidity sensors , where a polymer film replaces the soil as the dielectric.\n The IIT Delhi authors note that the polymer coating of the capacitive probe resists electrolysis and oxidation, which makes it better for long duration monitoring. Its calibration fit in their clay was weaker, with R squared about 0.73 to 0.78, so a proper calibration in your own soil matters even more.\n Converting ADC Counts to Percent Moisture\n A capacitive module read by a 10 bit analog to digital converter gives a count from 0 to 1023. You record the count in dry soil and in saturated soil, then map any reading linearly between these two points.\n Moisture percent = (Dry count minus Reading) \u00f7 (Dry count minus Wet count) \u00d7 100 \nHigher count means drier soil for most capacitive modules\nExample:\nDry count = 520, Wet count = 260, Reading = 350\nSpan = 520 minus 260 = 260 counts\n(520 minus 350) \u00f7 260 = 170 \u00f7 260 = 0.654\n Moisture = 65.4 percent of calibrated span \r\n Soil Moisture Sensor Calculator\n ADC Reading to Percent Moisture\n Dry soil count \n Saturated soil count \n Present reading, counts \n 100){p=100;n=', reading is wetter than the wet calibration';}o.innerText='Soil moisture '+p.toFixed(1)+' percent of calibrated span'+n;}document.getElementById('sms-res').style.display='block';\">Calculate \r\n Result\n Soil moisture 65.4 percent of calibrated span\n Advertisement \n Second Worked Example: Real Volumetric Water Content\n To get true VWC, take soil samples at several moisture levels, weigh them wet, oven dry them at 105 \u00b0C and weigh again. Suppose a sample shows 0.25 g of water per g of dry soil and the bulk density of the field soil is 1.3 g per cubic centimetre.\n Then VWC = GWC \u00d7 bulk density \u00f7 water density = 0.25 \u00d7 1.3 \u00f7 1.0 = 0.325, or 32.5 percent. Repeat this for five or six samples, plot sensor counts against VWC and fit a straight line, exactly as the IIT Delhi team did with six containers of clay.\n Calibrating Your Probe Step by Step\n 1\n Collect Soil\n Take soil from the actual bed or field, not potting mix.\n 2\n Dry Point\n Oven or sun dry a sample and record the steady count.\n 3\n Wet Point\n Saturate the same soil, let it drain, record the count.\n 4\n Middle Points\n Add measured water for three or four more levels.\n 5\n Fit and Save\n Fit a line, store constants in firmware.\n 6\n Recheck\n Repeat each season or after replacing the probe.\n Insert the probe to the same depth every time. Good sensor linearity is rare in cheap probes, so more middle points give a better curve.\n Quick Tip\n Never calibrate a capacitive probe only in air and a glass of water. Air and tap water give the widest span, but your soil never reaches either extreme, so percent values will look compressed.\n Industrial FDR and TDR Probes\n Professional probes from makers such as METER Group and Campbell Scientific use sealed housings and output VWC over SDI 12, Modbus or analog channels.\n A METER Group application note comparing its ECH2O dielectric probes with TDR states that measurements below 10 MHz are highly susceptible to salinity and temperature. Good probes therefore excite the soil at higher frequencies, where the water dielectric effect dominates.\n The same note says high salinity diminishes the TDR reflection waveform, and that most errors in practice come from poor installation rather than the technique itself. This is the same lesson that conductivity sensor users learn in process plants.\n Do You Know?\n TDR finds water content from the travel time of a fast pulse along metal rods. The pulse slows down in wet soil because the speed of an electromagnetic wave falls as permittivity rises.\n Building a Farm IoT Node in India\n Probe Capacitive or FDR probe in the root zone\n Microcontroller ESP32 or NodeMCU reads the ADC\n Radio Wi Fi, LoRaWAN or cellular link\n Cloud Dashboard stores and plots data\n Action Pump or drip valve switches by threshold\n The IIT Delhi study used a NodeMCU board with the ESP8266 chip and logged readings to ThingSpeak, a common setup for student projects. A microcontroller such as the ESP32 adds deep sleep, which helps a solar or battery node last a full crop season.\n For fields far from Wi Fi, a LoRaWAN network can cover several kilometres in open farmland. Data can then travel to a server over MQTT for drip irrigation control on sugarcane, grapes or vegetables.\n Push each probe in without leaving an air gap along the sensing face, and keep the electronics shaded and above flood level. In hard clay, make a pilot hole first and pack the soil back firmly.\n Myth: A higher reading always means wetter soil.\n Fact: Most capacitive modules give a lower voltage as soil gets wetter, so check the direction during calibration.\n Myth: Air and water are good calibration points.\n Fact: Your own soil, dry and saturated, gives a far more useful span.\n Myth: Capacitive probes never fail.\n Fact: Cut PCB edges absorb water, so seal them with epoxy or heat shrink before burying.\n Myth: One reading represents the whole field.\n Fact: Soil type and slope vary, so use one probe per irrigation zone.\n Advantages of a Soil Moisture Sensor\n Saves water by irrigating only when needed.\n Low cost modules suit students and small farms.\n Capacitive probes resist corrosion for long use.\n Easy to connect to ESP32 and Arduino boards.\n Limitations to Remember\n Raw values change with soil type and depth.\n Resistive prongs corrode quickly in DC use.\n Salinity and temperature affect cheap probes.\n True VWC needs a calibration with oven dried samples.\n Advertisement \n Where Soil Moisture Probes Are Used\n Drip Irrigation\n Switching pumps and valves on measured root zone moisture.\n Greenhouses and Polyhouses\n Controlling misting and fertigation for capsicum, flowers and vegetables.\n Home Gardens\n Automatic watering of pots and terrace gardens.\n Research Plots\n Agricultural universities studying crop water use.\n Civil and Geotechnical\n Monitoring embankments and slopes after rain.\n Troubleshooting Wrong Moisture Readings\n Weekly upward drift: look for corroded resistive prongs.\n Jumps with supply: check regulator and timer chip.\n No change wet or dry: look for an air gap.\n Stuck at maximum: check signal wire and connector.\n Erratic after rain: look for water in the electronics.\n Daily cycle: check temperature effect on the probe.\n METER Group Application Note on Dielectric Probes\n PDF\n ECH2O Dielectric Probes vs Time Domain Reflectometers\n METER Group (Decagon Devices) application note\n Capacitive Probe Teardown Video\n Soil Moisture Sensor FAQ\n What does a soil moisture sensor measure?\n It measures how much water the soil holds, either through conductivity or through the dielectric constant of the soil. The result appears as a voltage, a frequency or a digital value.\n Hobby modules give a raw count that needs calibration. Professional probes report volumetric water content in percent after factory calibration for common mineral soils.\n Which is better, resistive or capacitive?\n For any installation longer than a few days, the capacitive probe is the better choice. Its coated plate does not corrode the way bare resistive prongs do under direct current.\n The IIT Delhi study found resistive probes stopped working after about five or six sessions. Resistive modules still suit quick spot checks and classroom demonstrations where low cost matters most.\n Why does my reading fall when the soil gets wetter?\n In most capacitive modules, wetter soil raises the probe capacitance and filters more of the oscillator signal. The rectified output voltage therefore drops as moisture rises.\n This is normal behaviour for the module and not a fault in your board. Your conversion formula simply subtracts the present reading from the dry count, as shown in the calculator above.\n How do I calibrate a capacitive probe?\n Record the steady count in your own soil when fully dry and again when saturated and drained. Add a few middle points with weighed water if you want a better curve.\n Insert the probe to the same depth each time, because depth changes the reading. Store the dry and wet counts in firmware and repeat the check every season or after replacing the probe.\n Can a soil moisture sensor give true volumetric water content?\n A hobby probe gives true values only after you calibrate it against oven dried samples of your soil. Fit a straight line between the counts and the measured water content.\n Professional FDR and TDR probes come with factory calibration for mineral soils. They are still checked in very sandy, clay rich or saline soil for better accuracy.\n How deep should I install the probe?\n Place it in the active root zone of the crop, which is shallow for vegetables and deeper for trees and sugarcane. Many growers use one probe at root depth and one below it.\n The deeper probe shows whether irrigation water is draining past the roots. That second reading helps you shorten drip cycles and save both water and power.\n Does salt or fertiliser affect the readings?\n Yes, dissolved salts raise conductivity and can disturb low frequency dielectric probes. METER Group notes that measurements below 10 megahertz are highly sensitive to salinity and temperature.\n Resistive probes are affected most strongly by fertiliser dissolved in the soil water. Recheck the calibration after heavy fertigation or whenever you switch to saline borewell water for irrigation.\n Advertisement \n Related Articles\n Capacitive Humidity Sensor Working \n Capacitance Level Measurement \n ADC Working Principle Explained \n LoRaWAN Industrial IoT Guide \n Conductivity Sensor Working \n External References\n ECH2O Dielectric Probes vs Time Doma"
+}

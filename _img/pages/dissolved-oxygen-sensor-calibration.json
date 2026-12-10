@@ -1,0 +1,95 @@
+{
+ "id": 20466,
+ "slug": "dissolved-oxygen-sensor-calibration",
+ "mode": "elementor",
+ "title": "Dissolved Oxygen Sensor Calibration: Steps & Calculator",
+ "focus": "dissolved oxygen sensor calibration",
+ "queries": [
+  "optical dissolved oxygen sensor"
+ ],
+ "h2s": [
+  {
+   "text": "What Is Dissolved Oxygen Sensor Calibration?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "DO Saturation Table in mg/L",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Dissolved Oxygen Sensor Calibration Steps: Zero and Air",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Barometric Pressure and Temperature Correction",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Salinity Correction for Sea Water and Brine",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Solved Example: Dissolved Oxygen Sensor Calibration at a Site",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "DO Saturation and Percent Saturation Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Polarographic vs Galvanic vs Optical DO Sensors",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Membrane and Electrolyte Care",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Dissolved Oxygen Sensor Troubleshooting Table",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Advantages and Limits of Air Calibration",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "YSI Oxygen Solubility Table PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Video: Calibrating a DO Sensor With a CM44 Transmitter",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Dissolved Oxygen Sensor Calibration FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Analytical\n Dissolved Oxygen Sensor Calibration: Zero and Air Calibration Steps, Saturation Table, Pressure and Salinity Correction and Field Troubleshooting\n A DO reading is only as good as its last calibration, and most errors come from wrong pressure, temperature or a tired membrane rather than the sensor itself. This guide covers zero and air calibration, the saturation table, corrections and a calculator for your own site.\n Zero and Air Calibration \r\n Saturation Table \r\n Barometric Correction \r\n Salinity Correction \r\n Calculator \r\n Dissolved oxygen sensors drift, membranes age and site pressure changes the answer. Here we walk through zero and 100 percent air calibration, the mg/L saturation table and the corrections every aeration tank and boiler feedwater loop needs.\n Hello everyone, today we are going to learn dissolved oxygen sensor calibration, from zero and water saturated air calibration to barometric pressure, temperature and salinity correction with a solved example.\r\n What Is Dissolved Oxygen Sensor Calibration?\n Dissolved oxygen sensor calibration sets the sensor slope at 100 percent saturation in water saturated air and, where needed, its zero in oxygen free conditions. The analyser then uses temperature, barometric pressure and salinity to turn the calibrated signal into percent saturation and mg/L.\n Quick Answer\n Air calibration: sensor in water saturated air = 100 % saturation\n Zero calibration: nitrogen gas or oxygen free solution = 0 %\n Saturation at 760 mmHg, fresh water: 9.09 mg/L at 20 \u00b0C, 8.26 mg/L at 25 \u00b0C\n Lower barometric pressure lowers the mg/L value in proportion\n Enter true local pressure and salinity before you accept the calibration\n DO is measured in aeration basins, fish farms, fermenters and boiler feedwater, and it is one of the core values covered in our guide to the importance of analytical measurements . The calibration idea is close to a slope and offset check on a pH meter with buffers , but the reference here is air instead of a bottle of buffer.\n In a membrane probe, oxygen diffuses through a thin membrane to a cathode, and the current is proportional to the oxygen partial pressure. That is why the calibration is really a calibration against partial pressure, which air gives us for free.\n Advertisement \n DO Saturation Table in mg/L\n The YSI oxygen solubility table lists mg/L for water exposed to water saturated air at 760 mmHg. These are the numbers your analyser uses internally to convert percent saturation to mg/L after dissolved oxygen sensor calibration.\n Temperature\n Fresh water (mg/L)\n Salinity 9.0 ppt\n Salinity 36.1 ppt\n 0 \u00b0C\n 14.62\n see table\n see table\n 5 \u00b0C\n 12.77\n see table\n see table\n 10 \u00b0C\n 11.29\n see table\n see table\n 15 \u00b0C\n 10.08\n see table\n see table\n 20 \u00b0C\n 9.09\n 8.62\n 7.35\n 25 \u00b0C\n 8.26\n 7.85\n 6.72\n 30 \u00b0C\n 7.56\n see table\n see table\n 35 \u00b0C\n 6.95\n see table\n see table\n 40 \u00b0C\n 6.41\n see table\n see table\n Two trends stand out: warm water holds less oxygen, and salty water holds less than fresh water. At 25 \u00b0C, sea water near 36 ppt holds about 6.72 mg/L against 8.26 mg/L for fresh water.\n Do You Know?\n Water at 0 \u00b0C holds 14.62 mg/L of oxygen, but at 40 \u00b0C it holds only 6.41 mg/L. That is less than half, which is why temperature compensation is built into every DO analyser.\n Dissolved Oxygen Sensor Calibration Steps: Zero and Air\n Most field transmitters support a one point air calibration and an optional zero. Hamilton notes that a bottle partly filled with water and left alone for about 15 minutes gives 100 percent water vapour saturated air.\n 1\n Inspect\n Check membrane or optical cap for damage, fouling and air bubbles.\n 2\n Polarise\n Power a polarographic sensor long enough before use.\n 3\n Rinse and Dry\n Rinse with clean water and blot the membrane surface dry.\n 4\n Prepare Air\n Hold the sensor just above water in a vented cup or bottle.\n 5\n Enter Conditions\n Enter local barometric pressure and salinity in the transmitter.\n 6\n Stabilise\n Wait until the reading and temperature are both steady.\n 7\n Accept Air Point\n Accept 100 % saturation and note the sensor slope.\n 8\n Zero if Needed\n Use nitrogen or an oxygen free solution for low range work.\n YSI advises in its EXO calibration guide that the cal cup must not be sealed, because it needs to vent to the atmosphere. YSI also says about 3 cm of water is enough, with the sensors sitting above the water, and that calibrating in DO percent calibrates all DO parameters.\n Quick Tip\n Never calibrate a sensor straight out of a hot tank into a cold room. Let the sensor and the calibration air reach the same temperature first, or the reading will creep during the whole calibration.\n Barometric Pressure and Temperature Correction\n Air calibration depends on the oxygen partial pressure, which falls with barometric pressure at higher sites. Hamilton points out that modern DO transmitters include a small barometric pressure sensor so the software can correct automatically.\n Cs(P) \u2248 Cs(760) \u00d7 P \u00f7 1013.25 mbar \nExact form also removes water vapour pressure\n % saturation = reading \u00f7 Cs \u00d7 100 \r\n Temperature enters twice: it sets the solubility from the table and it changes the membrane permeability of the sensor. Hamilton adds that an absolutely constant water temperature is required during a water based calibration.\n Salinity Correction for Sea Water and Brine\n Dissolved salts reduce how much oxygen water can hold, so a coastal cooling water intake or a brine line needs a salinity value. If you leave salinity at zero, the mg/L figure will read high while percent saturation stays the same.\n Many transmitters accept salinity in ppt or derive it from a conductivity sensor reading. In sea water service, set it during dissolved oxygen sensor calibration and again whenever the process salinity changes.\n Solved Example: Dissolved Oxygen Sensor Calibration at a Site\n An effluent treatment plant aeration tank is at 25 \u00b0C, the barometer reads 950 mbar and the water is fresh. After air calibration the sensor reads 7.20 mg/L in the tank.\nCs at 25 \u00b0C, 760 mmHg = 8.26 mg/L\nSimple ratio: 8.26 \u00d7 950 \u00f7 1013.25 = 7.74 mg/L\n Exact Cs with water vapour = 7.73 mg/L \n% saturation = 7.20 \u00f7 7.73 \u00d7 100\n = 93.1 % saturation \r\n If the technician had left the pressure at 1013.25 mbar, the analyser would compare the reading with 8.26 mg/L. That would report 87.2 percent saturation, wrong by about 6 points, purely from a missing pressure entry.\n Advertisement \n DO Saturation and Percent Saturation Calculator\n Saturation mg/L and Percent Saturation at Site Conditions\n Water temperature, \u00b0C \n Barometric pressure, mbar \n Salinity, ppt \n Measured DO, mg/L \n 40||p 1100||s 40||r Calculate \r\n Result\n Saturation 7.73 mg/L at these conditions, so a reading of 7.20 mg/L is 93.1 % saturation\n The calculator uses the Benson and Krause solubility equation used for standard DO tables, with a pressure correction that removes water vapour. With 20 \u00b0C, 1013.25 mbar and zero salinity it returns 9.09 mg/L, matching the YSI table.\n Free Analyser and Calibration Tools\n Check your calibration errors, loop signals and analytical theory with these free resources.\n Calculator Calibration Error Calculator Work out percent of span and reading error from your as found DO calibration values. Open Calculator \r\n Calculator 4 to 20 mA Signal Conversion Calculator Convert the DO value into the expected transmitter mA for the configured analyser range. Open Calculator \r\n Quiz Analytical Instruments Questions Test your knowledge of DO, pH, conductivity and gas analysers with practical questions. Open Quiz \r\n After calibration, record as found and as left values and the error, which you can compute with our calibration error calculator . The same values belong on the calibration certificate for the analyser.\n Polarographic vs Galvanic vs Optical DO Sensors\n Polarographic\n Clark type cell with an applied voltage, oxygen consumed at the cathode.\n Best for: Lab and process with stable flow\n Needs warm up \n Galvanic\n Self polarising cell with dissimilar metal electrodes, ready almost at once.\n Best for: Field checks and portable meters\n Instant start \n Optical\n Luminescent dye on a cap, oxygen quenches the light, no oxygen is consumed.\n Best for: Aeration basins and low maintenance sites\n Low drift \n Sensorex states that polarographic sensors need a 5 to 15 minute warm up time, while galvanic sensors are self polarising. Sensorex adds that its galvanic models need a minimum inflow velocity of 2 inches per second to stay accurate, a limit that optical sensors avoid, as our page on how optical dissolved oxygen sensors work explains.\n Fondriest reports that the luminescent method in the YSI ProODO removes the need for stirring. It also says that calibrations stored in each sensor can be stable for up to one year, depending on use.\n Do You Know?\n Hydrogen sulphide can pass through the membrane of a galvanic DO sensor and upset its reading, according to Sensorex. Fondriest notes that optical technology avoids probe fouling by common gases such as hydrogen sulphide.\n Membrane and Electrolyte Care\n For membrane sensors, most dissolved oxygen sensor calibration problems trace back to the membrane and the electrolyte. A wrinkled, scratched or fouled membrane changes the diffusion rate and therefore the slope.\n Membrane free of wrinkles, scratches and biofilm.\n No air bubble trapped under the membrane after refilling.\n Electrolyte replaced with the type and amount the manufacturer specifies.\n Optical cap within its service life and free of scratches.\n Temperature sensor reading checked against a reference thermometer.\n Local barometric pressure and salinity entered before accepting the slope.\n Biofilm in wastewater service is the most common reason for a slow, low reading. Plants that also run ammonia analysers and COD analysers usually clean all probes on one routine.\n Dissolved Oxygen Sensor Troubleshooting Table\n Symptom\n Likely Cause\n Field Fix\n Slope low, calibration rejected\n Fouled or aged membrane, old electrolyte\n Clean, replace membrane and electrolyte\n Reading drifts after calibration\n Sensor not polarised or not at air temperature\n Polarise longer and let temperature settle\n Reads high in sea water\n Salinity left at zero\n Enter correct salinity\n All values off by a few percent\n Wrong barometric pressure entered\n Use true local pressure, not sea level\n Low reading in still water\n Flow too low for membrane sensor\n Increase flow or use optical sensor\n Noisy, jumping reading\n Air bubbles on sensor face\n Change mounting angle, use bubble deflector\n Myth: Air calibration needs a sealed cup.\n Fact: YSI says the cup must be vented to the atmosphere.\n Myth: Pressure does not matter if you calibrate in air.\n Fact: Partial pressure changes with barometric pressure, so the site value must be entered.\n Myth: Optical sensors never need calibration.\n Fact: They drift far less, but they still need checks and stored calibrations.\n Advertisement \n Advantages and Limits of Air Calibration\n Why Air Based Dissolved Oxygen Sensor Calibration Works\n Air is a free, stable 100 % reference.\n No chemical standards needed for the slope.\n Fast, usually done within a few minutes.\n Works for polarographic, galvanic and optical sensors.\n Limits to Watch\n Needs true local barometric pressure.\n Wet or warm sensors give false slopes.\n Does not check the low end without a zero.\n A fouled membrane can still pass on the day.\n If low range accuracy matters, as in boiler feedwater, add the zero point. Hamilton notes that the zero point can be read after about 2 to 3 minutes with nitrogen flowing over the sensor tip, and good sample conditioning keeps the reading steady after that.\n Quick Tip\n Write the barometric pressure, temperature and slope on the calibration record every time. A slope that falls step by step over several calibrations warns you to change the membrane before the sensor fails.\n The same disciplined approach is used for the oxygen analyser calibration of gas analysers. For a wider view of loop checks, see measurement uncertainty in calibration .\n YSI Oxygen Solubility Table PDF\n PDF\n YSI Dissolved Oxygen Tables\n Oxygen solubility in mg/L for water exposed to water saturated air at 760 mmHg, with chlorinity columns\n Video: Calibrating a DO Sensor With a CM44 Transmitter\n Dissolved Oxygen Sensor Calibration FAQ\n How do you calibrate a dissolved oxygen sensor?\n Clean and inspect the sensor, then hold it in water saturated air in a vented cup at a steady temperature. Enter local barometric pressure and salinity, wait for a stable reading and accept the air point.\n Add a zero point with nitrogen or an oxygen free solution if you measure low levels. Record the slope and conditions on the calibration sheet.\n What is 100 percent saturation calibration?\n It is the air point, where the sensor sees air saturated with water vapour and the analyser sets that value as 100 percent. The mg/L value then comes from the saturation table.\n Because the reference is air, no chemical standard is needed. The result is only right when temperature and barometric pressure are entered correctly.\n Why does barometric pressure affect dissolved oxygen sensor calibration?\n The sensor responds to oxygen partial pressure, and partial pressure falls when barometric pressure falls. At a site with a lower barometer, water holds less oxygen at full saturation.\n If the transmitter assumes sea level pressure, every mg/L value will be slightly wrong. Enter the actual local reading or use a transmitter with a built in barometer.\n What is the saturation value of oxygen at 20 degrees?\n The YSI table gives 9.09 mg/L for fresh water at 20 degrees and 760 mmHg of barometric pressure. At 25 degrees the value falls to 8.26 mg/L in the same table.\n These values drop further with salinity and with lower barometric pressure at your site. Your analyser uses the same table to turn percent saturation into mg/L after every dissolved oxygen sensor calibration.\n Do optical DO sensors need calibration?\n Yes, optical sensors still need calibration, but they drift much less than membrane sensors. Fondriest reports stored calibrations that can stay stable for up to one year, depending on use.\n They also do not consume oxygen, so they do not need stirring. A regular air check against a known reference is still good practice for any critical aeration or boiler loop.\n How long should a polarographic DO sensor warm up?\n Sensorex gives a warm up time of 5 to 15 minutes for polarographic sensors. During this time the applied voltage polarises the electrodes.\n Calibrating before polarisation is complete gives a drifting slope that fails the next check. Galvanic and optical sensors do not need this warm up, so they can be used almost at once after installation.\n Advertisement \n Related Articles\n How Do Optical Dissolved Oxygen Sensors Work \n Oxygen Analyzer Calibration \n pH Meter Calibration Buffers \n Conductivity Sensor Cell Constant Calibration \n Importance of Analytical Measurements \n External References\n Dissolved Oxygen Tables, YSI \n DO Sensor Calibration, Hamilton Company \n Oxygen Saturation, Wikipedia \n What We Learn Today\n Dissolved oxygen sensor calibration uses water saturated air as the 100 percent point and nitrogen or an oxygen free solution as an optional zero.\n Barometric pressure, temperature and salinity all change the mg/L value, so true site values must be entered before accepting the slope.\n Optical sensors drift less and need no stirring, while membrane sensors need polarisation, clean membranes and fresh electrolyte to calibrate well.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n Author \u00b7 instrumentationblog.in \r\n Sunayana Gadepatil \n Ms. Sunayana Gadepatil is an instrumentation professional, technical writer, and the author behind Instrumentation Blog. With a strong interest in industrial instrumentation, process measurement,"
+}

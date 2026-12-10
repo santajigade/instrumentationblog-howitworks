@@ -1,0 +1,73 @@
+{
+ "id": 18612,
+ "slug": "capacitor-esr-equivalent-series-resistance",
+ "mode": "elementor",
+ "title": "Capacitor ESR: 5 Hidden Effects and How to Measure It Right",
+ "focus": "capacitor ESR",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is Capacitor ESR?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "5 Hidden Effects of High ESR",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "ESR Formulas With Example",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Typical Capacitor ESR by Type",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How to Measure Capacitor ESR",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Capacitor ESR Matters Most",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "ESR and Ripple Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "IET Labs ESR Application Note",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Measure ESR With an Oscilloscope",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Capacitor ESR FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Electronic Components\n Capacitor ESR: 5 Hidden Effects and How to Measure It Right\n A capacitor that still shows the right microfarads can quietly fail a power supply because of a few hundred milliohms of hidden resistance.\n Equivalent Series Resistance \r\n Ripple Current \r\n Dissipation Factor \r\n ESR Meter \r\n Real capacitors are not ideal. Every one has a small series resistance from leads, plates, electrolyte and dielectric loss, and that resistance decides how hot the part runs and how much ripple it lets through.\n Hello everyone, today we are going to learn what capacitor ESR means, why it matters so much in power supplies, how it relates to dissipation factor, and how to measure it on the bench.\r\n Quick Answer\n What Is Capacitor ESR and How Is It Calculated?\n Capacitor ESR, or equivalent series resistance, is the single resistor that represents all losses inside a real capacitor modelled as an ideal capacitance in series with a resistance. High ESR causes self heating, extra output ripple and shorter life.\n ESR = DF \u00f7 (2\u03c0 \u00d7 f \u00d7 C) and P = I\u00b2 \u00d7 ESR \n Example: a 1000 \u00b5F capacitor with DF 0.12 at 120 Hz has ESR = 0.159 \u03a9, so 2 A rms ripple dissipates 0.64 W.\n What Is Capacitor ESR?\n Capacitor ESR, or equivalent series resistance, is the single resistor value that represents all the losses inside a real capacitor when it is modelled as an ideal capacitance in series with a resistance. It adds to the reactance described in impedance and reactance .\n IET Labs explains that ESR represents total loss, including metal resistance, leakage and dielectric loss. That is why it is always higher than the physical resistance of the leads and plates alone.\n Image credit: All About Circuits \r\n ESR depends on frequency and temperature. It usually falls as frequency rises toward the resonance point and rises sharply in the cold.\n The basic behaviour of the ideal part is covered in capacitor working principle . ESR is what separates that ideal from a real component.\n Advertisement\n 5 Hidden Effects of High ESR\n 1\n Self Heating\n Ripple current causes I\u00b2 \u00d7 ESR loss inside the part.\n 2\n Output Ripple\n Ripple voltage rises by \u0394I \u00d7 ESR.\n 3\n Voltage Drop\n Load steps cause sudden dips.\n 4\n Shorter Life\n Heat dries electrolyte and raises ESR further.\n 5\n Control Loop Shift\n ESR changes the zero in regulator feedback.\n All About Circuits lists I\u00b2R losses, noise and extra voltage drop as the main penalties of high ESR. In switch mode supplies these effects often decide capacitor choice more than capacitance.\n A buck converter output ripple is often dominated by capacitor ESR rather than the capacitance itself.\n ESR Formulas With Example\n ESR = DF \u00f7 (2\u03c0 \u00d7 f \u00d7 C) \n Power loss P = I ripple rms\u00b2 \u00d7 ESR \n Ripple voltage \u0394V \u2248 \u0394I \u00d7 ESR \nWorked example, 1000 \u00b5F electrolytic:\nDF = 0.12 at 120 Hz\nESR = 0.12 \u00f7 (2\u03c0 \u00d7 120 \u00d7 0.001) = 0.159 \u03a9\nRipple current 2 A rms, P = 4 \u00d7 0.159 = 0.64 W\n Ripple from a 2 A step \u2248 0.32 V \r\n Many datasheets give the dissipation factor instead of ESR, so this conversion is useful. All About Circuits notes that makers specify ESR inconsistently, and some give neither value. If you want to skip the manual math, use this buck converter calculator .\n Ripple current is an RMS quantity, explained in RMS value . Datasheets also list a maximum ripple current that keeps heating safe.\n Typical Capacitor ESR by Type\n Type\n Typical ESR\n Notes\n Aluminium electrolytic\n Tens of m\u03a9 to several \u03a9\n Rises with age and cold\n Aluminium polymer\n About 5 to 30 m\u03a9\n Stable, long life\n Tantalum MnO2\n About 0.1 to 1 \u03a9\n ESR helps loop stability\n MLCC ceramic\n A few m\u03a9\n Very low, can cause ringing\n Film\n Low m\u03a9 range\n Excellent for high ripple AC\n The failure behaviour of these types is compared in electrolytic vs ceramic vs tantalum failure modes . Choosing the right family is explained in capacitor types . For a fast answer with your own values, the electrolytic capacitor life calculator does the math for you.\n Very low ESR is not always best. Some older linear regulators need a minimum capacitor ESR for stability, so check the regulator datasheet.\n Advertisement\n How to Measure Capacitor ESR\n Discharge Always discharge the capacitor first\n Pick Frequency Usually 100 kHz for switch mode parts\n Apply Small AC ESR meter or LCR meter injects a signal\n Read Resistance Meter separates resistive part\n Compare Check against datasheet or new part\n All About Circuits notes that ordinary ESR meters work up to about 100 kHz, while resonant line methods measure ultra low values at hundreds of MHz. For most repair work, a handheld meter is enough, as long as readings are compared with a known good part of the same value and voltage.\n An oscilloscope and function generator can also estimate ESR with a series resistor, a method shown in the video below. In circuit readings are possible because the low test voltage does not turn on semiconductors.\n Where Capacitor ESR Matters Most\n SMPS Outputs\n Ripple and loop stability.\n Input Bulk Capacitors\n Ripple current heating.\n Decoupling\n Fast current steps at ICs.\n Audio Amplifiers\n Supply ripple and hum.\n Motor Drives\n DC bus capacitor life.\n Old Equipment Repair\n Dried electrolytics cause faults.\n Decoupling performance depends on ESR and ESL together, see how decoupling capacitors work . Ageing supplies in panels are covered in power supply ageing .\n Advertisement\n ESR and Ripple Calculator\n From Dissipation Factor\n Capacitance, \u00b5F \n Frequency, Hz \n Dissipation factor DF \n Ripple current, A rms \n Calculate \r\n Result\n ESR 159 m\u03a9, heating 0.64 W\n Compare the heating with the ripple rating in the datasheet. If it is close, use a polymer part or parallel capacitors to share the current.\n Low ESR Benefits\n Less heating and longer life.\n Lower ripple voltage.\n Better transient response.\n Higher ripple current rating.\n Watch Outs\n May destabilise some regulators.\n Can cause ringing with inductance.\n Costs more.\n ESR still rises with age.\n IET Labs ESR Application Note\n PDF\n Equivalent Series Resistance of Capacitors\n IET Labs application note on loss mechanisms and measurement\n Measure ESR With an Oscilloscope\n Advertisement\n Capacitor ESR FAQ\n What is capacitor ESR?\n The equivalent series resistance that represents all losses in a real capacitor.\n Why does high ESR matter?\n It causes heating, ripple and voltage drop.\n How is ESR found from DF?\n ESR equals DF divided by 2\u03c0 f C.\n What frequency is ESR measured at?\n Often 100 kHz for switch mode capacitors.\n Does ESR change with age?\n Yes, electrolytics rise as the electrolyte dries.\n Which type has the lowest ESR?\n Ceramic MLCCs and polymer capacitors.\n Can I measure ESR in circuit?\n Often yes, because ESR meters use a very low test voltage.\n Related Articles\n Capacitor Working Principle \n Capacitor Types Explained \n Capacitor Failure Modes \n How Decoupling Capacitors Work \n Buck Converter Working Principle \n External References\n ESR of Capacitors, IET Labs \n Determining ESR of Capacitors, All About Circuits \n Equivalent Series Resistance, Wikipedia \n What We Learn Today\n Capacitor ESR lumps all internal losses into one series resistor.\n It sets ripple heating, output ripple and capacitor life.\n Measure at the right frequency and compare with a new part.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

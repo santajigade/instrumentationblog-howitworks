@@ -1,0 +1,88 @@
+{
+ "id": 19383,
+ "slug": "mos-gas-sensor-mq-series",
+ "mode": "elementor",
+ "title": "MOS Gas Sensor: 6 Practical Steps for Reliable PPM Readings",
+ "focus": "MOS gas sensor",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is a MOS Gas Sensor?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How the Tin Oxide Layer Detects Gas",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Heater, Sensing Element and Load Resistor",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Popular MQ Series MOS Gas Sensor Models",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Understanding Rs/R0 and Log Log Curves",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "MOS Gas Sensor PPM Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "6 Practical Calibration Steps",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Temperature, Humidity and Cross Sensitivity",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where MOS Gas Sensors Fit in Industry",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Wiring an MQ Sensor to a Microcontroller",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "MQ2 Gas Sensor Manual PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How an MQ2 Works, Animated",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "MOS Gas Sensor FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Electronic Sensors\n MOS Gas Sensor: 6 Practical Steps for Reliable PPM Readings\n A small tin oxide bead heated to a few hundred degrees changes its resistance when smoke, LPG or carbon monoxide touches it. Read that resistance correctly, calibrate it in clean air and use the datasheet curve, and a cheap module becomes a useful gas indicator.\n SnO2 Sensing Layer \r\n Heater Element \r\n Rs/R0 Ratio \r\n MQ Series Models \r\n PPM Calculation \r\n Metal oxide sensors such as the MQ series are the most common low cost gas detectors in student projects and consumer alarms. Learn how they work, how to calibrate them and how to turn a voltage into an approximate ppm value.\n Hello everyone, today we are going to learn how a MOS gas sensor works, what the heater and Rs/R0 ratio do, how the MQ2, MQ7 and MQ135 differ and how to calculate gas concentration in ppm.\r\n Quick Answer\n How Does a MOS Gas Sensor Work?\n A MOS gas sensor works as a chemiresistor: a heated tin dioxide layer loses resistance when reducing gases such as carbon monoxide, methane or LPG react with oxygen ions trapped on its surface.\n In clean air the trapped oxygen gives a high resistance, R0. In gas, the sensor resistance Rs falls, and MQ series modules convert the ratio with the datasheet curve Rs/R0 = A \u00d7 ppm to the power m . Calibrate R0 in clean air after warm up, because the result is only an approximate ppm value.\n What Is a MOS Gas Sensor?\n A MOS gas sensor is a chemiresistor built from a heated metal oxide semiconductor, usually tin dioxide, whose electrical resistance changes when target gases react on its surface. The metal oxide behaves as an n type material, a concept explained in what is a semiconductor .\n MOS here means metal oxide semiconductor, not the transistor structure called MOSFET. Such sensors belong to a large family of detection methods, which are compared in gas analyzers explained .\n Image credit: Winsen . Illustration courtesy of Winsen, shown here for educational reference. \r\n The best known examples are the MQ series made by Winsen and Hanwei, such as MQ2 for flammable gas, MQ7 for carbon monoxide and MQ135 for air quality. They are cheap, rugged and easy to read with any microcontroller.\n Advertisement \n How the Tin Oxide Layer Detects Gas\n In clean air, oxygen molecules settle on the hot tin oxide grains and capture free electrons from the material. This creates an electron depleted barrier at every grain boundary, so the layer has a high resistance.\n When a reducing gas such as carbon monoxide, methane or LPG arrives, it reacts with the trapped oxygen ions and releases the electrons back into the oxide. The barriers shrink, and the resistance falls in proportion to the gas concentration.\n Heater Warms Bead Sensing layer reaches its working temperature.\n Oxygen Adsorbs Surface oxygen traps electrons, resistance rises.\n Target Gas Arrives Gas reacts with oxygen ions on the surface.\n Electrons Return Grain barriers shrink, resistance falls.\n Circuit Reads Change Load resistor turns resistance into voltage.\n Oxidising gases such as nitrogen dioxide or ozone do the reverse and raise the resistance of an n type layer. That is why a MOS gas sensor can respond to many gases at once, a property called cross sensitivity.\n Do You Know?\n Winsen states that the heater keeps the sensing layer at roughly 200 to 400 \u00b0C. At room temperature, the surface reactions are too slow for the sensor to respond in any useful time.\n Heater, Sensing Element and Load Resistor\n A typical MQ element has six pins, two for the heater coil and four for the sensing electrodes. The heater is a nickel chromium coil inside a ceramic tube, and the tin oxide coating sits on the outside of that tube.\n According to the Winsen MQ2 manual, the heater needs 5.0 V plus or minus 0.1 V, AC or DC, and consumes up to 950 mW. That is about 190 mA, so the heater must come from a proper 5 V rail and not from a microcontroller pin.\n The sensing layer is wired in series with a load resistor RL to form a voltage divider . The voltage across RL rises as the sensor resistance falls, and this is the signal read by the ADC .\n Rs = RL \u00d7 (Vc minus Vout) \u00f7 Vout \nVc = circuit supply, Vout = voltage across RL\nExample: Vc = 5 V, RL = 10 k\u03a9, Vout = 1.0 V\nRs = 10 \u00d7 (5 minus 1) \u00f7 1\n Rs = 40 k\u03a9 \r\n Quick Tip\n Many cheap breakout modules fit a 1 k\u03a9 load resistor, which gives very small voltage swings for some gases. Measure the fitted RL with a meter and replace it with 10 k\u03a9 or 20 k\u03a9 if the output barely moves.\n Popular MQ Series MOS Gas Sensor Models\n Model\n Main Target Gas\n Typical Use\n MQ2\n LPG, propane, methane, smoke\n Kitchen and smoke alarms\n MQ3\n Alcohol vapour\n Breath analyser projects\n MQ4\n Methane, natural gas\n PNG pipeline leak alarms\n MQ5\n LPG, natural gas\n Domestic gas leak alarms\n MQ7\n Carbon monoxide\n Garage and generator room alarms\n MQ8\n Hydrogen\n Battery room monitoring\n MQ135\n Ammonia, benzene, smoke, CO2 trend\n Indoor air quality boxes\n The Winsen MQ2 manual lists a detection range of 300 to 10000 ppm for flammable gas. Winsen gives the MQ7B carbon monoxide sensor a range of 10 to 500 ppm, which suits early warning in homes and parking areas.\n The MQ7 is special because its heater is cycled between a high and a low voltage. The high phase near 5 V cleans the surface, and the reading is taken at the end of the low phase near 1.4 V, when carbon monoxide response is strongest.\n The MQ135 is sold as an air quality sensor, yet it cannot measure carbon dioxide selectively. For a true CO2 or methane reading, use the optical method explained in NDIR gas analyzer working principle .\n Understanding Rs/R0 and Log Log Curves\n Every MOS gas sensor datasheet plots Rs/R0 against gas concentration on log scales for both axes. Rs is the resistance you measure now, and R0 is the resistance in a defined reference condition, for example a known ppm of the reference gas or clean air.\n On log log paper each gas forms a nearly straight line, which means the sensor follows a power law. This non linear behaviour is the opposite of the ideal described in what is sensor linearity , so the curve must be linearised in software.\n Rs/R0 = A \u00d7 ppm to the power m \n m = log(y2 \u00f7 y1) \u00f7 log(x2 \u00f7 x1) \n ppm = x1 \u00d7 (ratio \u00f7 y1) to the power (1 \u00f7 m) \nIllustrative curve points: (200 ppm, 2.5) and (5000 ppm, 0.6)\nm = log(0.24) \u00f7 log(25) = minus 0.4434\nMeasured Rs = 40 k\u03a9, R0 = 20 k\u03a9, ratio = 2.0\nppm = 200 \u00d7 (2.0 \u00f7 2.5) to the power (1 \u00f7 minus 0.4434)\n ppm = about 331 \r\n Read the two curve points for your gas directly from the datasheet graph, as far apart as possible. A small reading error on a log scale can shift the result a lot, so treat the answer as an estimate and not as a certified measurement.\n MOS Gas Sensor PPM Calculator\n Sensor Resistance, Ratio and Estimated ppm\n Circuit supply Vc, V \n Output across RL, V \n Load resistor RL, k\u03a9 \n R0 from calibration, k\u03a9 \n Curve point 1, ppm \n Curve point 1, Rs/R0 \n Curve point 2, ppm \n Curve point 2, Rs/R0 \n =c||l Calculate \r\n Result\n Rs 40.00 k\u03a9, Rs/R0 2.000, gas about 331 ppm\n Advertisement \n 6 Practical Calibration Steps\n 1\n Burn In the Sensor\n Power the heater continuously for the preheat time in the manual.\n 2\n Warm Up Before Use\n Let the reading settle after every power on.\n 3\n Measure Rs in Clean Air\n Take an average of many samples in fresh outdoor air.\n 4\n Calculate R0\n Divide clean air Rs by the clean air ratio on the datasheet curve.\n 5\n Check With Known Gas\n Expose to a certified test gas if you have one.\n 6\n Store and Recheck\n Save R0 in memory and repeat the check every few months.\n The Winsen MQ2 manual asks for a preheat of not less than 48 hours before the first calibration. During this burn in, contaminants burn off the surface and the resistance drifts to its stable working value.\n For the MQ2, many engineers use a clean air Rs/R0 of about 9.8, read from the air line on the datasheet chart. If clean air Rs is 98 k\u03a9, R0 comes out near 10 k\u03a9, and this value is then used in every later calculation.\n Quick Tip\n Do the clean air calibration outdoors or near an open window, never inside a lab that smells of solvent or solder flux. A slightly contaminated room makes R0 too low and every later reading too high.\n Do You Know?\n The MQ2 manual defines its standard test conditions as 20 \u00b0C, 55 percent relative humidity and 21 percent oxygen. Any change from these conditions shifts the curve, which is why the manual includes temperature and humidity correction charts.\n Temperature, Humidity and Cross Sensitivity\n The resistance of a MOS gas sensor also changes with ambient temperature and moisture, because water vapour competes with oxygen on the surface. Serious designs add a capacitive RH sensor and a thermistor to correct the reading.\n Cross sensitivity means an MQ2 will also react to alcohol, cooking fumes and perfume. A MOS gas sensor therefore tells you that something reducing is present, not exactly which gas it is.\n Advertisement \n Myth: An MQ135 measures CO2 in ppm.\n Fact: It responds to many gases, so its CO2 value is only a rough trend.\n Myth: The sensor works right after power on.\n Fact: It needs warm up after every start and a long burn in when new.\n Myth: The datasheet R0 value fits every unit.\n Fact: Each sensor differs, so R0 must be measured for each unit.\n Myth: A hobby module is a safety device.\n Fact: Life safety needs certified detectors with approved calibration.\n Where MOS Gas Sensors Fit in Industry\n Plant safety systems use certified detectors with electrochemical, catalytic or infrared cells, often tied into a fire and gas system . For toxic gas duty such as hydrogen sulphide, see the approach in H2S gas detector working principle .\n Detectors placed in hazardous areas must also carry the right protection for the gas group, as covered in gas groups IIA, IIB and IIC . A bare MQ module has a glowing hot heater and must never be used where flammable gas can build up to explosive levels.\n Domestic LPG Alarms\n Kitchen leak warning with buzzer and exhaust fan.\n Smoke Indicators\n Early warning in stores and cabinets.\n CO Alarms\n Generator rooms, garages and closed parking.\n Air Quality Monitors\n Trend of pollutants in homes and offices.\n Breath Alcohol Testers\n Low cost screening devices.\n Student Projects\n IoT and microcontroller learning kits.\n Advantages of a MOS Gas Sensor\n Very low cost and widely available.\n Long life, often several years.\n High sensitivity to many gases.\n Simple two resistor readout circuit.\n Robust against shock and dust.\n Limitations of a MOS Gas Sensor\n Poor selectivity and cross sensitivity.\n High heater power, about 1 W.\n Drifts with temperature and humidity.\n Needs burn in and warm up.\n Non linear log log response.\n Wiring an MQ Sensor to a Microcontroller\n Feed the heater from a 5 V supply able to deliver at least 200 mA, then read the load resistor voltage on an analog pin of the microcontroller . If the board runs at 3.3 V, scale the signal down with a resistor divider so it never exceeds the ADC limit.\n The digital output on common modules comes from an LM393 comparator and a trimmer that sets a fixed alarm threshold. It works like the circuit in comparator circuits explained , but it gives no ppm information.\n Heater supply holds 5 V under full heater current.\n Load resistor value is measured and recorded.\n MOS gas sensor has completed its burn in period.\n Warm up time is allowed after each power on.\n R0 is measured in clean outdoor air.\n Temperature and humidity are logged with each reading.\n Alarm threshold is tested with a real gas sample.\n Average at least 20 to 50 ADC samples per MOS gas sensor reading, because the raw value flickers with air movement. When choosing between sensing methods, the factors listed in sensor selection criteria help decide whether a MOS part is good enough.\n MQ2 Gas Sensor Manual PDF\n PDF\n Flammable Gas Sensor Model MQ2 Manual\n Winsen technical manual, specifications and curves\n How an MQ2 Works, Animated\n MOS Gas Sensor FAQ\n What is a MOS gas sensor?\n It is a heated metal oxide chemiresistor whose resistance changes when target gases react on its surface. Tin dioxide is the most common sensing material.\n The MQ series from Winsen and Hanwei are well known examples. Every MOS gas sensor in this family is cheap and sensitive, but it responds to many gases rather than to just one.\n Why does the sensor need a heater?\n The surface reactions between oxygen ions and the target gas are only fast enough at high temperature. Winsen gives a working range of roughly 200 to 400 \u00b0C for the sensing layer.\n The heater in an MQ2 takes about 5 volts and up to 950 milliwatts. That current must come from a proper power rail and never from a logic pin.\n What is R0 in MQ sensors?\n R0 is the sensor resistance in a defined reference condition used by the datasheet curves. For some models it is set in clean air and for others at a known gas concentration.\n You measure Rs in clean air and divide by the clean air ratio from the chart. The result is the R0 value used in all later ppm calculations.\n How long is the burn in time?\n The Winsen MQ2 manual asks for a preheat of not less than 48 hours before calibration. This removes contaminants from the MOS gas sensor surface and lets the resistance settle to a stable value.\n After burn in, a shorter warm up is still needed after every power on. Readings taken too early are usually higher than the true gas level.\n How do I convert the voltage to ppm?\n First calculate Rs from the load resistor voltage and then divide it by R0. Next use two points on the log log curve to find the slope of the line.\n Finally apply the power law to get an approximate concentration in ppm for that gas. The calculator above does all three steps with the numbers you enter.\n Can an MQ135 measure CO2 accurately?\n No, because it also responds to ammonia, alcohol, benzene, smoke and other gases. Any CO2 value from it is only a rough indicator of air quality.\n For true CO2 readings, use an NDIR sensor that measures infrared absorption at a specific wavelength. Such sensors are selective and much more stable over time than metal oxide parts.\n Can I use an MQ module for gas safety in a plant?\n No, a hobby module is not certified for life safety or hazardous area use. Its heater also runs hot enough to be an ignition source in flammable surroundings.\n Plants must use certified detectors with approved protection, a proper gas group rating and regular calibration. An MQ module is fine only for learning, trends and simple domestic alarms.\n Advertisement \n Related Articles\n Gas Analyzers Explained \n NDIR Gas Analyzer Working Principle \n H2S Gas Detector Working Principle \n Humidity Sensor Capacitive RH \n What Is a Semiconductor \n External References\n Flammable Gas Sensor MQ2 Manual, Winsen \n Semiconductor MOS CO Sensors: Working Principles, Design and Applications, Winsen \n Gas Detector, Wikipedia \n What We Learn Today\n A MOS gas sensor uses heated tin dioxide whose resistance falls when reducing gases react with oxygen ions trapped on its surface.\n Calculate Rs from the load resistor voltage, divide by R0 measured in clean air, then apply the log log datasheet curve to estimate ppm.\n MQ sensors need burn in, warm up and temperature correction, and they suit trends and simple alarms rather than certified safety duty.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

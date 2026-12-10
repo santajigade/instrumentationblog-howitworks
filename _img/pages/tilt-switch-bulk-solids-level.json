@@ -1,0 +1,93 @@
+{
+ "id": 19737,
+ "slug": "tilt-switch-bulk-solids-level",
+ "mode": "elementor",
+ "title": "Tilt Switch: 6 Practical Uses for Safe Bulk Solids Alarms",
+ "focus": "tilt switch",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is a Tilt Switch?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How the Probe Senses Rising Material",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "6 Practical Tilt Switch Uses in Bulk Handling",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Tilt Switch Types and Mounting Styles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Tilt Switch Trip Geometry Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Tilt Switch Swing Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Chute Plug Response",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Installing a Cable Suspended Tilt Switch",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Wiring the Tilt Switch to the PLC",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Tilt Switch vs Other Bulk Solids Level Switches",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Testing and Troubleshooting Tilt Switch Faults",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Monitor Technologies Tilt Switch Manual",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "BinMaster Tilt Switch Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Tilt Switch FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Switches\n Tilt Switch: 6 Practical Uses for Safe Bulk Solids Alarms\n When coal, cement, grain or ore piles up where it should not, a simple hanging probe can stop a conveyor before the spill becomes a shutdown. This guide explains how that probe works and how to install it so it trips every time.\n Bulk Solids \r\n Chute Plug \r\n Mercury Free \r\n Cable Suspended \r\n A tilt switch is one of the cheapest and toughest point level devices for bulk solids. Learn its working principle, trip angle, mounting styles, wiring, testing and the six places it earns its keep.\n Hello everyone, today we are going to learn how a tilt switch works, where it is used for bulk solids level and chute plug detection, and how to install, wire and test it.\r\n Quick Answer\n How Does a Tilt Switch Work for Bulk Solids Level?\n A tilt switch is a point level device that hangs in a bin, chute or pile and changes its contact when rising bulk material pushes it away from vertical.\n A gravity sensitive element inside, such as a steel ball, pendulum or older mercury capsule, shifts once the housing leans past its trip angle of about 15 to 17 degrees, switching an SPDT contact to the PLC or relay.\n It resets when material falls away, needs no power to sense and ignores dust and moisture.\n What Is a Tilt Switch?\n A tilt switch is a point level device that hangs or projects into a bin, chute or pile and changes its contact when rising bulk material pushes it away from vertical. It is a member of the wider family of level switches , built especially for rough, dusty solids handling.\n Inside the housing sits a gravity sensitive element, either a mercury capsule in older designs or a ball, pendulum or snap action mechanism in modern mercury free designs. When the housing leans past its trip angle, the element moves and opens or closes a contact.\n Image credit: Leveltec . Image courtesy of Leveltec, shown here for educational reference. \r\n Because it needs no power to sense, the device is just a rugged contact, similar in spirit to a limit switch . It does not care about dust, dielectric constant or material moisture, which troubles many other sensors.\n Advertisement \n How the Probe Senses Rising Material\n Hang Vertical Probe hangs straight down under its own weight.\n Material Rises Pile or plug reaches and pushes the probe body.\n Probe Leans Housing swings away from vertical.\n Trip Angle Past about 15 to 17 degrees the element shifts.\n Contact Changes SPDT contact signals the PLC or relay.\n Monitor Technologies specifies an actuation angle of 17 degrees from vertical for its TC series, in any direction across a full 360 degree arc. BinMaster quotes about 15 degrees for its tilt models, so most products trip somewhere in that band.\n The probe resets when material falls away and it swings back to vertical. Older units used a mercury bulb like a reed switch capsule, while new units use a steel ball or weighted pendulum acting on a microswitch or a magnet and sensor.\n 17\u00b0 Monitor TC trip angle \n 15\u00b0 BinMaster trip angle \n 15 A TC 1 SPDT at 250 V AC \n IP56 TC series enclosure \n Do You Know?\n The Monitor Technologies TC 1 and TC 3 need no external power at all. The tilting mechanism directly operates an SPDT contact rated up to 15 A or 10 A at 250 V AC.\n 6 Practical Tilt Switch Uses in Bulk Handling\n High Level in Bins and Silos\n Suspended from the roof to warn before the bin overfills.\n Plugged Chute Detection\n Hung inside a transfer chute to stop feeders when material backs up.\n Conveyor Overload\n Mounted above the belt to sense a heap or flooded discharge.\n Stockpile Height\n Suspended under a stacker to stop it when the pile peaks.\n Truck and Railcar Loading\n Signals full when the heap reaches the loading spout.\n Crusher and Hopper Feed\n Detects a choked crusher feed opening or hopper.\n Leveltec notes that its probes monitor blocked chutes, stockpiles and conveyor transfer points so that the control system can stop equipment before spills and downtime. In a cement or thermal power plant, those spots sit next to conveyor safety switches such as pull cord and belt sway switches.\n For true continuous inventory in a silo, a point probe is not enough, and engineers add radar or weighing. The overview in how to select the right level sensor compares those choices.\n Tilt Switch Types and Mounting Styles\n Cable Suspended Probe\n Hangs on a chain or wire rope and swings freely when material pushes it.\n Best for: bin high level, stockpiles, chutes\n Most common \n Rigid Shaft Probe\n Fixed housing with a shaft and paddle or sphere that the material deflects.\n Best for: conveyor discharge, side wall mounting\n Stationary \n Mercury Free Snap Action\n Ball or pendulum operates a sealed microswitch, no mercury inside.\n Best for: food, pharma and new plants\n Preferred \n Mercury Capsule\n Older design using a mercury bulb as the contact.\n Best for: legacy replacements only\n Phasing out \n BinMaster offers stationary tilt units with probe shafts from 1 to 8 feet, a standard 1\u00bc inch process connection, and mounting plates at 0, 10 or 30 degrees. It also states a minimum bulk density of 15 lb per cubic foot, about 240 kg per cubic metre, for reliable actuation.\n Very light, fluffy powders may simply flow around the probe without tipping it. For those, a rotary paddle switch or a vibrating fork switch is usually the better choice.\n Quick Tip\n Fit the probe with a sphere or paddle extension on light materials. The larger contact area turns a gentle push into enough torque to reach the trip angle.\n Tilt Switch Trip Geometry Formula\n For a cable suspended probe, the swing needed to trip depends on the distance from the hanging pivot to the switch body and on the trip angle. Knowing this distance tells you how far the pile must push the probe sideways and how much it lifts.\n Horizontal swing x = L \u00d7 sin \u03b8 \n Vertical rise h = L \u00d7 (1 minus cos \u03b8) \nL = pivot to probe centre, m\n\u03b8 = trip angle from vertical\nExample:\nL = 1.2 m, \u03b8 = 17 degrees\nsin 17\u00b0 = 0.2924, cos 17\u00b0 = 0.9563\nx = 1.2 \u00d7 0.2924 = 0.351 m\n x = 351 mm, h = 1.2 \u00d7 0.0437 = 52 mm \r\n Tilt Switch Swing Calculator\n Swing and Rise at the Trip Angle\n Pivot to probe centre L, m \n Trip angle \u03b8, degrees \n =90){o.innerText='Please enter a positive length and an angle between 0 and 90 degrees';}else{var r=a*Math.PI/180;var x=l*Math.sin(r)*1000;var h=l*(1-Math.cos(r))*1000;o.innerText='Horizontal swing '+x.toFixed(0)+' mm, probe rise '+h.toFixed(0)+' mm';}document.getElementById('tsw-res').style.display='block';\">Calculate \r\n Result\n Horizontal swing 351 mm, probe rise 52 mm\n A long hanger means the material must travel a long way sideways before the alarm, so the real alarm level sits lower than the probe tip. Keep the hanger short when the alarm must be sharp.\n Second Worked Example: Chute Plug Response\n Suppose a short hanger of 0.4 m holds the probe in a transfer chute and the trip angle is 15 degrees. The swing is 0.4 \u00d7 sin 15\u00b0 = 0.4 \u00d7 0.2588 = 0.104 m, so about 104 mm of sideways push is enough.\n If the chute receives 300 tonnes per hour, it fills fast once it plugs, so add only a short time delay of 1 to 3 seconds in the PLC timer to ignore surges. Then trip the upstream feeder, as in a first out alarm sequence that records which device stopped the line.\n Do You Know?\n The Minamata Convention on Mercury lists switches and relays among the mercury added products that member countries agreed to phase out. That is why most new bulk handling projects specify mercury free units.\n Advertisement \n Installing a Cable Suspended Tilt Switch\n 1\n Pick the Location\n Place it where material first builds up, away from the direct falling stream.\n 2\n Hang From a Rated Support\n Use chain or wire rope on the eyebolt, never the electrical cable.\n 3\n Allow Free Swing\n Keep at least the swing distance clear from walls and structures.\n 4\n Use Flexible Cable\n Run extra hard usage cable with a loop so the probe moves freely.\n 5\n Seal the Gland\n Use the correct gland for the cable diameter and IP rating.\n 6\n Test by Hand\n Push the probe past the trip angle and confirm the signal.\n The Monitor Technologies manual is clear that the switch must never be hung by its electrical cable and asks for SO or STO rated extra hard usage cable. It specifies a cord diameter of 6.4 to 9.6 mm for a proper seal at the gland.\n The TC series is rated NEMA 4 and IP56, so check the IP rating against washdown and dust levels at site. In coal, sugar or grain dust areas, also check the hazardous area zone for combustible dust.\n Quick Tip\n Hang the probe out of the main falling stream of material. A direct hit from a lump of ore or coal can swing it and cause false trips, or damage the housing.\n Wiring the Tilt Switch to the PLC\n Most units offer a dry SPDT contact, so wire the normally closed side as a fail safe signal that opens on alarm or on a broken wire. Feed it from the PLC 24 V DC supply, and follow the sinking and sourcing convention of the input card.\n When the contact must switch a motor contactor or hooter directly, check its AC rating and add an interposing relay with coil suppression for inductive loads. This protects the contact and gives a clean signal.\n Tilt Switch vs Other Bulk Solids Level Switches\n Feature\n Tilt Switch\n Rotary Paddle\n Vibrating Fork\n Capacitance\n Power to sense\n None\n Motor\n Electronics\n Electronics\n Light powders\n Poor\n Good\n Good\n Good\n Heavy lumps\n Excellent\n Fair\n Fair\n Good\n Chutes and piles\n Excellent\n Poor\n Poor\n Fair\n Relative cost\n Low\n Medium\n Medium\n Medium\n A capacitance level switch suits sticky or fine products in a bin wall, while the hanging probe wins in open piles and chutes where nothing can be wall mounted.\n Myth: A tilt switch always contains mercury.\n Fact: Mercury free ball and snap action designs are now the standard choice.\n Myth: Any hanger length works the same.\n Fact: Longer hangers need more sideways push, so the alarm level drops.\n Myth: It can measure continuous level.\n Fact: It only signals one point and must be paired with a continuous sensor for inventory.\n Myth: Hanging it by the cable is fine.\n Fact: Manuals forbid it because the cable and gland can pull apart.\n Advantages of a Tilt Switch\n Simple, rugged and low cost.\n Needs no power to sense.\n Unaffected by dust, moisture or dielectric constant.\n Ideal for chutes, stockpiles and conveyors.\n Limitations\n Needs enough bulk density to tip the probe.\n Single point signal only.\n Falling material can cause false trips.\n Hanger wear needs periodic checks.\n Advertisement \n Testing and Troubleshooting Tilt Switch Faults\n Push the probe past its trip angle in each direction.\n Confirm the PLC input changes and the alarm appears.\n Check the hanger chain, eyebolt and shackle for wear.\n Inspect the cable loop for cuts and strain.\n Check the gland seal and housing for dust ingress.\n Verify the time delay setting in the PLC.\n Record the test in the maintenance log.\n If the alarm never comes, check whether the probe is caught on a structure or buried under a crust that keeps it vertical. If it chatters, look for material falling onto it or a hanger that lets it swing in air flow.\n A useful habit is to include the tilt switch in the same monthly round as other bulk handling devices, and to revisit the basics of level measurement when alarms start to disagree with the real pile.\n Monitor Technologies Tilt Switch Manual\n PDF\n Tilt Switch Level Monitors Model TC 1 and TC 3, Bulletin 634\n Monitor Technologies installation and operating manual\n BinMaster Tilt Switch Video\n Tilt Switch FAQ\n What is a tilt switch used for?\n It is used as a point level alarm for bulk solids such as coal, cement, ore and grain. It signals high level in bins, plugged chutes, conveyor overload and stockpile height.\n The probe hangs or projects into the space where material builds up. When the pile pushes it past its trip angle, an internal contact changes state and alerts the control system.\n At what angle does it trip?\n Monitor Technologies specifies 17 degrees from vertical for its TC series, in any direction around a full circle. BinMaster quotes about 15 degrees for its own range of probes.\n The exact value depends on the internal mechanism of each product. Check the datasheet, because the hanger length and this angle together set the true alarm level.\n Why choose a mercury free design?\n Mercury is toxic, and broken capsules create a hazard in food, pharma and general plants. The Minamata Convention also lists switches among the mercury products to be phased out.\n Modern ball, pendulum and snap action mechanisms give the same simple operation without mercury. Most new project specifications in India and abroad now ask for them by default.\n Can it work with light powders?\n It works poorly with very light or fluffy powders that flow around the probe without tipping it. BinMaster states a minimum bulk density of about 15 lb per cubic foot for reliable operation.\n Adding a sphere or paddle extension increases the push on the probe. For very light products, a rotary paddle or vibrating fork switch is usually a better choice.\n How should it be suspended?\n Hang it from a chain or wire rope fixed to the eyebolt of the housing. Never support the weight of the probe with its electrical cable, because the gland and conductors are not designed for that load.\n Leave a loose cable loop so the probe can swing freely in every direction. Keep it clear of walls and out of the main falling stream of material.\n How is it wired to a PLC?\n Most models give a dry SPDT contact that needs no power for sensing. Wire the normally closed side so the signal opens on alarm and on a broken wire.\n Add a short time delay in the PLC program to ignore brief surges of material. Use an interposing relay if the contact must switch an inductive AC load directly.\n How do I test a tilt switch?\n Push the probe past its trip angle by hand in several directions with the plant safely isolated. Confirm that the PLC input changes and that the correct alarm appears on the screen.\n Inspect the hanger, eyebolt, cable loop and gland at the same visit. Record the result in the maintenance log so the next round has a reference.\n Advertisement \n Related Articles\n Paddle Type Level Switch \n Vibrating Fork Level Switch Working \n Conveyor Safety Switches Types \n Capacitance Level Switch Working \n Level Switch Selection Guide \n External References\n Tilt Switch Level Monitors TC 1 and TC 3 Manual, Monitor Technologies \n Tilt Switch Level Sensors, BinMaster \n Level Sensor, Wikipedia \n What We Learn Today\n A tilt switch trips when bulk material pushes the probe about 15 to 17 degrees from vertical, changing an SPDT contact without any power for sensing.\n It is ideal for plugged chutes, conveyor overload, stockpiles and bin high level, but needs enough bulk density to tip the probe.\n Horizontal swing at trip equals hanger length times sin \u03b8, so a 1.2 m hanger at 17 degrees needs about 351 mm of push.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

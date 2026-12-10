@@ -1,0 +1,73 @@
+{
+ "id": 18794,
+ "slug": "can-bus-canopen-industrial",
+ "mode": "elementor",
+ "title": "CAN Bus and CANopen: 7 Essential Facts for Engineers",
+ "focus": "CAN bus",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is CAN Bus?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How CAN Bus Arbitration Works",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Bit Rate vs Cable Length",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "7 Essential CAN Bus Facts",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "CANopen Basics",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Bus Load Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Bus Load Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "TI Introduction to CAN PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "CANopen Simple Intro Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "CAN Bus FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Communication\n CAN Bus and CANopen: 7 Essential Facts for Engineers\n Born in cars, the Controller Area Network now links drives, sensors and robots in machines and medical devices. Its clever arbitration lets many nodes share two wires without collisions or lost priority messages.\n ISO 11898 \r\n Arbitration \r\n 120 \u03a9 Termination \r\n CANopen \r\n CAN is a robust multi master serial network built for noisy environments. On top of it, CANopen and DeviceNet add the device profiles and services that industrial automation needs.\n Hello everyone, today we are going to learn how CAN bus works, why its arbitration is so reliable, how CANopen builds on it, and how to check bus load and cable length for a machine network.\r\n Quick Answer\n What Is CAN Bus and How Does CANopen Use It?\n CAN bus is a multi master serial bus defined in ISO 11898 that uses a differential pair, CAN_H and CAN_L, terminated by 120 \u03a9 at both ends (about 60 \u03a9 measured). The lowest message ID always wins arbitration without collisions. CANopen adds PDOs, SDOs, network management and an object dictionary for up to 127 nodes.\n Bus load = Messages per second \u00d7 Bits per frame \u00f7 Bit rate \u00d7 100 \n Example: 2000 \u00d7 125 \u00f7 500,000 \u00d7 100 = 50 percent.\n What Is CAN Bus?\n CAN bus, or Controller Area Network, is a multi master serial bus defined in ISO 11898 that uses a differential pair, CAN_H and CAN_L, and message based arbitration so any node can transmit while priority is always respected. It is a form of serial communication designed for harsh electrical environments.\n Texas Instruments explains in its CAN introduction that the bus has two states, dominant and recessive. A dominant bit always overwrites a recessive one, which is the key to arbitration.\n Image credit: Embien \r\n The network is a line with a twisted pair cable and 120 \u03a9 resistors at both ends. Stubs to each node must stay short.\n Industrial protocols such as DeviceNet and CANopen run on the same physical layer.\n Advertisement\n How CAN Bus Arbitration Works\n Bus Idle All nodes may start at once\n Send Identifier Each node transmits its message ID\n Compare Bits Nodes read back the bus level\n Lose Gracefully A node seeing dominant over its recessive stops\n Winner Continues Lowest ID message completes without delay\n Because the lowest identifier wins, message priority is built into the ID. No time is wasted on collisions, unlike classic Ethernet.\n Error detection includes CRC, bit stuffing checks and acknowledgements. Faulty nodes switch themselves off the bus after repeated errors.\n Bit Rate vs Cable Length\n Bit Rate\n Typical Maximum Length\n 1 Mbit per s\n About 40 m\n 500 kbit per s\n About 100 m\n 250 kbit per s\n About 250 m\n 125 kbit per s\n About 500 m\n 50 kbit per s\n About 1000 m\n CAN bus length is limited because every node must see each bit within the same bit time during arbitration. Transceiver and cable delays set the practical limits shown.\n Compared with RS485 , CAN adds arbitration and error handling in hardware, which simplifies software.\n 7 Essential CAN Bus Facts\n 1\n Two Wires Plus Ground\n CAN_H and CAN_L with a common reference.\n 2\n Terminate Both Ends\n Two 120 \u03a9 resistors, about 60 \u03a9 measured.\n 3\n Lowest ID Wins\n Priority is set by the identifier.\n 4\n 8 Byte Classic Frames\n CAN FD extends payload to 64 bytes.\n 5\n Error Confinement\n Faulty nodes go bus off automatically.\n 6\n Line Topology\n Avoid long stubs and star wiring.\n 7\n Profiles on Top\n CANopen and DeviceNet define device behaviour.\n On a healthy CAN bus, measuring about 60 \u03a9 between CAN_H and CAN_L with power off confirms both terminators are fitted. Around 120 \u03a9 means one is missing.\n Terminations matter on every bus type, as shown in ControlNet termination . Missing resistors cause reflections and error frames.\n Advertisement\n CANopen Basics\n PDO\n Process data objects for fast real time data.\n Best for: drive set points and feedback\n Real Time \n SDO\n Service data objects for configuration.\n Best for: reading and writing parameters\n Configuration \n NMT\n Network management states.\n Best for: start, stop and reset nodes\n Control \n Object Dictionary\n Every parameter has an index.\n Best for: device profiles such as CiA 402\n Structure \n CSS Electronics notes that a CANopen network supports up to 127 nodes. One PDO frame carries data that would need four frames through SDO transfers.\n CiA 301 was first released in 1994, and drive profiles such as CiA 402 followed. Servo drives from many makers use them.\n Bus Load Formula\n Bus load = Messages per second \u00d7 Bits per frame \u00f7 Bit rate \u00d7 100 \nExample:\n2000 messages per second, about 125 bits per frame with stuffing\nBit rate 500 kbit per s\n Load = 2000 \u00d7 125 \u00f7 500000 \u00d7 100 = 50 percent \r\n Keep average load below about 60 to 70 percent so low priority messages are not delayed too long. Burst loads matter as well.\n Advertisement\n Bus Load Calculator\n CAN Bus Utilisation\n Messages per second \n Bits per frame \n Bit rate, kbit per s \n 70?', too high':l>60?', near limit':', acceptable');}document.getElementById('cnb-res').style.display='block';\">Calculate \r\n Result\n Bus load 50.0 percent, acceptable\n A classic 8 byte frame with an 11 bit ID is about 111 bits before stuffing. Use 125 to 135 bits for planning.\n Strengths\n Hardware arbitration without collisions.\n Strong error detection.\n Low cost transceivers.\n Works well in noisy machines.\n Limitations\n Short payloads in classic CAN.\n Length falls as speed rises.\n Needs careful termination.\n Lower bandwidth than Ethernet.\n For higher bandwidth motion networks, compare with EtherNet/IP vs EtherCAT .\n TI Introduction to CAN PDF\n PDF\n Introduction to the Controller Area Network, SLOA101B\n Texas Instruments application report\n CANopen Simple Intro Video\n Advertisement\n CAN Bus FAQ\n What is CAN bus?\n It is a two wire differential serial network with hardware arbitration and error handling. It is standardised in ISO 11898.\n How does arbitration work?\n Nodes send their identifiers bit by bit and dominant bits overwrite recessive ones. The message with the lowest ID wins without any collision.\n What termination is needed?\n A 120 \u03a9 resistor at each end of the line. With power off, about 60 \u03a9 should be measured between CAN_H and CAN_L.\n How long can the cable be?\n About 40 m at 1 Mbit per s and around 1000 m at 50 kbit per s. Lower speeds allow longer networks.\n What is CANopen?\n It is a higher layer protocol on CAN with an object dictionary, PDOs and SDOs. It supports up to 127 nodes per network.\n What is CAN FD?\n It is an extension with faster data phases and payloads up to 64 bytes. It keeps the same arbitration method.\n What bus load is safe?\n Average load below about 60 to 70 percent is a common target. Higher loads delay low priority messages.\n Related Articles\n DeviceNet Protocol \n RS232 vs RS485 \n Types of Communication Protocols \n Communication Protocols in PLC \n Industrial Network Protocol Courses \n External References\n Introduction to CAN, Texas Instruments \n CANopen Explained, CSS Electronics \n Controller Area Network, Wikipedia \n What We Learn Today\n CAN bus uses dominant and recessive bits for collision free arbitration.\n Terminate both ends and match bit rate to cable length.\n CANopen adds PDOs, SDOs and profiles for automation devices.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

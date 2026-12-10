@@ -1,0 +1,68 @@
+{
+ "id": 18726,
+ "slug": "first-out-alarm-plc-logic",
+ "mode": "elementor",
+ "title": "First Out Alarm Logic: 5 Proven Steps to Find the Root Trip",
+ "focus": "first out alarm",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is a First Out Alarm?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "ISA 18.1 Annunciator Sequences",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How the PLC Logic Works",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "5 Proven First Out Alarm Steps",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Scan Time and Resolution",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Resolution Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "ISA 18.1 Annunciator Sequences PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "First Out Logic Explained Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "First Out Alarm FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "PLC\n First Out Alarm Logic: 5 Proven Steps to Find the Root Trip\n When a compressor trips, ten alarms can appear in the same second and hide the one that started it all. A simple latching scheme freezes the first cause so the operator knows exactly where to look.\n Root Cause \r\n ISA 18.1 \r\n Latch Logic \r\n Sequence of Events \r\n A trip usually triggers a cascade, where low pressure causes low flow, which causes high temperature and so on. First out logic records which condition arrived first and marks the rest as subsequent.\n Hello everyone, today we are going to learn how first out alarm logic works in a PLC, how it relates to ISA 18.1 annunciator sequences, and how scan time limits its accuracy.\r\n Quick Answer\n How Does First Out Alarm Logic Work in a PLC?\n First out alarm logic identifies which trip condition occurred first when several alarms activate together, so operators see the root cause instead of the cascade. ISA 18.1 defines first out annunciator sequences.\n List every trip input that can stop the machine.\n Give each cause its own seal in first out bit.\n Use an OR of all first out bits to block new latches.\n Show the first alarm in a distinct colour or flash.\n Time stamp and log it, then reset when inputs are healthy.\n What Is a First Out Alarm?\n A first out alarm is an annunciation scheme that identifies which trip condition occurred first when several alarms activate together. It is essential on turbines, compressors, boilers and burner management systems , where one fault quickly causes many others.\n ElectricalVolt explains that first out logic points to the root cause when several alarms arrive at once. Without it, operators waste time chasing symptoms.\n Image credit: ElectricalVolt \r\n Classic hardwired annunciators showed the first alarm with a different flash rate. Modern PLCs and DCS systems do the same in software and show it on the HMI.\n The display often uses a first out tag on the mimic panel or trip summary screen. The operator acknowledges it before the machine can restart.\n Advertisement\n ISA 18.1 Annunciator Sequences\n Sequence\n Behaviour\n Typical Use\n A\n Automatic reset when normal\n General alarms\n M\n Manual reset required\n Latched trips\n R\n Ringback on return to normal\n Operator awareness\n F1 to F3 first out variants\n First alarm shown differently\n Machine trip panels\n ISA 18.1 defines standard annunciator sequences and first out designations, with section 4.6 covering first out behaviour. ElectricalVolt notes that the most common industrial sequence matches legacy ISA sequence 1B.\n Software alarm systems follow ISA 18.2, covered in alarm management ISA 18.2 . First out indication is part of good trip diagnostics under that standard too.\n How the PLC Logic Works\n Trip Inputs Each trip condition is monitored\n First Latch The first active input sets its first out bit\n Block Others Any latched bit blocks further first out latches\n Subsequent Alarms Later inputs show as normal alarms\n Reset Operator reset clears latches when inputs are healthy\n Each first out bit is a seal in rung that is enabled only while no other first out bit is set. This is simple ladder logic but must be written carefully for every input.\n Place the first out routine at the very start of the program, reading inputs directly. That reduces the chance that other logic changes the order.\n Advertisement\n 5 Proven First Out Alarm Steps\n 1\n List Trip Causes\n Include every input that can stop the machine.\n 2\n Create Latches\n One first out bit per cause.\n 3\n Add a Common Block\n An OR of all first out bits blocks new latches.\n 4\n Show Clearly\n Distinct colour or flash for the first alarm.\n 5\n Log With Time Stamp\n Store the result in the event history.\n Time stamp the latch and store it in the historian, as described in SCADA alarm management . Trip reports then need no guesswork.\n Test the logic by forcing two inputs in quick succession during commissioning. Confirm that only the first is latched.\n Scan Time and Resolution\n Minimum resolvable gap \u2248 Scan time \n Chance of same scan \u2248 1 minus (Gap \u00f7 Scan time), when Gap is shorter than the scan \nExample:\nScan time = 20 ms, two trips 5 ms apart\nChance both appear in one scan = 1 minus 5 \u00f7 20 = 75 percent\n Use SOE inputs with 1 ms resolution for fast events \r\n If two inputs change within the same scan, the PLC cannot tell which was first. Critical machines use hardware sequence of events recording with millisecond time stamps.\n Put the first out logic in a fast periodic task to shrink the uncertainty window.\n Resolution Calculator\n Same Scan Probability\n Scan or task time, ms \n Time gap between trips, ms \n =s?0:(1-d/s)*100;o.innerText='Chance of same scan '+p.toFixed(0)+' percent'+(p>0?', consider SOE or a faster task':', order resolved');}document.getElementById('foa-res').style.display='block';\">Calculate \r\n Result\n Chance of same scan 75 percent, consider SOE or a faster task\n Where the chance is high, report all inputs from that scan as joint first out. Honest reporting beats a wrong single cause.\n Benefits\n Fast root cause diagnosis.\n Shorter restart times.\n Better trip reports.\n Fewer repeat trips.\n Pitfalls\n Scan time limits accuracy.\n Missing inputs in the list.\n Latches not reset correctly.\n Unclear HMI display.\n Trips from safety instrumented functions should also feed the first out logic, even when the SIS acts independently.\n Advertisement\n ISA 18.1 Annunciator Sequences PDF\n PDF\n ISA 18.1 Annunciator Sequences and Specifications, Preview\n Preview pages including first out designations\n First Out Logic Explained Video\n Advertisement\n First Out Alarm FAQ\n What is a first out alarm?\n It is an alarm scheme that shows which trip condition occurred first in a cascade. Later alarms are displayed as subsequent so the root cause stands out.\n Why is it needed?\n One fault often triggers many others within seconds. Knowing the first cause saves time and prevents restarting into the same problem.\n How is it done in a PLC?\n Each cause has a latch that sets only if no other first out latch is active. An OR of all latches blocks any later cause from latching.\n What limits its accuracy?\n Two inputs changing in the same scan cannot be ordered by the program. Faster tasks or SOE cards with millisecond stamps solve this.\n Which standard covers annunciators?\n ISA 18.1 defines annunciator sequences, including first out designations. ISA 18.2 covers wider alarm management in software systems.\n Where should the logic run?\n At the start of the program or in a fast periodic task, reading inputs directly. This reduces delays that could change the recorded order.\n How is it reset?\n The operator resets it after all trip inputs return to normal. Many sites also require a supervisor acknowledgement before restart.\n Related Articles\n Sequence of Events Recording in DCS \n Alarm Management ISA 18.2 \n 7 Types of Alarms in DCS \n Burner Management System \n PLC Diagnostic Status Bits \n External References\n ISA 18.1 Preview, ANSI Webstore \n Annunciator Panel, ElectricalVolt \n Annunciator Panel, Wikipedia \n What We Learn Today\n First out alarm logic latches the first trip cause and blocks the rest.\n ISA 18.1 sequences define how annunciators show first out.\n Scan time limits resolution, so use SOE for fast events.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

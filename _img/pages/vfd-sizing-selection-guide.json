@@ -1,0 +1,98 @@
+{
+ "id": 19974,
+ "slug": "vfd-sizing-selection-guide",
+ "mode": "elementor",
+ "title": "VFD Sizing: 7 Proven Steps to Pick the Right Drive Safely",
+ "focus": "VFD sizing",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is VFD Sizing?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why Current Matters More Than kW in VFD Sizing",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Normal Duty vs Heavy Duty in VFD Sizing",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "7 Proven Steps for Correct VFD Sizing",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "VFD Sizing Derating for Heat and Altitude",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "VFD Sizing Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "VFD Sizing Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Single Phase Supply",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Switching Frequency and Motor Cable Length",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Load Types and Their VFD Sizing Approach",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Supply Side Checks for VFD Sizing",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "VFD Sizing Checklist Before Ordering",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "ABB Technical Guide on Drive Dimensioning",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How to Size and Select a Drive, Video Guide",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "VFD Sizing FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Motors & Drives\n VFD Sizing: 7 Proven Steps to Pick the Right Drive Safely\n A drive chosen only by the kW printed on the motor often trips, overheats or fails early in a hot Indian plant room. Sizing it by current, duty and site conditions gives a drive that starts the load every time and lasts for years.\n Motor Current \r\n Normal vs Heavy Duty \r\n Derating \r\n Cable Length \r\n VFD sizing means choosing a drive whose continuous current and overload capacity match the motor and load under real site conditions. This guide explains current based selection, duty ratings, derating and a worked calculator.\n Hello everyone, today we are going to learn how VFD sizing works, why current matters more than kW, how duty ratings and derating change the choice and how to calculate the drive rating.\r\n Quick Answer\n How Do You Size a VFD for a Motor?\n VFD sizing means choosing a drive whose continuous current and overload capacity suit the motor and load at the real site, starting from nameplate current, not kW.\n Collect motor nameplate data\n Define variable or constant torque load\n Choose normal duty (110 percent) or heavy duty (150 percent) for 1 minute\n Derate for ambient above 40 \u00b0C and altitude above 1000 m\n Check supply, cable length, filters and accessories\n What Is VFD Sizing?\n VFD sizing is the process of selecting a variable frequency drive whose continuous output current, overload capacity and environmental rating suit the motor and the driven load at the actual site. A variable frequency drive converts fixed mains supply into variable voltage and frequency, and its power devices have strict current and temperature limits.\n The kW value in a drive catalogue is only a guide for a typical 4 pole motor at nominal voltage. Real motors differ in efficiency, poles and power factor, so their current can be higher than the catalogue assumes.\n Image credit: VFDs.com . Illustration courtesy of VFDs.com, shown here for educational reference. \r\n Good VFD sizing therefore starts from the motor nameplate current, not the kW, and then adds the load duty and site conditions. Read the nameplate carefully, as explained in motor full load current .\n Advertisement \n Why Current Matters More Than kW in VFD Sizing\n ABB Technical Guide No 7, Dimensioning of a drive system, tells engineers to choose the drive according to the dimensioning current, calculated from the load torque profile. The drive must supply that current continuously and also cover short overloads.\n A 6 pole or 8 pole motor of the same kW draws more current than a 4 pole motor, because its power factor is lower. Older or rewound motors and low efficiency designs, compared in IEC 60034 efficiency classes , can also draw more current than the catalogue figure.\n Do You Know?\n In ABB guide examples, a 6 pole 55 kW motor needed 19 A less current than a 4 pole 75 kW motor for the same extruder duty. A sensible motor choice can shrink the drive as well.\n Normal Duty vs Heavy Duty in VFD Sizing\n Most drive makers publish two current ratings for each frame. ABB defines light duty current for the ACS580 as allowing 110 percent overload for 1 minute every 5 minutes, and heavy duty current as allowing 150 percent overload for 1 minute every 5 minutes.\n Duty Class\n Overload Example\n Typical Loads\n Effect on VFD Sizing\n Normal or light duty\n 110 percent for 1 minute\n Centrifugal pumps, fans, blowers\n Use the higher continuous current rating\n Heavy duty\n 150 percent for 1 minute\n Conveyors, crushers, mixers, hoists, extruders\n Use the lower heavy duty rating, often one frame larger\n High starting torque\n Above 150 percent briefly\n Loaded conveyors, positive displacement pumps\n Check peak current and starting time with the maker\n Variable torque loads such as fans need little torque at low speed, so normal duty is usually enough. Constant torque loads need full torque from standstill, so their VFD sizing must use the heavy duty current, which is why such drives often trip as described in VFD overload trip causes .\n Quick Tip\n When in doubt about the load type, ask the mechanical team for the starting torque and acceleration time. A crusher restarting full of material needs far more current than a free running pump. You can verify the result in seconds with the pump affinity laws calculator .\n 7 Proven Steps for Correct VFD Sizing\n 1\n Collect Motor Data\n Note nameplate current, voltage, kW, poles and service factor.\n 2\n Define the Load\n Classify as variable or constant torque and note starting torque.\n 3\n Choose Duty Rating\n Pick normal duty or heavy duty from the overload need.\n 4\n Apply Derating\n Correct for ambient temperature, altitude and switching frequency.\n 5\n Check Supply\n Confirm voltage, phases and supply capacity for the drive.\n 6\n Review Cable and Filters\n Check motor cable length, reactors and dV/dt filters.\n 7\n Select Accessories\n Add braking resistor, input reactor and enclosure as needed.\n Step one should use the motor current at the actual supply voltage. In India, motors are often rated at 415 V, so check the nameplate column for that voltage, and follow the drive setup advice in VFD parameter configuration .\n Steps four to six are where most VFD sizing mistakes happen in the field. A drive that is correctly sized on paper can still overheat in a hot rooftop panel or trip on a long cable run.\n VFD Sizing Derating for Heat and Altitude\n Drive ratings are normally given at 40 \u00b0C ambient and up to 1000 m altitude. ABB specifies a 1 percent derate per 100 m above 1000 m for the ACS580, up to 4000 m.\n 40 \u00b0C Usual rated ambient \n 1000 m Altitude before derating \n 1 percent Derate per 100 m above 1000 m \n 1 percent Derate per \u00b0C above 40 \u00b0C, Galt G500 example \n VFDs.com cites the Galt G500 manual, which asks for a 1 percent derate for every degree above 40 \u00b0C and does not allow operation above 50 \u00b0C. Air at high altitude is thinner and cools less, an effect also seen in altitude effects on instrumentation .\n Do You Know?\n VFDs.com calculates that a drive at 2500 m needs a 15 percent derate, so a 180 A unit can deliver only 153 A. A mine site near 4000 m would face about 30 percent.\n VFD Sizing Formula\n Temperature factor kT = 1 minus 0.01 \u00d7 (T minus 40), when T is above 40 \u00b0C \n Altitude factor kA = 1 minus 0.01 \u00d7 (H minus 1000) \u00f7 100, when H is above 1000 m \n Required drive current = motor FLC \u00f7 (kT \u00d7 kA) \nExample: FLC = 28 A, T = 45 \u00b0C, H = 1500 m\nkT = 1 minus 0.05 = 0.95\nkA = 1 minus 0.05 = 0.95\nkT \u00d7 kA = 0.9025\n Required drive current = 28 \u00f7 0.9025 = 31.0 A \r\n In this VFD sizing example, choose a drive whose rated current at the chosen duty is at least 31.0 A in this example. Always confirm the actual derating curves in the manual of the drive you buy, because each maker publishes its own.\n VFD Sizing Calculator\n Required Drive Current After Derating\n Motor full load current, A \n Ambient temperature, \u00b0C \n Site altitude, m \n 55||h>4000){o.innerText='Conditions outside typical drive limits, consult the drive maker';}else{var kt=t>40?1-0.01*(t-40):1;var ka=h>1000?1-0.01*(h-1000)/100:1;var k=kt*ka;var r=i/k;o.innerText='Derate factor '+k.toFixed(2)+', required drive current '+r.toFixed(1)+' A at the chosen duty';}document.getElementById('vfs-res').style.display='block';\">Calculate \r\n Result\n Derate factor 0.90, required drive current 31.0 A at the chosen duty\n Advertisement \n Second Worked Example: Single Phase Supply\n A farm workshop has only single phase supply and wants to run a 3 phase motor with a nameplate current of 9 A. VFDs.com gives the safe rule of doubling the motor current when a 3 phase drive is fed from single phase, so the drive needs an 18 A three phase rating.\n The input rectifier and DC bus capacitors carry much higher ripple on single phase, which is why the derate is so large. The difference in supply types is covered in single phase vs three phase power . If you want to skip the manual math, use this fan power & fan affinity laws calculator .\n Switching Frequency and Motor Cable Length\n A higher switching frequency makes the motor quieter but raises switching losses in the IGBTs, so most makers derate output current at higher carrier settings. ABB lists 1, 4, 8 and 12 kHz options for smaller ACS580 frames, so check the manual for the current allowed at each setting.\n Long motor cables add capacitance, so the drive supplies extra charging current and the motor sees voltage spikes from reflected waves. Check the maximum cable length in the manual and add an output reactor or a dV/dt filter when the run is long.\n Cable size also matters for voltage drop and heating, using the same method as in cable sizing for motor feeders . Use symmetrical shielded cable for good EMC behaviour.\n Quick Tip\n If a drive must sit far from the motor, place it so the motor cable stays within the limit and run the longer section on the supply side. Supply cables carry no high frequency switching edges.\n Load Types and Their VFD Sizing Approach\n Centrifugal Pumps and Fans\n Torque rises with speed squared, little starting torque.\n Best for: normal duty rating\n Variable Torque \n Conveyors and Mixers\n Full torque at all speeds, high breakaway.\n Best for: heavy duty rating\n Constant Torque \n Hoists and Cranes\n Overhauling loads that regenerate energy.\n Best for: heavy duty with braking resistor\n Regenerative \n Multi Motor Drives\n One drive feeding several motors in parallel.\n Best for: sum of currents plus margin\n Group Drive \n For hoists and quick stopping machines, regenerated energy must go somewhere, so VFD sizing must include the braking chopper and resistor, described in VFD braking resistor sizing . Group drives need individual motor overload protection because the drive cannot protect each motor separately.\n Myth: Match the drive kW to the motor kW and you are done.\n Fact: Size by current, duty, derating and cable length, not only by kW.\n Myth: A bigger drive is always safer.\n Fact: A greatly oversized drive costs more and may protect the motor poorly.\n Myth: Derating applies only above 50 \u00b0C.\n Fact: Most drives derate above 40 \u00b0C ambient and 1000 m altitude.\n Myth: Fans and conveyors need the same rating.\n Fact: Conveyors need heavy duty overload capacity, while fans usually need normal duty.\n Benefits of Correct VFD Sizing\n Reliable starting under full load.\n Fewer overload and overtemperature trips.\n Longer IGBT and capacitor life.\n Lower capital cost than heavy oversizing.\n Correct motor protection settings.\n Risks of Poor Sizing\n Undersized drives trip during acceleration.\n Hot panels shorten drive life.\n Oversized drives waste money and panel space.\n Long cables damage motor insulation.\n Harmonics overload the supply transformer.\n Advertisement \n Supply Side Checks for VFD Sizing\n A 6 pulse drive draws non sinusoidal current, so many drives on one transformer raise harmonic distortion. Use input reactors or DC chokes and consider an active harmonic filter when the drive load is a large share of the transformer rating.\n The upstream breaker or fuse must suit the drive input current and the maker recommendation, as shown in fuse selection guide . Harmonic effects on other plant equipment are explained in power quality issues with VFDs and PLCs .\n VFD Sizing Checklist Before Ordering\n Motor nameplate current at site voltage recorded.\n Load type and starting torque confirmed.\n Normal or heavy duty rating selected.\n Ambient temperature and altitude derating applied.\n Switching frequency and its derating checked.\n Motor cable length within limit or filter added.\n Braking need reviewed for stopping and lowering loads.\n Enclosure IP rating and panel ventilation planned.\n Motor insulation should suit inverter duty, especially on older motors, as discussed in motor insulation classes . A careful VFD sizing review at this stage avoids costly replacements after commissioning.\n ABB Technical Guide on Drive Dimensioning\n PDF\n ABB Technical Guide No 7, Dimensioning of a Drive System\n ABB Drives guide with worked dimensioning examples\n How to Size and Select a Drive, Video Guide\n VFD Sizing FAQ\n What is VFD sizing?\n It is the selection of a drive whose current, overload capacity and environmental rating suit the motor and the load. It always starts from the motor nameplate current and the type of load.\n Site conditions such as heat, altitude and cable length then adjust the choice. A correctly sized drive starts the load reliably and runs cool for many years.\n Should I size a VFD by kW or by current?\n Size it by current, because motors of the same kW can draw quite different currents. Pole count, efficiency and power factor all change the current drawn from the drive.\n ABB Technical Guide No 7 advises choosing the drive according to the dimensioning current. The catalogue kW value is only a convenient guide for typical 4 pole motors.\n What is the difference between normal duty and heavy duty?\n Normal duty allows a small overload, such as 110 percent for 1 minute, and suits pumps and fans. Heavy duty allows a larger overload, such as 150 percent for 1 minute.\n Heavy duty suits conveyors, crushers and other constant torque loads. For the same frame, the heavy duty current rating is lower than the normal duty rating.\n How much should I derate for altitude?\n Many makers derate about 1 percent for every 100 m above 1000 m altitude. ABB states this rule for the ACS580 drive range up to an altitude of 4000 m.\n At 2500 m the derate is about 15 percent, so a larger frame may be needed. Always confirm the exact curve published in the manual for your drive.\n How does ambient temperature affect the drive?\n Most drives are rated for an ambient of 40 \u00b0C and lose capacity above that temperature. The Galt G500 manual cited by VFDs.com asks for 1 percent derating per degree above that limit.\n Indian panel rooms in summer can easily exceed that temperature limit. Provide good ventilation or air conditioning, or choose a larger drive with enough margin.\n Can I run a 3 phase motor on single phase with a VFD?\n Yes, many drives accept single phase input with derating, or special single phase input models exist. VFDs.com suggests doubling the motor current as a safe rule.\n So a 9 A motor would need a drive rated for 18 A on 3 phase input. Check that the maker permits single phase input for the chosen model.\n Why does cable length matter in VFD sizing?\n Long motor cables add capacitance, so the drive must supply extra charging current on every switching edge. Reflected waves can also nearly double the voltage seen at the motor terminals.\n Check the maximum cable length given in the manual for each frame size. Use an output reactor or a dV/dt filter whenever the cable run exceeds that limit.\n Advertisement \n Related Articles\n VFD Working Principle Explained \n VFD Overload Trip Causes \n VFD Braking Resistor Sizing \n dV/dt Filter for VFD Motor Protection \n Motor Full Load Current FLC \n External References\n Technical Guide No 7, Dimensioning of a Drive System, ABB \n How and When to Derate Variable Frequency Drives, VFDs.com \n Variable Frequency Drive, Wikipedia \n What We Learn Today\n VFD sizing starts from the motor nameplate current, not the kW, because poles, efficiency and power factor change the current a motor draws.\n Choose normal duty for pumps and fans and heavy duty, often 150 percent for 1 minute, for conveyors, crushers and other constant torque loads.\n Derate for ambient above 40 \u00b0C, altitude above 1000 m, higher switching frequency, long motor cables and single phase supply before ordering the drive.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n Author \u00b7 instrumentationblog.in \r\n Editorial Staff\n Instrumentation Blog\u2019s Editorial Staff are industry professionals and technical writers with a strong interest in industrial electrical systems. They specialize in simplifying complex technical concepts into clear, practical, and easy to understand insights. All articles written by the"
+}

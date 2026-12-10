@@ -1,0 +1,93 @@
+{
+ "id": 20323,
+ "slug": "heat-sink-calculation",
+ "mode": "elementor",
+ "title": "Heat Sink Calculation: Formula, Solved Example & Calculator",
+ "focus": "heat sink calculation",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is Heat Sink Calculation?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Heat Sink Thermal Resistance Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Heat Sink Calculation Step 1: Find the Power",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Solved Example: Heat Sink Calculation for a MOSFET",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Heat Sink Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Example: Linear Regulator Heat Sink Calculation",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Thermal Interface Material and Mounting",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Airflow and Forced Cooling",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How to Choose a Heat Sink in 7 Steps",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Heat Sink Calculation Troubleshooting",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Heat Sinks Are Used",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "TI Heat Sinking Application Bulletin PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Video on Heatsink Design",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Heat Sink Calculation FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 3,
+ "text": "Power Electronics & Protection\n Heat Sink Calculation: Thermal Resistance Formula, Solved MOSFET and Regulator Examples, and a Free Calculator\n Every watt a MOSFET or regulator wastes has to travel from a tiny silicon junction to the surrounding air, and each layer on that path adds its own temperature rise. Add those layers correctly and you can pick a heat sink on paper before a single part gets hot.\n R\u03b8jc + R\u03b8cs + R\u03b8sa \r\n Junction Temperature \r\n Power Dissipation \r\n Thermal Interface \r\n Airflow \r\n A heat sink is chosen by working backwards from the hottest junction temperature you will allow. This guide walks through the thermal resistance chain, power loss, interface materials and airflow, with two solved examples and a calculator.\n Hello everyone, today we are going to do a heat sink calculation from start to finish, finding power loss, adding the thermal resistance chain and choosing a heat sink for a MOSFET and a linear regulator.\r\n What Is Heat Sink Calculation?\n Heat sink calculation is the process of finding the largest sink to ambient thermal resistance, R\u03b8sa, that keeps a semiconductor junction below a chosen temperature at its worst case power and ambient. You subtract the junction to case and case to sink resistances from the total allowed junction to ambient resistance, and the remainder is the heat sink you must buy or beat.\n Quick Answer\n Allowed total: R\u03b8ja = (Tj minus Ta) \u00f7 P.\n Required sink: R\u03b8sa = R\u03b8ja minus R\u03b8jc minus R\u03b8cs.\n Check: Tj = Ta + P \u00d7 (R\u03b8jc + R\u03b8cs + R\u03b8sa).\n Thermal pads and greases usually add about 0.2 to 2 \u00b0C/W between case and sink.\n Design for a junction well below the datasheet maximum, often about 80 percent of it.\n The same heat sink calculation works for a MOSFET , a diode bridge, an IGBT module or a linear regulator. Only the power loss formula and the datasheet thermal values change from part to part.\n Semiconductor Thermal System \r\n Do You Know?\n Same Sky (formerly CUI Devices) shows a TO 220 part at 2.78 W reaching an estimated 222 \u00b0C junction with no heat sink, using a 62 \u00b0C/W junction to ambient rating. With a suitable heat sink and interface pad, its example drops the junction to about 105.7 \u00b0C.\n Advertisement \n Heat Sink Thermal Resistance Formula\n Heat flow behaves like current in a series circuit: power in watts is the current, thermal resistance in \u00b0C/W is the resistance, and temperature rise is the voltage. Texas Instruments application bulletin SBOA021 writes it as TJ = TA + PD \u00d7 \u03b8JA, with \u03b8JA = \u03b8JC + \u03b8CH + \u03b8HA.\n R\u03b8ja = (Tj minus Ta) \u00f7 P \n R\u03b8sa = R\u03b8ja minus R\u03b8jc minus R\u03b8cs \n Tj = Ta + P \u00d7 (R\u03b8jc + R\u03b8cs + R\u03b8sa) \nTj = junction temperature, \u00b0C\nTa = worst case ambient near the part, \u00b0C\nP = power dissipated in the device, W\nR\u03b8jc, R\u03b8cs, R\u03b8sa = junction to case, case to sink, sink to ambient, \u00b0C/W\r\n R\u03b8jc comes from the device datasheet, R\u03b8cs from the interface material, and R\u03b8sa from the heat sink datasheet or its temperature rise curve. The idea is the same as the series circuits in thermal conductivity problems, just written in electrical form.\n 0.2 to 2 \u00b0C/W Typical interface material, Components101 \n 62 \u00b0C/W TO 220 with no sink, Same Sky example \n 0.8 \u00b0C/W TO 3 junction to case, TI SBOA021 \n 80% Common Tj design target, Components101 \n Heat Sink Calculation Step 1: Find the Power\n For a linear regulator the loss is simply (Vin minus Vout) \u00d7 Iout, plus a small quiescent term, as explained in linear versus switching regulators . A 12 V to 5 V regulator at 1 A therefore wastes 7 W, more than it delivers to the load.\n For a switching MOSFET, add conduction loss I\u00b2 \u00d7 RDS(on) to the switching loss. Use RDS(on) at the hot junction temperature, often around 1.5 times the 25 \u00b0C value in typical datasheet curves, and take switching loss from the gate charge and edges your gate driver produces.\n Quick Tip\n Always do the heat sink calculation at the highest input voltage, the highest load and the hottest ambient together. A design that is cool on the bench at 25 \u00b0C can trip in a 45 \u00b0C Indian control panel in May.\n Solved Example: Heat Sink Calculation for a MOSFET\n Take a MOSFET switching 10 A, with RDS(on) of 30 m\u03a9 at the hot junction and an estimated switching loss of 1 W. Conduction loss is 10\u00b2 \u00d7 0.030 = 3 W, so the total power P is 4 W.\n Assume the panel air reaches Ta = 45 \u00b0C, the design target is Tj = 125 \u00b0C, the datasheet gives R\u03b8jc = 1.0 \u00b0C/W, and a silicone pad gives R\u03b8cs = 0.5 \u00b0C/W. These are illustrative values, so always use your own datasheet numbers.\n R\u03b8ja = (125 minus 45) \u00f7 4 = 20.0 \u00b0C/W \n R\u03b8sa = 20.0 minus 1.0 minus 0.5 = 18.5 \u00b0C/W \nChoose a sink rated 12 \u00b0C/W at this power:\nTj = 45 + 4 \u00d7 (1.0 + 0.5 + 12) = 45 + 54 = 99.0 \u00b0C\n Margin = 125 minus 99.0 = 26.0 \u00b0C \r\n Any heat sink with R\u03b8sa at or below 18.5 \u00b0C/W meets the target, and the 12 \u00b0C/W choice leaves a healthy 26 \u00b0C margin. This margin covers dust, ageing of the pad and a slightly hotter enclosure than planned.\n Heat Sink Calculator\n Required Heat Sink and Junction Temperature\n Target junction temperature Tj, \u00b0C \n Worst case ambient Ta, \u00b0C \n Power dissipated P, W \n Junction to case R\u03b8jc, \u00b0C/W \n Case to sink R\u03b8cs, \u00b0C/W \n Chosen sink R\u03b8sa, \u00b0C/W \n =0?'margin '+m.toFixed(1)+' \u00b0C':'over target by '+(0-m).toFixed(1)+' \u00b0C');}}document.getElementById('hsc-res').style.display='block';\">Calculate \r\n Result\n Required R\u03b8sa at most 18.50 \u00b0C/W; chosen sink gives Tj 99.0 \u00b0C, margin 26.0 \u00b0C\n Advertisement \n Second Example: Linear Regulator Heat Sink Calculation\n A 12 V to 5 V linear regulator IC in a TO 220 package delivers 1 A, so it dissipates (12 minus 5) \u00d7 1 = 7 W. Assume Ta = 40 \u00b0C, a target Tj of 125 \u00b0C, R\u03b8jc = 3 \u00b0C/W from the datasheet and a 0.5 \u00b0C/W pad.\n The allowed total is (125 minus 40) \u00f7 7 = 12.14 \u00b0C/W, so the sink must be at most 12.14 minus 3 minus 0.5 = 8.64 \u00b0C/W. Adding a 20 percent margin, as Components101 does in its LM317 example, points to a sink near 6.9 \u00b0C/W or better.\n Notice how a 7 W loss already needs a sizeable finned extrusion. When a heat sink calculation result looks impractical, a switching regulator that cuts the loss is often cheaper than a large heat sink.\n Thermal Interface Material and Mounting\n No two metal surfaces are perfectly flat, so microscopic air gaps sit between the device tab and the heat sink. Same Sky gives the interface resistance as R\u03b8cs = (thickness \u00f7 area) \u00d7 (1 \u00f7 conductivity), and its example pad on a TO 220 tab works out to about 0.45 \u00b0C/W.\n Thermal Grease\n Thin layer fills gaps with very low resistance, but needs care and can pump out over time.\n Best for: metal tab to sink with no isolation\n Lowest R\u03b8cs \n Silicone Pad\n Clean, easy and electrically insulating, with somewhat higher resistance.\n Best for: isolated tabs in production\n Insulating \n Phase Change Material\n Softens at operating temperature to flow into gaps like grease.\n Best for: high volume assembly\n Clean grease \n Mica or Polyimide Washer With Grease\n Classic isolation for TO 220 and TO 247 parts.\n Best for: mains and high voltage circuits\n Isolation \n Torque the mounting screw to the datasheet value and use an insulating bush when the tab is live. Uneven pressure leaves air gaps that quietly raise R\u03b8cs and spoil the heat sink calculation.\n Myth: A bigger heat sink always fixes overheating.\n Fact: If R\u03b8jc and the interface already use most of the budget, even an ideal heat sink cannot help.\n Myth: Thermal paste conducts better than metal.\n Fact: Paste only replaces air in the gaps; too thick a layer adds resistance.\n Myth: The datasheet Tj max is a safe operating point.\n Fact: It is an absolute limit, and lifetime improves when you design well below it.\n Myth: R\u03b8sa is a fixed number.\n Fact: It falls with airflow, power level and orientation of the fins.\n Airflow and Forced Cooling\n Natural convection depends on fin orientation, spacing and free air around the sink, so mount fins vertically when you can. In the Components101 worked example, the same channel heat sink falls from about 9.42 \u00b0C/W in still air to about 4.8 \u00b0C/W at 200 feet per minute of airflow.\n That halving shows why airflow belongs in every heat sink calculation, and why a small fan can replace a much larger extrusion. Fan selection, airflow and noise are covered in electronic cooling fans , and the fan itself becomes a part that needs maintenance.\n Do You Know?\n In TI application bulletin SBOA021, the same TO 3 device reaches 145 \u00b0C at 100 W on a very good mounting, yet 158 \u00b0C at only 10 W on a poor one. Mounting and heat sink choice can matter more than the power level itself.\n How to Choose a Heat Sink in 7 Steps\n 1\n Find Worst Case Power\n Highest input, highest load, hot RDS(on).\n 2\n Set Tj Target\n Pick a junction limit well below the datasheet maximum.\n 3\n Find Hottest Ambient\n Use the air temperature near the part inside the enclosure.\n 4\n Compute R\u03b8ja\n Divide the allowed rise by the power.\n 5\n Subtract R\u03b8jc and R\u03b8cs\n The remainder is the largest R\u03b8sa you can accept.\n 6\n Pick the Heat Sink\n Check its rise curve at your power and airflow, with margin.\n 7\n Verify by Test\n Measure case temperature at full load and back calculate Tj.\n For the final check, a small thermocouple or thermistor on the tab gives the case temperature, and Tj = Tc + P \u00d7 R\u03b8jc. Sensor choices are compared in types of temperature sensors , and NTC thermistors are easy to glue on.\n Heat Sink Calculation Troubleshooting\n Symptom\n Likely Cause\n Fix\n Part hotter than calculated\n Underestimated switching loss or hot RDS(on)\n Measure real loss, recalculate at hot values\n Heat sink cool but part hot\n High R\u03b8cs from poor contact or dry paste\n Re clean, reapply TIM, torque correctly\n Fine on bench, trips in panel\n Ambient higher inside enclosure\n Use panel air temperature, add vents or fan\n Sink hot all over\n R\u03b8sa too high for the power\n Larger sink or forced air\n Temperature creeps up over months\n Dust on fins or pad ageing\n Clean fins, schedule TIM inspection\n Quick Tip\n Point an IR thermometer only at a painted or taped spot on the heat sink, not bare aluminium. Shiny metal has a low emissivity and reads far colder than it really is.\n Heat sink calculation uses power loss at worst case input, load and temperature.\n Ambient taken inside the enclosure, not room air.\n R\u03b8jc read from the correct package in the datasheet.\n Interface material and torque match the assumed R\u03b8cs.\n Heat sink R\u03b8sa checked at the actual power and airflow.\n Case temperature measured at full load on the prototype.\n Advantages of a Proper Heat Sink Calculation\n Longer component life and fewer field failures.\n Smaller, cheaper heat sinks with known margin.\n Clear choice between natural and forced cooling.\n Easy to document for design reviews.\n Limitations\n Datasheet values are typical, not guaranteed for your layout.\n Ignores heat lost through the PCB and leads.\n Transient and pulsed loads need thermal impedance curves.\n Nearby hot parts raise the local ambient.\n Advertisement \n Where Heat Sinks Are Used\n Linear Regulators\n TO 220 regulators on 12 V and 24 V rails.\n MOSFET Switches and Drives\n Motor drivers and solid state switches.\n IGBT Modules\n Inverters, UPS and VFD power stages.\n Rectifier Bridges\n Diode and SCR bridges in chargers and power supplies.\n Power Resistors\n Aluminium clad braking and load resistors.\n Large modules such as IGBTs in a power inverter follow exactly this heat sink calculation chain, just with bigger numbers. Small surface mount parts often use the PCB itself as the heat sink, with thermal vias carrying heat to inner and bottom copper.\n Diodes are no exception: a Schottky diode carrying several amps can dissipate a few watts and needs the same check. So can SCRs in phase control heaters.\n TI Heat Sinking Application Bulletin PDF\n PDF\n Heat Sinking: TO 3 Thermal Model, TI SBOA021\n Texas Instruments bulletin with worked junction temperature examples\n Video on Heatsink Design\n Heat Sink Calculation FAQ\n How do you calculate the heat sink required?\n First find the allowed total resistance, R\u03b8ja = (Tj minus Ta) \u00f7 P, using worst case values. Then subtract the junction to case and case to sink resistances from that total.\n The remainder is the largest sink to ambient resistance you can accept. Pick a heat sink at or below that value, ideally with a 20 percent margin for safety.\n What does R\u03b8sa mean on a heat sink datasheet?\n R\u03b8sa is the sink to ambient thermal resistance in degrees Celsius per watt. It tells you how many degrees the heat sink rises above the air for every watt it carries.\n A lower number means a better heat sink for the job. The value changes with airflow, so always read it at the airflow your enclosure really provides.\n How do you calculate power dissipation for a heat sink?\n For a linear regulator use (Vin minus Vout) \u00d7 Iout at the highest input voltage. For a MOSFET add I\u00b2 \u00d7 RDS(on) at hot junction temperature to the switching loss.\n Diodes dissipate their forward voltage times average current. Always use the worst combination of input, load and temperature for every heat sink calculation you do.\n Does thermal paste really make a difference?\n Yes, because without it tiny air gaps between tab and sink add a lot of resistance. Components101 puts typical interface materials at about 0.2 to 2 degrees per watt.\n Use a thin, even layer and correct screw torque. Too much paste is worse than a thin film, since paste conducts heat far worse than the metal itself.\n Do I need a heat sink for a TO 220 part?\n Find the power and multiply it by the junction to ambient rating, often around 62 degrees per watt for a bare TO 220 package. Add the ambient, and compare the result with your target junction limit.\n Same Sky shows a 2.78 watt part reaching about 222 degrees with no sink. As a rough guide, a bare TO 220 package handles only a watt or two in warm air.\n How much does a fan improve a heat sink?\n Forced air can cut sink to ambient resistance roughly in half or better. In the Components101 example the same sink fell from about 9.42 to 4.8 degrees per watt at 200 feet per minute.\n Read the airflow curve from the heat sink datasheet for real numbers. Remember that a fan adds noise, dust intake and a part that can fail in service.\n What junction temperature should I design for?\n Most silicon parts list a maximum of 125 to 175 degrees, but that is an absolute limit, not a target. Components101 designs for about 80 percent of the maximum to extend life.\n Lower junction temperature slows wear mechanisms such as bond wire fatigue. A common practical target is 100 to 125 degrees at the hottest ambient you expect.\n Advertisement \n Related Articles\n Thermal Vias for PCB Heat Dissipation \n Electronic Cooling Fans and Thermal Efficiency \n Linear vs Switching Voltage Regulators \n MOSFET Working Principle \n What Is Thermal Conductivity \n External References\n Heat Sinking: TO 3 Thermal Model, Texas Instruments SBOA021 \n How to Select a Heat Sink, Same Sky \n Heat Sink, Wikipedia \n What We Learn Today\n A heat sink calculation starts from R\u03b8ja = (Tj minus Ta) \u00f7 P and subtracts R\u03b8jc and R\u03b8cs to find the largest R\u03b8sa you can accept.\n Power loss must be found at worst case input, load and hot RDS(on), with ambient measured inside the enclosure rather than room air.\n Interface material, mounting torque and airflow can change the junction temperature as much as the heat sink size itself does.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n Author \u00b7 instrumentationblog.in \r\n Sunayana Gadepatil \n Ms. Sunayana Gadepatil is an instrumentation professional, technical writer, and the author behind Instrumentation Blog. With a strong interest in industrial instrumentation, process measurement, and automation, she specializes in simplifying complex technical concepts into clear, practical, and easy to understand insights. Through her articles, Ms. Sunayana shares valuable knowledge on flow, pressure, level, temperature, control systems, and industrial automation for engineers"
+}

@@ -1,0 +1,93 @@
+{
+ "id": 20484,
+ "slug": "dead-weight-tester-calculation",
+ "mode": "elementor",
+ "title": "Dead Weight Tester Calculation: Formula & Solved Example",
+ "focus": "dead weight tester calculation",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is Dead Weight Tester Calculation?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Dead Weight Tester Formula P = mg/A",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Local Gravity Correction for a Dead Weight Tester",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Piston Area Temperature Correction",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Air Buoyancy Correction on the Weights",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Dead Weight Tester Calculation Solved Example",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Dead Weight Tester Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Example: Mass Needed for 10 bar",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Head Correction Between Piston and Gauge",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Step by Step Dead Weight Tester Calculation at the Bench",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Common Errors and Field Fixes",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "AMETEK Precision Pressure Measurement Guide PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Video: Pressure Gauge Calibration with a Dead Weight Calibrator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Dead Weight Tester Calculation FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Calibration\n Dead Weight Tester Calculation: P = mg/A, Local Gravity, Piston Temperature, Air Buoyancy and Head Corrections with Solved Examples\n A dead weight tester is only as accurate as the numbers you put behind it, and the biggest error in many Indian labs is simply using standard gravity. This guide builds the full pressure equation step by step, with solved examples and a calculator you can use at the bench.\n P = mg/A \r\n Local Gravity \r\n Piston Temperature \r\n Air Buoyancy \r\n Head Correction \r\n The weights on a piston gauge are calibrated for a stated gravity, not for your city. Here we show how gravity, temperature, buoyancy and height change the real pressure and how to correct for each one.\n Hello everyone, today we are going to learn dead weight tester calculation from the basic P = mg/A formula to the gravity, temperature, buoyancy and head corrections used in calibration labs.\r\n What Is Dead Weight Tester Calculation?\n Dead weight tester calculation finds the true pressure produced when known masses sit on a piston of known effective area, using P = F/A = m \u00d7 g \u00f7 A. A full calculation then corrects that value for local gravity, piston temperature, air buoyancy on the weights and any height difference to the device under test.\n Quick Answer\n Basic formula: P = m \u00d7 g \u00f7 A, with m in kg, g in m/s\u00b2 and A in m\u00b2\n Standard gravity is 9.80665 m/s\u00b2, but local gravity in India is lower\n Piston area grows with temperature, so pressure falls slightly when warm\n Air buoyancy makes steel weights act about 150 ppm lighter\n Height difference adds or removes a fluid head of \u03c1 \u00d7 g \u00d7 h\n If you have not used the instrument before, start with how a dead weight pressure tester works, then return here for the numbers. The core physics is simply Pascal law : the pressure under the piston is the same everywhere in the connected fluid.\n A pressure balance works by balancing a known downward force against the upward force of pressure on the effective area. Every correction below simply makes that force or that area more exact.\n Advertisement \n Dead Weight Tester Formula P = mg/A\n At its simplest, the pressure equals weight divided by area. When the masses are calibrated for standard gravity and the lab is close to that value, this basic form is good enough for many field checks.\n P = F \u00f7 A = m \u00d7 g \u00f7 A \nWith all corrections:\n P = m \u00d7 g \u00d7 (1 minus \u03c1air \u00f7 \u03c1m) \u00f7 (A0 \u00d7 (1 + \u03b1 \u00d7 (t minus tref))) \nm = true mass, kg\ng = local gravity, m/s\u00b2\n\u03c1air, \u03c1m = air and weight density, kg/m\u00b3\nA0 = effective area at tref, m\u00b2\n\u03b1 = combined expansion of piston and cylinder, per \u00b0C\r\n The AMETEK pressure measurement guide uses exactly these terms, adding surface tension and a pressure coefficient for the highest accuracy. For most industrial work, gravity, temperature and buoyancy are the three that matter.\n Do You Know?\n AMETEK notes that gravity varies by as much as 0.5 % over the surface of the earth. That is several times larger than the accuracy class of a typical industrial dead weight tester.\n Local Gravity Correction for a Dead Weight Tester\n Many weight sets are marked for standard gravity, 9.80665 m/s\u00b2, which is defined at 45\u00b0 latitude and sea level, as Fluke explains. At a lower latitude the same mass weighs less, so the tester produces less pressure than its label says.\n AMETEK gives a latitude formula in gals for sea level, g = 980.6160 \u00d7 (1 minus 0.0026373 cos 2\u03c6 + 0.0000059 cos\u00b2 2\u03c6). Using that formula we computed the sea level values below for some Indian cities.\n City\n Latitude\n Sea Level g, m/s\u00b2\n Error vs 9.80665\n Chennai\n 13.08\u00b0\n 9.78299\n 2413 ppm low\n Mumbai\n 19.08\u00b0\n 9.78586\n 2120 ppm low\n Pune\n 18.52\u00b0\n 9.78555\n 2152 ppm low\n Kolkata\n 22.57\u00b0\n 9.78795\n 1907 ppm low\n Delhi\n 28.61\u00b0\n 9.79218\n 1476 ppm low\n Height above sea level lowers g a little further, so an accredited lab uses a surveyed local value on its certificate, a point covered in ISO 17025 lab requirements . The correction factor itself is simply g local \u00f7 g standard, as described in our note on the correction factor in calibration .\n Quick Tip\n Before you start, read the gravity value printed on the weight set certificate. If the set was made for your local gravity, no gravity correction is needed, but if it says 9.80665 or 9.80000, you must apply the ratio.\n Piston Area Temperature Correction\n The effective area A0 is stated at a reference temperature on the piston certificate. When the piston and cylinder warm up, both expand, the area grows and the pressure for the same weight falls.\n AMETEK writes the correction as 1 + (\u03b1c + \u03b1p) \u00d7 (T minus Tref), where \u03b1c and \u03b1p are the expansion coefficients of cylinder and piston. Its example of a tungsten carbide piston in a steel cylinder gives about 17 ppm for each 1 \u00b0C away from the reference.\n Air Buoyancy Correction on the Weights\n Air pushes up on the weights just as water pushes up on a boat, so the real downward force is m \u00d7 g \u00d7 (1 minus \u03c1air \u00f7 \u03c1m). AMETEK lists weight densities of about 8.0 g/cm\u00b3 for stainless steel and 8.4 g/cm\u00b3 for brass.\n At normal lab conditions with stainless weights AMETEK puts the effect at about 147.5 ppm. Like gravity, it always lowers the pressure, so it must be added to your measurement uncertainty budget or corrected.\n Advertisement \n Dead Weight Tester Calculation Solved Example\n A pneumatic tester has an effective area of 1 cm\u00b2 at 20 \u00b0C and \u03b1 of 17 ppm per \u00b0C. We load 20 kg of stainless weights in a Pune lab where the piston sits at 25 \u00b0C and air density is 1.2 kg/m\u00b3.\nNominal = 20 \u00d7 9.80665 \u00f7 0.0001 = 1961330 Pa = 19.6133 bar\nGravity: 20 \u00d7 9.7856 = 195.712 N\nBuoyancy: \u00d7 (1 minus 1.2 \u00f7 8000) = 195.683 N\nArea: 0.0001 \u00d7 (1 + 0.000017 \u00d7 5) = 0.00010000850 m\u00b2\n P = 195.683 \u00f7 0.00010000850 = 19.5666 bar \n Total error if ignored = 2381 ppm, about 0.24 % \r\n Gravity alone gives about 2147 ppm, buoyancy 150 ppm and temperature 85 ppm. A dead weight tester calculation that ignores gravity in Pune is already worse than a 0.1 % accuracy class.\n Dead Weight Tester Calculator\n True Pressure from Mass, Area and Corrections\n Total mass on piston, kg \n Effective area at reference, cm\u00b2 \n Local gravity, m/s\u00b2 \n Piston temperature, \u00b0C \n Reference temperature, \u00b0C \n Piston plus cylinder expansion, ppm per \u00b0C \n Weight density, kg/m\u00b3 \n Air density, kg/m\u00b3 \n 9.9||k 2){o.innerText='Please enter positive mass and area, gravity between 9.7 and 9.9, weight density above 1000 and air density up to 2';}else{var A0=a/10000;var F=m*g*(1-x/d);var Aa=A0*(1+k*0.000001*(t-r));var P=F/Aa;var N=m*9.80665/A0;var pp=Math.round(Math.abs(P-N)/N*1000000);o.innerText='Pressure '+(P/100000).toFixed(4)+' bar ('+(P/6894.757).toFixed(2)+' psi), '+pp+' ppm '+(P Calculate \r\n Result\n Pressure 19.5666 bar (283.79 psi), 2381 ppm below the 19.6133 bar nominal\n Use the result as the reference value when you work out errors with our calibration error calculation guide. If your weight set is already adjusted for local gravity, enter 9.80665 here and the gravity part drops out, then log both values on the as found and as left certificate .\n Free Pressure Calibration Tools\n Run the numbers for your own bench with these calculators and a quick pressure quiz.\n Calculator Calibration Error Calculator Turn the corrected reference pressure and the gauge reading into percent of span error. Open Calculator \r\n Calculator Gauge Pressure Calculator Convert between absolute, gauge and atmospheric pressure before comparing with your tester. Open Calculator \r\n Calculator Pressure Transmitter Sizing Calculator Pick a transmitter range that suits your process before you plan the calibration points. Open Calculator \r\n Quiz 75 Pressure Measurement Questions Test your understanding of pressure units, gauges, testers and calibration in one quiz. Open Quiz \r\n Second Example: Mass Needed for 10 bar\n Now work the dead weight tester calculation backwards. How much stainless steel mass gives exactly 10 bar on the same 1 cm\u00b2 piston in Pune, ignoring temperature?\nm = P \u00d7 A \u00f7 (g \u00d7 (1 minus \u03c1air \u00f7 \u03c1m))\nm = 1000000 \u00d7 0.0001 \u00f7 (9.7856 \u00d7 0.99985)\n m = 10.2206 kg in Pune \nAt standard gravity with no buoyancy: 100 \u00f7 9.80665 = 10.1972 kg\n Extra mass needed = 23.5 g \r\n Manufacturers of local gravity weight sets make exactly this dead weight tester calculation at the factory. That is why a weight set should stay with the region it was made for.\n Head Correction Between Piston and Gauge\n The calculated pressure applies at the bottom face of the piston. If the gauge or transmitter sits higher or lower, add or subtract the fluid head \u03c1 \u00d7 g \u00d7 h of the oil or gas in between.\nHead = \u03c1 \u00d7 g \u00d7 h\nAssumed oil density 860 kg/m\u00b3, h = 0.2 m below piston\nHead = 860 \u00d7 9.7856 \u00d7 0.2 = 1683 Pa = 16.8 mbar\n Gauge sees 19.5666 + 0.0168 = 19.5834 bar \r\n AMETEK quotes about 0.03 psi, or 2 mbar, for each inch of oil head difference. Watch the same effect in pressure gauge calibration when the gauge is mounted on a tall stand.\n Do You Know?\n Fluke Calibration notes that Phoenix, Arizona has a local gravity of 9.79474 m/s\u00b2, over 1200 ppm away from standard. Fluke adds that an industrial tester is typically specified to around 150 ppm, so gravity alone can swamp the specification.\n Step by Step Dead Weight Tester Calculation at the Bench\n 1\n Read Certificates\n Note the true masses, effective area, reference temperature and gravity value.\n 2\n Level the Tester\n Use the built in level so the piston stands truly vertical.\n 3\n Measure Conditions\n Record piston temperature, room temperature and if needed humidity and air pressure.\n 4\n Load and Spin\n Load weights, raise the piston to float height and spin it gently.\n 5\n Apply Corrections\n Correct for gravity, temperature, buoyancy and head height.\n 6\n Record Errors\n Compare the corrected value with the device reading at each point.\n Writing every correction on the sheet keeps the calibration traceability chain intact. It also lets an auditor repeat your dead weight tester calculation later.\n Advertisement \n Common Errors and Field Fixes\n Myth: A dead weight tester needs no corrections.\n Fact: Gravity, temperature and buoyancy all change the true pressure.\n Myth: The nominal mass marked on a weight is the force.\n Fact: Force is mass times local gravity, reduced by air buoyancy.\n Myth: Height does not matter on a bench.\n Fact: Every 20 cm of oil adds about 17 mbar, as our example shows.\n Gravity value on the certificate matches the lab or is corrected.\n Piston temperature recorded at each reading.\n Tester levelled and piston floating at mid stroke while spinning.\n Height of the device under test noted relative to the piston face.\n Weights clean, dry and handled with gloves.\n Tester certificate within its due date.\n Strengths of a Dead Weight Tester\n Primary pressure standard based on mass and area.\n Very stable over many years.\n No electronics needed for the basic reading.\n Limitations to Remember\n Needs gravity and temperature corrections.\n Slow compared with electronic calibrators.\n Heavy and must be levelled on a firm bench.\n For a field check of a gauge with a 1 % class, the corrections may look small, but they decide the test uncertainty ratio . Also check the pressure gauge accuracy class so you know how much margin you really have.\n Quick Tip\n Always confirm whether the device reads gauge or absolute pressure before comparing, as explained in absolute vs gauge pressure . A gauge piston gauge produces pressure above local atmosphere, not above vacuum.\n AMETEK Precision Pressure Measurement Guide PDF\n PDF\n Precision Pressure Measurement: User Guide to Pressure Measurement\n AMETEK guide with the gravity formula, buoyancy, thermal and head corrections for deadweight testers\n Video: Pressure Gauge Calibration with a Dead Weight Calibrator\n Dead Weight Tester Calculation FAQ\n How do you calculate pressure in a dead weight tester?\n Multiply the total mass on the piston by the local gravity and divide by the effective area of the piston. With mass in kg, gravity in metres per second squared and area in square metres, the answer is in pascal.\n For better accuracy, reduce the force for air buoyancy and increase the area for temperature. Then add or subtract any fluid head to the device under test.\n Why is gravity correction needed for a dead weight tester?\n Weights are often calibrated for standard gravity of 9.80665 metres per second squared. In India the local value is lower, so the same weights produce less pressure than their label says.\n In Pune the difference is about 2150 ppm, or roughly 0.2 %. That is larger than the accuracy class of most testers, so the correction cannot be skipped.\n What is the accuracy of a dead weight tester?\n AMETEK lists its hydraulic testers at 0.1 % of indicated reading as standard, with 0.025 % available as an option on some models. Pneumatic models go down to about 0.015 % with options.\n These figures only hold if you apply the corrections for gravity, temperature and buoyancy. Without them the real error can be several times the stated accuracy.\n What is the effective area of a piston in a dead weight tester?\n The effective area is the area that, multiplied by pressure, gives the true upward force on the piston. It lies between the area of the piston and that of the cylinder bore because some fluid leaks through the gap.\n It is measured by an accredited lab and stated on the certificate at a reference temperature. A dead weight tester calculation should always use this certified value.\n Which fluid is used in a dead weight tester?\n Hydraulic testers usually use a light oil or sometimes water, while low range units use clean dry air or nitrogen. The fluid must suit the device under test and must not contaminate it.\n The fluid density matters for head correction when the gauge is above or below the piston. Gas has a much smaller head effect than oil for the same height.\n Advertisement \n Related Articles\n Dead Weight Pressure Tester \n Pressure Gauge Calibration Procedure \n Calibration Traceability Chain \n Measurement Uncertainty in Calibration \n How to Calibrate a Pressure Sensor \n External References\n Precision Pressure Measurement: User Guide to Pressure Measurement, AMETEK \n How a Pressure Balance Works, Fluke Calibration \n Deadweight Tester, Wikipedia \n What We Learn Today\n Dead weight tester calculation starts with P = m \u00d7 g \u00f7 A, but the gravity used must be the local value, not 9.80665 from the weight label.\n In Indian cities local gravity is roughly 1500 to 2400 ppm below standard, which is larger than the accuracy class of most testers.\n Piston temperature, air buoyancy on the weights and height difference to the gauge each add smaller corrections that matter for lab work.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n Author \u00b7 instrumentationblog.in \r\n Sunayana Gadepatil \n Ms. Sunayana Gadepatil is an instrumentation professional, technical writer, and the author behind Instrumentation Blog. With a strong interest in industrial instrumentation, process measurement, and automation, she specializes in simplifying complex technical concepts into clear, practical, and easy to understand insights. Through her articles, Ms. Sunayana shares valuable knowledge on flow, pressure, level, temperature, control systems, and industrial automation for engineers, students, technicians, and industry professionals.\n Technically reviewed on 19 October 2026 \n Connect On LinkedIn About Author Read Her Articles \u2192 \n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

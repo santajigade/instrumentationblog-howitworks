@@ -1,0 +1,98 @@
+{
+ "id": 19892,
+ "slug": "scada-sql-database-logging",
+ "mode": "elementor",
+ "title": "SCADA SQL database Logging: 7 Practical Steps for Reliable Plant Data",
+ "focus": "SCADA SQL database Logging",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is SCADA SQL Logging?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Two Ways to Write Tag Data",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Tall vs Wide Table Design",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "7 Practical Steps for SCADA SQL Logging",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Indexing and Query Speed",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Storage Sizing Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "SQL Storage Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Example: Wide Batch Table",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Retention and Partitioning",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "SQL Database vs Process Historian",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Security, Backup and Network Placement",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Typical Uses in Indian Plants",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Dream Report Tech Note on Ignition Logging",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "SQL Bridge Module Overview Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "SCADA SQL Logging FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 3,
+ "text": "SCADA\n SCADA SQL Database Logging: 7 Practical Steps for Reliable Plant Data\n Plant data is only useful if it can be found again quickly, months after it was recorded. Writing tag values into a relational database gives you reports, audits and analytics, provided the tables, indexes and retention are planned well.\n Transaction Groups \r\n Table Design \r\n Indexing \r\n Retention \r\n Historian vs SQL \r\n Many plants send SCADA values to SQL Server or MySQL for reports and traceability. SCADA SQL logging works well when tables are designed for the data, indexes match the queries and old rows are removed on a schedule.\n Hello everyone, today we are going to learn what SCADA SQL logging is, how tag history and transaction groups write data, how to design tables and indexes, how to size storage and when a historian is the better choice.\r\n Quick Answer\n What Is SCADA SQL Database Logging?\n SCADA SQL logging is writing tag values, events and batch records from a SCADA server into a relational database such as SQL Server, MySQL or PostgreSQL, so standard SQL queries can feed reports, audits and analytics.\n Method\n Stores\n Best for\n Tag history\n Each tag with its own timestamp\n Continuous processes and trends\n Transaction groups\n Many items under one timestamp\n Batch reports and audits\n Plan table design, indexes and retention so the database stays fast.\n What Is SCADA SQL Logging?\n SCADA SQL logging is the practice of writing tag values, events and batch records from a SCADA server into a relational database such as Microsoft SQL Server, MySQL or PostgreSQL, so they can be queried with standard SQL for reports and analysis. It sits between the live SCADA tag database and the reporting tools used by production and quality teams.\n Unlike a closed historian file, an SQL table can be read by Excel, Power BI, MES software and custom web pages. That openness is the main reason Indian plants choose it, alongside the free editions of the database engines, as explained in how SCADA systems work .\n Image credit: Inductive Automation . Illustration courtesy of Inductive Automation, shown here for educational reference. \r\n The image shows the most common pattern, where values from controllers are written row by row into a table at a fixed rate or on a trigger. The SCADA server acts as the bridge, so the PLC never talks to the database directly.\n Advertisement \n Two Ways to Write Tag Data\n Tag History or Historian Module\n Each tag is stored with its own timestamp, quality and rate, in tables the software creates.\n Best for: continuous processes and trends\n Automatic \n Transaction Groups\n Many items share one timestamp and land as columns in a table you define.\n Best for: batches, shifts and discrete events\n Structured \n Scripts and Stored Procedures\n Code inserts rows on events using SQL statements or procedures.\n Best for: custom records and MES links\n Flexible \n Inductive Automation recommends tag history for continuous processes and transaction groups for discrete ones. Its documentation explains that tag history stores values asynchronously per tag, so Tag A might be stored every 10 seconds and Tag B only twice a day.\n Transaction groups store many items under one shared timestamp as a single synchronous transaction, in one wide table where each item becomes a column. They are driven by a trigger item, with optional handshake bits that tell the PLC whether the write succeeded.\n Do You Know?\n Ignition tag history stores data in monthly partition tables by default, according to Inductive Automation. Each new month therefore starts a new table, which keeps any single table from growing forever.\n Tall vs Wide Table Design\n Feature\n Tall Table\n Wide Table\n Layout\n One row per tag per sample\n One row per event, one column per tag\n Columns\n tag_id, value, quality, t_stamp\n t_stamp, batch_id, FT101, TT102 and so on\n Adding a tag\n No schema change\n New column needed\n Best for\n Trends and many tags at different rates\n Batch reports, shift totals, audits\n Typical source\n Tag history module\n Transaction group or script\n A tall table is flexible but grows quickly, since every sample of every tag is a row. A wide table is compact and reads like a report, which is why batch records and shift summaries usually use it, as described in ISA 88 batch control style recipes.\n Use proper data types in either SCADA SQL logging layout. A timestamp column should be a datetime type in UTC, values should be REAL or FLOAT, and quality should be a small integer, never long text strings.\n Quick Tip\n Store timestamps in UTC and convert to IST only in reports. This avoids confusion when servers, PLC clocks and cloud tools do not share the same time zone setting.\n 7 Practical Steps for SCADA SQL Logging\n 1\n Define the Questions\n List the reports and queries the data must answer.\n 2\n Pick the Method\n Tag history for trends, transaction groups for events.\n 3\n Design the Tables\n Choose tall or wide layout and correct data types.\n 4\n Add Indexes\n Index timestamp and tag or batch columns used in WHERE.\n 5\n Set Rates and Deadbands\n Log only as fast as the process changes.\n 6\n Plan Retention\n Partition by month and drop old partitions on schedule.\n 7\n Secure and Back Up\n Use least privilege accounts and nightly backups.\n Step five has the biggest effect on size. Logging a slow temperature every second produces many identical rows, so use deadbands and change based logging, the same thinking behind report by exception in telemetry.\n Keep the SCADA server clock accurate, or rows from different servers will not line up. A good time source setup is covered in SCADA time synchronisation with NTP and PTP .\n Indexing and Query Speed\n Most queries against SCADA SQL logging tables ask for one tag or one batch over a time range. A composite index on tag id and timestamp, or on batch id and timestamp, lets the database jump straight to the needed rows instead of scanning the whole table.\n Avoid indexing every column, because each index slows every insert. When a slow query appears, check the execution plan first, and read why a SCADA database grows too fast if table size is the real cause.\n Myth: SQL Server can replace any historian.\n Fact: Plain tables have no built in compression, so very high rate data can grow far larger than in a historian.\n Myth: More indexes always mean faster queries.\n Fact: Each extra index slows inserts and uses disk, so index only the columns used in filters.\n Myth: Logging every tag every second is safer.\n Fact: It mostly stores repeated values and makes reports slower without adding information.\n Myth: The free edition has no limits.\n Fact: SQL Server Express limits each database to 10 GB, which a busy plant can reach in months.\n Storage Sizing Formula\n Before choosing hardware or a database edition, estimate how much space SCADA SQL logging will use. For a tall table, multiply tags by rows per day, bytes per row and retention days.\n Rows per day = Tags \u00d7 86400 \u00f7 Interval in seconds \n Storage = Rows per day \u00d7 Bytes per row \u00d7 Days \u00f7 10^9 GB \nExample:\n200 tags, 10 s interval, 40 bytes per row with index overhead, 365 days\nRows per day = 200 \u00d7 86400 \u00f7 10 = 1728000\nBytes per day = 1728000 \u00d7 40 = 69120000, about 69.1 MB\n Storage = 69120000 \u00d7 365 \u00f7 10^9 = 25.23 GB \r\n The 40 bytes per row figure is an assumption that covers the value, timestamp, tag id, quality and index share. Check real numbers by logging for one day and reading the table size from the database tools.\n SQL Storage Calculator\n Tall Table Storage Estimate\n Number of tags \n Logging interval, seconds \n Bytes per row including index \n Retention, days \n 10?', above the 10 GB Express limit':'');}document.getElementById('ssq-res').style.display='block';\">Calculate \r\n Result\n Rows per day 1728000, storage about 25.23 GB for 365 days, above the 10 GB Express limit\n Advertisement \n Second Example: Wide Batch Table\n Now log the same 200 values as one wide row every 10 seconds, with an 8 byte timestamp and 4 bytes per REAL column. Each row is 8 + 200 \u00d7 4 = 808 bytes, and 8640 rows per day give about 6.98 MB per day.\n Over 365 days that is about 2.55 GB before index overhead, roughly ten times smaller than the tall layout in this example. For SCADA SQL logging, the trade off is flexibility, since adding a tag means altering the table, which is why good tag planning at the start saves effort later.\n 10 GB SQL Server Express database limit \n 1 month Default Ignition partition length \n 25.23 GB Tall table example, 1 year \n 2.55 GB Wide table example, 1 year \n Retention and Partitioning\n Dream Report notes in its Ignition tech note that the default partition of one month creates a new table every month. It adds that disabling partitioning or using a long period makes reporting simpler, but may slow historical trend updates.\n For SCADA SQL logging, the cleanest retention method is to drop whole old partitions instead of running huge DELETE statements. Keep raw data for the period your quality or regulatory team needs, and keep hourly or daily summaries for longer, as in DCS historian data storage .\n Do You Know?\n Dream Report reads Ignition tag history views with its AnyDB structure type and transaction group tables with its Column Item structure type. Reporting tools clearly treat tall and wide layouts as different designs.\n SQL Database vs Process Historian\n Strengths of SQL Logging\n Open access for Excel, Power BI and MES.\n Free editions of SQL Server, MySQL and PostgreSQL.\n Ideal for batch, shift and event records.\n Joins plant data with orders and lot numbers.\n Limitations\n No native compression for high rate data.\n Needs a DBA mindset for indexes and backups.\n Large tall tables slow down trend queries.\n Schema changes needed for wide tables.\n A process historian compresses data and is built for fast trends over thousands of tags at high rates. Many plants use both, with the historian for trends and SCADA SQL logging for batch and quality records, as shown in SCADA historian integration .\n Quick Tip\n Turn on store and forward in your SCADA package before going live. If the database server reboots for updates, data is buffered on the SCADA node and written later instead of being lost.\n The buffering concept is explained in store and forward for SCADA and historians , and it matters most when the database sits on another network segment.\n Security, Backup and Network Placement\n Use a dedicated SQL login with insert and select rights only.\n Never use the sa account in SCADA connection strings.\n Schedule nightly full and hourly log backups.\n Test a restore at least once a quarter.\n Place report users in the DMZ, not on the control network.\n Monitor disk space and table growth weekly.\n Document every table, column and trigger.\n Report users from the business network should read a replica or a database placed in the industrial DMZ , not the server inside the control zone. Wider guidance is in SCADA network security .\n Advertisement \n Typical Uses in Indian Plants\n Pharma Batch Records\n Batch parameters and audit trails for quality release.\n Water Utilities\n Daily flow totals and pump hours for billing reports.\n Energy Monitoring\n Hourly kWh per feeder for cost allocation.\n Food and Beverage\n Pasteuriser temperatures linked to lot numbers.\n OEE Dashboards\n Downtime events and counts for shift reviews.\n Dream Report Tech Note on Ignition Logging\n PDF\n Using Dream Report with Ignition Data Logging\n Dream Report tech note on tag history and transaction group tables\n SQL Bridge Module Overview Video\n SCADA SQL Logging FAQ\n What is SCADA SQL logging?\n It means writing tag values, events and batch data from a SCADA server into a relational database. Standard SQL queries can then pull the data for reports and analysis.\n Typical engines are SQL Server, MySQL and PostgreSQL running on a plant server. Reporting tools, MES software and spreadsheets can all read the same tables directly.\n Should I use tag history or transaction groups?\n Inductive Automation suggests tag history for continuous processes such as water or oil and gas. Each tag is then stored with its own logging rate, deadband and timestamp.\n Transaction groups suit discrete and batch work, where many values share one timestamp. They write a single wide row per event into a table that you define.\n How do I stop the database growing too fast?\n Log only as fast as the process really changes and use deadbands on slow signals. Avoid storing repeated values every second for slow tags that hardly move at all.\n Partition tables by month and drop old partitions on a fixed retention schedule. Keep hourly or daily summaries for long term trends instead of raw samples.\n Which columns should be indexed?\n Index the columns used in WHERE clauses, usually tag id or batch id together with the timestamp. A composite index lets the engine jump straight to the needed time range.\n Avoid indexing every column, because each index slows inserts and uses extra disk. Check the execution plan of slow queries before adding a new index.\n Is SQL Server Express enough for SCADA?\n Express is free but limits each database to 10 GB of data. A small plant logging a few hundred tags with sensible rates can often stay within it.\n Use the sizing formula to check your case before going live in the plant. Move to a paid edition, MySQL or PostgreSQL when the estimate is too close to the limit.\n Can SQL replace a process historian?\n For batch, shift and event records it often works very well. Plain tables lack built in compression, so high rate trends over thousands of tags grow very large over time.\n Many plants therefore run both systems side by side for SCADA SQL logging and trending. The historian handles fast trends while the SQL database holds structured batch and quality records.\n How do I protect logged data?\n Give the SCADA connection its own login with only the rights it needs, and never use the sa account. Schedule regular backups and test a restore every few months.\n Keep report users away from the control network by giving them a replica placed in the plant demilitarised zone. Turn on store and forward so database outages do not create gaps in SCADA SQL logging.\n Advertisement \n Related Articles\n SCADA Database Growing Too Fast \n What Is a Process Historian \n Store and Forward for SCADA Historian \n SCADA Tag Database Design \n DCS Historian Explained, Data Storage \n External References\n Using Dream Report with Ignition Data Logging, Dream Report \n Tag History vs Transaction Groups, Inductive Automation \n SCADA, Wikipedia \n What We Learn Today\n SCADA SQL logging writes tag values, events and batch records into SQL Server, MySQL or PostgreSQL so standard queries and report tools can use them.\n Tall tables suit many tags at different rates, while wide tables from transaction groups suit batch and shift records with one shared timestamp.\n Index tag or batch id with timestamp, partition by month, size storage before go live and keep SQL Server Express under its 10 GB limit.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n Author \u00b7 instrumentationblog.in \r\n Sunayana Gadepatil \n Ms. Sunayana Gadepatil is an instrumentation professional, technical writer, and the author behind Instrumentation Blog. With a strong interest in industrial instrumentation, process measurement, and automation, she specializes in simplifying complex technical concepts into clear, practical, and easy to understand insights. Through her articles, Ms. Sunayana shares valuable knowledge on flow, pressure, level, temperature, control systems, and industrial automation for engineers, students, technicians, and industry professionals.\n Technically reviewed on 8 October 2026 \n Connect On LinkedIn About Author Read Her Articles \u2192 \n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

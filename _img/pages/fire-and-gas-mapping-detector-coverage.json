@@ -1,0 +1,98 @@
+{
+ "id": 19925,
+ "slug": "fire-and-gas-mapping-detector-coverage",
+ "mode": "elementor",
+ "title": "Fire and Gas Mapping: 7 Proven Steps to Safer Detector Plans",
+ "focus": "fire and gas mapping",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is Fire and Gas Mapping?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why Detector Coverage Needs Proof",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Prescriptive and Performance Based Approaches",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Geographic Coverage Versus Scenario Coverage",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Coverage Percentage Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Detector Coverage Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Sizing Point Detector Spacing for a Gas Cloud",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "7 Proven Steps of a Fire and Gas Mapping Study",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Detector Types and Their Coverage Shapes",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "3D Mapping Tools and How They Work",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Common Mistakes in Detector Placement",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Coverage Studies Are Applied",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Kenexis White Paper on Mapping Software",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Video: Flame Detector Plume Coverage Test",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Fire and Gas Mapping FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 3,
+ "text": "Safety Systems\n Fire and Gas Mapping: 7 Proven Steps to Safer Detector Plans\n A gas detector that is placed in the wrong spot is almost as bad as having no detector at all. Coverage mapping checks, with numbers and a 3D model, whether your flame and gas detectors can really see the fires and leaks that matter.\n ISA TR84.00.07 \r\n Geographic Coverage \r\n Scenario Coverage \r\n 3D Mapping Tools \r\n Fire and gas mapping replaces rule of thumb detector placement with a measured coverage figure for each hazard zone. It shows gaps, overlaps and voting problems before the plant is built, when changes cost the least.\n Hello everyone, today we are going to learn what fire and gas mapping is, how geographic and scenario coverage are calculated, how 3D tools are used and how to place flame and gas detectors well.\r\n Quick Answer\n What Is Fire and Gas Mapping?\n Fire and gas mapping is an engineering study that calculates how much of a process area, or how many credible fire and leak scenarios, a detector array can actually detect.\n Geographic coverage is the fraction of a zone area the detectors can see, while scenario coverage is the fraction of credible leaks or fires detected, weighted by frequency and weather. The method in ISA TR84.00.07 assigns each zone a coverage target and verifies the number, type, location and orientation of detectors, often with a 3D model.\n What Is Fire and Gas Mapping?\n Fire and gas mapping is an engineering study that calculates how much of a process area, or how many credible fire and leak scenarios, an array of detectors can actually detect. It verifies the number, type, location, orientation and set points of the detectors used in a fire and gas system for process plants .\n Kenexis, a functional safety consultancy, notes that poor detector coverage has been the biggest historical problem with these systems. A detector that cannot see a leak gives no protection, however reliable its electronics and logic solver may be.\n Image credit: Kenexis . Figure courtesy of Kenexis, shown here for educational reference. \r\n The study usually follows the hazard work done in a HAZOP study and the area classification described in hazardous area classification zones . Its output is a coloured coverage map and a list of detector changes.\n Advertisement \n Why Detector Coverage Needs Proof\n Kenexis cites a UK Health and Safety Executive review of eight years of offshore data that found an effective detection rate of only about 60 percent. Its white paper also quotes an earlier HSE figure that more than 30 percent of major releases were not detected by the fixed system.\n 60 % Effective detection rate, HSE data \n 30 % Major releases missed, HSE figure \n 5 m Typical design gas cloud \n 2018 Second edition of ISA TR84.00.07 \n Those numbers show that sensor quality alone is not enough. Like a safety instrumented function , a fire and gas function has three parts, and detection coverage is often the weakest one.\n Do You Know?\n ISA first published TR84.00.07 in January 2010 and released its second edition in 2018. Kenexis explains that it applies the risk based thinking of IEC 61511 to fire, combustible gas and toxic gas systems.\n Prescriptive and Performance Based Approaches\n Prescriptive Placement\n Simple rules such as one detector per pump or a fixed grid.\n Fast to apply and easy to audit.\n Familiar to many contractors and insurers.\n Suitable for low hazard, well understood areas.\n Performance Based Mapping\n Targets set from hazard and risk analysis.\n Coverage measured in a 3D model.\n Finds blind spots behind vessels and pipe racks.\n Avoids both gaps and needless extra detectors.\n Prescriptive design places detectors by fixed rules taken from company standards or codes. It is quick, but it gives no number that proves the layout can actually detect a leak.\n The performance based method, described in ISA TR84.00.07, starts from a hazard analysis and assigns each zone a coverage target, much as LOPA and SIL assessment assigns a risk reduction target. Kenexis notes that LOPA itself has limitations for fire and gas mitigation, so a dedicated method is preferred.\n Geographic Coverage Versus Scenario Coverage\n Geographic Coverage\n Fraction of a zone area, at a chosen elevation, that the detector array can see.\n Best for: most projects and early design\n Common \n Scenario Coverage\n Fraction of credible leak or fire scenarios detected, weighted by frequency and weather.\n Best for: high risk or unusual areas\n Detailed \n Graded Area Coverage\n Each leak source gets a grade, and each grade has its own coverage target.\n Best for: mixed plant units\n Practical \n The Kenexis white paper defines geographic coverage as the fraction of a zone that the array can detect, which depends only on the detectors and obstructions. Scenario coverage also considers leak frequency, release size and shape and wind, so it is more complex and is kept for high risk cases.\n Both measures are usually reported for single detector detection, called 1ooN, and for voted detection, called 2ooN. Voting on two detectors cuts spurious trips but needs more overlap, so 2ooN coverage is always lower than 1ooN coverage for the same layout.\n Quick Tip\n Always report both 1ooN and 2ooN coverage, because a layout that looks fine for alarms may fail badly for an executive action. Check which voting your cause and effect chart actually uses.\n Coverage Percentage Formula\n In a geographic study, the zone is split into many small grid cells and the software tests whether each cell is seen by one, two or more detectors. Voting choices are explained further in voting architectures in safety systems .\n Coverage 1ooN (%) = Cells seen by at least 1 detector \u00f7 Total cells \u00d7 100 \n Coverage 2ooN (%) = Cells seen by at least 2 detectors \u00f7 Total cells \u00d7 100 \nExample:\nTotal grid cells = 400\nCells seen by at least one detector = 340\nCells seen by at least two detectors = 250\n1ooN = 340 \u00f7 400 \u00d7 100 = 85.0 %\n2ooN = 250 \u00f7 400 \u00d7 100 = 62.5 %\n Against an 80 % target, only 1ooN passes \r\n Detector Coverage Calculator\n Geographic Coverage Check\n Total grid cells in zone \n Cells seen by 1 or more detectors \n Cells seen by 2 or more detectors \n Coverage target, % \n a||a>t||q 100){o.innerText='Please enter valid counts, with 2ooN cells not more than 1ooN cells and a target between 0 and 100';}else{var c1=a/t*100,c2=b/t*100;var m=(c1>=q&&c2>=q)?'target met for both':(c1>=q?'target met for 1ooN only':'target not met');o.innerText='Coverage 1ooN '+c1.toFixed(1)+' %, 2ooN '+c2.toFixed(1)+' %, '+m;}document.getElementById('fgm-res').style.display='block';\">Calculate \r\n Result\n Coverage 1ooN 85.0 %, 2ooN 62.5 %, target met for 1ooN only\n Many published grading schemes use targets of roughly 90, 80 and 60 percent for high, medium and low hazard grades. Treat such values as examples only, because ISA TR84.00.07 expects each company to set its own targets from its risk criteria.\n Advertisement \n Sizing Point Detector Spacing for a Gas Cloud\n The Kenexis white paper uses a design basis gas cloud of about 5 m, based on HSE work showing that methane clouds smaller than about 6 m are not expected to cause damaging overpressure in typical congested areas. It also describes 150 mbar of peak overpressure as the threshold for a significant explosion.\n Maximum square grid spacing s = D \u00f7 \u221a2 \nSecond example:\nDesign cloud diameter D = 5 m\ns = 5 \u00f7 1.414 = 3.54 m\nArea per detector = 3.54 \u00d7 3.54 = 12.5 m\u00b2\nZone of 20 m \u00d7 15 m = 300 m\u00b2\n Detectors needed = 300 \u00f7 12.5 = 24 point detectors \r\n The spacing comes from the worst point in a square grid, the centre, which lies s \u00f7 \u221a2 from each corner detector and must still fall within the cloud radius. Real layouts use fewer detectors near leak sources and more behind obstructions, which is exactly what a 3D model reveals for sensors such as the NDIR infrared gas detector .\n Do You Know?\n The white paper notes that large open facilities such as tank farms may need to consider clouds of 10 m or more. Its minimum credible leak, a 5 mm hole such as a flange leak, sets the smallest release worth studying.\n 7 Proven Steps of a Fire and Gas Mapping Study\n 1\n Write the Philosophy\n Define what size of fire or leak must be detected and what action follows.\n 2\n Identify Hazards\n List leak sources, fluids and fire types from HAZOP and area data.\n 3\n Grade the Zones\n Assign each area a grade and a coverage target from risk analysis.\n 4\n Build the 3D Model\n Import equipment, pipe racks and walls that block detector views.\n 5\n Place Detectors\n Draw a first layout with suitable flame, point and open path detectors.\n 6\n Run Coverage\n Calculate 1ooN and 2ooN coverage and review the colour maps.\n 7\n Optimise and Document\n Move or add detectors until targets are met, then issue the report.\n Kenexis recommends that the detection philosophy be written during planning, before detailed design. A preliminary layout is produced in FEED, and the mapping is completed when the 3D model is about 60 percent complete, then repeated whenever the design changes.\n The results feed the safety requirements and the cause and effect matrix used by the emergency shutdown system . They also become part of the documentation reviewed in the safety lifecycle stages .\n Detector Types and Their Coverage Shapes\n Detector\n Coverage Shape in a Model\n Main Use\n Optical flame, UV, IR or triple IR\n Cone of vision, for example 45 degrees each side of centre\n Hydrocarbon fires in open areas\n Point catalytic or infrared gas\n Roughly a sphere around the sensor\n Leaks near pumps, compressors and flanges\n Open path infrared gas\n A tube with spherical ends between transmitter and receiver\n Perimeters and long pipe racks\n Point toxic gas, such as H2S\n Small sphere, placed close to sources\n Toxic release warning\n Ultrasonic gas leak\n Radius based on leak noise\n Pressurised gas leaks in windy areas\n Flame detector range depends on fuel, sensitivity setting and model, and Kenexis notes that the centreline range for an n heptane fire is twice that for methane. For toxic service, sensor behaviour is explained in the H2S gas detector guide, and gas group limits are covered in gas groups IIA, IIB and IIC .\n Quick Tip\n Ask the vendor for the cone of vision measured to FM 3260 for your exact fuel and sensitivity setting. A catalogue maximum range for one fuel can badly overstate coverage for another.\n 3D Mapping Tools and How They Work\n Modern tools import the plant 3D model and trace sight lines from every flame detector, so steel, vessels and walls cast real shadows on the coverage map. Gas modules either use simple cloud spheres or full dispersion results, and Kenexis states that its Effigy software models 720 wind adjusted release orientations for scenario studies.\n A 2D plan view can hide blind spots under platforms and behind tanks, so 3D work is preferred for congested offshore and refinery modules. The same model helps when wearable or portable detection is added, as in the ADNOC wearable gas detector example.\n Myth: More detectors always means better safety.\n Fact: Badly placed detectors add cost and spurious trips without closing real gaps.\n Myth: Catalogue range equals real coverage.\n Fact: Obstructions, fuel type and sensitivity settings reduce the effective field of view.\n Myth: Mapping is a one time job.\n Fact: Layouts must be analysed again whenever equipment or the 3D model changes.\n Myth: Only offshore platforms need mapping.\n Fact: Onshore refineries, gas plants and tank farms in India face the same leak and fire risks.\n Common Mistakes in Detector Placement\n Placing gas detectors without knowing the gas density and release pressure.\n Ignoring wind direction and ventilation patterns in the area.\n Mounting flame detectors where vessels or pipe racks block the view.\n Using catalogue range instead of the FM 3260 tested range.\n Reporting only 1ooN fire and gas mapping results when the logic uses 2ooN voting.\n Forgetting to repeat the study after a plant modification.\n Not linking detector actions to the cause and effect matrix.\n Each detector loop must also be reliable, so proof testing and diagnostics still apply as described in proof test interval and coverage . Good coverage and good reliability together give a function that can deliver its intended risk reduction.\n Advertisement \n Where Coverage Studies Are Applied\n Refineries and Petrochemicals\n Pump bays, compressor houses and furnace areas.\n Offshore Platforms\n Congested modules with high explosion risk.\n LNG and Gas Plants\n Large releases and cold vapour clouds.\n Tank Farms\n Large open areas with larger design clouds.\n Pharma and Chemical Units\n Solvent handling rooms and toxic gas zones.\n Indian projects increasingly ask for a performance based fire and gas mapping study in their FEED scope, especially for gas processing and refinery expansions. The mapping report is often reviewed together with process safety and functional safety documents during design approval.\n Kenexis White Paper on Mapping Software\n PDF\n Understanding Fire and Gas Mapping Software and Effigy\n Kenexis white paper, geographic and scenario coverage per ISA TR84.00.07\n Video: Flame Detector Plume Coverage Test\n Fire and Gas Mapping FAQ\n What is fire and gas mapping?\n It is a study that calculates how much of a process area, or how many leak and fire scenarios, a detector array can detect. The result is a coverage figure and a colour map for each zone.\n It replaces guesswork with measured coverage. Engineers then move, add or remove detectors until each zone meets its target.\n What is the difference between geographic and scenario coverage?\n Geographic coverage is the fraction of a zone area that detectors can see at a chosen elevation. It depends only on detector positions, settings and obstructions in the model.\n Scenario coverage is the fraction of credible leak or fire events detected. It adds leak frequency, release size, direction and weather, so it needs more effort.\n Which standard covers this study?\n ISA TR84.00.07 gives guidance on evaluating the effectiveness of fire, combustible gas and toxic gas systems. Its first edition appeared in 2010 and the second edition in 2018.\n It follows the risk based ideas of IEC 61511 for safety instrumented systems. Many company standards and FEED specifications in oil, gas and chemical projects refer to it directly today.\n What coverage target should I use?\n Targets come from your company risk criteria and the hazard grade of each zone. Published example schemes often use roughly 90, 80 and 60 percent for high, medium and low grades.\n Always state whether a target applies to single detector or voted detection. Voted coverage is always lower than single detector coverage for the same layout of detectors in a zone.\n Why is a 5 m gas cloud used for point detectors?\n HSE research found that methane clouds smaller than about 6 m are not expected to cause damaging overpressure in typical congestion. A 5 m design cloud therefore gives a sensible margin for detection.\n With a square grid, the spacing for a 5 m cloud is about 3.5 m. Larger open sites may justify a bigger design cloud size.\n When should the study be done in a project?\n A first detector layout is usually prepared during front end engineering design, using early plot plans. The detailed study is completed when the 3D model is around 60 percent complete.\n It should be repeated whenever equipment, walls or pipe racks change. A plant modification without a fresh coverage study can quietly open new blind spots that nobody notices.\n Is fire and gas mapping needed for onshore plants?\n Yes, onshore refineries, gas terminals, tank farms and chemical units face the same fire and leak hazards. Many Indian clients now include it in their safety studies.\n Open sites may use larger design clouds, while congested units need careful 3D checks. The method, the software and the reporting stay the same for both kinds of site.\n Advertisement \n Related Articles\n Fire and Gas System in Process Plants \n H2S Ga"
+}

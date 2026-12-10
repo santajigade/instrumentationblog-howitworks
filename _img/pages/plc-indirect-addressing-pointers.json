@@ -1,0 +1,78 @@
+{
+ "id": 18995,
+ "slug": "plc-indirect-addressing-pointers",
+ "mode": "elementor",
+ "title": "Indirect Addressing in PLCs: 5 Powerful Uses With Examples",
+ "focus": "indirect addressing",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is Indirect Addressing?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How Platforms Handle It",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Direct vs Indirect Access",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "5 Powerful Indirect Addressing Uses",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How an Indexed Move Works",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Address Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Array Index Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Avoiding Out of Range Faults",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Logix I/O and Tag Data Manual",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "TIA Portal Tutorial Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Indirect Addressing FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "PLC\n Indirect Addressing in PLCs: 5 Powerful Uses With Examples\n Writing one rung for every recipe, station or test result quickly turns a program into a wall of copied logic. Pointers and indexed arrays let a few rungs handle hundreds of values cleanly, with far less room for typing mistakes.\n Pointers \r\n Indexed Arrays \r\n Recipes \r\n Bounds Checks \r\n Large data sets are hard to manage with fixed addresses in every rung. Using a variable to choose the memory location lets one piece of logic work across many records.\n Hello everyone, today we are going to learn how indirect addressing works in a PLC, how pointers and indexed arrays are used on different platforms, and how to avoid out of range faults.\r\n Quick Answer\n What Is Indirect Addressing in a PLC?\n Indirect addressing in a PLC is a method where an instruction uses a memory location selected by the value of another register, called a pointer or index, instead of a fixed address.\n As the index changes, the same rung reads word 0, then 1, then 2, so a few rungs can handle hundreds of recipes or records. Click PLCs use DS pointer registers, Productivity and Logix use Array[Index] tags, and Siemens offers variable array indexes and pointers. Always bounds check the index to avoid out of range faults.\n What Is Indirect Addressing?\n Indirect addressing is a method in which an instruction does not use a fixed memory location but a location selected by the value of another register, called a pointer or index. It builds on normal PLC memory addressing , where every tag or register has a fixed place.\n With a direct address, a rung always reads the same word. With a pointer, the same rung reads word 0, then 1, then 2, as the index changes.\n Image credit: ACC Automation \r\n ACC Automation calls this the most powerful PLC instruction for handling large data sets. Their example moves values into a table using a pointer that steps through memory.\n Advertisement\n How Platforms Handle It\n Pointer Registers\n Click PLCs use DS registers as pointers.\n Best for: simple tables\n Click \n Indexed Arrays\n Productivity and Logix use Array[Index] tags.\n Best for: recipes and records\n Arrays \n V Memory Pointers\n Do More uses V memory for indirect access.\n Best for: flexible blocks\n Do More \n Siemens Methods\n Variable array index, pointers and ANY in TIA Portal.\n Best for: S7 1200 and S7 1500\n Siemens \n ACC Automation stresses that each platform implements indirect addressing differently. The concept is the same, but syntax and limits vary.\n The data type of the index must be an integer, and the element type drives the size in memory. Review PLC data types before designing arrays.\n Direct vs Indirect Access\n Aspect\n Direct\n Indirect\n Address\n Fixed in the rung\n Chosen by an index\n Rungs needed\n One per value\n One for many values\n Readability\n Very clear\n Needs comments\n Fault risk\n Low\n Out of range index\n Code using indirect addressing is shorter but harder to follow online. Name index tags clearly and document their range.\n 5 Powerful Indirect Addressing Uses\n 1\n Recipe Management\n Select a full recipe by recipe number.\n 2\n Sequence Control\n Step through stations or process stages.\n 3\n Test Result Storage\n Log each part result into the next slot.\n 4\n Data Logging Buffers\n Build a rolling table of readings.\n 5\n Repeated Equipment\n Run one routine for many identical pumps.\n ACC Automation lists recipes, sequence control and test result storage as common uses. Recipe structures fit neatly with ISA 88 batch control .\n For simple first in, first out tables, a shift register or bit shift instruction may be easier.\n Advertisement\n How an Indexed Move Works\n Set Index Load the index with the record number\n Check Range Compare index with array limits\n Calculate Address Base plus index times element size\n Move Data Copy value to or from the element\n Advance Increment index for the next record\n The move itself uses standard data move instructions . Index maths uses math instructions such as ADD and MUL.\n Address Formula\n Element address = Base address + Index \u00d7 Element size \n Valid when 0 \u2264 Index \u2264 Array length minus 1 \nExample:\nBase word 100, index 7, each element 2 words, array of 20 elements\nAddress = 100 + 7 \u00d7 2 = 114\n Index 7 is within the valid range 0 to 19 \r\n Logix arrays hide the raw address, but the same logic sets the valid index range. Element size matters when you use pointer arithmetic on register based PLCs.\n Array Index Calculator\n Element Address and Bounds\n Base address \n Index \n Element size, words \n Array length, elements \n =n){o.innerText='Index out of bounds, valid range is 0 to '+(n-1)+', the controller would fault';}else{o.innerText='Element address '+(b+i*s)+', index '+i+' is within bounds 0 to '+(n-1);}document.getElementById('pia-res').style.display='block';\">Calculate \r\n Result\n Element address 114, index 7 is within bounds 0 to 19\n Always add a bounds check before any indirect addressing instruction. A compare instruction is enough, see our guide to compare instructions linked below.\n Advertisement\n Avoiding Out of Range Faults\n In Logix controllers an index beyond the array size causes a major fault, Type 4 Code 20. Handling this is covered in PLC fault handling .\n Use compare instructions such as LIM or GEQ and LEQ to guard every index. Clamp or reset the index when it leaves the range.\n Advantages\n Far fewer rungs for large data.\n Easy to add more records.\n Clean recipe and logging logic.\n Less copy and paste error.\n Limitations\n Harder to read and debug online.\n Out of range index faults the CPU.\n Syntax differs between brands.\n Cross reference tools show less detail.\n Beginners should master direct logic first with ladder logic basics . Indirect addressing then becomes a natural next step.\n Logix I/O and Tag Data Manual\n PDF\n Logix 5000 Controllers I/O and Tag Data Programming Manual\n Rockwell Automation manual with a section on indirect addresses\n TIA Portal Tutorial Video\n Advertisement\n Indirect Addressing FAQ\n What is indirect addressing in a PLC?\n It means an instruction reads or writes a memory location chosen by the value of an index or pointer. One rung can therefore handle many values.\n Why is it called powerful?\n ACC Automation calls it the most powerful PLC instruction for large data sets. It replaces hundreds of fixed rungs with a few flexible ones.\n Do all PLCs support it?\n Most modern PLCs support it but each brand uses different syntax. Click uses pointer registers while Logix and Productivity use indexed arrays.\n What happens if the index is too large?\n Many controllers raise a fault because the address falls outside the array. Logix reports it as a major fault, Type 4 Code 20.\n How do I prevent index faults?\n Check the index with a limit or compare instruction before using it. Clamp or reset the index when it leaves the valid range, and raise an alarm.\n Where is it used most?\n Recipe selection, sequence steps, test result logging and data tables are common uses. Any repeated data structure, such as many identical pumps, benefits from it.\n Is it harder to debug?\n Yes, because the address changes while the program runs. Clear tag names, comments and watch tables make troubleshooting much easier.\n Related Articles\n PLC Memory Addressing \n PLC Data Types Explained \n PLC Data Move Instructions \n PLC Compare Instructions \n ISA 88 Batch Control \n External References\n Logix 5000 Controllers I/O and Tag Data Programming Manual, Rockwell Automation \n The Most Powerful PLC Instruction, ACC Automation \n Addressing Mode, Wikipedia \n What We Learn Today\n Indirect addressing selects memory using an index or pointer.\n It simplifies recipes, sequences and data logging.\n Always bounds check the index to avoid controller faults.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

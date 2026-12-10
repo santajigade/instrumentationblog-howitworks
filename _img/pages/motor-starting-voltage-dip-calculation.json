@@ -1,0 +1,73 @@
+{
+ "id": 18600,
+ "slug": "motor-starting-voltage-dip-calculation",
+ "mode": "elementor",
+ "title": "Motor Starting Voltage Dip: 5 Easy Steps to Calculate It",
+ "focus": "motor starting voltage dip",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "Why a Voltage Dip Happens at Start",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Acceptable Dip Limits",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "5 Easy Steps to Calculate the Dip",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Worked Example",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Starting Methods That Reduce the Dip",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Other Ways to Strengthen the Bus",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Voltage Dip Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "CED Motor Starting Analysis PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Voltage Drop at Start Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Motor Starting Voltage Dip FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Electrical Design & Calculations\n Motor Starting Voltage Dip: 5 Easy Steps to Calculate It\n A large motor started direct on line pulls several times its running current, and every other load on the bus feels the sag.\n Locked Rotor kVA \r\n Transformer Impedance \r\n Contactor Dropout \r\n Starting Methods \r\n When an induction motor starts, it draws a high, low power factor current until it reaches speed. That current flows through the source impedance and pulls down the bus voltage for seconds.\n Hello everyone, today we are going to learn how to calculate the motor starting voltage dip, what limits keep contactors and drives running, and which starting methods reduce the sag.\r\n Quick Answer\n How to Calculate Motor Starting Voltage Dip?\n Motor starting voltage dip is the temporary fall in bus voltage while a large motor accelerates, because a direct on line start draws 5 to 10 times full load current at low power factor. Estimate it with Dip % = kVA start \u00f7 (kVA start + kVA sc) \u00d7 100 .\n Example: a 1000 kVA, 6 percent transformer gives 16,667 kVA short circuit. A 150 kW motor starting at 1098 kVA gives a dip of about 6.2 percent at the bus.\n Why a Voltage Dip Happens at Start\n The motor starting voltage dip is the temporary fall in bus voltage while a large motor accelerates. Voltage Disturbance notes that a direct on line start draws 5 to 10 times full load current at a power factor of only about 10 to 30 percent, so the drop across transformer and cable reactance is large. You can verify the result in seconds with the motor starting voltage dip calculator .\n The dip lasts until the rotor reaches speed and current falls to its running value. Our induction motor guide explains why rotor current is so high at standstill.\n Image credit: Voltage Disturbance \r\n Lights dim, contactors chatter and drives may trip on undervoltage. In weak systems the motor itself may fail to accelerate.\n The same physics appears in any voltage sag event, but motor starts are predictable and can be calculated in advance.\n Advertisement\n Acceptable Dip Limits\n Item\n Typical Limit\n Reason\n Motor terminals during start\n About 80 percent of rated\n Enough torque to accelerate\n AC control devices\n 85 percent to pick up\n Contactors and relays must close\n Contactor dropout\n 60 to 70 percent\n Below this, running loads drop out\n Other buses, occasional start\n Dip of 10 to 15 percent\n Avoid visible disturbance\n Frequent starts\n Dip of 3 to 5 percent\n Flicker limits\n The CED Engineering course recommends about 80 percent terminal voltage during starting. It also notes that AC control devices need 85 percent of rated voltage to pick up.\n Sites with sensitive electronics often set tighter limits. Check the utility rules at the point of common coupling as well.\n 5 Easy Steps to Calculate the Dip\n 1\n Motor Rated kVA\n kW \u00f7 (efficiency \u00d7 power factor).\n 2\n Starting kVA\n Rated kVA \u00d7 locked rotor current multiple.\n 3\n Source Short Circuit kVA\n Transformer kVA \u00f7 per unit impedance.\n 4\n Dip Percent\n Starting kVA \u00f7 (starting kVA + source kVA) \u00d7 100.\n 5\n Compare\n Check against the limits above and add cable drop.\n Motor full load current and locked rotor multiple come from the nameplate or code letter, see motor full load current . Source strength links to the short circuit fault current .\n This simple method assumes an infinite upstream grid and ignores preload. It is accurate enough for screening, and detailed studies use software.\n Worked Example\n Dip percent = kVA start \u00f7 (kVA start + kVA sc) \u00d7 100 \nTransformer 1000 kVA, impedance 6 percent\nkVA sc = 1000 \u00f7 0.06 = 16667 kVA\nMotor 150 kW, efficiency \u00d7 PF = 0.82, LRC = 6 \u00d7 FLC\nRated kVA = 150 \u00f7 0.82 = 183 kVA\nkVA start = 6 \u00d7 183 = 1098 kVA\n Dip = 1098 \u00f7 17765 \u00d7 100 \u2248 6.2 percent at the transformer bus \r\n Add the cable drop between the bus and motor terminals, calculated with starting current and a low power factor. Use the voltage drop calculation method with the locked rotor current.\n On a generator, use its subtransient reactance instead of transformer impedance. The dip is usually much larger, which is why generator sizing depends on the biggest motor.\n Advertisement\n Starting Methods That Reduce the Dip\n Star Delta\n Line current falls to about one third during start.\n Best for: pumps and fans with light starting torque\n Low Cost \n Autotransformer\n Tapped voltage, adjustable starting current.\n Best for: large motors on weak supplies\n Flexible \n Soft Starter\n Thyristors ramp voltage smoothly.\n Best for: conveyors and compressors\n Smooth \n VFD\n Starts near rated current with full torque.\n Best for: process loads needing speed control\n Lowest Dip \n Compare these options in motor starting methods compared and DOL vs star delta . Reduced voltage methods also reduce starting torque, so check the load can still accelerate.\n A VFD gives the smallest motor starting voltage dip, since current stays near rated from zero speed.\n Other Ways to Strengthen the Bus\n Larger Transformer\n Raises short circuit kVA.\n Lower Impedance\n Choose a transformer with lower Z percent.\n Dedicated Feeder\n Separate the motor from sensitive loads.\n Larger Cables\n Reduce drop at starting current.\n Tap Adjustment\n Raise bus voltage slightly.\n Stagger Starts\n Never start two large motors together.\n Cable sizing for motors must consider both running current and starting drop, as shown in cable sizing for motor feeders .\n Advertisement\n Voltage Dip Calculator\n Transformer Bus Dip at Start\n Transformer rating, kVA \n Transformer impedance, percent \n Motor rating, kW \n Efficiency \u00d7 power factor \n Locked rotor multiple \n 1||m Calculate \r\n Result\n Starting 1098 kVA, dip 6.2 percent, bus at 93.8 percent\n Try a 500 kW motor on the same transformer to see the dip pass 15 percent. That is the point where a soft starter or VFD becomes worth the cost.\n Good Design Habits\n Calculate dips before buying motors.\n Check both bus and terminal voltage.\n Include cable drop at starting current.\n Use reduced voltage starters where needed.\n Common Oversights\n Ignoring generator reactance.\n Starting several motors together.\n Forgetting contactor dropout levels.\n Using running PF for starting drop.\n CED Motor Starting Analysis PDF\n PDF\n Introduction to Motor Starting Analysis\n CED Engineering course by Velimir Lackovic\n Voltage Drop at Start Video\n Advertisement\n Motor Starting Voltage Dip FAQ\n What causes a motor starting voltage dip?\n High, low power factor starting current flowing through source impedance.\n What terminal voltage is needed during start?\n About 80 percent of rated.\n At what voltage do contactors drop out?\n Around 60 to 70 percent.\n How is the dip estimated?\n Starting kVA divided by starting kVA plus source short circuit kVA.\n Which starter gives the lowest dip?\n A VFD.\n Why is the dip worse on generators?\n Generator reactance is much higher than a transformer.\n How can the bus be made stronger?\n Larger or lower impedance transformers and dedicated feeders.\n Related Articles\n Motor Starting Methods Compared \n DOL vs Star Delta Starter \n Voltage Drop Calculation \n Motor Full Load Current \n Voltage Sag, Swell and Flicker \n External References\n Motor Starting Analysis, CED Engineering \n Voltage Sag due to Induction Motor Starting, Voltage Disturbance \n Motor Soft Starter, Wikipedia \n What We Learn Today\n Starting current at low PF pulls down bus voltage.\n Dip percent equals starting kVA over starting plus source kVA.\n Reduced voltage starters and stronger sources keep dips within limits.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

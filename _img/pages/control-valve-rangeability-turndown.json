@@ -1,0 +1,109 @@
+{
+ "id": 19749,
+ "slug": "control-valve-rangeability-turndown",
+ "mode": "elementor",
+ "title": "Control Valve Rangeability: 7 Smart Rules for Stable Loops",
+ "focus": "control valve rangeability",
+ "queries": [
+  "control valve parts",
+  "control valve",
+  "control valve diagram",
+  "parts of control valve",
+  "control valve characteristics"
+ ],
+ "h2s": [
+  {
+   "text": "What Is Control Valve Rangeability?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Inherent vs Installed Control Valve Rangeability",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Rangeability Formula and Valve Lift",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Equal Percentage Lift and Turndown Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Installed Rangeability",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Rangeability vs Turndown: Know the Difference",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Trim Types and Their Usable Range",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why Valves Struggle at Low Lift",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "7 Practical Rules for Control Valve Rangeability",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Split Range and Parallel Valve Alternatives",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Control Valve Rangeability Selection Checklist",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Wide Rangeability Matters Most",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Troubleshooting Poor Low Flow Control",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Fisher Control Valve Handbook PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Video on Rangeability and Controllability",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Control Valve Rangeability FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Control Valves\n Control Valve Rangeability: 7 Smart Rules for Stable Loops\n A valve that controls well at full load can hunt, stick or slam shut when the plant runs at a fraction of its design flow. Understanding how far a valve can really turn down, inside its real piping system, keeps every operating point smooth and stable.\n Cv Max to Cv Min \r\n Inherent vs Installed \r\n Equal Percentage \r\n Low Lift Limits \r\n Split Range \r\n Rangeability tells you how small a flow a control valve can still handle accurately compared with its largest flow. The catalogue number is only the start, because pressure drop, sizing and trim decide what you actually get in the plant.\n Hello everyone, today we are going to learn what control valve rangeability means, how inherent and installed values differ, how to calculate valve lift and turndown and what to do when one valve cannot cover the whole range.\r\n Quick Answer\n What Is Control Valve Rangeability?\n Control valve rangeability is the ratio of the largest to the smallest Cv over which a valve still follows its flow characteristic. Inherent rangeability is tested at constant \u0394P; installed rangeability in the plant is lower, about 14 to 1 for a real equal percentage valve.\n R = Cv max \u00f7 Cv min; lift x = 1 + ln(Cv required \u00f7 Cv rated) \u00f7 ln(R) \n Example: rated Cv 100, R 50, Cv 70 and 5 give 90.9% and 23.4% lift, a 14 to 1 turndown.\n What Is Control Valve Rangeability?\n Control valve rangeability is the ratio of the largest to the smallest flow coefficient over which a valve still follows its specified flow characteristic within stated limits. It is written as Cv max \u00f7 Cv min, and the control valve flow coefficient Cv is the number on which the whole idea rests.\n Image credit: Control Global . Chart courtesy of Control Global, shown here for educational reference. \r\n The chart above, from a Control Global article by B\u00e9la Lipt\u00e1k, shows how a real equal percentage valve departs from its theoretical curve at both ends of travel. That departure sets the useful range, and it links directly to the flow characteristics of control valves .\n Advertisement \n Inherent vs Installed Control Valve Rangeability\n Inherent control valve rangeability is measured by the manufacturer on a test rig with a constant pressure drop across the valve. Catalogues often quote 50 to 1 for globe valves and higher figures for characterised ball valves, yet these numbers assume ideal test conditions.\n Installed control valve rangeability is what you get in the plant, where pump curves, pipe friction and fittings change the valve pressure drop as flow changes. At high flow the line losses rise and the valve sees less pressure drop, which is why pressure drop in pipes must be calculated before sizing.\n 14 to 1 Practical range of an equal percentage valve, Lipt\u00e1k \n 5 to 70% Cv band within 25% of the ideal curve \n 10 to 70% Recommended opening at min and max flow \n 100 to 1 Fisher handbook rangeability example \n Lipt\u00e1k reports, quoting Les Driskell, that an equal percentage valve stays within 25 percent of its theoretical characteristic only between about 5 and 70 percent of its Cv. That gives a practical control valve rangeability of roughly 14 to 1, far below many catalogue claims.\n Rangeability Formula and Valve Lift\n For an ideal equal percentage trim, the relative Cv changes by the same percentage for every equal step of travel. The lift needed for any required Cv therefore follows a simple logarithmic relation with the inherent rangeability R.\n Rangeability R = Cv max \u00f7 Cv min \n Equal percentage lift x = 1 + ln(Cv required \u00f7 Cv rated) \u00f7 ln(R) \n Required turndown = Cv at max flow \u00f7 Cv at min flow \nExample: rated Cv = 100, R = 50\nCv needed at max flow = 70, at min flow = 5\nLift at max = 1 + ln(0.70) \u00f7 ln(50) = 1 + (minus 0.357 \u00f7 3.912) = 0.909, so 90.9 %\nLift at min = 1 + ln(0.05) \u00f7 ln(50) = 1 + (minus 2.996 \u00f7 3.912) = 0.234, so 23.4 %\n Required turndown = 70 \u00f7 5 = 14.0 to 1 \r\n For control valve rangeability, the example shows a valve that just fits, since the minimum flow sits at 23.4 percent lift and the maximum at 90.9 percent. A maximum lift above 90 percent leaves little room for upsets, so many engineers would pick a slightly larger trim, as explained in control valve sizing basic requirements .\n Equal Percentage Lift and Turndown Calculator\n Valve Lift at Minimum and Maximum Flow\n Rated Cv of the valve \n Inherent rangeability R \n Cv needed at maximum flow \n Cv needed at minimum flow \n =mx||mx>cv){o.innerText='Please enter positive values with Cv min below Cv max and Cv max not above rated Cv';}else{var L=function(c){return 100*(1+Math.log(c/cv)/Math.log(r));};var a=L(mx),b=L(mn);var t=mx/mn;var s=function(v){return v Calculate \r\n Result\n Required turndown 14.0 to 1, lift 90.9 % at max and 23.4 % at min flow\n If the calculator shows a minimum lift below about 10 percent, the valve is oversized for the low flow case. A negative result, printed as minus, means the required Cv lies below the theoretical minimum of the trim and the valve cannot control there at all. You can work it out here with your own values.\n Advertisement \n Second Worked Example: Installed Rangeability\n Flow through a valve is Q = Cv \u00d7 \u221a(\u0394P \u00f7 SG), so the installed range depends on both Cv and the pressure drop at each end. At maximum flow the valve drop is lowest, while at minimum flow the pump pushes harder and the valve drop is highest.\n Installed rangeability = R \u00d7 \u221a(\u0394P at max flow \u00f7 \u0394P at min flow) \nInherent R = 50\nValve \u0394P at max flow = 1 bar, at min flow = 4 bar\n\u221a(1 \u00f7 4) = 0.5\n Installed rangeability = 50 \u00d7 0.5 = 25 to 1 \r\n Half of the inherent control valve rangeability is lost purely to the change in pressure drop across the valve. Low valve authority makes this worse, and it also bends the installed curve, so the same check belongs in every control valve selection review.\n Quick Tip\n Ask the process engineer for the valve pressure drop at minimum, normal and maximum flow, not only at normal flow. Without the minimum flow case you cannot check the low lift end at all.\n Rangeability vs Turndown: Know the Difference\n Rangeability describes the valve itself, while turndown describes what the process needs, namely maximum required flow divided by minimum required flow. The same words appear for meters, as in turndown ratio of flow meters , and the idea is similar. You can work it out here with your own values.\n Term\n Defined By\n Formula\n Typical Values\n Inherent rangeability\n Valve test at constant \u0394P\n Cv max \u00f7 Cv min\n 30 to 1 up to 300 to 1\n Installed rangeability\n Valve in its real system\n R \u00d7 \u221a(\u0394P high flow \u00f7 \u0394P low flow)\n Often half of inherent\n Process turndown\n Plant operating needs\n Q max \u00f7 Q min\n 5 to 1 up to 50 to 1\n Practical range\n Usable lift band\n Cv at 70% \u00f7 Cv at 10% lift\n About 14 to 1, Lipt\u00e1k\n A valve is suitable only when its installed control valve rangeability is comfortably larger than the process turndown. Orifice meters have a similar square root limit, explained in orifice flowmeter rangeability , so check the meter and the valve together.\n Trim Types and Their Usable Range\n Equal Percentage Globe\n Each step of lift raises Cv by a fixed percentage of the current Cv.\n Best for: heat transfer and pressure loops with falling gain\n Common \n Linear Globe\n Cv rises in direct proportion to travel.\n Best for: level loops and constant \u0394P systems\n Simple \n Characterised Ball\n V notch or segmented ball shapes the opening.\n Best for: slurries, pulp and very wide ranges\n Wide \n Butterfly With Shaped Disc\n Rotary disc with contoured profile for control.\n Best for: large water and air lines\n Economic \n Rotary valves usually claim a higher inherent rangeability than globe valves, but their characteristic is often steep near closure. Compare options in butterfly valve vs ball valve for control and in control valve trim types before you trust a catalogue figure.\n Do You Know?\n Lipt\u00e1k states that no standard control valve can handle a process rangeability beyond about 20 to 1, although special trims improve on this. Wider ranges are normally met with two valves in parallel or split range.\n Why Valves Struggle at Low Lift\n Near the seat the clearance between plug and seat ring is tiny, so small dimensional errors produce large relative Cv errors. Packing friction and actuator deadband also matter more when every movement must be very small.\n The result is stick slip, where the plug jumps instead of moving smoothly, and the loop starts to cycle. A valve positioner helps, but it cannot fix a valve that is simply far too large for the low flow.\n Myth: A 100 to 1 catalogue figure means 100 to 1 in my plant.\n Fact: Installed rangeability is usually much lower because the valve pressure drop changes with flow.\n Myth: Oversizing a valve gives extra safety margin.\n Fact: Oversizing pushes normal operation toward the seat, which reduces usable range and stability.\n Myth: Any valve can control down to 1 percent lift.\n Fact: Plug tolerance and friction make control near the seat unreliable, so plan for at least 10 percent.\n 7 Practical Rules for Control Valve Rangeability\n 1\n Get All Flow Cases\n Collect minimum, normal and maximum flow with pressures for each.\n 2\n Calculate Cv at Each Case\n Use IEC 60534 sizing equations for every condition.\n 3\n Check Lift Window\n Keep minimum flow above about 10 percent and maximum below about 80 to 90 percent.\n 4\n Use Installed Values\n Correct the inherent range with the actual pressure drop change.\n 5\n Match Characteristic\n Pick equal percentage or linear from the installed gain.\n 6\n Avoid Oversizing\n Do not add margin on top of margin from process and piping.\n 7\n Plan for Extremes\n Use split range or parallel valves when turndown exceeds the valve.\n Advertisement \n Split Range and Parallel Valve Alternatives\n When process turndown exceeds the control valve rangeability of one valve, a small valve and a large valve can share the controller output. In split range control , the small valve opens over the first part of the signal and the large valve over the rest.\n Low Demand Controller output 0 to 50 percent moves the small valve only\n Handover Point Small valve near full open, large valve starts to lift\n High Demand Output 50 to 100 percent strokes the large valve\n Gain Check Retune or characterise so loop gain stays similar on both sides\n Shutoff Large valve closes first, small valve gives tight low flow control\n Quick Tip\n In the DCS, mark the handover point clearly on the faceplate and trend both valve positions together. Operators then understand why the loop behaves differently around the middle of the output range.\n Control Valve Rangeability Selection Checklist\n Minimum, normal and maximum flow cases with matching pressures are available.\n Required Cv at each case is calculated, not estimated.\n Minimum flow lift is at least 10 percent on the chosen trim.\n Maximum flow lift is below about 90 percent.\n Installed rangeability exceeds the process turndown with margin.\n Seat leakage class is confirmed for the low flow position.\n Cavitation, noise and outlet velocity are checked at every case.\n Where Wide Rangeability Matters Most\n Boiler Feedwater\n Startup flow is tiny compared with full load steaming.\n Fuel Gas to Burners\n Low fire and high fire demand very different flows.\n Reactor Temperature\n Heat duty changes strongly across batch phases.\n Compressor Recycle\n Valve must handle small trims and large surge openings.\n Utility Steam Headers\n Seasonal and shift load swings change demand widely.\n Benefits of Good Rangeability Design\n Stable control from startup to full load.\n Less wear at the seat and plug.\n Lower risk of cavitation at low lift.\n Fewer manual interventions by operators.\n Limitations and Trade Offs\n Catalogue values are optimistic for real piping.\n Wide range trims can cost more.\n Split range adds tuning and handover issues.\n Accurate process data is needed for every case.\n Troubleshooting Poor Low Flow Control\n If a loop cycles only at low load, trend valve position and flow together and check whether the valve sits below 10 percent lift. A slow sawtooth in position with steps in flow points to stiction, discussed in control valve troubleshooting .\n Do You Know?\n Lipt\u00e1k recommends that a valve should operate between about 10 and 70 percent opening across its minimum and maximum flows. That simple band is one of the quickest field checks of control valve rangeability.\n Fisher Control Valve Handbook PDF\n PDF\n Emerson Fisher Control Valve Handbook, Fifth Edition\n Definitions of rangeability, characteristics, sizing and actuator forces\n Video on Rangeability and Controllability\n Control Valve Rangeability FAQ\n What is control valve rangeability?\n It is the ratio of the largest to the smallest flow coefficient over which a valve keeps its specified characteristic. It is written as Cv max divided by Cv min.\n The Fisher handbook gives a simple example of 100 to 1. Such a valve still controls well when flow rises to 100 times its minimum controllable value.\n How is installed rangeability different from inherent?\n Inherent rangeability is measured on a test rig with a constant pressure drop across the valve. Installed rangeability includes the real change in pressure drop between low and high flow.\n Because the valve drop usually falls as flow rises, the installed value is lower. Multiply the inherent value by the square root of the drop ratio to estimate it.\n What practical range does an equal percentage valve give?\n Lipt\u00e1k, quoting Les Driskell, reports that it stays within 25 percent of its ideal curve between about 5 and 70 percent of Cv. That corresponds to a practical range of about 14 to 1.\n Catalogue figures of 50 to 1 or more assume ideal conditions. Use the practical figure when you check a real process turndown.\n What is the difference between rangeability and turndown?\n Rangeability is a fixed property of the valve body, plug and seat. Turndown is the ratio of maximum to minimum flow that the process actually needs.\n A valve suits the duty only when its installed rangeability is larger than the process turndown. Leave a sensible margin for uncertainty in the process data and future changes.\n Why should a valve not control below 10 percent lift?\n Near the seat, small plug tolerances cause large relative Cv errors and packing friction makes every movement jerky. The loop then cycles steadily and the trim erodes quickly.\n High velocity through the tiny opening can also start cavitation in liquid service. Size the valve so that minimum flow sits comfortably above about 10 percent lift.\n When should split range valves be used?\n Use them when the process turndown is larger than one valve can handle with good, stable control. A small valve covers low demand and a large valve takes over for high demand.\n The handover point needs careful tuning so loop gain stays similar. Trend both valve positions together during commissioning to confirm a smooth and bumpless transfer.\n Does a positioner improve rangeability?\n A positioner improves accuracy and reduces the effect of friction at small lifts. It helps a correctly sized valve make fine, repeatable movements near its seat ring.\n However, it cannot change the trim geometry or the installed pressure drop. A badly oversized valve still has poor low flow control even with the best smart positioner.\n Advertisement \n Related Articles\n Control Valve Flow Coefficient \n Flow Characteristics of Control Valves \n Split Range Control Working Principle \n Control Valve Sizing Basic Requirements \n Turndown Ratio of Flow Meters \n External References\n Control Valve Handbook Fifth Edition, Emerson Fisher \n Rangeability of Equal Percentage Control Valves, Control Global \n Control Valve, Wikipedia \n What We Learn Today\n Control valve rangeability is Cv max divided by Cv min, and the installed value falls as the valve pressure drop changes between low and high flow.\n An equal percentage valve gives a practical range of about 14 to 1 in real plants, accor"
+}

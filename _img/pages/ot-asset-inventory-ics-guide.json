@@ -1,0 +1,73 @@
+{
+ "id": 18782,
+ "slug": "ot-asset-inventory-ics-guide",
+ "mode": "elementor",
+ "title": "OT Asset Inventory: 5 Essential Steps From the CISA Guide",
+ "focus": "OT asset inventory",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is an OT Asset Inventory?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "5 Essential Steps From the CISA Guide",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Discovery Methods Compared",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Attributes to Record",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How the Inventory Feeds Security",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Coverage Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Coverage Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "CISA Asset Inventory Guidance PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "CISA Asset Inventory Webinar",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "OT Asset Inventory FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Cybersecurity\n OT Asset Inventory: 5 Essential Steps From the CISA Guide\n You cannot protect a PLC you do not know exists, and many plants find forgotten controllers, modems and laptops the first time they look properly. A complete, living list of every device is the foundation for patching, segmentation and incident response.\n CISA Guidance \r\n Passive Discovery \r\n Asset Taxonomy \r\n Criticality \r\n Control networks grow over decades through projects, vendors and quick fixes. A structured register of every device, its software and its role tells security and maintenance teams what they are really running.\n Hello everyone, today we are going to learn how to build an OT asset inventory, follow the five steps in the 2025 CISA guidance, choose discovery methods and record the attributes that matter.\r\n Quick Answer\n How to Build an OT Asset Inventory?\n An OT asset inventory is a maintained record of every hardware and software asset in an industrial control environment, with vendor, model, firmware, network address, location, function and criticality. The 2025 CISA guidance builds it in five steps:\n Define scope: sites, zones and system boundaries.\n Identify assets by walkdown and network tools.\n Build a taxonomy by function and criticality.\n Manage the data: store, secure and reconcile it.\n Manage the lifecycle so the list stays current.\n What Is an OT Asset Inventory?\n An OT asset inventory is an organised, regularly maintained record of every hardware and software asset in an industrial control environment, with attributes such as vendor, model, firmware, network address, location, function and criticality. It is the starting point for almost every requirement in IEC 62443 and similar frameworks.\n In August 2025, CISA published Foundations for OT Cybersecurity: Asset Inventory Guidance with partners across nine countries and agencies. Industrial Defender summarises its five steps as scope, identify, taxonomy, data management and lifecycle management.\n Image credit: Industrial Defender \r\n The record must include context and criticality, not just an IP address. Knowing that a PLC runs a boiler trip matters more than knowing its MAC address.\n The inventory also supports maintenance, spares and obsolescence planning, as covered in DCS migration and obsolescence .\n Advertisement\n 5 Essential Steps From the CISA Guide\n 1\n Define Scope\n Choose sites, zones and system boundaries.\n 2\n Identify Assets\n Discover devices by walkdown and network tools.\n 3\n Build a Taxonomy\n Group by function and criticality.\n 4\n Manage the Data\n Store, secure and reconcile records.\n 5\n Maintain the Lifecycle\n Update on every change and review regularly.\n Taxonomy often follows the levels of the Purdue model , from field devices to site servers. That makes it easy to map assets to zones.\n Lifecycle management means changes, replacements and disposals update the record through the management of change process.\n Discovery Methods Compared\n Method\n How It Works\n Risk to Process\n Detail Level\n Passive monitoring\n Listens to traffic from a switch span port\n None\n Good\n Active native query\n Reads device info using its own protocol\n Low if tested\n Very good\n Configuration files\n Parse PLC and DCS project files\n None\n Excellent for logic\n Physical walkdown\n Visit cabinets and read nameplates\n None\n Finds offline devices\n Passive monitoring is the safe first step because it never sends packets to fragile devices. Active queries using native protocols add firmware and module details.\n Span ports on SCADA and DCS network switches feed the passive tools. Walkdowns catch serial devices and spare laptops that never appear on Ethernet.\n Attributes to Record\n Identity\n Tag, vendor, model and serial number.\n Software\n Firmware, OS, patches and applications.\n Network\n IP, MAC, VLAN, protocols and ports.\n Location\n Site, building, cabinet and zone.\n Function\n Process role and connected equipment.\n Criticality\n Safety, production and environmental impact.\n Controller models and firmware versions come from project files or diagnostics, as described in PLC diagnostic status bits . Keep owner and support contact details as well.\n Security teams then match firmware versions with vulnerability advisories, which drives patching and replacement.\n Advertisement\n How the Inventory Feeds Security\n Inventory Every asset and attribute\n Vulnerability Matching Firmware checked against advisories\n Risk Ranking Criticality and exposure combined\n Controls Patching, segmentation and monitoring\n Incident Response Responders know what each device does\n Without an OT asset inventory, patching, segmentation and response become guesswork. It is often the first item in a SCADA security checklist .\n Coverage Formula\n Coverage percent = Inventoried assets \u00f7 Estimated total assets \u00d7 100 \n Critical coverage = Critical assets with full attributes \u00f7 Critical assets \u00d7 100 \nExample:\nEstimated 850 assets, 680 inventoried\n120 critical assets, 102 with full data\n Coverage 80 percent, critical coverage 85 percent \r\n Aim for 100 percent critical coverage first, then broaden. Estimates improve as discovery tools and walkdowns reveal hidden devices.\n Advertisement\n Coverage Calculator\n Inventory Completeness\n Estimated total assets \n Assets inventoried \n Critical assets \n Critical assets with full data \n t||f>c){o.innerText='Please enter valid counts';}else{o.innerText='Coverage '+(i/t*100).toFixed(0)+' percent, critical coverage '+(f/c*100).toFixed(0)+' percent';}document.getElementById('oai-res').style.display='block';\">Calculate \r\n Result\n Coverage 80 percent, critical coverage 85 percent\n Track both figures every quarter as key performance indicators for the security programme.\n Benefits\n Clear view of the attack surface.\n Faster vulnerability matching.\n Better spares and obsolescence planning.\n Quicker incident response.\n Challenges\n Legacy and serial devices are hard to find.\n Data goes stale without change control.\n Active scans can upset fragile devices.\n Many vendors and formats.\n Build team skills using free OT cybersecurity training before starting large discovery projects.\n CISA Asset Inventory Guidance PDF\n PDF\n Foundations for OT Cybersecurity: Asset Inventory Guidance\n CISA, EPA, NSA, FBI and international partners, August 2025\n CISA Asset Inventory Webinar\n Advertisement\n OT Asset Inventory FAQ\n What is an OT asset inventory?\n It is a maintained record of every control system device and its key attributes. It includes firmware, network details, location, function and criticality.\n Why is it the first security step?\n You cannot patch, segment or monitor devices you do not know about. The inventory drives every other control in the programme.\n What does the CISA guidance recommend?\n It sets out five steps of scope, identification, taxonomy, data management and lifecycle management. It was published in August 2025 with international partners.\n Is active scanning safe?\n Generic IT scanners can crash fragile devices. Start with passive monitoring and use tested native protocol queries only where approved.\n How often should it be updated?\n Update it through every change and review it at least yearly. Continuous passive monitoring helps spot new or changed devices.\n What about serial devices?\n Passive network tools cannot see them, so walkdowns and project files are needed. Record them just like Ethernet devices.\n Which attributes matter most?\n Identity, firmware, network, location, function and criticality are the core set. Criticality decides priorities for patching and response.\n Related Articles\n IEC 62443 Zones and Conduits \n Purdue Model ICS Cybersecurity \n Cybersecurity Standards for PLCs \n SCADA Security Checklist \n Network Switches for SCADA and DCS \n External References\n Asset Inventory Guidance, CISA and Partners \n CISA Guide Summary, Industrial Defender \n Asset Management, Wikipedia \n What We Learn Today\n An OT asset inventory lists every device with context and criticality.\n Follow the five CISA steps and prefer passive discovery first.\n Keep it current through change control and regular reviews.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

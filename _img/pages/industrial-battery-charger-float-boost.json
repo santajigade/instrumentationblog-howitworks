@@ -1,0 +1,93 @@
+{
+ "id": 19603,
+ "slug": "industrial-battery-charger-float-boost",
+ "mode": "elementor",
+ "title": "Battery Charger Guide: 5 Smart Sizing Steps for Reliable DC",
+ "focus": "battery charger",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is an Industrial Battery Charger?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Inside a Substation DC System",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Float and Boost Charging Modes Explained",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "What an FCBC Does",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Thyristor vs SMPS Battery Charger Technology",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "5 Steps to Size a Battery Charger",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Battery Charger Current Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: 220 V Power Plant Charger",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "VRLA vs Ni Cd Battery Charger Settings",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Commissioning and Routine Checks",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Troubleshooting a Battery Charger",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "BHEL 220 V DC Battery Charger Specification",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Float Cum Boost Charger in a Substation Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Battery Charger FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Industrial Electrical Systems\n Battery Charger Guide: 5 Smart Sizing Steps for Reliable DC\n Every breaker trip coil, protection relay and emergency light in a substation depends on a DC supply that must never fail. The charger keeps that battery ready, so choosing the right modes, voltages and current rating is a job worth doing carefully.\n Float and Boost \r\n FCBC \r\n Thyristor vs SMPS \r\n Charger Sizing \r\n Substations and process plants rely on a battery bank and charger to supply protection and control power around the clock. This guide explains float and boost charging, charger types and how to size the output current.\n Hello everyone, today we are going to learn how an industrial battery charger works in a substation DC system, what float and boost modes mean and how to size the charger current.\r\n Quick Answer\n What Is Float and Boost Charging in a Battery Charger?\n An industrial battery charger is a controlled rectifier that feeds the DC load and keeps a stationary battery charged. In float mode it holds a constant voltage just above open circuit; in boost mode it recharges a discharged battery quickly, then returns to float.\n Setting\n Flooded lead acid\n Ni Cd\n Float per cell\n 2.20 to 2.25 V\n 1.40 to 1.42 V\n Boost per cell\n 2.30 to 2.40 V\n 1.50 to 1.65 V\n Cells for 110 V\n 55\n 86 to 92\n What Is an Industrial Battery Charger?\n An industrial battery charger is a controlled rectifier that converts the AC auxiliary supply into regulated DC, feeds the continuous DC load of a substation or plant, and keeps a stationary battery fully charged. If the AC supply fails, the battery takes over instantly with no break, which is why the system works like a DC version of a UPS .\n Typical DC loads are breaker trip and close coils, protective relays , annunciators, SCADA RTUs, DC emergency lighting and DC motors for spring charging. These loads must work during the very fault that may have caused the AC supply to fail.\n Image credit: Electrical Engineering Portal . Photo courtesy of Electrical Engineering Portal, shown here for educational reference. \r\n Every battery charger is matched to a DC system voltage. Common values in India are 24 V and 48 V for telecom and SCADA, and 110 V or 220 V for substation protection and control. Power stations often use 220 V with large flooded lead acid batteries, while 66 kV and 33 kV substations mostly use 110 V.\n Advertisement \n Inside a Substation DC System\n AC Input 415 V 3 phase or 230 V single phase auxiliary supply.\n Rectifier Thyristor bridge or high frequency SMPS converts AC to DC.\n Filter Choke and capacitor reduce ripple on the DC bus.\n Battery Stationary cells float on the DC bus as the backup source.\n DCDB DC distribution board feeds relays, coils and lights.\n The battery charger sits between the AC auxiliary board and the DC distribution board, with the battery connected across its output. Under normal conditions the charger supplies all load current plus a small float current into the battery, so the battery stays full without discharging.\n Electrical Engineering Portal notes that lead acid batteries hold more than 90 percent of the industrial market, with VRLA cells expected to last 10 to 15 years. It also notes that Ni Cd batteries operate from minus 30 \u00b0C to plus 50 \u00b0C, while lead acid is limited to about 0 \u00b0C to 40 \u00b0C.\n Do You Know?\n The DC system must work during the worst moment, when a fault has collapsed the AC voltage. That is why protection engineers treat the battery as the most important single component in a substation.\n Float and Boost Charging Modes Explained\n In float mode the charger holds a constant voltage slightly above the open circuit voltage of the cells. Only a small current flows into the battery, enough to balance self discharge and keep every cell at full charge for years.\n In boost mode the battery charger first delivers a limited constant current and then a higher constant voltage to recharge a discharged battery quickly. After the current falls below a set level, or a timer expires, the battery charger returns to float automatically.\n Setting\n Flooded Lead Acid\n VRLA\n Ni Cd\n Nominal per cell\n 2.0 V\n 2.0 V\n 1.2 V\n Float per cell\n 2.20 to 2.25 V\n 2.23 to 2.30 V\n 1.40 to 1.42 V\n Boost per cell\n 2.30 to 2.40 V\n 2.35 V maximum, as per maker\n 1.50 to 1.65 V\n Cells for 110 V\n 55\n 55\n 86 to 92\n Temperature effect\n Moderate\n High, needs compensation\n Low\n The BHEL technical specification for a 220 V DC battery charger sets float charging at 2.25 V per cell for its lead acid Plante battery of 110 cells. It also limits boost to a maximum of 2.75 V per cell and requires the output to stay within plus or minus 1 percent of the set value.\n Always confirm the exact values in the battery maker data sheet before setting any battery charger. Wrong float voltage is the most common cause of short battery life in Indian substations.\n Quick Tip\n Measure the float voltage at the battery terminals, not at the charger panel meter. Cable drop and a drifting meter can hide an error of a few volts across a 55 cell bank.\n What an FCBC Does\n A float cum boost charger, known as FCBC, combines both modes in one panel. Many utility specifications in India ask for two chargers, a float charger and a float cum boost charger, so that one can feed the load while the other boost charges the battery.\n During boost, the battery voltage rises above what DC loads can accept. A designer therefore either isolates the battery from the load during boost or adds a dropper diode chain that drops the extra volts in steps as the boost voltage rises.\n Float Charger\n Holds constant float voltage and supplies the normal DC load.\n Best for: continuous load and trickle current\n Base Load \n Float Cum Boost Charger\n Switches between float and boost automatically or manually.\n Best for: recharge after outages\n Dual Mode \n Dual FCBC Panel\n Two FCBC units with automatic load sharing or changeover.\n Best for: 220 kV and 400 kV substations\n Redundant \n Thyristor vs SMPS Battery Charger Technology\n The traditional design is a phase controlled bridge built from silicon controlled rectifiers , usually a 3 phase 6 pulse bridge with an LC filter. The firing angle is adjusted by a controller to hold voltage or current, as explained in thyristor and triac basics .\n Newer chargers use high frequency switch mode modules, the same idea compared in linear vs switching regulators . Several modules run in parallel, so an N plus 1 arrangement keeps the DC bus alive even if one module fails.\n Thyristor Charger Strengths\n Very rugged and tolerant of surges and overloads.\n Simple to repair with standard spares in India.\n Proven for large ratings above 200 A.\n Long life in hot, dusty switch rooms.\n SMPS Charger Strengths\n Low ripple and tight regulation.\n Compact, light and highly efficient.\n Modular N plus 1 redundancy with hot swap.\n Better input power factor at all loads.\n Thyristor chargers draw a distorted current and their power factor falls at light load, which adds to power harmonics on the auxiliary board. SMPS chargers usually include active power factor correction and draw almost sinusoidal current.\n Do You Know?\n A 6 pulse thyristor bridge produces ripple at 300 Hz on a 50 Hz supply. Without a good LC filter, this ripple can heat VRLA cells and cause nuisance alarms in electronic relays.\n 5 Steps to Size a Battery Charger\n 1\n List DC Loads\n Add all continuous loads such as relays, lamps and SCADA in amperes.\n 2\n Find Battery Ah\n Take the Ah rating from the battery sizing study.\n 3\n Set Recharge Time\n Choose recharge time, usually 8 to 10 hours.\n 4\n Apply the Formula\n Charger current equals L plus 1.15 times C divided by H.\n 5\n Derate and Round Up\n Divide by site derating factors and pick the next standard size.\n Electrical Engineering Portal gives the standard sizing formula, where the 1.15 factor covers charging losses in the battery. It suggests a recharge time of 8 to 10 hours and typical derating factors of 0.8 for 55 \u00b0C ambient and 0.9 for an altitude of 1500 m.\n Charger current A = (L + 1.15 \u00d7 C \u00f7 H) \u00f7 k \nL = continuous DC load in A\nC = battery capacity in Ah\nH = recharge time in hours\nk = combined derating factor\nExample: L = 20 A, C = 200 Ah, H = 10 h, k = 0.9\n1.15 \u00d7 200 \u00f7 10 = 23 A\n20 + 23 = 43 A\n A = 43 \u00f7 0.9 = 47.78 A, so choose a 50 A charger \r\n Battery Charger Current Calculator\n Required Charger Output Current\n Continuous DC load L, A \n Battery capacity C, Ah \n Recharge time H, hours \n Derating factor k, 0.5 to 1 \n 1){o.innerText='Please enter positive values with k between 0 and 1';}else{var b=l+1.15*c/h;var a=b/k;o.innerText='Required charger rating '+a.toFixed(2)+' A, base current '+b.toFixed(2)+' A';}document.getElementById('bch-res').style.display='block';\">Calculate \r\n Result\n Required charger rating 47.78 A, base current 43.00 A\n Advertisement \n Second Worked Example: 220 V Power Plant Charger\n The BHEL specification adds a practical rule: the charger must carry the total continuous DC load, the trickle current of the battery and the full load current of the largest DC motor, plus a 25 percent margin. This covers DC emergency oil pumps that start during a station blackout.\n Suppose the continuous load is 60 A, the float current is 2 A and the largest DC motor draws 40 A. The total is 102 A, and with a 25 percent margin the battery charger must deliver about 127.5 A, so a 150 A unit is chosen.\n Quick Tip\n Ask the battery maker for float current per 100 Ah at your site temperature before sizing. VRLA cells draw much more float current in a hot battery room than at 25 \u00b0C.\n VRLA vs Ni Cd Battery Charger Settings\n VRLA cells are sensitive to overvoltage and heat, so their chargers need temperature compensation of about 2 to 3 mV per \u00b0C per cell, as Microtex explains in its float charging guide. Microtex also estimates VRLA float life at ten years at 20 \u00b0C, five years at 30 \u00b0C and two and a half years at 40 \u00b0C.\n Ni Cd batteries tolerate heat, deep discharge and neglect much better, but need a higher boost voltage per cell and more cells for the same system voltage. Read causes of battery failure to see how wrong charging shortens life for both types.\n Myth: A higher float voltage keeps the battery fuller and safer.\n Fact: Too high a float voltage causes grid corrosion, gassing and dry out, especially in VRLA cells.\n Myth: Boost charging every month is good maintenance.\n Fact: Frequent boost overcharges cells; boost is needed only after a discharge or as the maker advises.\n Myth: Any battery charger works with any chemistry.\n Fact: Lead acid and Ni Cd need different float, boost and current settings.\n Myth: An SMPS charger needs no maintenance.\n Fact: Fans, filters and capacitors still age and need periodic checks.\n Advertisement \n Commissioning and Routine Checks\n Check AC input voltage, phase sequence and earthing.\n Set float and boost voltages from the battery data sheet.\n Set the boost current limit, usually 0.1 to 0.2 C for lead acid.\n Verify automatic changeover from boost to float.\n Measure output ripple with an oscilloscope.\n Test alarms for AC fail, charger fail, DC earth fault and low voltage.\n Record float voltage of each cell and the pilot cell temperature.\n An earth fault on an unearthed DC system does not trip anything, but a second fault can operate a breaker falsely. That is why every substation battery charger includes a DC earth leakage relay, similar in concept to the ideas in floating vs grounded voltage systems.\n Check the backup time of the battery against the design study at least once a year with a controlled discharge test. The method is explained in how to calculate battery backup time .\n Troubleshooting a Battery Charger\n Charger Stuck in Boost\n Faulty current sensor or timer, check the changeover setting.\n High Ripple Alarm\n Failed filter capacitor or one thyristor not firing.\n DC Earth Fault\n Damp cable, failed insulation in a panel or a pinched wire.\n Low DC Voltage\n Charger current limit too low for the actual load.\n Battery Running Hot\n Float voltage too high or no temperature compensation.\n For a DC earth fault, split feeders at the DCDB one by one until the alarm clears, then test that circuit with an insulation resistance tester . Keep the battery connected throughout, so protection remains healthy during the search.\n Use proper DC rated MCBs and check that outgoing cable sizes allow for the voltage drop at the far end, using a voltage drop calculation . Trip coils far from the battery room may not operate if the voltage falls too low.\n BHEL 220 V DC Battery Charger Specification\n PDF\n Technical Specification for 220 V DC Battery Charger\n BHEL specification covering float, boost, ripple and sizing\n Float Cum Boost Charger in a Substation Video\n Battery Charger FAQ\n What does a battery charger do in a substation?\n The battery charger converts the AC auxiliary supply into regulated DC and feeds the protection and control loads continuously. At the same time it keeps the station battery fully charged and ready.\n When the AC supply fails, the battery supplies the DC loads with no interruption at all. The charger then recharges the battery once the AC supply is restored.\n What is the difference between float and boost charging?\n Float charging holds a constant voltage just above the open circuit value of the cells. Only a small current flows, enough to replace self discharge and keep every cell full.\n Boost charging uses a higher voltage and a limited current to recharge a discharged battery quickly. The battery charger returns to float once the current falls or a timer ends.\n What is an FCBC?\n FCBC stands for float cum boost charger, a battery charger panel that can work in both modes. It switches between them automatically based on battery current or voltage.\n Many Indian utilities specify one float charger and one FCBC for each battery bank. This lets one unit feed the load while the other boost charges the battery after an outage.\n How do I size the charger current?\n Use the formula A equals L plus 1.15 times C divided by H, where L is the load and C is the Ah rating. H is the recharge time, usually 8 to 10 hours.\n Divide the result by site derating factors for temperature and altitude. Then choose the next standard rating, such as 50 A for a 47.8 A result.\n Which is better, thyristor or SMPS chargers?\n A thyristor battery charger is rugged, simple to repair and well proven for large ratings. However, it produces more ripple and draws distorted current from the auxiliary supply.\n SMPS chargers are compact, efficient and modular with N plus 1 redundancy. They suit most new substations, while thyristor units remain common in heavy duty power plants.\n What float voltage should I set for VRLA cells?\n Most makers recommend about 2.23 to 2.30 V per cell at 25 \u00b0C, with the exact value given in the data sheet. Set it at the battery terminals, not at the panel meter.\n Enable temperature compensation of about 2 to 3 mV per \u00b0C per cell. Microtex estimates that VRLA float life halves for roughly every 10 \u00b0C rise in temperature.\n Why does a DC system need earth fault monitoring?\n Most substation DC systems are unearthed, so a single earth fault causes no trip or current flow. It does, however, leave the system one fault away from a false operation.\n A second earth fault on the other pole can energise a trip coil without any command. Earth fault relays warn the operator early so the first fault can be found and cleared.\n Advertisement \n Related Articles\n Calculate Battery Backup Time \n Causes of Battery Failure \n UPS Working Principle \n Silicon Controlled Rectifiers \n Protective Relays Explained \n External References\n Technical Specification for 220 V DC Battery Charger, BHEL \n Auxiliary DC Power System for Trip Coils, Electrical Engineering Portal \n Battery Charger, Wikipedia \n What We Learn Today\n An industrial battery charger feeds the continuous DC load and keeps the station battery full, so protection relays and trip coils work even during AC failure.\n F"
+}

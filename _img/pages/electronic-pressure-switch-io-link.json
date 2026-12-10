@@ -1,0 +1,93 @@
+{
+ "id": 19743,
+ "slug": "electronic-pressure-switch-io-link",
+ "mode": "elementor",
+ "title": "Electronic Pressure Switch: 7 Essential Steps Made Easy",
+ "focus": "electronic pressure switch",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is an Electronic Pressure Switch?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Inside the Device: From Pressure to Output",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Electronic vs Mechanical Pressure Switch",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "PNP and NPN Switching Outputs",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Hysteresis and Window Switching Modes",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Hysteresis Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Window Mode on a Lube Oil Skid",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "7 Essential Setup Steps for an Electronic Pressure Switch",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "IO Link on an Electronic Pressure Switch",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Installation and Wiring Tips",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Troubleshooting Common Faults",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "WIKA PSD 4 Data Sheet",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Pressure Sensor Configuration Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Electronic Pressure Switch FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Switches\n Electronic Pressure Switch: 7 Essential Steps Made Easy\n A sensor cell, a microcontroller and a transistor output have replaced the spring and microswitch in many hydraulic, pneumatic and process skids. Set up correctly, this compact device gives a precise switch point, a live display and full diagnostics over IO Link.\n PNP and NPN \r\n Hysteresis Mode \r\n Window Mode \r\n IO Link \r\n Modern machines and skids rely on solid state switches that measure pressure electronically and switch a transistor output. This guide covers how they work, how to wire PNP and NPN outputs, and how to set switch points, windows and IO Link parameters.\n Hello everyone, today we are going to learn how an electronic pressure switch works, how its outputs and switching modes behave, and how to set it up step by step, including IO Link.\r\n Quick Answer\n How Does an Electronic Pressure Switch Work?\n An electronic pressure switch measures pressure with a sensor cell, compares it with set limits in a microcontroller and switches a PNP or NPN transistor output when a limit is crossed. In hysteresis mode it turns on at SP and resets below RP; in window mode it stays on only between FL and FH.\n Hysteresis = SP \u2212 RP \n Example: on a 0 to 10 bar range, 6.0 \u2212 5.4 = 0.6 bar, or 6.0 percent of span.\n What Is an Electronic Pressure Switch?\n An electronic pressure switch is a device that measures pressure with a sensor cell, compares it with user set limits in a microcontroller and switches a transistor output when a limit is crossed. It does the same job as a mechanical pressure switch , but with digital precision and no moving contact.\n The sensing cell is usually a piezoresistive silicon die or a thin film strain gauge on a stainless steel diaphragm, as explained in piezoresistive vs capacitive pressure sensors . Most models add a 4 digit display, push buttons and often an analog output as well.\n Image credit: WIKA . Photo courtesy of WIKA, shown here for educational reference. \r\n Because the switch point of an electronic pressure switch is a number in memory, it can be read on the display, changed with buttons, copied to a spare unit or downloaded from the PLC. That is the main reason machine builders have moved away from screw adjusted switches.\n Advertisement \n Inside the Device: From Pressure to Output\n Sensor Cell Diaphragm and bridge convert pressure to a millivolt signal.\n Amplifier and ADC Signal is amplified, digitised and temperature compensated.\n Microcontroller Compares the value with switch and reset points.\n Output Stage PNP or NPN transistor switches the load.\n Display and IO Link Shows pressure and shares data with the PLC.\n WIKA specifies its PSD 4 electronic pressure switch with a maximum measured error of 0.5 percent of span per IEC 61298 2 and a long term drift of 0.1 percent of span. It also states a service life of 100 million switching cycles, which no mechanical contact can match.\n 0.5 % PSD 4 max measured error of span \n 250 mA Current per switching output \n 100 million Rated switching cycles \n 0 to 65 s Configurable switching delay \n The same electronics can also drive a scaled 4 to 20 mA or 0 to 10 V signal, so one device can serve as both a switch and a transmitter. The overview of pressure signal outputs explains how these choices compare.\n Do You Know?\n JUMO notes that mechanical pressure switches usually have a fixed hysteresis of about 10 to 20 percent of the switch point. An electronic unit lets you set it freely within the measuring range.\n Electronic vs Mechanical Pressure Switch\n Feature\n Mechanical\n Electronic\n Sensing\n Bourdon, diaphragm or piston\n Sensor cell and microcontroller\n Output\n Dry contact, AC or DC\n PNP or NPN transistor, often analog\n Hysteresis\n Fixed or limited\n Freely adjustable\n Display\n None\n Live pressure value\n Power\n Not needed\n 24 V DC supply\n Diagnostics\n None\n Fault codes and IO Link data\n A mechanical switch still wins where no power is available or where the contact must switch mains AC directly. For a broader view, see electronic vs mechanical pressure sensors and the role of deadband in pressure switches .\n PNP and NPN Switching Outputs\n PNP Output\n Transistor connects the load to plus 24 V, and the load returns to 0 V.\n Best for: European and Indian PLC sinking inputs\n Most common \n NPN Output\n Transistor connects the load to 0 V, and the load is fed from plus 24 V.\n Best for: Japanese and some Asian controllers\n Sourcing inputs \n Analog Output\n 4 to 20 mA or 0 to 10 V proportional to pressure.\n Best for: trending and control loops\n Optional \n A PNP output sources current, so it pairs with a sinking PLC input, as explained in sinking and sourcing in PLC . The rule is exactly the same as for proximity sensors described in NPN and PNP proximity sensors .\n WIKA rates each PSD 4 output at 250 mA, and the factory setting is PNP with either PNP or NPN selectable in the menu. That is enough for a PLC input or a small relay coil, but not for a solenoid valve or contactor.\n Quick Tip\n Check the PNP or NPN setting before you power the PLC card. A wrong selection gives no damage in most cases, but the input simply never turns on and wastes commissioning time.\n Hysteresis and Window Switching Modes\n In hysteresis mode, the output of an electronic pressure switch turns on at the switch point SP and resets only when pressure falls below the lower reset point RP. JUMO explains that a correct hysteresis prevents the system from oscillating, for example a pump that would otherwise start and stop many times a minute.\n In window mode, the output stays active only while pressure is inside a band between a high limit FH and a low limit FL. JUMO describes the window function as monitoring whether pressure stays between lower and upper limits, which suits filter and process checks.\n Hysteresis = SP minus RP \n Hysteresis, percent of span = (SP minus RP) \u00f7 span \u00d7 100 \nExample:\nRange 0 to 10 bar, SP = 6.0 bar, RP = 5.4 bar\nHysteresis = 6.0 minus 5.4 = 0.6 bar\n Percent of span = 0.6 \u00f7 10 \u00d7 100 = 6.0 percent \r\n WIKA gives a minimum hysteresis of 0.25 percent of span for the PSD 4, so any setting above that is allowed. In practice, pumps and compressors need a band wide enough to limit starts per hour.\n Hysteresis Calculator\n Hysteresis From Switch and Reset Points\n Measuring span, bar \n Switch point SP, bar \n Reset point RP, bar \n s||r>=p){o.innerText='Please enter a positive span, SP within span and RP lower than SP';}else{var h=p-r;var pc=h/s*100;o.innerText='Hysteresis '+h.toFixed(2)+' bar, '+pc.toFixed(1)+' percent of span';}document.getElementById('eps-res').style.display='block';\">Calculate \r\n Result\n Hysteresis 0.60 bar, 6.0 percent of span\n Advertisement \n Second Worked Example: Window Mode on a Lube Oil Skid\n A lube oil header should run between 4.5 and 6.5 bar, with a 0 to 10 bar sensor. Set FL = 4.5 bar and FH = 6.5 bar, so the output is on only inside that 2.0 bar window, which is 20 percent of span.\n Add a switching delay of 2 seconds so that a short dip during pump changeover does not trip the machine. The output then goes off for low pressure, high pressure or a broken wire, which is a safe outcome for a permissive signal.\n Do You Know?\n VDMA 24574 1 standardises short menu names such as SP1, rP1, FH1 and FL1 across manufacturers. A technician who learns one brand can usually set up another without reading the full manual.\n 7 Essential Setup Steps for an Electronic Pressure Switch\n 1\n Check the Range\n Confirm the range suits the process, with normal pressure near the middle.\n 2\n Select Output Type\n Choose PNP or NPN to match the PLC input card.\n 3\n Choose the Mode\n Pick hysteresis or window for each output.\n 4\n Set NO or NC\n Use normally closed logic for fail safe alarms.\n 5\n Enter SP and RP\n Set switch and reset points, or FH and FL.\n 6\n Add Delays\n Set switch and reset delays to ignore spikes.\n 7\n Lock and Record\n Lock the keypad and record settings in the instrument data sheet.\n The menu structure is similar to the configuration of a smart transmitter , only shorter. Always confirm the result with a calibrator, as you would when you configure pressure switch setpoint and deadband on a mechanical unit.\n Quick Tip\n Use normally closed output logic for low pressure and high pressure alarms. A cut cable or failed supply then reads the same as an alarm, which is the fail safe direction.\n IO Link on an Electronic Pressure Switch\n IO Link, defined in IEC 61131 9, is a point to point digital link that runs on the same 3 wire unshielded cable, up to 20 m, between the sensor and an IO Link master. The basics are covered in how IO Link works .\n WIKA lists IO Link version 1.1 for the PSD 4 electronic pressure switch, so the PLC can read live pressure, change switch points and store parameters. If a sensor fails, the master can download the saved settings to the replacement automatically.\n Hydraulic Power Units\n Minimum and maximum pressure monitoring with live values.\n Compressed Air Lines\n Low pressure alarms and leak trending.\n Coolant and Lube Systems\n Window monitoring of header pressure.\n Filter Monitoring\n Clogged filter alarm from rising pressure.\n Pumps and Booster Sets\n Start and stop control with set hysteresis.\n For long runs back to a control room or for SIL loops, a 2 wire transmitter with HART is usually a better fit. IO Link is designed for machine level wiring close to a field master.\n Myth: Electronic switches are less robust than mechanical ones.\n Fact: They have no moving contact and WIKA rates 100 million cycles.\n Myth: The output can drive any solenoid directly.\n Fact: A typical output is limited to about 250 mA, so larger loads need a relay.\n Myth: IO Link needs special shielded cable.\n Fact: Standard unshielded 3 wire cable up to 20 m is enough.\n Myth: Hysteresis should always be as small as possible.\n Fact: Too small a band makes pumps and valves cycle rapidly.\n Installation and Wiring Tips\n Mount on a tapping free of vibration, or use a gauge siphon or snubber.\n Fit an isolation valve for removal and testing.\n Use an M12 connector and cable rated for the area.\n Connect brown to plus 24 V and blue to 0 V.\n Confirm PNP or NPN matches the PLC input.\n Keep the load current below the output rating.\n Check IP65 or IP67 rating for washdown areas.\n Verify switch points with a calibrator after setup.\n Pressure spikes from fast closing valves can cause false switching, so fit a pressure snubber or increase the delay. This also protects the sensor from the hammer effect seen on pumps.\n Advantages of an Electronic Pressure Switch\n High accuracy and repeatability.\n Freely adjustable hysteresis and window.\n Live display and diagnostics.\n No wear, very long switching life.\n Limitations\n Needs a 24 V DC supply.\n Limited output current.\n Not suitable for direct AC switching.\n Setup errors possible without a lock.\n Troubleshooting Common Faults\n If the display of an electronic pressure switch reads correctly but the PLC input never changes, check the output type, the output logic and the wiring of the 0 V return. If the output chatters, increase the hysteresis or add a switching delay.\n A reading stuck at zero may mean a plugged process connection, much like a blocked pressure sensing line , so open the isolation and vent before replacing the device.\n Advertisement \n WIKA PSD 4 Data Sheet\n PDF\n Electronic Pressure Switch With Display, Model PSD 4\n WIKA data sheet PE 81.86, outputs, accuracy and IO Link\n Pressure Sensor Configuration Video\n Electronic Pressure Switch FAQ\n What is an electronic pressure switch?\n It is a device that measures pressure with a sensor cell and switches a transistor output at a set value. A microcontroller compares the reading with the switch and reset points you enter.\n Most models also have a display, push buttons and often an analog output. Many newer units add IO Link for remote setup and diagnostics from the controller.\n What is the difference between PNP and NPN outputs?\n A PNP output connects the load to the positive supply, so it sources current into a sinking input. An NPN output connects the load to zero volts, so it sinks current from a sourcing input.\n Most PLC inputs in India and Europe expect PNP signals. Many devices let you choose either type in the setup menu.\n What is hysteresis mode?\n The output switches on at the switch point and resets only when pressure falls below the reset point. The gap between them is the hysteresis, set freely on an electronic unit.\n A sensible band stops pumps and compressors from cycling rapidly. JUMO notes that mechanical switches usually have a fixed band of about 10 to 20 percent.\n When should I use window mode?\n Use it when pressure must stay inside a band, such as a lube oil or coolant header. The output stays active only between the low and high window limits.\n It gives one signal for both low and high faults with a single output. Add a short delay so brief dips during pump changeover do not trip the machine.\n How much load can the output drive?\n WIKA rates each output of its PSD 4 at 250 mA, which is typical for this class. That is enough for a PLC input, a panel indicator lamp or a small 24 V relay coil.\n Solenoid valves, contactors and hooters usually need an interposing relay. Always check the inrush current of inductive loads before connecting them directly.\n What does IO Link add?\n IO Link lets the controller read the live pressure value, change switch points and read diagnostic messages. It uses the normal 3 wire cable, up to 20 m, between the sensor and its master.\n Settings can be stored in the master and copied to a replacement unit automatically. This cuts downtime and avoids setup errors after a sensor change.\n How do I verify the switch points?\n Connect a hand pump and a reference gauge or calibrator to the process port. Raise the pressure slowly and note where the output switches on, then lower it and note the reset value.\n Compare both values with the settings and the instrument data sheet. Record the as found and as left values on the calibration sheet for the loop.\n Advertisement \n Related Articles\n What Is a Pressure Switch \n Pressure Switch Setpoint and Deadband Configuration \n How Does IO Link Work \n NPN and PNP Proximity Sensors \n Electronic vs Mechanical Pressure Sensors \n External References\n Electronic Pressure Switch With Display PSD 4 Data Sheet, WIKA \n Hysteresis in Pressure Switches, JUMO \n Pressure Switch, Wikipedia \n What We Learn Today\n An electronic pressure switch measures pressure with a sensor cell and switches a PNP or NPN transistor output at user set switch and reset points.\n Hysteresis mode uses a switch point and a lower reset point, while window mode keeps the output on only between low and high limits.\n IO Link lets the PLC read live pressure, change settings and download stored parameters automatically to a replacement switch after a failure.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}
