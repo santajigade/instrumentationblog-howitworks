@@ -1,0 +1,97 @@
+{
+ "id": 19510,
+ "slug": "microwave-barrier-level-switch",
+ "mode": "elementor",
+ "title": "Microwave Barrier Level Switch: 6 Proven Steps for Reliable Alarms",
+ "focus": "Microwave Barrier Level Switch",
+ "queries": [
+  "float level switch working principle",
+  "magnetic level switch working principle",
+  "how level switch works"
+ ],
+ "h2s": [
+  {
+   "text": "What Is a Microwave Barrier Switch?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How the Microwave Beam Detects Bulk Solids",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Range, Wavelength and Fresnel Zone",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Microwave Barrier Level Switch Path Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Main Components of the System",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Mounting Through Windows and Nozzles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "6 Proven Steps to Install a Microwave Barrier Switch",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Blocked Chute Detection in Practice",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Advantages and Limitations of Microwave Barriers",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Commissioning a Microwave Barrier Switch",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Troubleshooting False Alarms",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Soliwave Microwave Barrier Technical Information",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Blocked Chute Detector Demonstration",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Microwave Barrier Switch FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Switches\n Microwave Barrier Level Switch: 6 Proven Steps for Reliable Alarms\n Dusty, abrasive and hot bulk solids destroy probes that touch them, yet the plant still needs a reliable high level or blocked chute alarm. A microwave beam across the vessel answers that need from outside the process, often through a simple plastic window.\n Transmitter and Receiver \r\n 24 GHz Beam \r\n Non Contact \r\n Chute Blockage \r\n Alignment \r\n When a probe cannot survive inside a silo or chute, a beam of microwaves across it can still sense the material. This guide explains how the microwave barrier switch works, how to install and align it, and how to avoid false alarms.\n Hello everyone, today we are going to learn how a microwave barrier switch detects bulk solids without contact, how the transmitter and receiver are aligned, and where it works best in Indian plants.\r\n Quick Answer\n How Does a Microwave Barrier Level Switch Work?\n A microwave barrier level switch works by sending a steady microwave beam, typically around 24 GHz, from a transmitter on one side of a vessel, chute or conveyor to a receiver on the opposite side. When bulk solids fill the path, they absorb and scatter the energy, the received signal falls below a set threshold and the output relay changes state.\n Because the beam passes through non metallic walls, windows, dust and steam, the switch never touches hot, abrasive or sticky material.\n What Is a Microwave Barrier Switch?\n A microwave barrier switch is a non contact point level and presence detector made of a microwave transmitter on one side of a vessel, chute or conveyor and a receiver on the opposite side. When material fills the space between them, the received signal falls and the switch changes state, much like a conventional level switch but without touching the product.\n Because the beam can pass through non metallic walls and windows, the units can sit outside the process completely. This makes them popular for hot, abrasive, sticky or very dusty solids where mechanical switches wear out quickly.\n Image credit: Hycontrol . Image courtesy of Hycontrol, shown here for educational reference. \r\n The idea is similar to a light curtain, yet microwaves pass easily through dust, steam and light build up that would blind an optical beam. Engineers often choose it when a vibrating fork level switch or paddle cannot be installed or keeps failing.\n Do You Know?\n Endress Hauser Soliwave barriers operate in the 24.05 to 24.25 GHz ISM band. At that frequency the wavelength in air is only about 12 mm, so the units stay compact.\n Advertisement \n How the Microwave Beam Detects Bulk Solids\n The transmitter sends a continuous low power microwave signal straight across to the receiver. The receiver compares the signal strength with an adjustable threshold, and the output relay changes when the signal drops below it.\n Transmitter Sends a steady 24 GHz beam across the process\n Free Path Empty chute gives full signal at the receiver\n Material Enters Solids absorb and scatter the microwave energy\n Attenuation Received signal falls below the threshold\n Relay Output Switch state changes and alarm reaches PLC or DCS\n Endress Hauser describes this as an attenuation principle, where the FQR57 transmitter emits a signal that the FDR57 transceiver detects directly opposite. Its technical information also lists a bulk flow mode that uses the Doppler shift of reflected energy to tell moving from stopped material.\n Materials with water or high dielectric constant absorb more energy, so they switch with a clear margin. Very light or dry products, such as foam beads, attenuate weakly and need careful threshold setting, similar to the limits described for radar level transmitters .\n 24.05 to 24.25 GHz Soliwave operating band \n 100 m Maximum level limit range \n 10 m Maximum bulk flow range \n > 10 g/l Minimum product density, FDR56 \n Range, Wavelength and Fresnel Zone\n The beam is not a thin line but a wide zone, and objects near the path also weaken the signal. Radio engineers call the important region the first Fresnel zone, and keeping it clear gives a strong, stable signal in the empty state.\n Wavelength: \u03bb = c \u00f7 f \n First Fresnel zone radius at midpoint: r = 0.5 \u00d7 \u221a(\u03bb \u00d7 L) \nExample: f = 24.15 GHz, distance L = 5 m\n\u03bb = 299.79 \u00f7 24.15 = 12.41 mm = 0.01241 m\n\u03bb \u00d7 L = 0.01241 \u00d7 5 = 0.06207\n\u221a0.06207 = 0.2491\n r = 0.5 \u00d7 0.2491 = 0.1246 m, about 124.6 mm \r\n So across a 5 m wide bin, a zone about 250 mm in diameter at the centre should be free of beams, ladders or ledges in the empty condition. Across a small 600 mm chute the zone is only about 43 mm in radius, which is why short paths are easy to set up.\n Microwave Barrier Level Switch Path Calculator\n Wavelength and Fresnel Zone Radius\n Frequency, GHz \n Distance between units, m \n Calculate \r\n Result\n Wavelength 12.41 mm, Fresnel radius at midpoint 124.6 mm\n Use the result to check that internal structures stay outside this zone, and remember that build up on the walls also enters it. For tall silos where a continuous reading is wanted instead, compare options in non contact vs guided wave radar selection .\n Quick Tip\n In the empty state, note the received signal strength during commissioning and write it on the loop sheet. A later fall in that value with the chute empty shows growing build up long before a false alarm appears.\n Advertisement \n Main Components of the System\n Transmitter\n Generates the microwave beam, mounted on one side.\n Best for: any vessel, chute or conveyor\n Emitter \n Receiver or Transceiver\n Measures received signal and drives the relay.\n Best for: opposite side, on the same axis\n Detector \n Separate Controller\n Sets sensitivity, delay and fail safe mode.\n Best for: control room or panel mounting\n Optional \n Some microwave barrier switch models combine the receiver and switching electronics in one housing, while others use a separate controller. Endress Hauser notes that its FQR57 and FDR57 pair is configured entirely through the Nivotester FTR525, with no adjustment on the field units.\n Outputs are usually relay contacts or a PNP signal wired to a PLC input, with a switching delay to ignore brief interruptions. Where the alarm protects people or equipment, review it with the logic used for conveyor safety switches .\n Mounting Through Windows and Nozzles\n Endress Hauser lists PTFE, polyethylene and polypropylene as suitable window materials, along with uncoloured alumina ceramic of at least 99.5 percent purity and uncoloured borosilicate glass. Metal walls block microwaves completely, so steel bins always need a window or an open nozzle.\n The Soliwave FDR56 page gives a process temperature of minus 40 to 70 \u00b0C for installation within the process, rising to 450 \u00b0C with a high temperature adapter. Its high pressure adapter allows up to 21 bar absolute.\n Do You Know?\n Hycontrol states that its MWS blocked chute detector can sense through windows, with a range of up to 40 m for the DC version and 100 m for the AC version. A high temperature variant handles up to 600 \u00b0C.\n 6 Proven Steps to Install a Microwave Barrier Switch\n 1\n Choose the Height\n Place the beam at the alarm level or the chute choke point.\n 2\n Fit Windows or Nozzles\n Use approved non metallic windows on metal walls.\n 3\n Mount on One Axis\n Face transmitter and receiver directly at each other.\n 4\n Check the Clear Path\n Keep the Fresnel zone free of ledges and supports.\n 5\n Set Sensitivity\n Adjust the threshold between empty and covered signals.\n 6\n Prove the Alarm\n Block the beam with real product and confirm the PLC input.\n Endress Hauser warns that the transmitter and receiver must not be rotated relative to each other about their longitudinal axis, except by 180 degrees or for distances under 300 mm. For very short paths it recommends a 90 degree installation angle.\n In dusty plants, the housings should carry a suitable dust zone rating, as explained in hazardous area classification zones . Coal, sugar and grain dust are all combustible and demand certified equipment.\n Quick Tip\n Mount the window flush with the inside wall or slightly recessed, never forming a ledge. A ledge collects material that slowly shadows the beam and causes nuisance alarms.\n Blocked Chute Detection in Practice\n Transfer chutes between conveyors block when wet or sticky material bridges, and the upstream belt then spills tonnes of product. A microwave barrier switch across the chute, just above the expected choke point, trips the upstream drive within seconds.\n Mining, cement, power and steel plants in India use this arrangement on coal, limestone, clinker and iron ore lines. Many sites pair it with paddle level switches in bins and belt sway switches on the conveyors for complete protection.\n Application\n Typical Material\n Why Microwave Works\n Conveyor transfer chute\n Coal, ore, limestone\n No wear from impact and abrasion\n Silo high level\n Cement, fly ash, flour\n Works through dust and from outside\n Bin low level\n Wood chips, biomass\n Ignores light build up\n Flow or no flow\n Grain on conveyor\n Doppler mode senses movement\n Hot product chute\n Clinker, sinter\n Mount outside with heat adapter\n Myth: A microwave barrier switch measures continuous level.\n Fact: It gives a point signal only, so use a radar or other transmitter for a full level reading.\n Myth: Microwaves cannot pass through any wall.\n Fact: They pass well through plastic, glass and ceramic windows, and only metal blocks them.\n Myth: Any dust cloud causes false alarms.\n Fact: Normal airborne dust barely attenuates a 24 GHz beam, while solid material does.\n Myth: Low power microwaves are unsafe for workers.\n Fact: These units emit very low power, comparable to short range radar devices.\n Advantages and Limitations of Microwave Barriers\n Advantages\n No contact with abrasive or hot product.\n Works through dust, steam and light build up.\n Can mount outside the vessel behind windows.\n Long paths up to about 100 m with some models.\n Limitations\n Gives a point signal, not continuous level.\n Needs a clear line of sight and good alignment.\n Low density or dry light products attenuate weakly.\n Metal walls need windows or open nozzles.\n Advertisement \n Commissioning a Microwave Barrier Switch\n Confirm both units face each other on one axis.\n Check windows are clean, uncoloured and of approved material.\n Record the empty path signal strength.\n Block the beam with real product and record the covered signal.\n Set the threshold midway between empty and covered values.\n Set a switching delay to ignore falling lumps.\n Test the fail safe output on power loss.\n Confirm the alarm at the PLC or DCS.\n Choose fail safe action so that loss of power or a failed transmitter gives the same signal as material present. This simple rule follows the thinking behind safety integrity levels , even when the loop is not formally SIL rated.\n For background on how different technologies compare in difficult solids, see how to select the right level sensor . The microwave barrier switch earns its place where nothing should touch the product.\n Troubleshooting False Alarms\n A microwave barrier switch that alarms with an empty chute usually suffers from build up on windows, misalignment after maintenance or an object inside the beam. Clean the windows, recheck alignment and compare the signal with the commissioning record.\n A switch that fails to alarm with material present often has its threshold set too low or sees a product with very weak attenuation. Damp material helps, while dry plastic pellets or foam may need a shorter path or a different technology such as a capacitance level switch .\n Nearby radar devices rarely interfere, but avoid aiming two microwave barriers at the same receiver. Compare also with nuclear level measurement , which handles thick steel walls but needs licensing and strict safety rules.\n Soliwave Microwave Barrier Technical Information\n PDF\n Soliwave FQR57 and FDR57 Technical Information\n Endress Hauser document TI01330F on microwave barriers for bulk solids\n Blocked Chute Detector Demonstration\n Microwave Barrier Switch FAQ\n What is a microwave barrier switch?\n It is a non contact point level and presence detector that uses a microwave transmitter and an opposite receiver. Material in the beam reduces the received signal and changes the output relay state.\n It is used for silo levels, blocked chutes and flow or no flow checks on conveyors. The units can mount outside the process behind non metallic windows in most cases.\n What frequency do microwave barriers use?\n Many modern units operate in the 24 GHz ISM band, such as 24.05 to 24.25 GHz for Soliwave models. The wavelength at that frequency is about 12 mm in air.\n This short wavelength keeps antennas and housings compact for field mounting. It also passes easily through dust while still being absorbed well by most bulk solids.\n Can it work through a silo wall?\n It works through plastic, glass and ceramic walls or windows of suitable material and thickness. Endress Hauser lists PTFE, PE, PP, uncoloured alumina ceramic and borosilicate glass as suitable choices.\n Metal walls block microwaves completely, so steel silos need windows or open nozzles. Windows should be flush with the inner wall to avoid material build up.\n What range can it cover?\n Endress Hauser gives up to 100 m for level limit detection and 10 m for bulk flow detection with Soliwave units. Hycontrol quotes 40 m for its DC version and 100 m for its AC version.\n Actual range depends on the product, the windows and any build up present. Short chutes give the largest signal margin and the easiest setup.\n How do I align a microwave barrier switch?\n Mount the transmitter and receiver on one common axis, facing each other directly. Do not rotate one unit relative to the other about that axis, except by 180 degrees.\n Then record the received signal in the empty state and with real product in the beam. Set the switching threshold between these two values for reliable alarms.\n Why does a microwave barrier switch give false alarms?\n Common causes are build up on windows, misalignment after maintenance or a new object in the beam path. Large falling lumps can also interrupt the beam briefly during normal flow.\n Clean the windows, recheck alignment and compare the signal with the commissioning record. A short switching delay filters brief interruptions from falling lumps of material.\n Is it suitable for light plastic pellets?\n Dry, low density products attenuate microwaves only weakly, so the signal margin becomes small. Endress Hauser specifies a minimum solid density of more than 10 g/l for the FDR56.\n Test with the real product in a trial chute before final selection whenever possible. If margin stays poor, consider a shorter path or a capacitance or vibrating level switch.\n Advertisement \n Related Articles\n Level Switch Selection Guide \n Vibrating Fork Level Switch Working \n Paddle Type Level Switch \n Capacitance Level Switch Working \n Conveyor Safety Switches Types \n External References\n Soliwave FQR57 and FDR57 Technical Information, Endress Hauser \n Microwave Barrier Transceiver Soliwave FDR56, Endress Hauser \n Level Sensor, Wikipedia \n What We Learn Today\n A microwave barrier switch sends a 24 GHz beam from a transmitter to an opposite receiver and switches when bulk solids attenuate the signal.\n The units can mount outside the process behind PTFE, polyethylene, ceramic or glass windows, while metal walls always need windows or open nozzles.\n Alignment on one axis, a clear Fresnel zone and a threshold set between empty and covered signals give reliable blocked chute alarms.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

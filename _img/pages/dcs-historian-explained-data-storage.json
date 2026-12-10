@@ -1,0 +1,73 @@
+{
+ "id": 16430,
+ "slug": "dcs-historian-explained-data-storage",
+ "mode": "elementor",
+ "title": "DCS Historian Explained: How Process Data Is Stored and Used",
+ "focus": "DCS historian",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "DCS Historian: How this is Useful in Plants",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "The Path a Value Takes From Field to Historian",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why a Historian Compresses Data Instead of Saving Everything",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Historian Storage Style vs a Normal Database",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Try It: Historian Storage Sizing Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Let Us Take an Example",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How Engineers Actually Use Stored Historian Data",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "A Simple Way to Plan a Historian for a New Plant",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Good Practices for DCS Historian Setup",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Worth Reading if You Want to Go Deeper",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Questions Students and Technicians Often Ask",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 1,
+ "text": "DCS & Automation\n DCS Historian Explained: How Process Data Is Stored and Used\n A DCS historian is the part of the system that remembers everything the plant did. Every temperature, pressure, and flow value the controllers see gets copied here, compressed, and kept for months or years.\n In this guide, we explain where a DCS historian sits in the system, how it turns raw controller data into stored records, and how engineers use that stored data every day.\n How Data Moves Into the Historian \r\n Storage Sizing Calculator \r\n Real Plant Use Cases \r\n A DCS historian is a dedicated node in a distributed control system that collects process values from controllers at set intervals, compresses them, and stores them long-term, so operators and engineers can retrieve trends, reports, and past events whenever needed.\n Quick Answer\n What Is a DCS Historian and How Does It Store Data?\n A DCS historian is a dedicated node that collects process values from controllers at set intervals, compresses them and stores them long term for trends, reports and event analysis. Each sample holds a timestamp, a value and a quality flag, and exception and swinging door compression saves points only when a deadband is exceeded.\n Storage = (Tags \u00d7 Samples per day \u00d7 Bytes \u00f7 Compression) \u00d7 Days \n Example: 500 tags every 5 s, 12 bytes, 10:1, 730 days \u2248 7.57 GB.\n DCS Historian: How this is Useful in Plants\n A DCS controller only keeps its live values in working memory. Once a new scan happens, the old value is usually gone unless something saves it first.\n A DCS historian is that something. It sits on the plant network, asks the controllers and OPC UA servers for fresh values on a schedule, and writes them into a long-term store.\n Without a historian, a plant would have no record of what actually happened last week, last month, or last year. Troubleshooting a quality problem or proving a batch met spec would be almost impossible.\n This is a different job from the controller redundancy we covered in our DCS controller redundancy guide . Redundancy keeps the system running right now. The historian keeps a permanent record of what happened.\n Advertisement \r\n Advertisement \r\n The Path a Value Takes From Field to Historian\n Understanding where the historian sits in the architecture makes the whole idea much clearer.\n Field Instrument\n Sensor measures pressure, flow, or temperature\n \u2193\n DCS Controller\n Reads the value every scan and runs the control logic\n \u2193\n Historian Node\n Collects the tag value on a schedule, compresses, and stores it\n \u2193\n Trends, Reports, Analytics\n Engineers and operators pull the stored data back out\n Each measurement point is called a tag. A historian may store a few hundred tags in a small plant, or hundreds of thousands of tags in a large refinery or power station.\n Every stored sample usually carries three things: a timestamp, a value, and a quality flag showing whether the value was good, uncertain, or bad at that moment.\n Why a Historian Compresses Data Instead of Saving Everything\n If a historian saved every single scan for every tag, storage would fill up in days. So historians use compression methods built specifically for trend data.\n The most common method is called exception and swinging-door compression. It only saves a new point when the value changes more than a small, allowed limit, called a deadband.\n A steady tag, like a tank level that barely moves, ends up storing very few points. A tag that is constantly changing, like a fast flow loop, stores more points automatically, according to this explanation of exception and compression in a PI data archive .\n This is different from simple file compression like a ZIP file. Historian compression is built to preserve the shape of the trend, not just shrink the file size.\n Steady Tag Few points stored, value barely changes \n Active Tag More points stored, value changes often \n Advertisement \r\n Advertisement \r\n Historian Storage Style vs a Normal Database\n Feature\n DCS Historian\n Regular Relational Database\n Built for\n Time-stamped trend data\n Transactional records like orders, invoices\n Compression\n Exception and swinging-door, deadband based\n Generic file or block compression\n Write pattern\n Millions of small, fast, sequential writes\n Mixed reads and writes, often smaller volume\n Typical query\n Trend over a time range for one or many tags\n Lookup by ID, join across tables\n Retention\n Months to many years\n Varies, often shorter for transactional data\n Try It: Historian Storage Sizing Calculator\n This calculator gives a simple estimate of how much disk space a historian needs, based on tag count, scan interval, and compression.\n \ud83d\udcbe\n Historian Storage Sizing Calculator\n Estimate storage needed for a set retention period\n Storage = ( Tags \u00d7 Samples/Day \u00d7 Bytes/Sample \u00f7 Compression ) \u00d7 Days \n Number of Tags \r\n Scan Interval (seconds) \r\n Bytes per Stored Sample \r\n Compression Ratio (X:1) \r\n Retention Period (days) \r\n Calculate Storage Needed \r\n -\n -\n Let Us Take an Example\n Take a plant with 500 tags, scanned every 5 seconds, storing 12 bytes per sample, with 10:1 compression, kept for 2 years (730 days).\nTags = 500\nScan Interval = 5 seconds\nBytes per Sample = 12\nCompression Ratio = 10:1\nRetention = 730 days\nStep 1: Samples per Tag per Day = 86400 \u00f7 5 = 17,280\nStep 2: Raw Bytes per Day = 500 \u00d7 17,280 \u00d7 12 = 103,680,000 bytes/day\nStep 3: Compressed Bytes per Day = 103,680,000 \u00f7 10 = 10,368,000 bytes/day\nStep 4: Total Storage = 10,368,000 \u00d7 730 = 7.57 GB \r\n A modest 500-tag historian needs only about 7.57 GB for two full years of data, once compression is applied. Without compression, that same two years would need roughly 75.7 GB.\n Advertisement \r\n Advertisement \r\n How Engineers Actually Use Stored Historian Data\n 1\n Troubleshooting\n Pull up the trend from the exact moment a fault happened, instead of guessing from memory.\n 2\n Batch and Quality Records\n Prove a batch stayed within its approved temperature or pressure limits, matching the reporting expectations set out in ISA-88 batch control .\n 3\n Energy and Efficiency Reports\n Compare fuel or power use across shifts, days, or production campaigns.\n 4\n Predictive Maintenance\n Spot a slow drift in vibration or temperature months before it becomes a failure, the same principle behind our predictive vs preventive maintenance guide .\n A Simple Way to Plan a Historian for a New Plant\n 1\n List the tags that actually need history\n Not every tag needs long-term storage. Focus on process, quality, and safety-relevant points first.\n 2\n Set a realistic scan interval per tag\n Fast loops may need a 1-second scan, while a slow tank level can be scanned far less often.\n 3\n Choose sensible deadband settings\n A deadband too tight stores too much data, and one too wide can hide real process changes.\n 4\n Estimate storage before buying hardware\n Use a sizing calculation like the one above, then add margin for tag growth over the plant's life.\n 5\n Plan backup and redundancy for the historian itself\n Losing years of stored data to one failed disk defeats the entire purpose of keeping it.\n 6\n Test data retrieval, not just data collection\n Confirm engineers can actually pull a fast, accurate trend before the system goes live.\n Good Practices for DCS Historian Setup\n \u2713 Do\n Review and tune deadband settings after the plant has run for a while\n Keep the historian on redundant hardware or with a backup strategy\n Document which tags are historized and at what interval\n Archive older data to cheaper storage instead of deleting it outright\n \u2717 Don't\n Historize every single available tag without reviewing the need\n Set every scan interval to the fastest possible value by default\n Leave the historian as a single point of failure with no backup\n Assume storage will always be enough without checking growth over time\n Worth Reading if You Want to Go Deeper\n DOC\n Understanding Exception and Compression in PI Data Archive\n pisharp.com\n \u2192\n DOC\n Rethinking Data Compression for Process Historians\n dataparc.com\n \u2192\n Advertisement \r\n Advertisement \r\n Questions Students and Technicians Often Ask\n What is a DCS historian?\n It is a dedicated node in a distributed control system that collects process values from controllers on a schedule, compresses them, and stores them for long-term use in trends, reports, and analysis.\n How is a historian different from the process historian article on this site?\n Our general process historian guide covers the concept broadly across any plant system. This article focuses specifically on how a historian fits into DCS architecture, including tag storage, compression math, and storage sizing.\n Why does a historian compress data instead of storing every value?\n Storing every raw scan would fill up storage within days on a large plant. Exception and swinging-door compression keeps the shape of the trend while storing far fewer points.\n How much storage does a historian actually need?\n It depends on tag count, scan interval, and compression, but a 500-tag system scanned every 5 seconds with 10:1 compression needs roughly 7.5 GB for two years of data.\n What is a deadband in historian compression?\n It is the small allowed change in value before a new point gets saved. A tight deadband stores more data, and a wide deadband stores less but may hide small process changes.\n Can a DCS historian fail or lose data?\n Yes, if it runs on a single point of failure. Most plants protect the historian with redundant hardware or a backup and archiving strategy.\n You May Also Like\n DCS & Automation\n What Is a Process Historian? Data Collection, Compression, and Applications\n \u2192\n Related Articles\n What Is a Process Historian? Data Collection, Compression, and Applications \n DCS Controller Redundancy: 5 Types Every Engineer Should Know \n DCS Network Redundancy: Ring, Star and Dual Network Architectures \n Distributed Control System (DCS) Overview \n DCS Components: ES, OS and AS Explained \n External References\n PiSharp: Understanding Exception and Compression in PI Data Archive \n DataPARC: Rethinking Data Compression for Process Historians \n What We Learn Today\n A DCS historian is a dedicated node that collects, compresses, and stores process data from controllers for the long term.\n Exception and swinging-door compression save storage by only recording a new point when a value changes beyond a set deadband.\n A worked example showed a 500-tag historian, scanned every 5 seconds with 10:1 compression, needing about 7.57 GB for two years of data.\n Stored historian data supports troubleshooting, quality records, energy reporting, and predictive maintenance across the plant.\n Advertisement \n \"A plant without a historian only knows what is happening right now. A plant with one knows what happened, and why.\"\n WhatsApp Channel \r\n Telegram \r\n Buy Me a Coffee"
+}

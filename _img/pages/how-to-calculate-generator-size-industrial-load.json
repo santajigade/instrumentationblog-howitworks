@@ -1,0 +1,78 @@
+{
+ "id": 16170,
+ "slug": "how-to-calculate-generator-size-industrial-load",
+ "mode": "elementor",
+ "title": "How to Calculate Generator Size for an Industrial Load: 5 Proven Steps to Prevent a Stalled Engine",
+ "focus": "calculate generator size",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "The 5 Steps to Calculate Generator Size",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Running Load vs Starting Load",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why Undersized Generators Stall",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Sizing Formulas and a Worked Example",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Starting Multiplier by Motor Starting Method",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Site Derating: Altitude and Temperature",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Correct Generator Sizing Matters Most",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Do's and Don'ts of Generator Sizing",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Live Generator Sizing Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Load Dump: The Opposite Failure Mode",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Reference Materials on Generator Sizing",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "FAQs on How to Calculate Generator Size for an Industrial Load",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Electrical\n How to Calculate Generator Size for an Industrial Load: 5 Proven Steps to Prevent a Stalled Engine\n A generator sized for the running load alone can pass every check on paper and still fail the moment the biggest motor on site tries to start.\n Starting current, not steady-state demand, is what actually stalls an undersized genset.\n Running kW vs Starting kVA \r\n Live Genset Sizing Calculator \r\n Voltage Dip Limits \r\n How to calculate generator size for an industrial load means sizing for the larger of two numbers: total running demand at the site's power factor, or the starting kVA needed to launch the largest motor without excessive voltage dip.\n Most generator failures in industrial settings aren't from running overload. They happen the instant a large motor starts, when current can spike to 5 to 7 times its running value. If you want to skip the manual math, use this generator size calculator .\n If the alternator can't supply that surge, voltage collapses, the excitation system loses control, and the engine stalls under the sudden mechanical load.\n Image credit: Cummins Inc. \r\n Advertisement \r\n Advertisement \r\n Quick Answer\n How to Calculate Generator Size for an Industrial Load?\n How to calculate generator size for an industrial load: size for the larger of the running kVA and the starting kVA of the largest motor.\n kVA = Diversified kW \u00f7 PF , Starting kVA = Motor kW \u00d7 SCR \u00d7 1.2 \n Example: 350 kW MCC at 0.6 diversity gives 210 kW, or 262.5 kVA at 0.8 PF. A 100 kW motor with SCR 6 needs 720 kVA to start, so starting governs and about 875 kVA is selected with margin.\n The 5 Steps to Calculate Generator Size\n Work through these steps in order, since each one can change which number ultimately governs the final size.\n 1\n List Every Load, Running and Starting\n Sum nameplate kW for all loads that could run simultaneously, and separately note each motor's starting characteristics.\n 2\n Apply a Diversity Factor\n Not everything runs at once. Use roughly 0.6 to 0.85 for mixed industrial loads depending on how continuous the process is.\n 3\n Calculate Starting kVA for the Largest Motor\n Identify the biggest single starting event and calculate its kVA demand at the actual starting power factor.\n 4\n Take the Larger of the Two Results\n Compare running kVA against starting kVA. The generator must satisfy whichever number is bigger.\n 5\n Apply Site Derating and Spare Capacity\n Account for altitude, ambient temperature, and future load growth before finalizing the selection.\n Running Load vs Starting Load\n These represent two completely different demands on the same machine.\n \u26a1\n Running Load\n Steady-state demand once everything is up and running. Usually the smaller number, but it's continuous.\n Sustained, thermal limit\n \ud83d\udd25\n Starting Load\n A brief but severe transient, often 5 to 7 times running current at a very low power factor during motor start.\n Transient, alternator limit\n Advertisement \r\n Advertisement \r\n Why Undersized Generators Stall\n The failure sequence is mechanical, not just electrical, and it happens fast.\n Motor starts: current surges, generator terminal voltage sags\n Excitation system tries to recover voltage, drawing more field current\n If the alternator can't keep up, voltage collapses and the engine stalls under load\n Voltage dip during motor starting should generally stay below 15 to 20 percent. Push past that and other running equipment, drives, contactors, control relays, can trip or reset well before the engine itself gives up.\n Why voltage dip is a system-wide concern, not just a generator spec\n Sizing Formulas and a Worked Example\n Both running and starting requirements reduce to a kVA figure that the generator must be able to supply.\n Running kVA and Motor Starting kVA\n Running kVA = Diversified kW / PF \u00a0|\u00a0 Starting kVA = Motor kW x SCR x 1.2\n Where SCR = starting current ratio (typically 5 to 7 for DOL start)\n PF = power factor (use about 0.8 for mixed industrial loads)\n Example: 350 kW MCC, 0.6 diversity, largest motor 100 kW, SCR = 6\n Running load = 350 x 0.6 = 210 kW -> 210 / 0.8 = 262.5 kVA\n Starting kVA = 100 x 6 x 1.2 = 720 kVA\n Governing requirement: 720 kVA (starting) -> select 875 kVA with margin\r\n Starting Multiplier by Motor Starting Method\n How a motor starts changes the generator sizing dramatically.\n Starting Method\n Typical Multiplier\n Starting Power Factor\n Direct-On-Line (DOL)\n Approximately 2x motor kW minimum, often more\n 0.15 to 0.30 lagging\n Soft Starter\n Approximately 1.2 to 1.3x motor kW\n Improved over DOL\n Variable Frequency Drive (VFD)\n Approximately 1.1 to 1.15x motor kW\n Best of the three methods\n Site Derating: Altitude and Temperature\n Unlike a transformer, a generator's engine derates because thinner air reduces combustion oxygen, not because of cooling or insulation.\n Condition\n Typical Derating\n Naturally aspirated diesel, per 1000 ft above sea level\n Approximately 3 to 4% output loss\n Turbocharged diesel, per 1000 ft above sea level\n Approximately 1 to 2% output loss\n High ambient temperature\n Manufacturer-specific curve, consult datasheet\n Where Correct Generator Sizing Matters Most\n \ud83c\udfed\n Motor Control Centers\n Multiple motors with a dominant largest-motor starting event.\n \ud83c\udfe5\n Hospitals\n NEC Article 700 emergency systems with life safety loads.\n \ud83d\udda5\n Data Centers\n Low power factor, harmonic-rich UPS and cooling loads.\n \u26f5\n Oil and Gas Sites\n Remote, often high altitude installations needing derating.\n \ud83d\udca7\n Water and Wastewater\n Large pump motors with harsh DOL starting duty cycles.\n \u2699\n Manufacturing Plants\n Compressors and conveyor motors starting on a staggered schedule.\n Do's and Don'ts of Generator Sizing\n \u2713 Do\n Size for the larger of running kVA and starting kVA, never running alone\n Use the actual starting method's multiplier, not a generic rule of thumb\n Apply altitude and temperature derating for the actual installation site\n Sequence large motor starts where possible to reduce peak starting demand\n \u2717 Don't\n Assume a generator's kW rating alone covers a low power factor load\n Ignore voltage dip limits when multiple large motors start together\n Ship a generic sizing result without verifying against manufacturer software\n Forget that DOL starting can demand 2 to 3 times the motor's running kW\n Advertisement \r\n Advertisement \r\n Live Generator Sizing Calculator\n Enter running load, power factor, diversity, and the largest motor's starting details to estimate the required generator kVA.\n \ud83e\uddee Industrial Generator Sizing Calculator\n Total Connected Load (kW) \r\n Diversity Factor (0-1) \r\n Power Factor \r\n Largest Motor kW \r\n Starting Current Ratio (SCR) \r\n Calculate Generator Size \r\n -\n Running kVA\n -\n Starting kVA\n -\n Governing kVA\n Load Dump: The Opposite Failure Mode\n Undersizing isn't the only risk. Sudden loss of a large load, a main breaker tripping open, creates the reverse problem entirely.\n In island mode, if 100 percent of the load disappears instantly, the engine can overspeed since there's no longer any mechanical resistance from the alternator.\n Manufacturers specify load dump capability, typically the ability to shed 100 percent of load for 10 to 15 seconds without tripping. This needs the same careful review as motor starting during the design phase, not an afterthought.\n Advertisement \r\n Advertisement \r\n Reference Materials on Generator Sizing\n PDF\n Basic Sizing for Mobile Generators\n Generac white paper: kVA, power factor, and motor starting fundamentals\n \u2192\n PDF\n A Brief Guide to Interpreting a SpecSizer GenSet Sizing\n Caterpillar dealer technical guide: running kW, starting kVA, and alternator sizing\n \u2192\n FAQs on How to Calculate Generator Size for an Industrial Load\n What's the basic rule for sizing a generator with motors?\n Size the generator for the larger of two numbers: the total running kVA at the site's power factor, or the starting kVA needed for the largest motor, since a direct-on-line start can demand 2 to 3 times the motor's running kW.\n Why are generators rated in kVA rather than kW?\n Generator sets are typically rated in kVA at a 0.8 lagging power factor, since real kW output depends on the connected load's power factor, and using kVA ensures the alternator's thermal and current capacity is adequate regardless of load characteristics.\n How much voltage dip is acceptable during motor starting?\n A common guideline keeps transient voltage dip below 15 to 20 percent during the largest motor start, since exceeding that can trip variable frequency drives, reset controls, or cause visible lighting flicker on other circuits.\n Does a soft starter or VFD reduce the required generator size?\n Yes significantly, since soft starters typically need only about 1.2 to 1.3 times the motor's kW to start it, and VFDs need about 1.1 to 1.15 times, compared to 2 times or more for direct-on-line starting.\n Why does altitude derate a generator differently than a transformer?\n A generator's diesel engine loses output at altitude because thinner air provides less oxygen for combustion, roughly 3 to 4 percent per 1000 feet for naturally aspirated engines, while a transformer derates due to reduced cooling and dielectric strength instead.\n Should I trust a simplified sizing calculation for a final generator purchase?\n Use it only as a preliminary screening figure, then verify with the manufacturer's own sizing software, such as Cummins PowerSuite or Caterpillar SpecSizer, which accounts for site-specific derating, transient response, and actual product ratings.\n You May Also Like\n Electrical\n How to Calculate Transformer kVA Rating: 5 Essential Steps to Avoid an Overloaded System\n \u2192\n Related articles on this site\n How to Calculate Transformer kVA Rating: 5 Essential Steps to Avoid an Overloaded System \n Busbar Sizing Calculation Guide: 5 Reliable Steps to Avoid Costly Overheating \n Control Valve Seat Leakage Classes (ANSI/FCI 70-2) Explained: 6 Critical Grades That Prevent Dangerous Failures \n Safety Instrumented Function (SIF) Design Explained: 4 Essential Voting Architectures That Prevent Dangerous Gaps \n What is Impedance? 3 Critical Facts Every Engineer Must Know \n External References\n Generator Sizing Guides, Generator Source \n How to Calculate What Size Generator You Need, General Power \n Sizing an Industrial Generator: The Ultimate Guide, Kinsley Group \n Basic Sizing for Mobile Generators, Generac \n A Brief Guide to Interpreting a SpecSizer GenSet Sizing, Caterpillar \n What we learn today\n How to calculate generator size for an industrial load means comparing running kVA against motor starting kVA and sizing for whichever is larger.\n Direct-on-line motor starting can demand 2 to 3 times the motor's running kW, while soft starters and VFDs need far less.\n Undersized generators stall because voltage collapse during motor starting overwhelms the excitation system, not from steady overload.\n Voltage dip during the largest motor start should generally stay below 15 to 20 percent to protect other running equipment.\n Generators derate with altitude because thinner air reduces combustion oxygen, roughly 3 to 4 percent per 1000 feet for naturally aspirated diesel engines.\n \"I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\"\n WhatsApp \r\n Telegram \r\n Buy Me a Coffee"
+}

@@ -1,0 +1,50 @@
+{
+ "id": 17817,
+ "slug": "namur-output-sensor",
+ "mode": "elementor",
+ "title": "NAMUR Output Sensor: 2 Vital Reasons Plants Rely on It",
+ "focus": "NAMUR Output Sensor",
+ "queries": [
+  "namur output"
+ ],
+ "h2s": [
+  {
+   "text": "How a NAMUR Output Sensor Actually Works",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "NAMUR Output Sensor Electrical Specifications",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "4 Sensor Technologies That Use NAMUR Output",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why NAMUR Output Is Intrinsically Safe",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "2 Reasons Plants Rely on NAMUR Sensors",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Watch: What Is a NAMUR Sensor",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "NAMUR Sensor Questions Engineers Ask",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 1,
+ "text": "Instrumentation\n NAMUR Output Sensor: 2 Vital Reasons Plants Rely on It\n A proximity sensor in a hazardous area cannot be allowed to generate a spark, full stop, no exceptions.\n That single requirement is why the NAMUR sensor exists, and why it looks nothing like a normal switch on the inside.\n NAMUR Output Sensor \r\n Intrinsically Safe \r\n EN 60947 5 6 \r\n Proximity Sensor \r\n A NAMUR Output Sensor replaces a simple switch contact with two distinct, current limited signal levels, which is exactly what makes it safe to use in an explosive atmosphere.\n Hello everyone, today we are going to learn what a NAMUR sensor actually is, how its two current levels work, and the two main reasons plants specify it over an ordinary proximity switch.\n We will cover the electrical specifications, which sensor technologies offer NAMUR output, why the design is intrinsically safe, and where it gets used for hazardous locations and personal safety both.\r\n Not to Be Confused With\n A NAMUR Output Sensor is a different thing from the NAMUR NE43 standard . NE43 defines fault current levels for a 4 to 20 mA analog transmitter loop, while this sensor is a two wire digital proximity switch built to EN 60947 5 6. Both come from the same NAMUR organization but solve completely different problems.\n Advertisement \n Quick Answer\n What Is a NAMUR Output Sensor?\n A NAMUR output sensor is a two wire proximity sensor built to EN 60947 5 6 that never opens its circuit. Instead it shifts its current between two current limited levels, so it cannot produce a spark and suits intrinsically safe hazardous area loops.\n Parameter\n Typical value\n Supply\n 8.2 V DC across 1 k\u03a9\n Detected state\n Less than 1 mA\n Undetected state\n Greater than 2.2 mA\n A PLC, DCS or IS barrier interface reads these levels and also flags open or shorted cables.\n How a NAMUR Output Sensor Actually Works\n A conventional proximity switch simply opens or closes a contact, breaking or completing a circuit outright when a target is detected.\n A NAMUR sensor never breaks the circuit at all. Instead, an internal switching circuit changes an internal resistor network, shifting the current flowing through the sensor between two distinct, always present levels.\n Because current never stops flowing and never spikes into a spark producing range, the sensor requires a separate logic interface to read those two levels.\n That interface can be a controller, a PLC, a DCS, or an intrinsically safe barrier, and it turns the two current levels into a usable on or off signal.\n NAMUR Output Sensor Electrical Specifications\n Parameter\n Typical Value\n Nominal Operating Voltage\n 8.2 VDC across a 1 kOhm load resistance\n Detected State, Normally Closed\n Less than 1 mA\n Undetected State, Normally Closed\n Greater than 2.2 mA\n Operating Voltage Range\n 7 to 12 VDC, or 5 to 25 VDC on some models\n These two current bands, always separated by a clear gap, are what let a NAMUR interface confidently tell a real detected target apart from an undetected one, and also flag a genuinely open or shorted cable as a separate fault condition.\n Advertisement \n 4 Sensor Technologies That Use NAMUR Output\n NAMUR output is not tied to one sensing technology. It is an electrical interface standard that several different sensor types can be built around.\n 1\n Inductive\n Detects metallic targets, the most common NAMUR sensor type on valve position and metal part detection.\n 2\n Capacitive\n Detects a wider range of materials by sensing a change in capacitance, useful for level and non metallic targets.\n 3\n Magnetic\n Detects a magnetic field directly, often used on cylinder position sensing where a magnet is built into the piston.\n 4\n Photoelectric\n Detects a light beam interruption, plus encoders that use the same NAMUR current interface for position feedback.\n Tip\n When replacing an existing NAMUR sensor, match both its detection technology and its normally open or normally closed behavior, not just its NAMUR electrical interface. Two NAMUR sensors of the same type can still fail differently on a wiring fault if their normal state does not match.\n Advertisement \n Why NAMUR Output Is Intrinsically Safe\n The whole point of restricting current to two low, tightly controlled levels is preventing a spark that could ignite a flammable gas, dust, or fiber atmosphere.\n An intrinsically safe barrier sits between the sensor and its logic interface, limiting how much energy can ever reach the sensor side of the circuit even under a fault condition, such as a short at the sensor itself.\n Because the sensor never needs to switch a real load directly, it also needs no special cable and no expensive explosion proof conduit, which is where a large part of its cost advantage over other hazardous area techniques comes from.\n 2 Reasons Plants Rely on NAMUR Sensors\n Hazardous Locations\n Approved for Class I, II, III and Division 1, 2 or Zone 0, 1, 2 areas with a suitable barrier.\n Personal Safety\n Fail safe rated versions reach SIL3, defaulting to a safe state on internal failure.\n Approvals Available\n ATEX, FM, UL, IEC, CENELEC, TUV, PTB, and CSA depending on the model.\n Governing Standard\n EN 60947 5 6 and IEC 60947 5 6 define the NAMUR interface itself.\n These two reasons, hazardous area approval and fail safe personal protection, are usually what justify the extra cost of a NAMUR system over a plain switching sensor, not one alone.\n Watch: What Is a NAMUR Sensor\n NAMUR Sensor Questions Engineers Ask\n Is a NAMUR output sensor the same as the NAMUR NE43 standard?\n No, NE43 defines analog transmitter fault signals, while a NAMUR sensor is a separate two wire digital proximity switch standard.\n Why does a NAMUR sensor never fully break its circuit?\n Keeping current always flowing at a controlled level prevents the spark risk that a fully open circuit could otherwise create.\n What voltage does a NAMUR sensor operate at?\n The standardized nominal level is 8.2 VDC, though the wider operating range can run from about 5 to 25 VDC.\n Does a NAMUR sensor need special cable or conduit?\n No, since it never switches a real load directly, standard cable and conduit work fine with the right barrier.\n Which sensor types offer NAMUR output?\n Inductive, capacitive, magnetic, and photoelectric sensors, along with encoders, are all available with a NAMUR interface.\n You May Also Like\n NAMUR NE43 Standard Explained\n A different NAMUR standard entirely, covering fault current levels on a 4 to 20 mA analog transmitter loop rather than a proximity switch.\n Read Full Article \u2192 \r\n Related Articles on This Site\n How a Hall Effect Sensor Works \n Vibration Sensor Working \n IR Sensor Working Principle Explained \n Valve Actuator Types and Applications \n Sensor Selection Criteria \n External References\n What Is a NAMUR Sensor \n EN 60947 5 6, 2000 NAMUR DC Interface for Proximity Sensors \n Advertisement \n What We Learn Today\n A NAMUR sensor uses two controlled current levels instead of breaking a circuit, which is what makes it spark safe.\n Its 8.2 VDC interface is standardized under EN 60947 5 6, separate from the NE43 analog fault signal standard.\n Plants rely on it for two reasons together, hazardous area approval and fail safe personal protection.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

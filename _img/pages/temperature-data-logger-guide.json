@@ -1,0 +1,103 @@
+{
+ "id": 20113,
+ "slug": "temperature-data-logger-guide",
+ "mode": "elementor",
+ "title": "Temperature Data Logger: 7 Smart Steps for Perfect Records",
+ "focus": "temperature data logger",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is a Temperature Data Logger?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Inside the Logger: Signal Path From Sensor to Report",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Sensor Options in a Temperature Data Logger",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Types of Loggers by Data Retrieval",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Sampling Interval and Memory Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Logger Memory Duration Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: A 7 Day Warehouse Study",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "What WHO Guidance Says About Mapping",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "7 Steps to Run a Temperature Data Logger Mapping Study",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Loggers Earn Their Keep",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Calibration and Accuracy Checks",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Choosing the Right Logger for Your Site",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Troubleshooting Common Logging Problems",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "WHO Temperature Mapping Technical Supplement",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Setting Up a Logger on Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Temperature Data Logger FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 3,
+ "text": "Temperature\n Temperature Data Logger: 7 Smart Steps for Perfect Records\n A cold room, a vaccine fridge or a reefer truck can drift out of range at 3 in the morning when nobody is watching. A small battery powered recorder keeps a time stamped record of every reading, so you can prove the product stayed safe.\n Sensor Choice \r\n Sampling Interval \r\n Memory Planning \r\n WHO Mapping \r\n Calibration \r\n Pharma stores, food plants and vaccine cold chains all need proof that temperature stayed inside limits around the clock. A temperature data logger gives that proof with time stamped readings, as long as you choose, place and calibrate it correctly.\n Hello everyone, today we are going to learn what a temperature data logger is, how it samples and stores readings, how to plan its memory and how to use it for WHO style mapping studies.\r\n Quick Answer\n What Is a Temperature Data Logger?\n A temperature data logger is a small, battery powered instrument that measures temperature at a fixed interval and stores each reading with a date and time stamp in its own memory, without needing a control system.\n Inside are a sensor (thermistor, RTD or thermocouple), a microcontroller, a real time clock, memory and a battery.\n Duration in days = memory readings \u00f7 (channels \u00d7 1440 \u00f7 interval in minutes) . Example: 32000 readings at 5 min on one channel last 32000 \u00f7 288 = 111.1 days.\n What Is a Temperature Data Logger?\n A temperature data logger is a small, self powered instrument that measures temperature at a fixed interval and saves each reading with a date and time stamp in its own memory. Unlike a panel indicator or a temperature transmitter , it does not need a control system to record anything.\n Inside are a sensor, a microcontroller, a real time clock, non volatile memory and a battery. After a trip or a study, you download the record to a PC or the cloud and print a report that shows minimum, maximum, average and every excursion.\n Image credit: Dickson . Product image courtesy of Dickson, shown here for educational reference. \r\n Dickson describes these digital loggers as the modern replacement for paper chart recorders. Many models also log humidity through a built in capacitive RH sensor , which is useful in warehouses and stability chambers.\n Advertisement \n Inside the Logger: Signal Path From Sensor to Report\n Sensor Thermistor, RTD or thermocouple\n Front End and ADC Converts the signal to a number\n Clock and CPU Wake, sample, time stamp\n Memory Stores readings safely\n Interface USB, Bluetooth, Wi Fi or cellular\n Software Report, alarms, audit trail\n Most of the time the electronics sleep to save the battery. At each interval the clock wakes the processor, which powers the sensor, takes a reading, compares it with alarm limits, writes it to memory and goes back to sleep.\n That short wake period is why the logger reacts slowly to fast changes. The response time of the sensor and its housing often matter more than the sampling interval itself.\n Do You Know?\n The CDC advises buffered probes for vaccine refrigerators, with the sensor sitting in glycol, glass beads or similar material. Dickson notes that this makes the reading follow the vaccine temperature instead of every short air swing when the door opens.\n Sensor Options in a Temperature Data Logger\n Thermistor\n An NTC bead with large resistance change per degree, giving good resolution near room and fridge temperatures.\n Best for: cold chain, rooms, fridges\n Low Cost \n RTD Probe\n A Pt100 or Pt1000 element with stable, nearly linear output and a wide range.\n Best for: pharma mapping, ovens, freezers\n Stable \n Thermocouple\n Two dissimilar wires that cover very low to very high temperatures with fast response.\n Best for: autoclaves, furnaces, heat treatment\n Wide Range \n Temperature Plus RH\n Combined temperature and humidity element in one housing.\n Best for: warehouses, stability rooms\n Two Channels \n Dickson lists thermistors, thermocouples and resistance thermometers as the three common sensing choices. Their trade offs in range, accuracy and drift are compared in thermistor vs thermocouple and how an RTD works .\n Internal sensors keep the unit compact, but the electronics and battery then sit in the cold. For freezers below about minus 30 \u00b0C or for ovens, use an external probe so only the temperature sensor goes into the harsh zone while the body stays outside.\n Types of Loggers by Data Retrieval\n Type\n How Data Comes Out\n Strength\n Watch Out For\n USB stand alone\n Plug into a PC after the trip\n Cheap, simple, no network\n Data unseen until download\n Single use PDF logger\n Creates a PDF report when plugged in\n No software needed for receivers\n Cannot be reused or recalibrated\n Bluetooth or NFC\n Phone app reads it nearby\n Quick checks in transit\n Short range only\n Wi Fi or Ethernet\n Live upload to cloud or server\n Real time alarms by SMS or email\n Needs network and IT approval\n LoRaWAN or cellular\n Long range radio to a gateway\n Large sites, trucks, remote stores\n Gateway and data plan cost\n Dickson calls continuous cloud upload with local backup the current state of the art, because nothing is lost if the network drops. Long range options are explained in the LoRaWAN industrial IoT guide , and many cloud platforms receive data through MQTT .\n Quick Tip\n Before a long trip, start the logger with a delayed start or a button press and confirm the blinking status LED. A logger that was never started is the most common reason for a blank cold chain record.\n Sampling Interval and Memory Formula\n Every temperature data logger has a fixed memory measured in readings, not in days. How long it lasts depends on the logging interval and on how many channels share that memory.\n Readings per channel per day = 1440 \u00f7 interval in minutes \n Memory duration in days = memory readings \u00f7 (channels \u00d7 readings per day) \nExample:\nMemory = 32000 readings, interval = 5 min, channels = 1\nReadings per day = 1440 \u00f7 5 = 288\n Duration = 32000 \u00f7 (1 \u00d7 288) = 111.1 days \r\n Shorter intervals catch brief excursions such as a door left open, but they fill memory and drain the battery sooner. Pick the longest interval that still shows the events you care about.\n Logger Memory Duration Calculator\n How Long Will the Logger Memory Last?\n Memory capacity, readings \n Logging interval, minutes \n Number of channels logged \n Calculate \r\n Result\n Memory lasts 111.1 days, 288 readings per channel per day\n Second Worked Example: A 7 Day Warehouse Study\n Suppose a temperature and humidity logger stores 16000 readings in total and you plan a 1 minute interval on both channels. It fills in 16000 \u00f7 (2 \u00d7 1440) = 5.6 days, which is too short for a seven day warehouse study.\n Switch to a 5 minute interval and the same memory lasts 16000 \u00f7 (2 \u00d7 288) = 27.8 days. That covers the full study with room for a delayed start, a repeat run and the time taken to collect the units.\n Advertisement \n What WHO Guidance Says About Mapping\n The WHO technical supplement on temperature mapping of storage areas, published in May 2015, sets clear expectations for the loggers used in a study. Each unit should be programmable with intervals from 1 minute up to a maximum of 15 minutes.\n \u00b10.5 \u00b0C Max error at each calibration point \n 3 points Low, middle and high calibration \n 1 to 15 min Programmable sampling interval \n 7 days Minimum warehouse mapping run \n The same document asks for a traceable 3 point calibration certificate with an error of no more than \u00b10.5 \u00b0C at each point, and recalibration every year. It also says memory must be enough for the full study at the chosen interval, which is exactly what the calculator above checks.\n For placement, WHO suggests a horizontal grid every 5 to 10 metres, with loggers at floor level, about 1.2 m and about 3.0 m where the ceiling is 3.6 m or lower. Warehouses should be mapped for at least seven consecutive days, while freezer and cold rooms typically need 24 to 72 hours.\n 7 Steps to Run a Temperature Data Logger Mapping Study\n 1\n Write the Protocol\n Define area, limits, duration, interval and acceptance criteria.\n 2\n Check Calibration\n Confirm valid certificates covering the full range.\n 3\n Draw the Grid\n Mark logger positions on a layout at each height.\n 4\n Program and Synchronise\n Same interval and start time on every unit.\n 5\n Place and Label\n Fix loggers away from walls, lights and direct air jets.\n 6\n Run the Study\n Include working days, weekends and door openings.\n 7\n Analyse and Report\n Find hot and cold spots and decide monitoring points.\n Synchronising every unit to the same clock is vital, because the report compares readings taken at the same moment across the grid. A one hour clock error can make a door opening appear in the wrong place.\n Quick Tip\n Tie logger positions to rack numbers and photograph each one in place. Auditors often ask exactly where the warmest logger sat, and a photo answers that in seconds.\n Where Loggers Earn Their Keep\n Vaccine Cold Chain\n Ice lined refrigerators and freezers held at plus 2 to plus 8 \u00b0C.\n Pharma Warehouses\n Mapping and routine monitoring for GDP compliance.\n Food Processing\n Pasteurising, cooking and chilling records for HACCP.\n Reefer Transport\n Trip records that settle disputes about mishandling.\n Sterilisation\n Proof that autoclaves reached the required hold temperature.\n Laboratories\n Incubators, stability chambers and sample stores.\n India runs one of the largest vaccine cold chains in the world, and its eVIN network uses connected temperature loggers on cold chain equipment to flag excursions. Food companies use the same records to show that a cooling step met its time and temperature limit.\n Omega notes that probe loggers keep the recorder outside while the sensor sits in canning retorts or pasteurisers. For permanent process points, a DCS historian takes over the recording job.\n Calibration and Accuracy Checks\n A temperature data logger is only as good as its last calibration. Compare it against a reference thermometer in a stable bath or a dry block calibrator at three points that cover the range in use.\n Record as found and as left values, the reference used and the measurement uncertainty of the test. Laboratories accredited to ISO 17025 issue certificates that pharma auditors accept without argument.\n Calibration certificate valid and covering the full range.\n Clock set to local time and synchronised across units.\n Interval and start mode match the protocol.\n Alarm limits entered correctly, for example plus 2 and plus 8 \u00b0C.\n Battery level checked or replaced before a long study.\n Memory set to stop when full, not to overwrite.\n Probe cable routed through door seals without crushing.\n Do You Know?\n Many single use loggers have sealed batteries and cannot be recalibrated at all. WHO allows such units only within their certified life, after which they must be replaced.\n Advertisement \n Choosing the Right Logger for Your Site\n Before buying a temperature data logger, start from the range and accuracy you need, then choose the sensor and data retrieval method. A deep freezer at minus 70 \u00b0C needs an external probe, while a pharmacy fridge suits a compact unit with a buffered probe and live alerts sent through alarm management rules.\n Check that software keeps an audit trail, user logins and electronic signatures if the data supports GMP decisions. Dickson links this to the ALCOA principles of attributable, legible, contemporaneous, original and accurate records, and battery life planning follows the same logic as battery backup time calculation .\n Myth: A shorter interval always gives a better study.\n Fact: It fills memory and drains batteries, and WHO accepts intervals up to 15 minutes for mapping.\n Myth: Air temperature equals product temperature.\n Fact: Product lags behind air, which is why buffered probes are used for vaccines.\n Myth: A new temperature data logger needs no calibration check.\n Fact: Every unit needs a valid certificate before it is used for a regulated study.\n Myth: One logger per room is enough.\n Fact: Mapping needs a grid at several heights to find hot and cold spots.\n Troubleshooting Common Logging Problems\n Flat lines or missing data on a temperature data logger usually mean the logger never started, the battery died or memory filled up early. Gaps in a cloud record often trace back to Wi Fi dead zones inside metal cold rooms, so test signal strength before installation.\n Sudden spikes at the same time on many units point to a real event, such as defrost or a door left open. A spike on one unit only suggests a sensor fault, poor placement near a light or a damaged probe cable, which are typical temperature measurement errors .\n Advantages of a Temperature Data Logger\n Records around the clock without an operator.\n Small, battery powered and easy to place anywhere.\n Time stamped data supports audits and claims.\n Wireless models raise alarms in real time.\n Limitations to Keep in Mind\n USB units show data only after download.\n Battery and memory set a hard limit on duration.\n Internal sensors cannot go into extreme temperatures.\n Needs regular calibration and clock checks.\n WHO Temperature Mapping Technical Supplement\n PDF\n Temperature Mapping of Storage Areas, WHO TRS 961 Annex 9 Supplement 8\n World Health Organization technical supplement, May 2015\n Setting Up a Logger on Video\n Temperature Data Logger FAQ\n What does a temperature data logger do?\n It measures temperature at a fixed interval and stores each reading with a time stamp in its own memory. It works on a battery without any operator or control system.\n After the trip or study, the record is downloaded and turned into a report. That report shows minimum, maximum, average values and every excursion outside the set limits.\n Which sensor is best for a temperature data logger?\n Thermistors give good resolution around fridge and room temperatures at a low cost. RTD probes are more stable over time and suit pharma mapping studies and deep freezers.\n Thermocouples cover the widest range and suit ovens, autoclaves and furnaces. Choose an external probe whenever the electronics and battery would otherwise sit in extreme cold or heat.\n What sampling interval should I choose?\n WHO guidance for mapping asks for loggers programmable from 1 minute up to a maximum of 15 minutes. Many teams use 5 minutes for warehouses as a practical balance.\n Fridges and freezers with frequent door openings may need 1 or 2 minutes. Always check that memory and battery can cover the whole study at that interval.\n How long does temperature data logger memory last?\n Divide the memory capacity by the number of channels times the readings taken per day. Readings per day equal 1440 divided by the logging interval in minutes.\n A unit holding 32000 readings at a 5 minute interval on one channel lasts about 111 days. Logging humidity on a second channel as well halves that duration on most models.\n How often should a logger be calibrated?\n WHO asks for recalibration every year, using a traceable 3 point check across the range in use. The error at each point should be no more than \u00b10.5 degrees Celsius.\n Single use units with sealed batteries cannot be recalibrated, so replace them at the end of their certified life. Keep the certificate with every study report.\n How many loggers does a warehouse study need?\n WHO suggests a grid every 5 to 10 metres along the length and width of the store. Loggers go at several heights, such as floor level, 1.2 m and 3.0 m in lower stores.\n Add extra units near doors, docks, windows and air handling outlets. The final count depends on the floor area, rack height and risk assessment.\n Can a logger replace a monitoring system?\n A stand alone logger proves what happened, but a USB unit cannot warn anyone during an excursion. That gap can mean lost product before anyone looks at the data.\n Wi Fi, LoRaWAN and cellular loggers send live alarms by SMS or email. For critical stores, use connected units or a continuous monitoring system with alarms and an audit trail.\n"
+}

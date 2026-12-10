@@ -1,0 +1,93 @@
+{
+ "id": 20054,
+ "slug": "scada-trending-real-time-historical",
+ "mode": "elementor",
+ "title": "SCADA Trending: 8 Practical Rules for Clear Operator Trends",
+ "focus": "SCADA trending",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is SCADA Trending?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Real Time Versus Historical Trends",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Anatomy of a Trend: Pens, Scales and Time Spans",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "8 Practical Rules for SCADA Trending",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Sample Rate, Deadband and What You Lose",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Samples per Pixel Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Trend Resolution Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: A Full Shift View",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Troubleshooting a Plant With SCADA Trending",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Common SCADA Trending Mistakes",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Design Checklist for Operator Trends",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Human System Interface Guidelines PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Trend and History Tutorial Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "SCADA Trending FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 3,
+ "text": "SCADA\n SCADA Trending: 8 Practical Rules for Clear Operator Trends\n A single number on a screen tells an operator where the process is, but only a trend tells where it is heading. Well designed trends turn thousands of stored samples into an early warning that operators can read in a glance.\n Real Time Trends \r\n Historical Trends \r\n Pens and Scales \r\n Sample Rate and Deadband \r\n Trends are the most used troubleshooting tool in any control room, yet many are cluttered, badly scaled or too slow to help. Good SCADA trending design picks the right tags, spans, scales and sample rates so the picture tells the truth.\n Hello everyone, today we are going to learn what SCADA trending is, how real time and historical trends work, and how pens, scales, time spans, sample rates and deadband affect what operators see.\r\n Quick Answer\n What Is the Difference Between Real Time and Historical Trends in SCADA?\n SCADA trending shows process values against time using pens, scales and a time span. Real time and historical trends differ in their data source:\n Feature\n Real time\n Historical\n Source\n Live poll or subscription\n Historian archive\n Span\n Minutes to hours\n Hours to years\n Resolution\n Every poll\n As stored after deadband\n Risk\n Lost on server restart\n Detail lost to compression\n Many packages blend both, so users can drag a live trend back into history.\n What Is SCADA Trending?\n SCADA trending is the display of process values against time on an operator screen, using either live data from the controllers or stored data from a historian. It lets operators and engineers see the direction, speed and pattern of change, which a single number on a human machine interface cannot show.\n A trend is built from pens, where each pen is one tag such as a flow, level or valve output, drawn on a time axis with a value scale. The data comes from the same polling and logging chain described in how SCADA systems work .\n Image credit: Trihedral VTScada . Screenshot courtesy of Trihedral VTScada, shown here for educational reference. \r\n Trihedral describes its VTScada trend viewer as offering a single timeline that covers the entire lifespan of an application, with minimum, maximum and average values and logarithmic scaling. It also lets users export any range of data to a file or database.\n Advertisement \n Real Time Versus Historical Trends\n Real Time Trend\n Plots live values as they arrive from the controller, usually covering minutes to a few hours.\n Best for: watching a startup or a setpoint change\n Live \n Historical Trend\n Reads stored values from the historian for any period, from hours to years.\n Best for: root cause studies and reports\n Archive \n Embedded Trend\n A small trend placed inside a process graphic next to the equipment it describes.\n Best for: everyday monitoring by operators\n Glance \n Comparison Overlay\n Two periods or two batches drawn on the same axes for comparison.\n Best for: batch quality and before and after checks\n Analysis \n Real time SCADA trending usually draws from a short memory buffer in the SCADA server, so it is fast but limited in length. Historical SCADA trending draws from a process historian , which can hold years of data but depends on how the values were stored.\n Many modern SCADA trending packages blend the two, so a trend scrolls live and the user can simply drag back into history. Behind the scenes the software switches from the live buffer to the archive, as explained for DCS historian data storage .\n Feature\n Real Time Trend\n Historical Trend\n Data source\n Live poll or subscription\n Historian archive\n Typical span\n Minutes to hours\n Hours to years\n Resolution\n Every poll\n As stored after deadband\n Main user\n Operator\n Operator, engineer, manager\n Main risk\n Lost on server restart\n Detail lost to compression\n Do You Know?\n An ISA101 committee member writing on Automation.com notes that embedded trends with indications of the desirable range are used in all high performance HMI graphics. The same article says that trend on demand capability works poorly in actual practice.\n Anatomy of a Trend: Pens, Scales and Time Spans\n The time span, or interval, is the width of the time axis. Schneider Electric Geo SCADA documentation defines the Interval as the amount of time shown on the X axis of a historic trend, and an Offset that sets where that window starts.\n In SCADA trending the value scale should normally match the calibrated range of the instrument, for example 0 to 10 bar for a pressure transmitter. Auto scaling looks attractive but magnifies tiny noise into dramatic waves, a problem related to analog signal resolution .\n 4 Common trend types in practice \n 1 D Example Geo SCADA interval \n 2009 Year of the EPRI HMI test \n 2015 ISA 101 HMI standard issued \n Pens need colours that stay distinct on the background and a legend showing tag name, description, units and current value. Control Engineering reminds designers not to rely on colour as the sole source of information, so line style and labels should also separate pens.\n Quick Tip\n Lock the value scale of each pen to its instrument range on operator trends. Allow auto scale only on engineering analysis screens where the user knows it is switched on.\n 8 Practical Rules for SCADA Trending\n 1\n Trend the Right Tags\n Choose values that predict trouble, not every tag in the database.\n 2\n Use Fixed Scales\n Match each pen scale to the instrument range and units.\n 3\n Show the Good Range\n Shade the normal operating band so deviation is obvious.\n 4\n Keep Pens Few\n Group a handful of related pens per trend instead of crowding one.\n 5\n Match Span to Dynamics\n Fast flows need minutes, tank levels and temperatures need hours.\n 6\n Set Sample Rate and Deadband\n Store fast enough and fine enough to see real events.\n 7\n Use Colour With Care\n Grey background, distinct pens, never colour alone.\n 8\n Build Trends Into Graphics\n Preconfigure trends with the displays instead of trend on demand.\n These rules follow the thinking of ANSI/ISA 101.01, the HMI standard for process industries. Our guide on SCADA HMI screen design to ISA 101 explains the display hierarchy into which these trends fit.\n Rule eight matters most in everyday SCADA trending. The Automation.com article observes that a typical operator might have about a dozen Level 2 graphics, and each of those should carry its key trends ready to view without hunting for tags.\n Sample Rate, Deadband and What You Lose\n The sample rate decides how often a value is read, while the deadband decides whether a new value is worth storing. If either is set too coarse, short spikes, valve stick slip and fast oscillations simply do not appear in historical SCADA trending, as discussed in store and forward historians .\n A deadband of 0.5 percent of span on a 0 to 10 bar transmitter is 0.05 bar, so any change smaller than that is not stored. The trend then shows a flat line followed by a step, which can hide a slowly hunting loop.\n Field devices that report by exception add a second filter at the RTU, as described in report by exception in DNP3 . Know every deadband between the transmitter and the trend before trusting the picture.\n Samples per Pixel Formula\n A SCADA trending window can only draw as many points as it has horizontal pixels. When the samples in view greatly exceed the width, the software must reduce them, and the method it uses decides whether spikes survive.\n Samples in view = time span (s) \u00f7 sample interval (s) \n Samples per pixel = samples in view \u00f7 trend width (pixels) \nExample:\nTime span = 60 min = 3600 s, sample interval = 1 s, width = 800 pixels\nSamples in view = 3600 \u00f7 1 = 3600\n Samples per pixel = 3600 \u00f7 800 = 4.50 \r\n At 4.50 samples per pixel, a good trend draws the minimum and maximum of each group so a short spike is still visible. A trend that plots only one sample per pixel can miss it completely.\n Trend Resolution Calculator\n Samples Shown per Pixel on a Trend\n Time span, minutes \n Sample interval, seconds \n Trend width, pixels \n Calculate \r\n Result\n 3600 samples in view, 4.50 samples per pixel\n Advertisement \n Second Worked Example: A Full Shift View\n An engineer opens an 8 hour shift trend with the same 1 second samples and 800 pixel width. Samples in view = 28800 \u00f7 1 = 28800, and samples per pixel = 28800 \u00f7 800 = 36.\n Thirty six samples must now share each pixel, so check that the trend uses minimum and maximum reduction. Storage grows too, since 2000 tags at 1 second create 172.8 million values per day, the kind of load covered in SCADA database growing too fast .\n Troubleshooting a Plant With SCADA Trending\n Sticking Control Valve\n Controller output ramps while the flow stays flat, then jumps in a step.\n Poorly Tuned Loop\n Process value and output oscillate together at a regular period.\n Failing Transmitter\n Value freezes, becomes noisy or drifts away from a redundant sensor.\n Interlock Trips\n Overlay of trip input and permissives shows which arrived first.\n Communication Faults\n Gaps or flat lines appear on all tags from one RTU at once.\n Valve stiction is one of the most common finds of SCADA trending. Plotting controller output and flow together reveals the classic stick slip shape, which is the first step in any control valve troubleshooting job.\n For tuning, trend the setpoint, process value and output on one chart with a span of a few loop periods. This view is essential when following the method in how to tune a PID controller .\n Simultaneous gaps on every tag from one station point to communications rather than the process. Check the steps in SCADA communication problems before blaming the instruments.\n Quick Tip\n When comparing an event on two servers, first confirm both clocks agree. A trend that is a few seconds off can make an effect appear before its cause.\n Common SCADA Trending Mistakes\n Myth: More pens on one trend give more information.\n Fact: Crowded trends hide the one line that matters, so group a few related pens instead.\n Myth: Auto scale is always better.\n Fact: Auto scale magnifies noise and changes every time the data changes, which confuses operators.\n Myth: The historian stores every value.\n Fact: Most historians store only changes beyond a deadband or a compression limit.\n Myth: Trends are only for engineers.\n Fact: Embedded trends on operator graphics give the earliest warning of an abnormal situation.\n Time stamps are another hidden trap. When servers, controllers and RTUs disagree on time, overlays mislead, which is why SCADA time synchronization matters for every trend.\n Do You Know?\n In 2009 the Electric Power Research Institute ran a major test of high performance HMI concepts, according to Automation.com. Graphics with embedded trends and clear range indications were part of the approach tested.\n Advertisement \n Design Checklist for Operator Trends\n Each key graphic has preconfigured trends for its main values.\n Every pen shows tag, description, units and current value.\n Scales match calibrated instrument ranges.\n Normal operating bands are shaded or marked.\n Time spans suit the speed of each process.\n Sample rate and deadband reveal real disturbances.\n Server and controller clocks are synchronized.\n Trend data can be exported for analysis.\n Review this SCADA trending checklist with operators, not only with engineers, because they use the trends every shift. Pair it with sound alarm management to ISA 18.2 , since a good trend often explains why an alarm appeared.\n Finally, keep tag names and descriptions consistent with your SCADA tag database design . A trend legend that reads FT101 PV with no description slows down every investigation.\n Benefits of Good SCADA Trending\n Early warning of drifting or abnormal values.\n Fast root cause analysis after trips.\n Clear evidence for tuning and valve problems.\n Shared picture for operators and engineers.\n Limitations to Remember\n Deadband and compression hide small changes.\n Large spans need data reduction on screen.\n Poor scales and colours mislead users.\n Historian storage grows with fast sampling.\n Human System Interface Guidelines PDF\n PDF\n NUREG 0700 Revision 3, Human System Interface Design Review Guidelines\n US NRC guidance covering graphs, scales, axes and display design\n Trend and History Tutorial Video\n SCADA Trending FAQ\n What is SCADA trending?\n It is the display of process values against time on an operator screen. The data comes either live from controllers or from a historian archive.\n Trends show direction, speed and pattern of change that a single number cannot. Operators use them to spot trouble early, and engineers use them to find the cause of a trip.\n What is the difference between real time and historical trends?\n A real time trend plots live values from a short memory buffer, usually covering minutes to hours. A historical trend reads stored data from the historian for any period.\n Real time views are fast but short lived. Historical views go back years, but they only show what the historian actually stored after deadband and compression.\n How many pens should one trend have?\n Good SCADA trending keeps each chart to a small group of related pens that answer one question. A controller trend, for example, needs setpoint, process value and controller output.\n Crowded trends with ten or more lines make the important line hard to find. If you need more values, create a second trend with its own purpose and title.\n Why should trend scales be fixed?\n In SCADA trending, a fixed scale matched to the instrument range shows the true size of a change. Operators learn what normal looks like and spot deviations quickly.\n Auto scale magnifies noise and changes whenever the data changes. It is useful for engineering analysis but confusing on the everyday operator displays used in every shift.\n How does deadband affect a historical trend?\n A historian with a deadband stores a new value only when it moves more than the set amount. Smaller changes are simply discarded to save disk space on the server.\n Historical SCADA trending then shows flat lines and steps instead of the real signal. Choose a deadband small enough to show the disturbances that matter for that loop.\n What sample rate should I choose?\n For SCADA trending, match the sample rate to the speed of the process and the purpose of the trend. Fast flow and pressure loops often need sampling every second or faster.\n Slow tank levels and furnace temperatures can be sampled much less often. Always check that the chosen rate still captures the shortest event you need to investigate.\n Can trends help find a sticking valve?\n Yes, it is one of the most useful checks that SCADA trending offers. Plot controller output and the measured flow together over a few minutes.\n A sticking valve shows output ramping while flow stays flat, followed by a sudden jump in flow. This stick slip shape is a strong sign that the valve needs maintenance.\n Advertisement \n Related Articles\n SCADA HMI Screen Design to ISA 101 \n What Is a Process Historian \n DCS Historian Explained \n SCADA Time Synchronization With NTP and PTP \n Control Valve Troubleshooting \n External References\n NUREG 0700 Rev 3, Human System Interface Design Review Guidelines, US NRC \n The High Performance HMI, Automation.com \n SCADA, Wikipedia \n What We Learn Today\n SCADA trending plots process values against time from live buffers or a historian, showing the direction and speed of change that a single number cannot reveal.\n Fix pen scales to instrument ranges, shade the normal band, keep pens few and build trends into graphics instead of relying on trend on demand.\n Sample rate and historian deadband decide which spikes survive, and samples per pixel equals time span divided by sample interval and trend width.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n Author \u00b7 instrumentationblog.in \r\n Sunayana Gadepatil \n Ms. Sunayana Gadepatil is an instrumentation professional, technical writer, and the"
+}

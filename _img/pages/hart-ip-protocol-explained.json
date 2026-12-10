@@ -1,0 +1,100 @@
+{
+ "id": 19918,
+ "slug": "hart-ip-protocol-explained",
+ "mode": "elementor",
+ "title": "HART IP Explained: 6 Practical Steps for Easy, Secure Setup",
+ "focus": "HART IP",
+ "queries": [
+  "opc ua protocol explained"
+ ],
+ "h2s": [
+  {
+   "text": "What Is HART IP?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How HART IP Works on UDP and TCP Port 5094",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Classic Loop HART Versus the Ethernet Version",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Data Transfer Time Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Ethernet Versus Loop Transfer Time Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Example: Commissioning 500 Instruments",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where HART IP Is Used in Plants",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How Ethernet APL Carries HART IP",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Built In Security of Ethernet HART",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "6 Practical Steps to Set Up HART IP",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Fixing Ethernet HART Link Problems",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Typical Plant Applications",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "FieldComm Group Security Paper",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Video on the Move to Ethernet HART",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "HART IP FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 3,
+ "text": "Communication\n HART IP Explained: 6 Practical Steps for Easy, Secure Setup\n Millions of smart transmitters already speak HART, but the slow 1200 bit per second signal on a 4 to 20 mA loop limits how much data reaches the control room. HART IP carries the same commands over Ethernet, so diagnostics, configuration and asset data move thousands of times faster.\n UDP and TCP 5094 \r\n WirelessHART Gateways \r\n Ethernet APL \r\n TLS and DTLS \r\n This Ethernet form of HART keeps the familiar HART commands and device data model but replaces the slow analog loop path with Ethernet and IP addressing. It links gateways, multiplexers and new Ethernet APL instruments directly to asset management and control systems.\n Hello everyone, today we are going to learn what HART IP is, how it uses UDP and TCP port 5094, where gateways and Ethernet APL fit, how its security works and how to set it up in a plant.\r\n Quick Answer\n What Is HART IP and How Does It Work?\n HART IP is the version of the HART protocol that runs over IP networks such as Ethernet, using IP addresses instead of loop polling addresses while keeping the same HART command set.\n Feature\n HART on 4 to 20 mA\n HART IP\n Physical layer\n FSK on current loop\n Ethernet, Wi Fi or Ethernet APL\n Speed\n 1200 bit/s\n 10 Mb/s on APL or higher\n Port\n Not used\n UDP and TCP 5094\n What Is HART IP?\n HART IP is the version of the HART protocol that runs over Internet Protocol networks such as Ethernet, using IP addresses instead of the polling addresses of a classic loop. It carries the same command set used in HART protocol communication , so existing host software understands it with very little change.\n FieldComm Group added HART IP to the HART specification in 2012, although Control Engineering notes that the idea was first introduced in 2007 for links between I/O systems, multiplexers and WirelessHART gateways. Today it is the native protocol of many Ethernet APL field instruments.\n On a normal loop, the digital HART signal rides on top of the analog current described in why 4 to 20 mA is used . That keeps the analog value safe, but the frequency shift keying signal is limited to 1200 bits per second and serves one device at a time.\n Advertisement \n How HART IP Works on UDP and TCP Port 5094\n A client, such as an asset management system, opens a session with a server, which may be a gateway, a multiplexer or an Ethernet instrument. The Wireshark protocol wiki lists port 5094 as the default for both UDP and TCP.\n Session Initiate Client sends a request to port 5094\n Port Handover Over UDP the server moves traffic to its own port\n Secure Handshake TLS or DTLS with a pre shared key or password\n HART Commands Normal HART command and reply frames\n Keep Alive and Close Session timers and a clean close\n Inside each frame sits an ordinary HART command, so the PV, SV, TV and QV explained in process variables in HART transmitters stay the same. Over UDP, port 5094 only carries the first request before the server moves to its own port.\n Do You Know?\n FieldComm Group calculates that a 1 MB file which takes about 2 hours and 25 minutes over 4 to 20 mA HART moves in roughly one second over 10 Mb/s Ethernet APL. That is a speed gain of more than 8000 times.\n 5094 Default UDP and TCP port \n 1200 bps Classic HART FSK rate \n 10 Mb/s Ethernet APL data rate \n 128 Session records in the audit log \n Classic Loop HART Versus the Ethernet Version\n Feature\n HART on 4 to 20 mA\n HART over Ethernet\n Physical layer\n FSK on the current loop\n Ethernet, Wi Fi or Ethernet APL\n Speed\n 1200 bit/s\n 10 Mb/s on APL, higher on standard Ethernet\n Addressing\n Polling address or long tag\n IP address\n Hosts at a time\n One primary and one secondary master\n Several credentialed hosts\n Security\n Physical access to the loop\n TLS, DTLS, audit log, syslog\n Analog value\n Yes, 4 to 20 mA\n No, all digital\n The biggest practical change is that several hosts can talk to one instrument at the same time. With wired HART, only a primary and a secondary master share the loop, which is why a 250 \u03a9 HART loop resistor and careful handheld connections still matter.\n Because the protocol is media independent, Control Engineering points out that it also works on redundant ring and mesh networks at any network speed. That fits well with the DCS network redundancy designs already used in large plants.\n Quick Tip\n Before buying, ask your host supplier for the exact protocol version and security suite their software supports. FieldComm Group itself advises validating each use case with the host and software vendors.\n Data Transfer Time Formula\n The raw time to move a block of data is the number of bits divided by the bit rate. Real HART throughput is lower because of preambles, addressing and turnaround time, so treat the classic HART result as a best case.\n Time (s) = Data (kB) \u00d7 1000 \u00d7 8 \u00f7 Bit rate (bit/s) \n Speed ratio = Ethernet rate \u00f7 HART rate \nExample:\nData = 1000 kB, HART rate = 1200 bit/s, Ethernet APL = 10 Mb/s\nBits = 1000 \u00d7 1000 \u00d7 8 = 8,000,000 bits\nHART time = 8,000,000 \u00f7 1200 = 6666.7 s = 111.1 min\nEthernet time = 8,000,000 \u00f7 10,000,000 = 0.80 s\n Ratio = 10,000,000 \u00f7 1200 = 8333 times \r\n Ethernet Versus Loop Transfer Time Calculator\n Loop Versus Ethernet Transfer Time\n Data to transfer, kB \n Classic HART bit rate, bit/s \n Ethernet link rate, Mb/s \n Calculate \r\n Result\n HART loop: 111.1 min, HART IP: 0.80 s, about 8333 times faster\n Advertisement \n Second Example: Commissioning 500 Instruments\n FieldComm Group gives a practical example of a project with 500 instruments, each needing about 5 minutes of configuration over the 1200 baud loop. That adds up to 2500 minutes, or about 41 hours of engineer time.\n At 10 Mb/s, the same configuration data is estimated to move in about 30 seconds. Engineers still have to verify ranges, units and damping, as in a thermocouple transmitter configuration over HART , but waiting on the communication link nearly disappears.\n Where HART IP Is Used in Plants\n WirelessHART Gateways\n The gateway publishes data from many wireless devices to the host over Ethernet.\n Best for: existing wireless networks\n Most common \n HART Multiplexers\n Multiplexers collect HART data from hundreds of loops and serve it on one IP link.\n Best for: brownfield asset management\n Brownfield \n Ethernet APL Instruments\n The transmitter itself is a HART IP server on a two wire Ethernet link.\n Best for: new greenfield projects\n Native \n Remote I/O and Controllers\n I/O systems pass HART data from analog channels to engineering tools.\n Best for: DCS and PLC integration\n Pass through \n FieldComm Group reports that WirelessHART gateways are the most common products using it so far, followed by wired multiplexers from several member companies. If you already run a wireless network, the WirelessHART questions and answers guide explains how those gateways are built.\n How Ethernet APL Carries HART IP\n Ethernet APL is a two wire, loop powered Ethernet based on 10BASE T1L and IEEE 802.3cg. Control Engineering lists a data rate of 10 Mbit/s full duplex, trunks up to 1000 m between switches and spurs up to 200 m to each field device.\n APL is also designed for hazardous areas, including Zone 0 and Zone 1, using intrinsic safety concepts that you can compare in explosion proof vs intrinsically safe instruments . Several protocols can run on APL, but HART over IP lets technicians keep the HART tools and skills they already have.\n Do You Know?\n The Ethernet APL specifications were formally released in June 2021, and they follow the NAMUR recommendations NE 74 and NE 168. The protocol was ready for APL from the start because it already used standard IP networking.\n Built In Security of Ethernet HART\n Revision 7.7 of the HART specification, released in 2020, made minimum security suites mandatory for Ethernet HART devices. FieldComm Group lists TLS and DTLS encryption, audit logs that summarise each session, syslog messages and network time through NTP or PTP.\n The FieldComm Group security technical paper recommends TLS and DTLS versions 1.2 and 1.3 with AES 128 encryption and SHA 2 hashing. Sessions start with a pre shared key or a Secure Remote Password exchange.\n Each server keeps a circular audit log of the last 128 sessions, with client addresses, connect and disconnect times and configuration change counters. Accurate timestamps depend on the plant clock, so align devices with your SCADA time synchronisation using NTP or PTP .\n Quick Tip\n Change the factory default key during the very first session, because the security paper says a device refuses later sessions if no new key or password is written. A factory reset is then the only way back.\n Place these servers in the correct zone of your Purdue model and only allow port 5094 through the conduits that really need it. The zone and conduit approach is covered in IEC 62443 zones and conduits .\n 6 Practical Steps to Set Up HART IP\n 1\n Survey Devices\n List gateways, multiplexers and APL instruments with IP support.\n 2\n Plan Addresses\n Assign static IP addresses, subnet and gateway per network zone.\n 3\n Provision Security\n Write a new pre shared key or password in the first session.\n 4\n Configure Host\n Add each server to the asset management or DCS tool.\n 5\n Open Firewall Rules\n Allow only needed hosts to reach port 5094.\n 6\n Verify and Log\n Check device lists, syslog delivery and time sync.\n Step one is easier when you already keep an OT asset inventory with firmware versions and network details. Step five should use managed network switches for SCADA and DCS so that unused ports can be disabled.\n Fixing Ethernet HART Link Problems\n Ping the server IP address from the host network.\n Confirm port 5094 is open on every firewall in the path.\n Capture traffic with the hart_ip filter in Wireshark.\n Check that host and device share the same key or password.\n Verify the session limit on the server is not exhausted.\n Confirm NTP or PTP time sync so audit logs make sense.\n Compare the device revision with the host description files.\n When the host sees the gateway but not individual devices, the problem is usually on the field side of the gateway, not on Ethernet. In those cases, check the loop power and resistance with a HART loop voltage budget calculator before blaming the network.\n Myth: The IP version replaces the HART command set.\n Fact: It keeps the same commands and data model and only changes the transport to IP.\n Myth: Ethernet field devices are always insecure.\n Fact: HART revision 7.7 requires TLS or DTLS, audit logs and syslog support.\n Myth: Ethernet HART needs brand new instruments.\n Fact: Gateways and multiplexers already bring existing HART devices onto IP networks.\n Myth: Only one host can talk at a time.\n Fact: Several credentialed hosts can interact with the same instrument at once.\n Advantages\n Thousands of times faster than the 1200 bit/s loop.\n Same HART commands, tools and skills.\n Several hosts can reach one device at once.\n Built in TLS, DTLS, audit logs and syslog.\n Works on standard Ethernet, Wi Fi and Ethernet APL.\n Limitations\n Needs IP address planning and firewall work.\n Security keys must be provisioned and managed.\n Older host software may need upgrades.\n No analog 4 to 20 mA backup on pure APL devices.\n Network faults can affect many devices together.\n Advertisement \n Typical Plant Applications\n Asset Management\n Bulk diagnostics and alerts from hundreds of transmitters.\n Remote Configuration\n Ranging and setup from the engineering room.\n Device Event Logs\n Fast upload of logs and audit records.\n Wireless Networks\n Gateway data from WirelessHART field devices.\n Greenfield APL Plants\n Native digital instruments on two wire Ethernet.\n Compared with a plain Modbus RTU or Modbus TCP link, Ethernet HART gives full access to device diagnostics and descriptions, not just a register map. When a plant must mix many protocols, an industrial protocol gateway can still translate selected values for older systems.\n FieldComm Group Security Paper\n PDF\n Security Technical Paper for HART over IP, Edition 1.0\n FieldComm Group, TLS, DTLS, key provisioning and audit logs\n Video on the Move to Ethernet HART\n HART IP FAQ\n What is HART IP?\n HART IP is the HART protocol carried over Internet Protocol networks such as plant Ethernet. It keeps the same commands and device data model as the wired and wireless versions.\n Each device or gateway gets an IP address instead of a loop polling address. Host software can then reach many instruments quickly over one network connection.\n Which port does HART IP use?\n The default port is 5094, used for both UDP and TCP traffic. Over UDP, that port only carries the first session request and the server then moves the conversation to another port.\n Firewalls must allow port 5094 between the host and the server. The port can be changed during provisioning if the plant policy requires a different number.\n How fast is HART IP compared with loop HART?\n Classic HART uses frequency shift keying at 1200 bits per second on the current loop. Ethernet APL runs at 10 megabits per second, which is more than 8000 times faster.\n FieldComm Group estimates that a 1 MB file needs about 2 hours and 25 minutes on the loop. The same file moves in roughly one second on an APL link.\n Is HART IP secure?\n HART specification revision 7.7 made security suites mandatory for HART IP devices. They include TLS or DTLS encryption with a pre shared key or a secure password exchange.\n Servers also keep an audit log of recent sessions and send syslog messages to a monitoring server. Good network zoning and firewall rules are still needed around them.\n Do I need new transmitters to use HART IP?\n No, existing HART transmitters can be reached through WirelessHART gateways, HART multiplexers and many remote I/O systems. These products act as HART IP servers on the plant network.\n New Ethernet APL instruments add native HART IP inside the transmitter itself. Many Indian plants mix both approaches during a gradual brownfield upgrade, starting with the gateways they already own.\n How does HART IP relate to Ethernet APL?\n Ethernet APL is the two wire physical layer that brings Ethernet to field instruments, including hazardous areas. HART IP is one of the application protocols that can run on top of it.\n Using HART IP on APL lets technicians keep their familiar HART tools and device descriptions. It also gives far more bandwidth for diagnostics and configuration.\n How do I troubleshoot a HART IP connection?\n Start by checking IP reachability, firewall rules for port 5094 and the security key on both ends. A packet capture with the hart_ip filter in Wireshark shows whether sessions start correctly.\n If the gateway answers but field devices do not, check the field wiring and loop power. The network is often fine in such cases.\n Advertisement \n Related Articles\n HART Protocol: How It Works \n WirelessHART Questions and Answers \n Process Variables in HART Transmitters \n DCS Fieldbus Integration: HART, FF and PROFIBUS PA \n IEC 62443 Zones and Conduits \n External References\n Security Technical Paper, FieldComm Group \n Ethernet APL Transition Article, Control Engineering \n Highway Addressable Remote Transducer Protocol, Wikipedia \n What We Learn Today\n HART IP carries the normal HART command set over IP networks, using port 5094 on UDP and TCP, so existing host tools and device descriptions keep working.\n At 10 Mb/s, Ethernet APL moves HART data more than 8000 times faster than the 1200 bit per second frequency shift keying loop signal.\n HART revision 7.7 requires TLS or DTLS, pre shared keys or passwords, a 128 session audit log and syslog for secure plant networks.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n Author \u00b7 instrumentationblog.in \r\n Sunayana Gadepatil \n Ms. Sunayana Gadepatil is an instrumentation professional, technical writer, and the author behind Instrumentation Blog. With a"
+}

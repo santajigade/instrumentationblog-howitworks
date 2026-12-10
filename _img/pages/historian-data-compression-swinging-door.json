@@ -1,0 +1,93 @@
+{
+ "id": 19540,
+ "slug": "historian-data-compression-swinging-door",
+ "mode": "elementor",
+ "title": "Historian Data Compression: 5 Smart Settings for Best Trends",
+ "focus": "historian data compression",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is Historian Data Compression?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why Plants Need Historian Data Compression",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Deadband Versus Swinging Door Compression",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How the Swinging Door Algorithm Works",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Exception and Compression in the PI System",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "5 Smart Historian Data Compression Settings",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Historian Data Compression Accuracy Trade Offs",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Historian Storage Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Pressure Transmitter Tag",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Tuning Historian Data Compression by Tag Type",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Historian Data Compression Review Checklist",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "AVEVA Exception and Compression Presentation",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Getting Compression Right Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Historian Data Compression FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "SCADA\n Historian Data Compression: 5 Smart Settings for Best Trends\n A plant historian can collect millions of values every hour, yet most of them only repeat what a straight line between two points already says. Good compression keeps the shape of every trend while storing a small fraction of the raw samples.\n Deadband \r\n Swinging Door \r\n ExcDev and CompDev \r\n CompMax \r\n Storage Savings \r\n Raw scan data grows into terabytes quickly, while most samples add no new information. Learn how deadband and swinging door methods decide what to store, how to set them from instrument accuracy and how much disk they save.\n Hello everyone, today we are going to learn how historian data compression works, how deadband and swinging door methods differ, how exception and compression settings are chosen and how much storage they really save.\r\n Quick Answer\n How Does Historian Data Compression Work?\n Historian data compression is the set of rules a process historian uses to decide which values to archive, so every trend can be rebuilt by straight line interpolation within a stated error. It is lossy.\n Method\n What it stores\n Exception (deadband)\n A value only when it changes more than a fixed band\n Swinging door\n A value only when a straight line from the last archived point no longer fits all points within the band\n CompMax\n Forces a stored value after a maximum time, typically 8 h in PI\n What Is Historian Data Compression?\n Historian data compression is the set of rules a process historian uses to decide which incoming values to archive and which to discard, while still allowing every trend to be rebuilt within a stated error. It is a core function of any process historian , from PI and Canary to the historians built into SCADA and DCS packages.\n Unlike zip files, this is lossy compression, because discarded samples are gone for good. The historian keeps only the points needed to redraw the signal by straight line interpolation, as described in DCS historian data storage .\n Image credit: Weatherford . Diagram courtesy of Weatherford, shown here for educational reference. \r\n Weatherford explains in its CygNet documentation that the method compares each new value with an aperture window built from error bands around the last held value. When a new slope falls outside that window, the held value is archived and the window starts again.\n Advertisement \n Why Plants Need Historian Data Compression\n A 5000 tag plant scanned every second produces more than 150 billion values a year. Storing all of them slows queries, bloats backups and, as shown in SCADA database growing too fast , eventually fills the server.\n Historian data compression also improves speed for analytics. AVEVA engineers reported at a PI user conference that even 11 percent compression gave a 20 percent shorter backfill time for Analysis Service calculations.\n 94 % Fewer archived events, offshore pilot \n 11 to 95 % Compression range, refinery tags \n 20 % Faster analysis backfill \n 8 h Typical PI CompMax default \n The same AVEVA presentation describes an offshore oil and gas pilot that cut archived events by about 94 percent. A downstream refinery saw compression between 11 and 95 percent, with half its tested tags beating a 3 to 1 target.\n Deadband Versus Swinging Door Compression\n Deadband\n Stores a value only when it differs from the last stored value by more than a fixed band.\n Best for: flat signals and digital states\n Simple \n Swinging Door\n Keeps a value only when a straight line from the last archived point can no longer pass within the band of all points since.\n Best for: ramps, slow drifts and analog trends\n Efficient \n Exception Test\n A first deadband filter at the interface or source that drops repeated values before they travel.\n Best for: reducing network and server load\n First Stage \n A plain deadband works well when a signal sits still, but on a steady ramp it stores a point every time the band is crossed. Swinging door historian data compression stores only the two ends of that ramp, because the line between them already describes every point in between.\n The deadband idea also appears in telemetry, where field devices send only changed values, as in report by exception in DNP3 . That saves bandwidth, while the historian applies its own compression later.\n Do You Know?\n The swinging door trending method was described by Edgar Bristol in an ISA conference paper in 1990. It is still the default analog compression in many historians today because it needs only a few calculations per value.\n How the Swinging Door Algorithm Works\n Archive Point Last stored value becomes the hinge\n Open Doors Upper and lower pivots at plus and minus CompDev\n Narrow Doors Each new value tightens the allowed slopes\n Doors Cross A value no line can satisfy arrives\n Store The previous held value is archived, restart\n Imagine two doors hinged at plus and minus CompDev around the last archived value. Every new sample swings the doors closer together, and as long as some straight line can still pass inside both doors, no value is stored.\n When a sample forces the doors past parallel, the algorithm archives the last held sample, not the new one. That point becomes the new hinge, so the archived trend is always a chain of straight segments that stays within CompDev of every original value.\n Quick Tip\n Plot one week of raw data and the compressed archive on the same trend before you sign off any setting. If peaks are clipped or noise is stored, adjust CompDev rather than the scan rate.\n Exception and Compression in the PI System\n In the PI System, values pass two filters. The interface or connector applies the exception test first, then the Data Archive applies swinging door compression, a two stage design explained in PI and AVEVA historian architecture .\n 5 Smart Historian Data Compression Settings\n 1\n ExcDev\n Exception deviation, the deadband at the interface; AVEVA advises about half of CompDev.\n 2\n ExcMax\n Longest time without sending a value, often 600 s, so flat tags still report.\n 3\n CompDev\n Compression deviation for the swinging door, set at or below instrument tolerance.\n 4\n CompMin\n Shortest time between archived values, usually zero for process tags.\n 5\n CompMax\n Longest time between archived values, commonly 28800 s or eight hours.\n The AVEVA presentation shows defaults of 0.1 percent for ExcDevPercent and 0.2 percent for CompDevPercent, with ExcMax at 600 s and CompMax at 28800 s. Its main rule is simple: set ExcDev equal to half of CompDev, and keep CompDev at or below the calibration tolerance of the instrument.\n Percent settings apply to the tag span, so a wrong span makes them meaningless. Check ranges against the transmitter configuration, using the method in sensor scaling in instrumentation .\n CompDev \u2264 Instrument tolerance in engineering units \n ExcDev = CompDev \u00f7 2 \nExample, J type thermocouple loop:\nTolerance about plus or minus 4 \u00b0F, so choose CompDev = 2 \u00b0F\nExcDev = 2 \u00f7 2 = 1 \u00b0F\n Any stored error stays below the sensor tolerance \r\n Industrial Insight notes that a J type thermocouple measuring up to 1300 \u00b0F has a typical tolerance of around plus or minus 4 \u00b0F. Storing changes of 0.1 \u00b0F from such a sensor records noise, not process behaviour.\n Historian Data Compression Accuracy Trade Offs\n Too much compression hides real events, while too little wastes storage and slows queries. Industrial Insight gives an example where only 2 of 586 samples of a main steam flow were being stored, which made the trend nearly useless.\n The same firm reports that well tuned tags usually keep 90 to 95 percent fidelity while retaining 50 to 75 percent of the original samples. Fast loops need care, since filtering in the field, covered in transmitter damping and response time , already smooths the data before it arrives.\n Benefits of Good Compression\n Far less disk space and smaller backups.\n Faster trends, reports and analytics queries.\n Lower network load from interfaces.\n Noise below instrument accuracy is not stored.\n Risks and Limitations\n Discarded samples can never be recovered.\n Over compression clips peaks and short spikes.\n Wrong span makes percent settings meaningless.\n Statistics such as standard deviation change with compression.\n Myth: Compression always reduces data accuracy.\n Fact: When CompDev is set inside instrument tolerance, the stored trend is as trustworthy as the sensor itself.\n Myth: Turning compression off keeps the best data.\n Fact: It mostly stores noise and slows every query and backup.\n Myth: One setting suits every tag.\n Fact: Flows, temperatures, analysers and digital states each need their own deviation.\n Myth: The historian stores the newest value when the doors close.\n Fact: It archives the previous held value, which keeps the segment within the band.\n Advertisement \n Historian Storage Calculator\n Use this calculator to estimate yearly storage with and without historian data compression. Bytes per value is your own assumption for the product you use, so treat the result as a planning figure.\n Raw values per year = Tags \u00d7 31,536,000 \u00f7 Scan period \n Raw storage = Values \u00d7 Bytes per value \n Stored = Raw \u00d7 Percent kept \u00f7 100 \nExample:\n5000 tags, 1 s scan, 10 bytes per value, 10 % kept\nRaw = 5000 \u00d7 31,536,000 \u00d7 10 = 1576.8 GB per year\nStored = 1576.8 \u00d7 0.10 = 157.7 GB\n Saved = 1419.1 GB per year \r\n Yearly Historian Storage Estimate\n Number of tags \n Scan period, seconds \n Bytes per stored value \n Values kept after compression, % \n 100){o.innerText='Please enter positive values with percent kept between 0 and 100';}else{var raw=t*31536000/s*b/1e9;var st=raw*k/100;o.innerText='Raw '+raw.toFixed(1)+' GB per year, stored '+st.toFixed(1)+' GB per year, saved '+(raw-st).toFixed(1)+' GB';}document.getElementById('hdc-res').style.display='block';\">Calculate \r\n Result\n Raw 1576.8 GB per year, stored 157.7 GB per year, saved 1419.1 GB\n Second Worked Example: Pressure Transmitter Tag\n A pressure transmitter is ranged 0 to 40 bar, and the complete loop, including the analog card, is good to about 0.25 percent of span. That tolerance is 0.1 bar, so a sensible CompDev is 0.1 bar and ExcDev is 0.05 bar.\n The default 0.2 percent CompDev would give 0.08 bar, which is close, so the default is acceptable here. A 12 bit input card has a resolution near 0.025 percent, as shown in analog signal resolution in PLC , so settings far below that only store quantisation steps.\n Tuning Historian Data Compression by Tag Type\n Tag Type\n Suggested CompDev\n Notes\n Temperature\n About half of sensor tolerance\n Slow signals compress very well\n Pressure and level\n 0.1 to 0.25 % of span\n Match loop accuracy\n Flow\n 0.25 to 0.5 % of span\n Noisy, avoid storing turbulence\n Analyser\n Near analyser repeatability\n Few updates, keep CompMax\n Digital and status\n Zero\n Store every change of state\n Totaliser\n Zero or small\n Steps matter for reports\n Digital tags, alarm states and sequence data should never be compressed by deviation, because every change matters. Very fast event data belongs in a dedicated system, as explained in sequence of events recording .\n Do You Know?\n Weatherford notes that CygNet always archives a value when its status bits change, even if the number itself sits inside the band. Quality changes such as bad input therefore never vanish from the record.\n Quick Tip\n Create tag templates by instrument type with preset CompDev and ExcDev values. New tags then start with sensible historian data compression instead of system defaults copied blindly.\n Advertisement \n Historian Data Compression Review Checklist\n Tag span in the historian matches the transmitter range.\n CompDev is at or below instrument tolerance.\n ExcDev is about half of CompDev.\n ExcMax and CompMax are set so flat tags still report.\n Digital and status tags store every change.\n Raw and compressed trends were compared for key tags.\n Clocks on servers and interfaces are synchronised.\n Time accuracy matters as much as value accuracy, because a shifted timestamp breaks interpolation. Keep interfaces aligned using SCADA time synchronization with NTP and PTP , and buffer data during outages with store and forward .\n Compressed archives also feed models and analytics, including soft sensors , so test a model on compressed data before deployment. Tag naming and templates are planned best in SCADA tag database design .\n AVEVA Exception and Compression Presentation\n PDF\n Exception, Compression and their Impacts on PI System Performance\n AVEVA user conference presentation with case studies and settings\n Getting Compression Right Video\n Historian Data Compression FAQ\n What is historian data compression?\n It is the rule set a historian uses to decide which incoming values to archive and which to discard. The goal is to rebuild every trend within a known error band.\n Most historians use a deadband for the first filter and swinging door logic for the archive. The discarded samples cannot be recovered, so settings must be chosen with care.\n How is swinging door different from deadband?\n A deadband stores a value whenever it moves more than a fixed amount from the last stored value. On a steady ramp it therefore stores many evenly spaced points.\n Swinging door checks whether one straight line still fits all points within the band. On the same ramp it stores only the two ends, which saves far more space.\n What is the difference between ExcDev and CompDev?\n ExcDev is the exception deadband applied at the interface before data reaches the server. CompDev is the swinging door band applied when the server archives the data for long term storage.\n AVEVA recommends setting ExcDev to about half of CompDev. That way the exception stage never removes information that historian data compression at the archive would have kept.\n How do I choose CompDev?\n Start from the calibration tolerance of the complete loop in engineering units. Set CompDev at or below that value, never far below the resolution of the input card.\n For a 0 to 40 bar transmitter accurate to 0.25 percent, use about 0.1 bar. Then compare raw and compressed trends for a week before you sign off.\n What do ExcMax and CompMax do?\n They set the longest time allowed between reported or archived values. Common PI defaults are 600 seconds for ExcMax and 28800 seconds, or eight hours, for CompMax.\n Without them, a perfectly flat signal might not be stored for many days at a time. Users would then be unsure whether the tag was steady or the interface had stopped.\n Can compression be too aggressive?\n Yes, over compression clips peaks, hides short upsets and leaves trends with too few points. Industrial Insight found one main steam flow tag storing only 2 of 586 raw samples.\n Signs include flat lines during known upsets and missing alarm peaks. Reduce CompDev for those tags and confirm that the configured tag span is correct.\n How much storage does compression save?\n Savings from historian data compression depend on signal behaviour and settings, so there is no single figure. AVEVA reported about 94 percent fewer archived events in an offshore oil and gas pilot.\n A refinery in the same study saw compression between 11 and 95 percent by tag. Even small savings speeded up analysis backfills by about 20 percent.\n Advertisement \n Related Articles\n What Is a Process Historian \n DCS Historian Explained: Data Storage \n SCADA Historian Integration with PI and AVEVA \n Store and Forward in SCADA Historians \n SCADA Database Growing Too Fast \n External References\n Exception, Compression and their Impacts on PI System Performance, AVEVA \n Why Compression Is So Important for the PI System, Industrial Insight \n Operational Historian, Wikipedia \n What We Learn Today\n Historian data compression keeps only the points needed to redraw a trend within a set error, using deadband filters and swinging door archiving.\n In PI, ExcDev acts at the interface and CompDev at the archive, and AVEVA advises ExcDev at half of CompDev within instrument tolerance.\n Over compression hides real events while"
+}

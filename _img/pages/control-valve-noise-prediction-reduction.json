@@ -1,0 +1,98 @@
+{
+ "id": 19277,
+ "slug": "control-valve-noise-prediction-reduction",
+ "mode": "elementor",
+ "title": "Control Valve Noise: 7 Proven Ways to Get Quiet, Safe Plants",
+ "focus": "control valve noise",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is Control Valve Noise?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Does the Sound Come From?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why the 85 dBA Limit Matters",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Predicting Control Valve Noise With IEC 60534",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Control Valve Noise Level Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Two Valves Side by Side",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "7 Proven Ways to Reduce Control Valve Noise",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Source Treatment or Path Treatment?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Control Valve Noise Myths",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Installation and Commissioning Tips",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Troubleshooting a Noisy Valve",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Control Valve Noise Is a Problem",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Emerson Guide on Reducing Noise",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Valve Noise Explained on Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Control Valve Noise FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Control Valves\n Control Valve Noise: 7 Proven Ways to Get Quiet, Safe Plants\n A gas letdown valve that screams at 110 dBA can damage hearing, crack welds and shake its own trim loose within months. Good prediction during sizing and the right mix of source and path treatment keep the plant quiet, safe and within its noise specification.\n Aerodynamic Noise \r\n Hydrodynamic Noise \r\n IEC 60534 8 3 \r\n 85 dBA Limit \r\n Low Noise Trim \r\n Most loud valves in a process plant are gas pressure reducing valves with a high pressure drop and a small downstream pipe. Understanding where the sound is born and how it escapes through the pipe wall lets you choose a quiet solution at the sizing stage instead of after a complaint.\n Hello everyone, today we are going to learn what causes control valve noise, how IEC 60534 predicts it, what the 85 dBA limit means and the seven proven ways to reduce it in the field.\r\n Quick Answer\n What Causes Control Valve Noise and How Is It Predicted?\n Control valve noise is the sound produced when a fluid is forced through a throttling restriction and loses pressure quickly. Gas letdown valves cause most of it through aerodynamic turbulence and shock cells, predicted with IEC 60534 part 8. The usual plant limit is 85 dBA at 1 m.\n L(r) = L(1 m) \u2212 source reduction \u2212 path reduction \u2212 10 \u00d7 log10(r) \n Example: 96 \u2212 6 \u2212 4 \u2212 3.01 \u2248 83.0 dBA at 2 m.\n What Is Control Valve Noise?\n Control valve noise is the unwanted sound produced when a liquid or gas is forced through the small restriction of a throttling valve and loses pressure very quickly. It is usually measured in A weighted decibels, written dBA, one metre downstream of the valve and one metre away from the pipe surface, and it is checked during control valve sizing along with Cv and velocity.\n Image credit: Valin Corporation . Illustration courtesy of Valin Corporation, shown here for educational reference. \r\n The picture above shows a globe valve trim that splits the flow into many small jets and takes the pressure drop in stages. Both ideas attack control valve noise at its source, which is why they appear in most modern control valve trim types .\n 85 dBA Usual plant limit at 1 m \n 90 dBA Common limit for intermittent vents at 4 m \n 110 to 115 dBA Level where valve damage starts \n 3 dB Rise when sound energy doubles \n Advertisement \n Where Does the Sound Come From?\n Mechanical Noise\n Plug, stem or cage vibrates against its guides and produces a rattle or a pure tone.\n Best for: old or loose trims with worn guiding\n Fix Guiding \n Aerodynamic Noise\n Turbulence and shock waves in gas or steam leaving the vena contracta at high velocity.\n Best for: gas letdown, steam, vents and compressor recycle\n Most Common \n Hydrodynamic Noise\n Turbulence in liquid flow, and much louder crackling when the liquid starts to cavitate.\n Best for: high pressure drop liquid service\n Watch Cavitation \n Aerodynamic control valve noise is the big one in gas and steam plants. When the pressure ratio across the valve rises toward choked flow , the jet leaving the vena contracta reaches sonic velocity and forms shock cells that radiate intense sound.\n Hydrodynamic noise from plain liquid turbulence is normally quiet, often below 80 dBA. Once vapour bubbles form and collapse, as explained in control valve cavitation and flashing , the sound changes to gravel like crackling and the damage risk rises sharply.\n Do You Know?\n Emerson engineer Mark Nord notes that aerodynamic noise varies roughly with the eighth power of gas velocity. A small increase in velocity therefore produces a surprisingly large increase in sound level.\n Why the 85 dBA Limit Matters\n Most plant noise specifications ask that control valve noise stay at or below 85 dBA, measured one metre downstream and one metre from the pipe. Mascot Industrial lists this as the usual rule for continuously operating valves, with 90 dBA at four metres for intermittent atmospheric vents.\n The 85 dBA figure comes from occupational health rules. OSHA requires a hearing conservation programme when workers are exposed above 85 dBA for eight hours, and the allowed exposure time halves for every 5 dB rise under its rules.\n Nord also reports that damage tends to occur above 110 to 115 dBA, because the same vibration fatigues welds, small bore tappings and trim parts.\n Quick Tip\n Always ask which limit applies, the 85 dBA personnel limit or a tighter area limit near control rooms and boundaries. Write the agreed limit and measuring point clearly on the valve datasheet before sizing starts.\n Predicting Control Valve Noise With IEC 60534\n The IEC 60534 part 8 series is the international basis for noise work. Parts 8 1 and 8 2 describe laboratory measurement of aerodynamic and hydrodynamic noise, while parts 8 3 and 8 4 give the prediction methods used in sizing software.\n Standard Part\n Covers\n Used For\n IEC 60534 8 1\n Lab measurement of aerodynamic noise\n Testing valves on a flow rig\n IEC 60534 8 2\n Lab measurement of hydrodynamic noise\n Testing liquid valves\n IEC 60534 8 3\n Aerodynamic noise prediction\n Gas and steam valve sizing\n IEC 60534 8 4\n Hydrodynamic noise prediction\n Liquid and cavitating service\n The aerodynamic method in IEC 60534 8 3 first decides a flow regime from the pressure ratio, from subsonic up to fully choked flow with shock cells. It then converts part of the jet stream power into sound, predicts the internal sound level in the pipe, and subtracts the pipe wall transmission loss to reach the external level at one metre.\n The same valve can be quiet on a thick walled line and loud on a thin one, so the sizing sheet must use the real pipe schedule and the correct flow coefficient .\n Level at distance r: L(r) = L(1 m) minus source reduction minus path reduction minus 10 \u00d7 log10(r \u00f7 1 m) \nThe pipe behaves as a line source, so each doubling of distance gives only about 3 dB\nExample:\nPredicted level at 1 m = 96 dBA\nLow noise trim gives 6 dBA, heavier pipe and lagging give 4 dBA\nDistance from pipe = 2 m, so 10 \u00d7 log10(2) = 3.01 dB\n L = 96 minus 6 minus 4 minus 3.01 = 82.99, about 83.0 dBA \nMargin against 85 dBA = 2.0 dBA\r\n Control Valve Noise Level Calculator\n Estimate Sound Level at a Given Distance\n Predicted level at 1 m, dBA \n Source reduction from trim, dBA \n Path reduction, pipe and lagging, dBA \n Distance from pipe, m \n =0?(m.toFixed(1)+' dBA below the 85 dBA limit'):((0-m).toFixed(1)+' dBA above the 85 dBA limit');o.innerText='Estimated level '+L.toFixed(1)+' dBA at '+r+' m, '+t;}document.getElementById('cvn-res').style.display='block';\">Calculate \r\n Result\n Estimated level 83.0 dBA at 2 m, 2.0 dBA below the 85 dBA limit\n The calculator is for quick checks and teaching. Final values should always come from the vendor sizing program or an IEC 60534 calculation, and the decibel arithmetic behind it is explained in decibel in electronics .\n Advertisement \n Second Worked Example: Two Valves Side by Side\n Decibels add as L total = 10 \u00d7 log10(10^(L1 \u00f7 10) + 10^(L2 \u00f7 10)), so for two parallel valves each at 85 dBA the combined level is 10 \u00d7 log10(2 \u00d7 10^8.5) = 85 + 3.01 = 88.0 dBA, so each valve alone meeting 85 dBA does not mean the station does.\n 7 Proven Ways to Reduce Control Valve Noise\n 1\n Multi Hole Cage Trim\n Split the flow into many small jets so energy shifts to higher frequencies that the pipe wall blocks well.\n 2\n Multistage Pressure Drop\n Take the total drop in several stages so no single stage reaches sonic velocity.\n 3\n Downstream Diffuser or Plate\n A perforated diffuser or restriction plate shares the pressure drop with the valve.\n 4\n Lower Outlet Velocity\n Use a larger valve outlet or expander so gas leaves slowly.\n 5\n Heavier Pipe Wall\n Moving from standard to extra strong schedule adds useful transmission loss.\n 6\n Acoustic Insulation\n Mineral wool with a dense jacket absorbs sound along the pipe.\n 7\n Inline Silencer\n An absorptive or reactive silencer handles vents and very high levels.\n Valin specialist Jon Monsen explains that doubling the number of flow openings lowers the level by about 3 dBA, mainly because smaller jets move the sound to higher frequencies. Designs combining flow division with staged pressure drop can reach 30 dBA or more of reduction in extreme service.\n A diffuser works by sharing the drop, so the valve sees a smaller pressure ratio and is quieter, while the diffuser itself is designed as a multi hole element. The same idea is used when a restriction orifice downstream of a blowdown valve takes part of the drop.\n Outlet velocity matters because aerodynamic noise rises so steeply with velocity. Many valve vendors guide designers to keep the gas outlet Mach number low, often around 0.3, and the method is covered in control valve outlet velocity .\n For the path, Nord reports that going from standard to extra strong pipe wall cuts about 2 to 3 dBA at low cost. Thermal lagging gives about 3 to 5 dBA per inch up to 12 to 15 dBA, while proper acoustic insulation gives about 8 to 10 dBA per inch up to 24 to 27 dBA.\n Do You Know?\n Monsen points out that a noisy pipe acts as a line source, so moving twice as far away gives only about 3 dB of relief. A small point source would give about 6 dB for the same move.\n Source Treatment or Path Treatment?\n Source Treatment, Low Noise Trim and Diffusers\n Stops the sound and vibration at their origin.\n Protects the valve, pipe and supports from fatigue.\n Works along the whole downstream line.\n Large reductions, often 10 to 30 dBA or more.\n Path Treatment, Pipe Wall, Lagging, Silencers\n Low cost for small reductions of a few dBA.\n Easy to add to an existing installation.\n Vibration inside the pipe remains unchanged.\n Lagging must cover a long pipe run to work.\n A simple rule helps. If predicted control valve noise is above about 110 dBA, treat the source because the pipe and fittings are at risk, and use path treatment only to trim the last few dBA.\n Quick Tip\n Before paying for a special trim, check whether the downstream pipe can be one size larger with a heavier schedule. A cheaper expander and pipe change sometimes gives the few dBA you need.\n Control Valve Noise Myths\n Myth: A silencer on the valve body fixes the problem.\n Fact: Most sound leaves through the downstream pipe wall, so lagging only the body gives little benefit.\n Myth: Liquid valves are always quiet.\n Fact: Cavitating liquid service can be very loud and destructive, so IEC 60534 8 4 checks are still needed.\n Myth: Two valves at 85 dBA give 170 dBA.\n Fact: Decibels add logarithmically, so two equal sources give only about 3 dB more.\n Myth: Noise is only a comfort issue.\n Fact: Above about 110 dBA the vibration can fatigue welds, tubing and trim parts.\n Advertisement \n Installation and Commissioning Tips\n Support the downstream pipe properly and avoid long unsupported small bore branches near the valve. Vibration monitoring with a vibration sensor during the first weeks of operation often reveals weak points early.\n Confirm the noise limit and measuring point on the datasheet.\n Use the real downstream pipe size and schedule in the calculation.\n Check predicted levels at minimum, normal and maximum flow.\n Flush the line before fitting a multi hole trim.\n Support small bore tappings and instrument tubing near the valve.\n Measure dBA at 1 m after start up and record it.\n Recheck noise after any change in operating pressures.\n Troubleshooting a Noisy Valve\n Start by identifying the type of control valve noise. A pure tone that changes with travel points to mechanical vibration, a hiss or roar points to aerodynamic noise, and crackling in liquid service points to cavitation; the general routine in control valve troubleshooting then applies.\n Next, compare actual process conditions with the sizing sheet, because a higher pressure drop than designed raises noise, and a review of control valve selection factors may show that a different trim is needed.\n Where Control Valve Noise Is a Problem\n Gas Pressure Reducing Stations\n City gate and plant letdown valves with high pressure ratios.\n Steam Letdown and Desuperheating\n Header pressure control and turbine bypass valves.\n Compressor Recycle Valves\n Anti surge valves with large, fast pressure drops.\n Blowdown and Vent Valves\n Short but extremely loud releases to atmosphere.\n High Pressure Water Service\n Boiler feed and descaling valves prone to cavitation.\n Emerson Guide on Reducing Noise\n PDF\n Reducing the Noise from Control Valves\n Emerson article by Mark Nord, source and path treatment explained\n Valve Noise Explained on Video\n Control Valve Noise FAQ\n What is control valve noise?\n It is the sound produced when a fluid loses pressure quickly through the restriction of a throttling valve. The level is usually quoted in dBA one metre downstream and one metre from the pipe.\n Most of the energy travels inside the downstream pipe and leaves through the pipe wall. That is why pipe size, schedule and insulation strongly affect the level people hear in the plant.\n What is the difference between aerodynamic and hydrodynamic noise?\n Aerodynamic noise comes from turbulence and shock waves in gas or steam leaving the valve at high velocity. It is predicted with the method given in IEC 60534 8 3.\n Hydrodynamic noise comes from liquid turbulence and, far more strongly, from cavitation. Its prediction method is given in IEC 60534 8 4, which uses the pressure ratio and cavitation index.\n Why is 85 dBA used as the limit?\n It links to occupational health rules on hearing protection for an eight hour working day. OSHA requires a hearing conservation programme when exposure goes above this level.\n Most plant specifications therefore ask each valve to stay at or below 85 dBA at one metre. Intermittent atmospheric vents are often allowed about 90 dBA at four metres.\n How much can a low noise trim reduce the level?\n A multi hole cage with flow division alone gives a moderate reduction of a few decibels. Doubling the number of openings lowers the level by roughly 3 dBA according to Valin.\n Trims that combine flow division with staged pressure drop can give 30 dBA or more in severe service. The exact figure comes from the vendor sizing program for your conditions.\n Does acoustic insulation really help?\n Yes, it is a useful path treatment when the reduction needed is modest. Emerson reports roughly 8 to 10 dBA per inch of acoustic insulation, up to about 24 to 27 dB in total.\n It must cover a long length of downstream pipe to work well. It does not reduce the vibration inside the pipe, so it cannot protect the piping from fatigue.\n How do two noisy valves add together?\n Decibel levels combine logarithmically, not arithmetically as ordinary numbers do. Two equal sources give a total about 3 dB higher than one source alone.\n For example, two valves each at 85 dBA give about 88 dBA together. A second source that is 10 dB quieter than the first adds less than half a decibel to the total reading.\n How can I check control valve noise in the field?\n Use a calibrated sound level meter set to A weighting and slow response. Measure one metre downstream and one metre from the pipe surface while logging flow, travel and pressures.\n Compare the result with the sizing prediction at the same operating point. A large gap often means changed process conditions, debris in the trim or a mechanical fault.\n Advertisement \n Related Articles\n Control Valve Cavitation and Flashing \n Choked Flow in Control Valves \n Control Valve Trim Types \n Control Valve Outlet Velocity \n Control Valve Sizing Basic Requirements \n External References\n Reducing the Noise from Control Valves, Emerson \n Valve Aerodynamic Noise Reduction Strategies, Valin Corporation \n Noise Control, Wikipedia \n What We Learn Today\n Control valve noise is mostly aerodynamic in gas service and hydrodynamic in liquid service, and IEC 60534 8 3 and 8 4 give the prediction methods.\n Most plants limit each valve to 85 dBA at one metre, while levels above 110 to 115 dBA can damage the valve and its piping.\n Source"
+}

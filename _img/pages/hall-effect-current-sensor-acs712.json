@@ -1,0 +1,75 @@
+{
+ "id": 18650,
+ "slug": "hall-effect-current-sensor-acs712",
+ "mode": "elementor",
+ "title": "Hall Effect Current Sensor: 4 Smart Designs With Isolation",
+ "focus": "Hall effect current sensor",
+ "queries": [
+  "what is hall effect sensor"
+ ],
+ "h2s": [
+  {
+   "text": "What Is a Hall Effect Current Sensor?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Hall Voltage Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "4 Smart Sensor Designs",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Open Loop vs Closed Loop",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Reading the Output With a Microcontroller",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Hall Sensing Is Used",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Output to Current Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Allegro ACS712 Datasheet PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "ACS712 Module Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Hall Effect Current Sensor FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Electronic Sensors\n Hall Effect Current Sensor: 4 Smart Designs With Isolation\n Measure tens of amperes on a mains conductor while your microcontroller stays safely isolated, all through a magnetic field.\n Galvanic Isolation \r\n Open Loop \r\n Closed Loop \r\n ACS712 \r\n Current flowing in a conductor creates a magnetic field, and a Hall element converts that field into a voltage. This lets electronics measure AC and DC current without any electrical connection to the circuit.\n Hello everyone, today we are going to learn how a Hall effect current sensor works, compare open loop and closed loop designs, and convert the output of an ACS712 module into amperes.\r\n Quick Answer\n What Is a Hall Effect Current Sensor?\n A Hall effect current sensor measures the magnetic field around a current carrying conductor with a Hall element and converts it into a proportional voltage. It measures both AC and DC with galvanic isolation and no shunt loss.\n Current = (V out \u2212 V offset) \u00f7 Sensitivity \n Example: an ACS712 20 A module at 5 V has 2.5 V offset and 100 mV per A, so 3.1 V output means (3.1 \u2212 2.5) \u00f7 0.1 = 6.0 A.\n What Is a Hall Effect Current Sensor?\n A Hall effect current sensor is a device that measures the magnetic field produced by a current carrying conductor with a Hall element and converts it into a proportional voltage or current output. It measures both AC and DC while keeping the measurement electronics galvanically isolated from the conductor.\n The underlying physics is covered in how a Hall effect sensor works . Moving charges in a thin semiconductor are pushed sideways by the magnetic field, creating the Hall voltage.\n Image credit: All About Circuits \r\n All About Circuits notes that Hall sensing gives isolation without the power loss of a shunt resistor . That makes it attractive for high current and high voltage circuits.\n Unlike a current transformer , it measures DC as well as AC. That is essential for batteries, solar and DC motor drives.\n Advertisement\n Hall Voltage Formula\n V Hall = (I \u00d7 B) \u00f7 (n \u00d7 q \u00d7 t) \n Measured current = (V out minus V offset) \u00f7 Sensitivity \nn = carrier density, q = electron charge, t = element thickness\nACS712 20 A example at 5 V supply:\nZero current output = 2.5 V\nSensitivity = 100 mV per A\nV out = 3.1 V\n Current = (3.1 minus 2.5) \u00f7 0.1 = 6.0 A \r\n The Allegro datasheet lists 100 mV per A sensitivity for the 20 A version and at least 2.4 kV RMS isolation. The 5 A and 30 A versions use 185 mV per A and 66 mV per A.\n Negative current drives the output below 2.5 V, so AC appears as a swing around the midpoint. Firmware subtracts the offset before scaling.\n 4 Smart Sensor Designs\n Open Loop\n Core concentrates flux onto a Hall element, output amplified directly.\n Best for: low cost AC and DC monitoring\n Simple \n Closed Loop\n Secondary coil cancels the core flux, coil current is the output.\n Best for: drives and precision measurement\n Accurate \n Integrated IC\n Conductor runs through the IC package, like ACS712.\n Best for: board level currents up to about 30 A\n Compact \n Coreless Differential\n Two Hall plates reject stray fields.\n Best for: high current busbars and EV systems\n Robust \n All About Circuits explains that closed loop designs use negative feedback, so drift in Hall sensitivity has little effect. They also respond faster and are more linear.\n A smaller core air gap gives more magnetic gain but saturates earlier, lowering the maximum measurable current. Designers trade range against resolution.\n Open Loop vs Closed Loop\n Feature\n Open Loop\n Closed Loop\n Accuracy\n About 1 to 2 percent\n Better than 0.5 percent\n Temperature drift\n Higher\n Low\n Bandwidth\n Tens of kHz\n Up to hundreds of kHz\n Power use\n Low\n Higher, drives the coil\n Cost and size\n Lower\n Higher\n Choose using the priorities in sensor selection criteria . Motor drives often use closed loop units in each phase.\n Hall offset drifts with temperature, so auto zeroing at a known zero current improves accuracy in open loop systems.\n Advertisement\n Reading the Output With a Microcontroller\n Sensor Output Voltage centred at half supply\n ADC Sample Microcontroller converts to counts\n Remove Offset Subtract zero current value\n Scale Divide by sensitivity\n Filter Average or compute RMS for AC\n A 10 bit ADC on a 5 V reference gives 4.88 mV per count, which is about 49 mA per count with a 100 mV per A sensor. Use oversampling or a better ADC for finer resolution.\n For AC loads, sample fast over whole cycles and compute RMS rather than a simple average. Twisting sensor wires, keeping them away from motor cables and adding a small RC filter all reduce noise.\n Where Hall Sensing Is Used\n Motor Drives\n Phase current for control and protection.\n Battery Systems\n Charge and discharge monitoring.\n Solar Inverters\n DC string and AC output current.\n UPS Units\n Load and battery current.\n EV Chargers\n Fault and power measurement.\n Smart Panels\n Energy monitoring on feeders.\n In brushless DC motors , Hall current sensing works alongside Hall position sensors. Both rely on the same effect, although one senses current and the other senses rotor magnet position.\n Advertisement\n Output to Current Calculator\n Hall Sensor Scaling\n Measured output, V \n Zero current offset, V \n Sensitivity, mV per A \n ADC resolution, bits \n ADC reference, V \n Calculate \r\n Result\n Current 6.00 A, resolution 49 mA per count\n Measure the real offset at zero current rather than assuming exactly half supply. Supply variation shifts both offset and sensitivity on ratiometric sensors.\n Advantages\n Measures AC and DC.\n Galvanic isolation.\n Very low insertion loss.\n Compact module options.\n Limitations\n Offset drift with temperature.\n Sensitive to stray magnetic fields.\n Limited bandwidth in open loop units.\n Core saturation at overload.\n Allegro ACS712 Datasheet PDF\n DATASHEET\n ACS712 Hall Effect Based Linear Current Sensor IC\n Allegro MicroSystems datasheet with sensitivity, isolation and noise data\n ACS712 Module Video\n Advertisement\n Hall Effect Current Sensor FAQ\n What does a Hall effect current sensor measure?\n AC and DC current through the magnetic field of the conductor.\n Is it isolated?\n Yes, the conductor has no electrical connection to the output.\n What is the ACS712 zero current output?\n Half the supply, 2.5 V at 5 V.\n What sensitivity does the 20 A ACS712 have?\n 100 mV per A.\n Open loop or closed loop?\n Closed loop is more accurate, open loop is cheaper.\n Why does the reading drift?\n Hall offset changes with temperature.\n Can it measure AC RMS?\n Yes, sample fast and compute RMS in firmware.\n Related Articles\n How a Hall Effect Sensor Works \n Shunt Resistors in Instrumentation \n Current Transformer Working Principle \n ADC Working Principle \n Magnetic Proximity Sensors \n External References\n ACS712 Datasheet, Allegro MicroSystems \n Open Loop and Closed Loop Hall Sensing, All About Circuits \n Hall Effect Sensor, Wikipedia \n What We Learn Today\n Hall elements turn a conductor magnetic field into an isolated signal.\n Closed loop designs beat open loop on accuracy and drift.\n Subtract offset and divide by sensitivity to read current.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

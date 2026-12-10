@@ -1,0 +1,104 @@
+{
+ "id": 19755,
+ "slug": "control-valve-actuator-sizing",
+ "mode": "elementor",
+ "title": "Actuator Sizing: 6 Essential Steps for Reliable Valve Thrust",
+ "focus": "actuator sizing",
+ "queries": [
+  "control valve parts",
+  "control valve",
+  "control valve diagram",
+  "parts of control valve",
+  "control valve characteristics"
+ ],
+ "h2s": [
+  {
+   "text": "What Is Actuator Sizing?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Forces That Act on a Sliding Stem Valve",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Seat Load and Shutoff Class",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Packing Friction in Actuator Sizing",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "6 Essential Actuator Sizing Steps",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Thrust Formula and Worked Example",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Linear Actuator Thrust Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Spring Range and Supply Pressure in Actuator Sizing",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Rotary Valve Actuator Sizing by Torque",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Diaphragm vs Piston Actuator Choice",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Commissioning and Verification Checklist",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Common Actuator Sizing Mistakes",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Valtek Linear Actuator Sizing Manual PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Actuator Sizing Video Tutorial",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Actuator Sizing FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Control Valves\n Actuator Sizing: 6 Essential Steps for Reliable Valve Thrust\n A control valve is only as good as the actuator that moves it, because an undersized actuator cannot close tightly and an oversized one wastes air and money. Adding up the real forces on the plug and stem gives a confident, reliable choice every time.\n Unbalance Force \r\n Seat Load \r\n Packing Friction \r\n Spring Range \r\n Breakaway Torque \r\n Every control valve needs enough force to stroke against process pressure, overcome packing friction and press the plug firmly into its seat. Actuator sizing turns these forces into a clear thrust or torque figure with a sensible margin.\n Hello everyone, today we are going to learn actuator sizing for control valves, from unbalance force, seat load and packing friction to spring range, supply pressure and rotary breakaway torque, with a worked thrust calculator.\r\n Quick Answer\n How Do You Size a Control Valve Actuator?\n Control valve actuator sizing adds up the forces on the plug and stem and picks an actuator that delivers that thrust, with margin, at the minimum supply pressure.\n Collect valve size, trim, port diameter, maximum shutoff \u0394P and fail action.\n Unbalance force = shutoff \u0394P \u00d7 unbalanced area.\n Seat load = load per length \u00d7 port circumference, for example 40 \u00d7 7.26 in = 290.6 lbf.\n Add packing friction for new packing.\n Apply the project margin and check thrust at minimum supply and spring range.\n What Is Actuator Sizing?\n Actuator sizing is the process of calculating the thrust or torque a control valve needs and then choosing an actuator that delivers it, with margin, at the minimum available supply pressure. It applies to the diaphragm, piston and electric types described in valve actuator types and applications .\n Image credit: Valve World Americas . Photo courtesy of Valve World Americas, shown here for educational reference. \r\n For a sliding stem globe valve the answer is a thrust in newtons or pounds force, while for ball and butterfly valves it is a torque in newton metres. Both start from the internal parts of the valve, shown in basic parts of a control valve .\n Valve World Americas sums up the force balance neatly. The available thrust equals the air pressure multiplied by the effective diaphragm area, minus the opposing spring force.\n Advertisement \n Forces That Act on a Sliding Stem Valve\n Three main forces decide linear actuator sizing: the unbalance force from process pressure, the seat load needed for shutoff and the friction of the stem packing. The way these act depends on how sliding stem valves work and on the flow direction through the plug.\n Unbalance Force\n Process pressure acting on the unbalanced area of the plug and stem.\n Best for: high \u0394P and unbalanced trims\n Largest \n Seat Load\n Extra force that presses the plug into the seat ring for shutoff.\n Best for: tight shutoff classes\n Shutoff \n Packing Friction\n Resistance of the stem packing rings to stem movement.\n Best for: graphite and low emission packing\n Friction \n Additional Forces\n Seal friction, bellows, piston ring and spring forces in special trims.\n Best for: balanced cages and bellows seals\n Extra \n Processing Magazine gives a striking example from a 2 inch Fisher ET valve at 200 psig. With balanced trim the unbalanced area is only 0.27 square inches and the force is 54 lbf, but with unbalanced trim the same valve sees about 840 lbf.\n 54 lbf Balanced trim unbalance, 2 inch valve \n 840 lbf Unbalanced trim, same valve \n 50 lbf PTFE V ring packing, 0.5 inch stem \n 40 lbf/in Seat load for Class IV shutoff \n Do You Know?\n Balanced trims use a cage and a sealed plug with pressure balancing holes, so process pressure acts on both sides of the plug. That is why a large balanced valve can often use a much smaller actuator than an unbalanced one.\n Seat Load and Shutoff Class\n In actuator sizing, seat load is expressed as force per unit length of the seat circumference, so it scales with the port diameter. The required value rises with the leakage class defined in ANSI/FCI 70.2, explained in control valve seat leakage classes .\n Processing Magazine uses 40 lbf per linear inch for Class IV metal seats on a port of 2.3125 inches. The circumference is \u03c0 \u00d7 2.3125 = 7.26 inches, so the seat load is 7.26 \u00d7 40 = 290.6 lbf.\n In SI units, 40 lbf per inch equals about 7 newtons per millimetre of seat circumference. Higher classes such as Class V need much more load, and soft seats need far less, so always take the figure from the valve maker for the trim chosen.\n Quick Tip\n Never add seat load to a throttling only valve that has no shutoff requirement. It inflates the actuator sizing result and pushes you toward a larger, slower actuator than the duty needs.\n Packing Friction in Actuator Sizing\n The Valtek sizing manual from Flowserve lists packing friction from about 44 lbf for small stems with PTFE rings up to about 2193 lbf for 3 inch stems with heavy duty packing. Stem size and packing material therefore matter as much as pressure.\n Plant Engineering notes that new packing has the highest friction, which may fall to about 50 percent after break in, so actuator sizing must use the new packing value. PTFE suits service up to about 232 \u00b0C, while flexible graphite works up to about 816 \u00b0C but brings higher friction, as discussed in control valve troubleshooting .\n Myth: Packing friction is too small to matter.\n Fact: On small valves packing friction can rival the unbalance force, and graphite packing is much higher.\n Myth: A bigger actuator is always safer.\n Fact: An oversized actuator strokes slowly, uses more air and can damage seats or stems.\n Myth: Line pressure is the sizing pressure.\n Fact: Use the maximum shutoff pressure drop, which may come from a pump at dead head.\n 6 Essential Actuator Sizing Steps\n 1\n Collect Service Data\n Valve size, trim, port diameter, flow direction, maximum shutoff \u0394P and fail action.\n 2\n Calculate Unbalance Force\n Multiply shutoff \u0394P by the unbalanced area of plug and stem.\n 3\n Add Seat Load\n Multiply seat load per unit length by port circumference.\n 4\n Add Packing Friction\n Use the maker value for new packing of the chosen type.\n 5\n Apply Margin\n Add a design margin agreed in your project specification.\n 6\n Check Actuator Output\n Confirm thrust at minimum supply and correct spring range.\n Step one includes the fail action, because a fail close valve relies on the spring for seating while a fail open valve relies on air. Choose that action first, as explained in fail open, fail closed and fail locked positions.\n Thrust Formula and Worked Example\n Unbalance force = \u0394P \u00d7 \u03c0 d\u00b2 \u00f7 4 \n Seat load = seat load per mm \u00d7 \u03c0 \u00d7 d \n Required thrust = (unbalance + seat load + packing) \u00d7 safety factor \nExample: port d = 50 mm, shutoff \u0394P = 10 bar, unbalanced plug\nArea = \u03c0 \u00d7 0.05\u00b2 \u00f7 4 = 0.001963 m\u00b2\nUnbalance = 10 \u00d7 100000 \u00d7 0.001963 = 1963.5 N\nSeat load = 7 N/mm \u00d7 \u03c0 \u00d7 50 = 1099.6 N\nPacking = 220 N\nSum = 3283.1 N\n Required thrust = 3283.1 \u00d7 1.25 = 4103.9 N, about 4.10 kN \r\n Linear Actuator Thrust Calculator\n Required Thrust for a Sliding Stem Valve\n Port or seat diameter, mm \n Maximum shutoff \u0394P, bar \n Seat load, N per mm of circumference \n Packing friction, N \n Safety factor \n Calculate \r\n Result\n Required thrust 4104 N (4.10 kN), unbalance 1963 N, seat load 1100 N\n Enter zero seat load for a throttling valve without a shutoff duty, and use the balanced area instead of the full port area for a balanced trim. The calculator then shows how strongly trim choice changes the actuator sizing result.\n Advertisement \n Spring Range and Supply Pressure in Actuator Sizing\n A spring and diaphragm actuator has a spring range, the air pressure that starts and completes the stroke on the bench with no process load. The effective diaphragm area converts every bar of air into force, so the same area and spring decide both directions.\n Spring force at closed = effective area \u00d7 lower bench set \n Air to close thrust = effective area \u00d7 (supply minus upper bench set) \nEffective area = 450 cm\u00b2 = 0.045 m\u00b2, bench set 0.4 to 1.2 bar, supply 2.5 bar\nFail close seating force = 0.045 \u00d7 0.4 \u00d7 100000 = 1800 N\n Fail open seating force = 0.045 \u00d7 (2.5 minus 1.2) \u00d7 100000 = 5850 N \r\n This actuator sizing check compares these numbers with the 3283 N needed before margin in the earlier example. The fail open version with 5850 N passes easily, while the fail close version with only 1800 N of spring force cannot seat the plug and needs a stiffer spring or a larger actuator.\n Spirax Sarco shows the same effect on a PN5400 actuator with a DN50 valve. Changing from a 0.2 to 1.0 bar spring to a 1.0 to 2.0 bar spring raises the maximum allowable differential pressure from 3.0 bar to 13.3 bar, which needs a valve positioner to supply the higher signal.\n Do You Know?\n Spirax Sarco notes that 0.2 to 1.0 bar is the most widely used pneumatic control signal for actuators. Many modern valves use stiffer springs and a positioner fed from a 4 to 6 bar instrument air supply instead.\n Quick Tip\n Always size with the lowest instrument air pressure the plant can guarantee, not the normal header pressure. Wet or dirty air also reduces reliability, so keep an eye on instrument air dew point .\n Rotary Valve Actuator Sizing by Torque\n Ball and butterfly valves need torque instead of thrust, and the torque changes through the stroke. The highest values usually occur at breakaway from the closed seat and, for butterfly valves, at the dynamic torque peak in mid travel.\n Breakaway to Open Torque to unseat the ball or disc, usually the highest value\n Running Torque Lower torque while the closure member moves through travel\n Dynamic Peak Flow induced torque, often near 70 to 80 degrees on butterflies\n End to Close Torque to reseat and compress the seals\n Match Curve Check actuator output at every point, not only at the start\n Rack and pinion actuators give a nearly constant torque, while scotch yoke actuators give high torque at both ends of travel, which suits seated valves. For rotary actuator sizing, the trade off is compared in scotch yoke vs rack and pinion actuator .\n Diaphragm vs Piston Actuator Choice\n Feature\n Spring Diaphragm\n Spring Return Piston\n Double Acting Piston\n Typical supply\n Up to about 4 bar\n Up to about 10 bar\n Up to about 10 bar\n Fail safe action\n Built in spring\n Built in spring\n Needs volume tank or lock\n Best use\n Throttling globe valves\n High thrust compact duty\n Large on off and long stroke\n Diaphragm actuators give smooth throttling and simple fail safe action, while pistons deliver more thrust from a smaller body at higher supply pressure. A detailed comparison is in diaphragm actuator vs piston actuator .\n Commissioning and Verification Checklist\n Bench set matches the datasheet before mounting on the valve.\n Full stroke is achieved at minimum supply pressure.\n Valve closes tightly against maximum shutoff \u0394P.\n Stroke time meets the process or safety requirement.\n Packing is adjusted to the maker torque, not overtightened.\n Positioner calibration and travel feedback are confirmed.\n Signature or step test results are stored for future comparison.\n For shutdown valves, record the stroke and breakaway data during partial stroke testing , since rising friction over the years shows up there first. The same data supports emergency shutdown system proof tests.\n Advertisement \n Common Actuator Sizing Mistakes\n Wrong Pressure\n Using normal \u0394P instead of maximum shutoff \u0394P.\n Ignoring Flow Direction\n Flow over and flow under the plug change the force direction.\n Worn Packing Value\n Using broken in friction instead of new packing friction.\n Header Pressure\n Sizing at normal air pressure instead of minimum supply.\n No Fail Check\n Forgetting that the spring alone must seat a fail close valve.\n Benefits of Correct Actuator Sizing\n Tight shutoff at the worst process condition.\n Smooth throttling with less overshoot.\n Reliable fail safe action on loss of air.\n Lower air use and smaller accessories.\n Limitations and Challenges\n Packing friction varies with wear and adjustment.\n Process data for worst cases is often uncertain.\n Vendor seat load figures differ between makers.\n Large margins increase cost and stroke time.\n Valtek Linear Actuator Sizing Manual PDF\n PDF\n Valtek Sizing and Selection, Section 16: Linear Actuator Sizing\n Flowserve Valtek equations for unbalance, seat load and packing friction\n Actuator Sizing Video Tutorial\n Actuator Sizing FAQ\n What is actuator sizing?\n It is the calculation of the thrust or torque that a valve needs under its worst operating condition. The engineer then selects an actuator that delivers that value with margin.\n The calculation includes unbalance force, seat load and packing friction for linear valves. Rotary valves use breakaway, running and dynamic torque values from the valve maker.\n Which pressure should be used for actuator sizing?\n Use the maximum shutoff pressure drop that the valve can see, not the normal operating drop. This is often the pump dead head pressure or the relief valve set pressure.\n Using normal pressure drop is one of the most common sizing errors. The valve may then stroke well in service but fail to close during an upset.\n How is seat load calculated?\n Multiply the seat load per unit length by the circumference of the seat or port. Processing Magazine uses 40 lbf per linear inch for a Class IV metal seat example.\n A port of 2.3125 inches therefore needs about 290.6 lbf of seat load. Higher leakage classes need more load, so confirm the value with the valve maker for that trim.\n Why does packing friction matter so much?\n Packing friction opposes every stem movement and adds directly to the required thrust. Graphite packing usually has much higher friction than PTFE packing at the same stem size.\n Plant Engineering notes that new packing has the highest friction, which may halve after break in. Size the actuator with the new packing value for a safe result.\n What is the bench set of an actuator?\n Bench set is the air pressure range that strokes the actuator fully with no process forces acting on the valve. A typical example is 0.4 to 1.2 bar on a spring and diaphragm unit.\n The lower end decides the spring seating force on a fail close valve. The upper end decides how much air remains for seating on a fail open valve.\n How is a rotary actuator sized?\n Take the breakaway, running and end torques from the valve maker at the maximum shutoff pressure. Then compare them with the actuator torque curve at the minimum supply pressure.\n Scotch yoke actuators give high torque at both ends of travel. Rack and pinion actuators give nearly constant torque, which suits valves with flatter torque curves.\n What safety factor should be used?\n Use the margin stated in your project specification or recommended by the valve maker. Many actuator sizing procedures add a margin of about 25 percent over the calculated thrust or torque.\n Very large margins are not better, because they slow the stroke and increase air use. They can also overload stems and seats during closing on small valves.\n Advertisement \n Related Articles\n Diaphragm Actuator vs Piston Actuator \n Scotch Yoke vs Rack and Pinion Actuator \n Valve Actuator Types and Applications \n Control Valve Seat Leakage Classes \n Valve Torque and Actuator Failure \n External References\n Linear Actuator Sizing, Valtek Sizing and Selection Manual, Flowserve \n Size Control Valve Actuators to Overcome the Force, Processing Magazine \n Valve Actuator, Wikipedia \n What We Learn Today\n Actuator sizing adds unbalance force, seat load and packing friction at the maximum shutoff pressure drop, then applies a design margin to find the thrust.\n Seat load scales with port circumference, and Processing Magazine uses 40 lbf per linear inch for a Class IV metal seated valve example.\n Check spring bench set and minimum air supply, because a fail close valve relies only on spring force to seat the plug tightly.\n Advertisement \n I hope you like above blog. There is n"
+}

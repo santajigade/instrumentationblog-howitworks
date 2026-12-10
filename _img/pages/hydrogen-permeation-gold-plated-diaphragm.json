@@ -1,0 +1,93 @@
+{
+ "id": 19220,
+ "slug": "hydrogen-permeation-gold-plated-diaphragm",
+ "mode": "elementor",
+ "title": "Hydrogen Permeation: 5 Proven Fixes to Stop Costly Drift",
+ "focus": "hydrogen permeation",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is Hydrogen Permeation?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How Hydrogen Gets Through a Steel Diaphragm",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Hydrogen Permeation Happens in Plants",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Symptoms: Zero Drift and the Jiffy Pop Failure",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "5 Proven Fixes for Hydrogen Permeation",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why a Gold Plated Diaphragm Works",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Drift Formula for a Suspect Transmitter",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Zero Drift Rate Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: DP Level on a Separator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Detecting Hydrogen Permeation in the Field",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Selection Guide for Hydrogen Service Transmitters",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Yokogawa Hydrogen Permeation Application Note",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Gold Plated Diaphragm Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Hydrogen Permeation FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Pressure\n Hydrogen Permeation: 5 Proven Fixes to Stop Costly Drift\n A pressure transmitter on hydrogen service can drift slowly for months and then fail with a bulged, cracked diaphragm. Knowing how atomic hydrogen passes through metal, and which diaphragm materials stop it, saves repeated replacements and false process readings.\n Atomic Hydrogen \r\n Zero Drift \r\n Gold Plated Diaphragm \r\n Ceramic Cells \r\n Field Detection \r\n Hydrogen atoms are small enough to pass straight through a thin metal diaphragm and collect as gas inside the fill fluid. This guide explains the mechanism, the warning signs and the proven fixes, from gold plating to ceramic sensors.\n Hello everyone, today we are going to learn what hydrogen permeation is, why it makes pressure transmitters drift, how a gold plated diaphragm slows it and how to detect and prevent the damage in the field.\r\n Quick Answer\n What Is Hydrogen Permeation in Pressure Transmitters?\n Hydrogen permeation is the slow diffusion of hydrogen atoms through the thin metal diaphragm of a pressure transmitter into the fill fluid, where they recombine into trapped gas that causes zero drift and diaphragm bulging.\n Fix\n How it helps\n Gold plated diaphragm\n Dense gold layer blocks most hydrogen atoms\n Lower diaphragm temperature\n Slows diffusion\n Hastelloy C 276 or 316L\n Resists low to moderate hydrogen\n Dry ceramic sensor\n No oil fill to collect gas\n What Is Hydrogen Permeation?\n Hydrogen permeation is the slow diffusion of hydrogen atoms through the thin metal isolating diaphragm of a pressure transmitter or diaphragm seal, into the fill fluid sealed behind it. Once inside, the atoms recombine into hydrogen gas that cannot escape, and the trapped gas upsets the pressure reading of the pressure transmitter .\n A normal oil filled sensor relies on an incompressible liquid to carry pressure from the diaphragm to the sensing element, as described in piezoresistive and capacitive pressure sensors . A gas bubble in that liquid is compressible, so the transmitter no longer behaves as it did on the calibration bench.\n Image credit: Ashcroft . Diagram courtesy of Ashcroft, shown here for educational reference. \r\n Hydrogen permeation is usually gradual, which makes it dangerous. The loop keeps working and only a careful comparison shows that the zero has walked away from the truth.\n Advertisement \n How Hydrogen Gets Through a Steel Diaphragm\n Hydrogen molecules are too large to enter a metal lattice, but at high pressure and temperature they split into single atoms on the metal surface. Ashcroft explains that hydrogen permeation happens when these ions penetrate the diaphragm and reform as bubbles.\n Adsorption H2 molecules sit on the wetted diaphragm face\n Dissociation Heat and pressure split them into atoms\n Diffusion Atoms move between metal grains to the back face\n Recombination Atoms join again as H2 gas in the fill oil\n Accumulation Gas cannot return, so bubbles grow over time\n Yokogawa states that the rate of hydrogen permeation depends on diaphragm temperature, hydrogen concentration and the diaphragm metal. The engineer controls two of them, temperature and material.\n Do You Know?\n Hydrogen does not have to be in the process stream as a gas to cause damage. Galvanic corrosion and acid attack on the wetted metal can generate atomic hydrogen right at the diaphragm surface.\n Where Hydrogen Permeation Happens in Plants\n Refinery Hydroprocessing\n Hydrotreater and hydrocracker reactor and separator pressures.\n Hydrogen Production\n Reformer outlets, PSA units and electrolysers.\n Ammonia and Methanol\n Hot synthesis loops with high hydrogen partial pressure.\n Sour and Acid Service\n H2S water and acids that corrode the diaphragm.\n Fuel Cells and Storage\n Compressed hydrogen tanks and dispensers.\n Many of these points use differential pressure transmitters for flow and level, and sealed systems with long capillaries, so hydrogen permeation can affect several loops at once.\n Symptoms: Zero Drift and the Jiffy Pop Failure\n 3 factors Temperature, H2 concentration, metal \n 3 \u00b5m or 10 \u00b5m Yokogawa gold plating options \n 3 to 5 \u00b5m ABB nitride coating thickness \n 5,000 psi Ashcroft point for A286 diaphragms \n Yokogawa describes two stages of damage. In the minor stage the zero and span shift, so the transmitter drifts, much like the general causes covered in pressure transmitter zero shift .\n In the severe stage of hydrogen permeation the gas pushes the diaphragm outward until it cracks and leaks fill fluid. Yokogawa and Endress+Hauser both call this the Jiffy Pop effect.\n A span error often appears with the zero error, because a bubble changes how the diaphragm deflects. The pattern looks similar to pressure transmitter span drift , but it keeps growing in one direction.\n 5 Proven Fixes for Hydrogen Permeation\n Gold Plated Diaphragm\n A dense gold layer on the wetted face blocks most hydrogen atoms from entering the base metal.\n Best for: high hydrogen concentration\n Most used \n Lower Diaphragm Temperature\n Longer impulse lines, capillaries or cooling elements keep the diaphragm cooler and slow diffusion.\n Best for: hot reactors and hot gas\n Low cost \n Better Base Material\n Hastelloy C 276 with chromium oxide passivation, 316L or A286 resist hydrogen better than some alloys.\n Best for: low to moderate hydrogen\n Standard \n Special Barrier Coating\n Hard nitride or similar coatings block atoms without the soft gold layer.\n Best for: abrasive or hot service\n Alternative \n Dry Ceramic Sensor\n A ceramic cell has no oil fill and hydrogen does not diffuse through the ceramic membrane.\n Best for: low and medium pressure gas\n Oil free \n Yokogawa recommends Hastelloy C 276 with chromium oxide passivation for low hydrogen occurrence, a gold plated diaphragm for high occurrence and thicker gold for very high concentration. For hydrofluoric acid service it specifies gold plating on Monel diaphragms.\n ABB offers a different barrier, a superhard nanostructured coating of titanium and silicon nitrides, 3 to 5 \u00b5m thick, on a 316L diaphragm. ABB positions it as a lower cost alternative to gold and reports diaphragm flexibility from minus 100 \u00b0C to 600 \u00b0C.\n Quick Tip\n Ask the vendor for the gold thickness and the plating area in writing on the datasheet. A plated diaphragm that leaves the weld ring or process flange bare still lets hydrogen reach the fill fluid.\n Why a Gold Plated Diaphragm Works\n Gold has very low solubility for hydrogen and does not readily split H2 molecules on its surface, so a continuous film blocks hydrogen permeation at the source. The layer is only a few micrometres thick, so the diaphragm still flexes normally.\n Diaphragm Option\n Hydrogen Resistance\n Main Limitation\n Typical Use\n 316L stainless steel\n Moderate\n Permeates when hot\n Cool hydrogen gas\n Hastelloy C 276 with CrO\n Good for low H2\n Not enough for high H2\n Standard wetted parts\n A286 alloy\n Good, high strength\n Cost, limited sizes\n Very high pressure gas\n Gold plated 316L or Hastelloy\n Very good\n Soft layer scratches easily\n High hydrogen service\n Ceramic dry cell\n Excellent\n Lower pressure range\n Low and medium pressure gas\n Gold is soft and scratches easily. Treat a plated seal like any other diaphragm seal and never touch the wetted face with tools.\n Drift Formula for a Suspect Transmitter\n To judge a suspect transmitter, express the as found zero error as a percentage of span and divide it by the months in service. Hydrogen permeation shows a steady one way rate, while ordinary drift tends to wander.\n Zero error, percent of span = (I at zero minus 4) \u00f7 16 \u00d7 100 \n Zero error in units = percent error \u00f7 100 \u00d7 calibrated span \n Drift rate = percent error \u00f7 months in service \nExample:\nSpan = 100 bar, output at zero pressure = 4.32 mA, 6 months in service\nError = (4.32 minus 4) \u00f7 16 \u00d7 100 = 2.00 percent\nError in units = 2.00 \u00f7 100 \u00d7 100 = 2.00 bar\n Rate = 2.00 \u00f7 6 = 0.33 percent per month, above a 0.5 percent limit \r\n Read the output with the transmitter isolated, vented to atmosphere and at stable temperature, otherwise the check includes thermal effects described in pressure transmitter temperature effect .\n Zero Drift Rate Calculator\n Zero Drift Check for Hydrogen Service\n Calibrated span, bar \n Output at zero pressure, mA \n Months in service \n Allowed zero error, percent of span \n 21){o.innerText='Please enter a positive span, months and limit, and an output between 3 and 21 mA';}else{var e=(i-4)/16*100;var u=e/100*s;var r=e/m;var f=function(x){return (x l?'exceeds':'within';o.innerText='Zero error '+f(e)+' percent of span ('+f(u)+' bar), rate '+f(r)+' percent per month, '+v+' the '+l+' percent limit';}document.getElementById('hpm-res').style.display='block';\">Calculate \r\n Result\n Zero error 2.00 percent of span (2.00 bar), rate 0.33 percent per month, exceeds the 0.5 percent limit\n Advertisement \n Second Worked Example: DP Level on a Separator\n A DP transmitter on a hot hydrotreater separator has a span of 2500 mm water column. After 10 months it reads 4.48 mA with both sides equalised and vented, so the error is 0.48 \u00f7 16 \u00d7 100 = 3.00 percent, or 75 mm.\n The rate is 3.00 \u00f7 10 = 0.30 percent per month, always upward, while the low side seal is fine. That points to hydrogen permeation on the hot high side, not the ordinary drift discussed in DP level transmitter calibration .\n Re zeroing hides the fault but does not stop hydrogen permeation. Replace the seal with a gold plated one or move it away from the heat, then log the next as found reading.\n Detecting Hydrogen Permeation in the Field\n Trend the as found zero at every calibration and plot it against time.\n Compare redundant or voting transmitters on the same service.\n Check for a steady one direction shift that grows after hot periods.\n Look for a span error that appears together with the zero error.\n Inspect removed diaphragms for bulging, wrinkles or a domed shape.\n Watch for sluggish or noisy response that suggests gas in the fill.\n Record process temperature and hydrogen content at the tapping.\n HART communication makes hydrogen permeation trending easy without opening the loop. A device described in what is a smart transmitter also stores the last trim date.\n Do You Know?\n Endress+Hauser points out that a ceramic pressure cell is dry, and hydrogen molecules do not diffuse through a ceramic membrane. With no fill fluid, there is no liquid in which gas bubbles can collect.\n Myth: Re zeroing fixes a drifting transmitter on hydrogen service.\n Fact: It only hides the error, while trapped gas keeps growing until the diaphragm cracks.\n Myth: Only pure hydrogen gas causes the problem.\n Fact: Corrosion and acid attack also generate atomic hydrogen at the diaphragm surface.\n Myth: A thicker steel diaphragm stops hydrogen permeation.\n Fact: It only slows it slightly and makes the sensor stiffer, so a barrier layer or material change works better.\n Myth: Gold plating makes the diaphragm indestructible.\n Fact: Gold is soft, and scratched spots let hydrogen permeation start again.\n Selection Guide for Hydrogen Service Transmitters\n 1\n Define the Hydrogen Duty\n Record hydrogen content, partial pressure and whether acids or H2S are present.\n 2\n Find the Diaphragm Temperature\n Estimate the real diaphragm temperature, not just the process design value.\n 3\n Pick the Barrier\n Choose gold plating, a nitride coating or a ceramic cell based on duty.\n 4\n Check the Pressure Range\n Confirm the option exists for the range, especially above 5,000 psi.\n 5\n Limit Fill Volume\n Prefer direct mount or short capillaries and suitable fill fluid.\n 6\n Plan Monitoring\n Set a calibration interval and a drift alarm limit from day one.\n Ashcroft recommends at least 316L stainless steel for hydrogen, and A286 diaphragms for applications above 5,000 psi, noting that A286 keeps its structural integrity up to 20,000 psi. See also high pressure transmitter selection .\n The rules in fill fluid selection for diaphragm seals still apply on hydrogen duty. A smaller fill volume leaves less room for gas to collect.\n Quick Tip\n Mount the transmitter away from hot vessels with a sensible length of impulse line, so the diaphragm runs much cooler than the process. A cooler diaphragm slows diffusion and extends the life of a standard diaphragm.\n Advantages of Hydrogen Resistant Designs\n Stable zero and span over long service.\n Fewer diaphragm failures and fill fluid leaks.\n Longer calibration intervals and less rework.\n Reliable readings for control and safety loops.\n Limitations and Trade Offs\n Gold plating adds cost and needs careful handling.\n Coatings are vendor specific options.\n Ceramic cells have lower maximum pressure.\n Cooler mounting adds impulse line issues.\n Advertisement \n Yokogawa Hydrogen Permeation Application Note\n PDF\n Hydrogen Permeation, Pressure Transmitters and Diaphragm Seals\n Yokogawa application note on causes, Jiffy Pop failure and gold plating options\n Gold Plated Diaphragm Video\n Hydrogen Permeation FAQ\n What is hydrogen permeation in a pressure transmitter?\n It is the diffusion of hydrogen atoms through the thin metal diaphragm into the fill fluid behind it. The atoms then recombine into gas that cannot pass back out.\n The trapped gas makes the fill compressible and pushes on the diaphragm from inside. The result is zero and span drift and, in severe cases, a cracked diaphragm.\n Why does hydrogen pass through solid metal?\n Hydrogen molecules split into single atoms on a hot metal surface under pressure. These atoms are the smallest of all and move between the metal grains quite easily.\n Once they reach the oil side they join again into ordinary gas molecules. Those molecules are too large to travel back through the metal, so the trapped gas volume keeps growing over time.\n What is the Jiffy Pop effect?\n It is the severe stage of damage, where collected gas pushes the isolation diaphragm outward like a balloon. The name comes from a popcorn pan whose foil lid swells as it heats.\n The bulged diaphragm eventually cracks and leaks fill fluid into the process. At that point the transmitter reading is useless and the whole unit must be replaced.\n How does a gold plated diaphragm help?\n Gold has very low solubility for hydrogen and does not split H2 molecules easily on its surface. A continuous layer therefore stops most atoms before they reach the base metal.\n Yokogawa offers 3 and 10 micrometre plating, with the thicker layer for higher concentration. The layer is thin enough that the diaphragm still flexes normally.\n Which factors control the permeation rate?\n Yokogawa lists three factors, namely diaphragm temperature, hydrogen concentration and the diaphragm metal. Engineers can control temperature and material, but they can rarely change the hydrogen concentration of the process.\n Keeping the diaphragm cooler slows diffusion strongly, so mounting location matters a great deal. Choosing gold plating or a better alloy then reduces the rate even further for the most demanding duties.\n How can I detect it before failure?\n Trend the as found zero at every calibration and look for a steady shift in one direction. Compare redundant transmitters and note whether the error grows after hot periods.\n A span error that appears together with the zero error is another clear warning sign. Removed diaphragms that look domed, wrinkled or bulged outward confirm the diagnosis.\n Are ceramic sensors immune to hydrogen?\n Endress+Hauser explains that hydrogen molecules do not diffuse through a ceramic membrane. The cell is also dry, so there is no fill fluid where gas could collect.\n Ceramic cells therefore suit low and medium pressure gas service very well. For very high pressure ranges, metal diaphragms with gold plating or special barrier coatings remain the usual choice.\n Advertisement \n Related Articles\n Pressure Transmitter Zero Shift \n What Is a Diaphragm Seal \n Fill Fluid Selection for Diaphragm Seals \n High Pressure Transmitter Selection \n Pressure Transmitter Span Drift \n External References\n Hy"
+}

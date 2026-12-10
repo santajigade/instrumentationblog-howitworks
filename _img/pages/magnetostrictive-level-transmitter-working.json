@@ -1,0 +1,104 @@
+{
+ "id": 19226,
+ "slug": "magnetostrictive-level-transmitter-working",
+ "mode": "elementor",
+ "title": "Magnetostrictive Level Transmitter: 5 Brilliant Simple Steps",
+ "focus": "magnetostrictive level transmitter",
+ "queries": [
+  "dp level transmitter",
+  "differential pressure level transmitter",
+  "dp type level transmitter",
+  "level transmitter",
+  "level transmitter types"
+ ],
+ "h2s": [
+  {
+   "text": "What Is a Magnetostrictive Level Transmitter?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "The Wiedemann Effect Behind the Measurement",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How It Works in 5 Simple Steps",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Level From Transit Time: The Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Magnetostrictive Level Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Probe Styles of a Magnetostrictive Level Transmitter",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Interface Measurement With Two Floats",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Separator Interface",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Comparison With Other Level Technologies",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Installation and Commissioning Checklist",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Troubleshooting a Magnetostrictive Level Transmitter",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Magnetostrictive Level Measurement Is Used",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "ABB AT200 Magnetostrictive Transmitter Manual",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Magnetostrictive Working Principle Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Magnetostrictive Level Transmitter FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "Level\n Magnetostrictive Level Transmitter: 5 Brilliant Simple Steps\n A float riding on a stainless steel tube, a current pulse and a stopwatch that counts microseconds together give one of the most accurate level readings in any plant. Learn how the waveguide turns a twist into millimetre level and interface data.\n Waveguide \r\n Magnetic Float \r\n Wiedemann Effect \r\n Interface Level \r\n Tank Gauging \r\n Magnetostrictive transmitters measure level by timing a torsional wave that travels along a wire from a magnetic float to the head. This guide covers the physics, interface measurement, installation and field troubleshooting.\n Hello everyone, today we are going to learn how a magnetostrictive level transmitter works, from the waveguide and float to the Wiedemann effect, interface measurement, installation and troubleshooting.\r\n Quick Answer\n How Does a Magnetostrictive Level Transmitter Work?\n A magnetostrictive level transmitter finds a magnetic float on a probe by timing a torsional wave in the waveguide. A current pulse meets the float magnet field, the wire twists there (Wiedemann effect) and the twist travels back to a pickup in the head.\n d = v \u00d7 t, L = H \u2212 d \n Example: v = 2800 m/s and t = 1000 \u00b5s give d = 2800 mm; with H = 4000 mm, level is 1200 mm, or 9.49 mA on a 3500 mm span.\n What Is a Magnetostrictive Level Transmitter?\n A magnetostrictive level transmitter is a continuous level instrument that finds the position of a magnetic float on a vertical probe by timing a mechanical wave in a special wire called the waveguide. It belongs to the float based family in types of level transmitters , but it has no moving parts other than the float itself.\n The float follows the liquid surface, and its ring magnet marks a point on the waveguide. The electronics in the head send a current pulse, wait for the returning twist and convert the time into distance and then into level.\n Image credit: SOR . Photo courtesy of SOR, shown here for educational reference. \r\n The same probe is often clamped to the outside of a magnetic level gauge , where the float inside the chamber drives both the local flags and the transmitter. SOR notes that this arrangement needs no extra vessel penetration and has no process contact with the transmitter.\n Advertisement \n The Wiedemann Effect Behind the Measurement\n Magnetostriction is the property of ferromagnetic materials that makes them change shape slightly in a magnetic field. The Wiedemann effect is a special case, in which a wire carrying current twists where a second, axial field crosses the circular field around the wire.\n In the transmitter, the current pulse creates the circular field along the whole waveguide, and the float magnet supplies the axial field at one point. The waveguide twists only at the float, and that twist travels along the wire as a torsional stress wave.\n Do You Know?\n The torsional wave moves at the speed of sound in the waveguide alloy, roughly 2,800 metres per second, which is far slower than the electrical pulse. That slow speed is exactly what makes microsecond timing give millimetre resolution.\n How It Works in 5 Simple Steps\n 1\n Current Pulse\n The head electronics send a short current pulse down the waveguide.\n 2\n Magnetic Interaction\n The pulse field meets the float magnet field and the wire twists at the float.\n 3\n Torsional Wave\n The twist travels as a stress wave toward the head at a known speed.\n 4\n Pickup Sensor\n A piezo ceramic or coil pickup in the head converts the wave into an electrical signal.\n 5\n Time to Level\n The electronics measure the delay, calculate distance and output level as 4 to 20 mA or digital data.\n ABB describes exactly this sequence for its K TEK AT200: a current pulse along a sensor wire under tension, a torsional vibration where the float field acts, and a piezo ceramic sensor that measures the delay. The end of the wire has a damping element so the wave travelling away from the head does not reflect back.\n Because the measured quantity is time, the reading does not depend on dielectric constant, conductivity, vapour or foam above the liquid, unlike some methods discussed in why foam affects level sensors . Only the float must follow the true surface.\n Level From Transit Time: The Formula\n The distance from the head reference to the float equals wave speed multiplied by transit time. Level is then the reference height to the tank bottom minus that distance, and the output is scaled over the calibrated range.\n Distance to float, d = v \u00d7 t \n Level, L = H minus d \n Output = 4 + 16 \u00d7 L \u00f7 span \nv in m/s and t in \u00b5s give d in mm\nExample:\nv = 2800 m/s, t = 1000 \u00b5s, H = 4000 mm, span = 3500 mm\nd = 2800 \u00d7 1000 \u00f7 1000 = 2800 mm\nL = 4000 minus 2800 = 1200 mm\n Output = 4 + 16 \u00d7 1200 \u00f7 3500 = 9.49 mA \r\n Real transmitters store the waveguide speed as a factory gradient, so the user rarely enters it. The calculator below helps students check a reading or understand what the electronics do internally.\n Magnetostrictive Level Calculator\n Level and Output From Transit Time\n Waveguide speed, m/s \n Transit time, \u00b5s \n Head reference to tank bottom, mm \n Calibrated span, mm \n Calculate \r\n Result\n Float distance 2800 mm, level 1200 mm, output 9.49 mA\n Advertisement \n Probe Styles of a Magnetostrictive Level Transmitter\n Rigid Probe\n A stainless steel tube holds the waveguide, usually up to several metres long.\n Best for: vessels with top access and clean liquid\n Common \n Flexible Probe\n A flexible hose carries the waveguide, with a weight at the bottom.\n Best for: tall storage tanks and limited headroom\n Long range \n External Chamber Mount\n The probe is strapped to a magnetic level indicator chamber.\n Best for: boiler, separator and high pressure service\n No penetration \n Hygienic Probe\n Polished probe and sanitary fittings for clean in place duty.\n Best for: food, dairy and pharma tanks\n Sanitary \n The float is chosen for the liquid density, pressure and temperature, and it must be lighter than the fluid it follows. Float design rules are similar to those in float level switch working principle , with extra care for wall thickness at high pressure.\n The head of a magnetostrictive level transmitter holds the pickup, timing electronics and output board. Many models also carry an RTD string inside the probe, so the same instrument reports average product temperature for volume correction.\n 0.01 % Full scale accuracy, ABB AT200 \n 0.03 Minimum SG difference for interface \n 427 \u00b0C Optional temperature rating, AT200 \n 2 floats Level plus interface on one probe \n Interface Measurement With Two Floats\n A second float, weighted to sink through the light liquid but float on the heavy one, lets one probe report both total level and interface level. This is a common solution for oil and water separators, as compared in interface level measurement .\n The ABB AT200 manual lists dual float configurations for interface measurement and states that specific gravity differences as low as 0.03 can be handled. The interface float is ballasted to sit between the two densities, so exact density data is essential at ordering time.\n Second Worked Example: Separator Interface\n A separator probe has H = 4000 mm and v = 2800 m/s. The top float returns after 700 \u00b5s and the interface float after 1100 \u00b5s, giving distances of 1960 mm and 3080 mm.\n Total level is 4000 minus 1960 = 2040 mm, and interface level is 4000 minus 3080 = 920 mm. The oil layer thickness is therefore 2040 minus 920 = 1120 mm, a value the DCS can use for draw off control.\n Do You Know?\n Because each float produces its own return pulse, a single magnetostrictive level transmitter can track total level and interface level at the same time. Some models also report the thickness of the upper layer directly.\n Comparison With Other Level Technologies\n Feature\n Magnetostrictive\n Guided Wave Radar\n DP Transmitter\n Displacer\n Principle\n Float and timed torsional wave\n Microwave pulse on probe\n Hydrostatic head\n Buoyancy force\n Density effect\n Float sinks or rises slightly\n None on level\n Directly affected\n Directly affected\n Interface\n Yes, second float\n Yes, with clear layers\n Needs two densities\n Yes, with proper sizing\n Moving parts\n Float only\n None\n None\n Displacer and torque tube\n Weak point\n Sticky or coating liquids\n Low dielectric, heavy build up\n Impulse lines\n Mechanical wear\n For sticky or crystallising liquids, a probe without a float, such as a guided wave radar level transmitter , is often safer. Where density changes widely, a displacer level transmitter or DP instrument needs compensation, while the float method changes only slightly.\n Installation and Commissioning Checklist\n Confirm the float matches the liquid density and pressure on the datasheet.\n Keep the probe vertical and away from inlets and agitator paths.\n Allow a stilling well or chamber in turbulent or agitated tanks.\n Check the dead zones at the top and bottom of the probe.\n Set the reference point and span to the tank drawing.\n Verify level at two or more points against a dip tape or sight gauge.\n Record the HART configuration and float offset in the loop file.\n Agitated vessels can make the float swing or strike the wall, so use a stilling well as recommended in level measurement in agitated vessels . The dead zones at the ends of the probe must lie outside the required measuring range.\n Quick Tip\n Before installing a magnetostrictive level transmitter, slide the float by hand along the probe and watch the reading change. It is the quickest way to confirm the float orientation, the output direction and the dead zones.\n For calibration, move the float or the liquid to known points and compare them with the output, as explained in level transmitter 5 point calibration . ABB states that the AT200 needs no routine recalibration, but a periodic verification is still good practice.\n Troubleshooting a Magnetostrictive Level Transmitter\n A frozen reading usually means a stuck float from coating, debris or a dented probe, and the fix is cleaning or float replacement. A reading that jumps to the end of range often shows the float has entered a dead zone or the signal has been lost.\n An offset reading with correct movement points to a wrong float offset, a changed density or a wrong reference height. When the transmitter sits on a chamber, also check the chamber itself using magnetic level gauge troubleshooting .\n Myth: The transmitter measures the liquid directly.\n Fact: It measures the float position, so the float must move freely and match the density.\n Myth: Foam and vapour spoil the reading.\n Fact: Foam and vapour do not affect timing, as long as the float rides on the liquid.\n Myth: Interface needs two instruments.\n Fact: One probe with two floats can measure both total level and interface.\n Myth: It never needs checking.\n Fact: Floats can stick, dent or absorb liquid, so periodic verification is still required.\n Quick Tip\n If a float is suspected of leaking, weigh it and compare with the datasheet weight. A float that has taken in liquid sinks lower and gives a steady negative level error.\n Advantages\n Very high accuracy and resolution.\n Level, interface and temperature on one probe.\n Not affected by foam, vapour or dielectric.\n No recalibration drift in normal service.\n Limitations\n Float can stick in coating or dirty liquids.\n Density change shifts the float slightly.\n Probe length and headroom limit installation.\n Dead zones at both ends of the probe.\n Advertisement \n Where Magnetostrictive Level Measurement Is Used\n Tank Farms\n Inventory and custody related tank gauging of fuels and chemicals.\n Separators\n Oil and water interface control in refineries and oilfields.\n Boiler and Heater Chambers\n External chamber mount on magnetic level indicators.\n LPG and Ammonia Bullets\n Pressurised storage with sealed probes.\n Food and Pharma Tanks\n Hygienic probes with clean in place duty.\n In storage, a magnetostrictive level transmitter feeds the level and temperature needed for tank volume from level measurement and larger automatic tank gauging systems. Output is usually 4 to 20 mA with HART , and SOR also lists Modbus over RS 485 for its model.\n ABB AT200 Magnetostrictive Transmitter Manual\n PDF\n K TEK AT200 Magnetostrictive Level Transmitter Manual\n ABB installation and operating manual, principle, floats and interface options\n Magnetostrictive Working Principle Video\n Magnetostrictive Level Transmitter FAQ\n What is a magnetostrictive level transmitter?\n It is a continuous level instrument that locates a magnetic float on a probe by timing a torsional wave in a waveguide. The float follows the liquid surface, so its position gives the level.\n The head sends a current pulse and measures the delay of the returning twist. It then converts that delay into distance, level and a 4 to 20 mA output.\n What is the Wiedemann effect?\n It is the twisting of a ferromagnetic wire when a current in the wire meets an axial magnetic field. The circular field of the current and the axial field combine to produce a helical field.\n In the transmitter, the float magnet supplies the axial field at one point only. The waveguide twists there, and the twist travels to the head as a stress wave.\n How accurate is this measurement?\n Accuracy is very high because a magnetostrictive level transmitter measures time, which electronics can count very precisely. ABB states 0.01 percent of full scale for its AT200 series.\n SOR describes its model as accurate to within millimetres. Real field accuracy also depends on float condition, density match with the liquid and a correct reference height.\n Can it measure interface level?\n Yes, a second float weighted to sit between the two liquids provides the interface position. The electronics detect two separate return pulses travelling on the same waveguide.\n ABB lists specific gravity differences as low as 0.03 for its dual float design. Accurate density data for both liquids at operating temperature is needed when ordering the floats.\n Does foam affect the reading?\n No, foam and vapour above the liquid do not change the transit time of the torsional wave. Only the float position matters for the reading of a magnetostrictive level transmitter.\n The float must still rest on the real liquid surface. Very heavy foam can occasionally hold a light float up, so check the float density for foaming duty.\n What are the common failures?\n The most common failure is a stuck float caused by coating, debris or a bent probe. A leaking float that sinks lower is another frequent cause of error.\n Electronics faults are less common and usually show as lost signal or end of range readings. Cleaning, float checks and a two point verification solve most problems.\n Where should I not use it?\n Avoid it on sticky, crystallising or heavily fouling liquids where the float cannot move freely along the probe. Very tall tanks with little headroom above the nozzle can also make probe installation hard.\n For those cases, guided wave radar or non contact radar is often a better choice. Always compare options using real process data before final selection.\n Advertisement \n Related Articles\n Magnetic Level Gauge Working Principle \n Interface Level Measurement \n Guided Wave Radar Level Transmitter \n Automatic Tank Gauging Explained \n Displacer Level Transmitter Working Principle \n External References\n K TEK AT200 Magnetostrictive Level Transmitter Manual, ABB \n What Is a Magnetostrictive Level Transmitter and How Does It Work With an MLI, SOR \n Magnetostriction, Wikipedia \n What We Learn Today\n A magnetostrictive level transmitter times a torsional wave created where the float magnet meets the current pulse field, and converts that time into level.\n The Wiedemann effect twists the waveguide only at the float, and the twist travels to a pickup in the head at a known speed of sound.\n A second float gives interface level on the same probe, and ABB lists specific gravity differences as low as 0.03 for dual float designs.\n Advertisement \n I hope you like"
+}
