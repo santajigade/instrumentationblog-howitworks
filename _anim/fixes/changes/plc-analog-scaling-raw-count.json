@@ -1,0 +1,14 @@
+{
+ "slug": "plc-analog-scaling-raw-count",
+ "reason": "Example 3: 11059 / 22118 is exactly 0.5, so EU = 100.00 C, not 0.49995 and 99.99 C",
+ "pairs": [
+  [
+   "= 0.49995 x 200",
+   "= 0.50000 x 200"
+  ],
+  [
+   "EU = 99.99°C (approximately",
+   "EU = 100.00°C (approximately"
+  ]
+ ]
+}
