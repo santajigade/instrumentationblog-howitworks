@@ -32,7 +32,12 @@ jobs:
           for d in ${{ inputs.dirs }}; do
             lftp -u "$U","$P" "$H" -e "$S; mirror --parallel=4 -I '*.html' ${D%/}/$d static/$d; bye" || echo "MISSING $d"
           done
-          echo "HTML $(find static -name '*.html' | wc -l)"
+          HTMLCOUNT=$(find static -name '*.html' | wc -l)
+          echo "HTML $HTMLCOUNT"
+          if [ "$HTMLCOUNT" -eq 0 ]; then
+            echo "::error::No HTML files were mirrored (all dirs reported MISSING) — failing instead of silently succeeding."
+            exit 1
+          fi
           python3 ${{ inputs.script }} static
           if [ "${{ inputs.dry }}" = "no" ]; then
             : > up.lftp
