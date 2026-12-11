@@ -10,6 +10,8 @@ on:
         default: "calculators tools downloads glossary compare unit-converters"
       dry:
         default: "no"
+      script:
+        default: "_tools/add_field_cards_nav.py"
 concurrency:
   group: geo
   cancel-in-progress: false
@@ -31,7 +33,7 @@ jobs:
             lftp -u "$U","$P" "$H" -e "$S; mirror --parallel=4 -I '*.html' ${D%/}/$d static/$d; bye" || echo "MISSING $d"
           done
           echo "HTML $(find static -name '*.html' | wc -l)"
-          python3 _tools/add_field_cards_nav.py static
+          python3 ${{ inputs.script }} static
           if [ "${{ inputs.dry }}" = "no" ]; then
             : > up.lftp
             while read f; do [ -z "$f" ] && continue; r=${f#static/}; echo "put -O ${D%/}/$(dirname "$r") $f" >> up.lftp; done < changed.txt
