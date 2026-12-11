@@ -102,10 +102,10 @@ HUB_OF = {
 }
 
 POSTS = [
-    ('limit-switch-failure-causes', 'Limit Switch Failure', '7 Causes Behind False Position Signals', 'Switches', ['Limit Switch', 'Valve Cam', 'NO/NC Wiring'], 'switch', None),
-    ('servo-valve-working-principle', 'Servo Valve Working Principle', 'Diagram & Flow Formula', 'Control Valves', ['Torque motor', 'Flapper', 'Spool'], 'valve', None),
-    ('instrument-resolution-accuracy-range', 'Instrument Resolution', 'vs Accuracy & Range: Comparison Table', 'Calibration', ['Resolution', 'Accuracy', 'TUR 4:1'], 'gauge', None),
-    ('forward-reverse-motor-plc-program', 'Forward Reverse Motor PLC Program', 'Ladder Diagram & Test', 'PLC Tutorials', ['Interlock', 'Ladder', 'OpenPLC'], 'ladder', None),
+    ('interposing-relay-working-wiring', 'Interposing Relay', 'Wiring Diagram & Selection Table', 'Design', ['PLC output', 'relay coil', 'contactor'], 'power', None),
+    ('capacitor-bulging-causes-signs', 'Capacitor Bulging', 'Why Caps Swell & 6 Signs of Failure', 'Electronic Components', ['bulging cap', 'vent', 'ESR'], 'pcb', None),
+    ('even-and-odd-parity-generator-checker', 'Even and Odd Parity', 'Generator & Checker with Calculator', 'Digital Electronics', ['parity bit', 'XOR tree', 'UART 8E1'], 'binary', None),
+    ('blinking-light-plc-program', 'Blinking Light PLC Program', 'Two TON Ladder Diagram & Table', 'PLC Tutorials', ['TON timer', 'flasher', 'OpenPLC'], 'ladder', None),
 ]
 
 if __name__ == '__main__':
