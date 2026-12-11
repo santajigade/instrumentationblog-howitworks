@@ -1,0 +1,98 @@
+{
+ "id": 19911,
+ "slug": "role-based-access-control-ot",
+ "mode": "elementor",
+ "title": "Role Based Access Control: 6 Proven Rules for a Safer OT",
+ "focus": "role based access control",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Is Role Based Access Control?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Users, Roles and Permissions Explained",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Least Privilege and Separation of Duties",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Role Based Access Control in IEC 62443",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "6 Proven Rules for Role Design in Plants",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Why Shared Accounts Are So Common and So Risky",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Directory Integration and Strong Authentication",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Access Review Effort Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Role Review Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Fertiliser Plant With Three Areas",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Audit Trails and Periodic Review",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Role Based Access Control Implementation Checklist",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "NIST Guide to OT Security",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Access Control Explained in a Short Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Role Based Access Control FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 3,
+ "text": "Cybersecurity\n Role Based Access Control: 6 Proven Rules for a Safer OT\n In many control rooms one shared password still opens the HMI, the engineering station and the controller download. Giving permissions to roles instead of people keeps operators, engineers and vendors inside their own limits and leaves a clear trail of who changed what.\n Least Privilege \r\n IEC 62443 FR1 and FR2 \r\n No Shared Accounts \r\n Audit Trails \r\n Shared logins and full rights for everyone are common in plants and dangerous. Role based access control gives each operator, engineer and vendor only the actions their job needs and records every change.\n Hello everyone, today we are going to learn how role based access control works in HMI, DCS and engineering systems, how it links to least privilege and IEC 62443, and how to plan roles in a real plant.\r\n Quick Answer\n What Is Role Based Access Control in OT Systems?\n Role based access control is a security method where permissions are attached to job roles, such as operator or control engineer, and each user receives roles instead of individual rights.\n Role\n Typical rights\n Viewer\n See graphics, trends and alarms only\n Operator\n Start equipment and change setpoints in an assigned area\n Supervisor\n Operator rights plus alarm shelving and selected overrides\n Engineer\n Edit configuration and download logic under change control\n Vendor\n Time limited, monitored remote access\n Each role follows least privilege.\n What Is Role Based Access Control?\n Role based access control is a security method where permissions are attached to job roles, such as operator, shift supervisor or control engineer, and each user receives one or more roles instead of individual rights. In an industrial plant it decides who can view a screen, change a setpoint, bypass an interlock or download logic to a controller in the DCS or PLC.\n When a person joins, moves or leaves, the administrator only changes the role assignment. The permissions behind each role stay the same, which makes large systems easier to manage and to audit.\n Image credit: Ecava IntegraXor . Screenshot courtesy of Ecava IntegraXor, shown here for educational reference. \r\n Most HMI and SCADA packages already include roles, as this IntegraXor screen shows, but plants often leave the defaults untouched. The result is that every console logs in as one powerful user, which defeats the purpose of the feature and weakens SCADA network security .\n Do You Know?\n NIST SP 800 82 Revision 3, published in September 2023, recommends establishing role based access control with each role configured on the principle of least privilege. It also states that OT network accounts should not use corporate network user accounts.\n Advertisement \n Users, Roles and Permissions Explained\n User A named person, such as Ravi the shift operator, with a unique login\n Role A job function, such as Operator Area 3, that groups permissions\n Permission An allowed action on an object, such as write setpoint on unit 300\n Object A screen, tag, faceplate, controller or engineering function\n Session The live login where the role permissions are enforced and logged\n A user can hold more than one role, for example operator in two process areas. Permissions are never given directly to a user, so an auditor can read the role table and know exactly what every person can do.\n In a DCS the objects are spread across the engineering, operator and automation stations . A good design covers all three, not only the operator graphics.\n Viewer\n Can see graphics, trends and alarms but cannot change anything.\n Best for: management, quality and visiting engineers\n Read only \n Operator\n Can start equipment, change setpoints and acknowledge alarms in an assigned area.\n Best for: panel operators on shift\n Area limited \n Supervisor\n Operator rights plus alarm shelving, limit changes and selected overrides.\n Best for: shift in charge\n Elevated \n Engineer\n Can edit configuration, tune loops and download logic under change control.\n Best for: control and instrument engineers\n Privileged \n Vendor\n Time limited access to specific systems through a monitored remote path.\n Best for: OEM and service partners\n Temporary \n Least Privilege and Separation of Duties\n Least privilege means each role holds only the permissions needed for its tasks, nothing more. An operator who never tunes loops should not see the PID tuning fields, even if the person is trusted.\n Separation of duties splits sensitive work between roles so no single person can complete it alone. A common example is that an engineer makes a logic change offline while a different person approves the download, as covered in PLC online and offline programming .\n Quick Tip\n Start every new role with no permissions and add rights one by one from the job description. Copying the administrator role and removing items always leaves forgotten privileges behind.\n Role Based Access Control in IEC 62443\n IEC 62443 organises system security into seven foundational requirements. FR1 covers identification and authentication control, and FR2 covers use control, which is where roles and permissions live, alongside the zones and conduits model.\n IEC 62443 Item\n What It Asks For\n Plant Example\n FR1 Identification and Authentication\n Every human user is identified and authenticated\n Unique login on each HMI and engineering station\n FR2 Use Control\n Authenticated users only get authorised actions\n Operator cannot download logic\n SR 2.1 Authorization Enforcement\n The system enforces permissions on all users\n Role table checked on every write\n Permission Mapping to Roles\n Rights are grouped by role, not by person\n Operator, supervisor, engineer roles\n FR6 Timely Response to Events\n Security events are logged and reviewed\n Audit trail of logins and changes\n The standard also describes requirement enhancements such as supervisor override and dual approval for the highest security levels. Dual approval suits actions like bypassing a trip, where two people must agree before the system accepts the command.\n Do You Know?\n MITRE ATT&CK for ICS lists Authorization Enforcement as mitigation M0800 and says assigning permissions through roles reduces the overhead of managing many devices. It also points to IEC 62351 for power sector roles and IEEE 1686 for IED user permissions.\n 6 Proven Rules for Role Design in Plants\n 1\n Inventory Systems and Users\n List every HMI, server, controller and engineering tool with its current accounts.\n 2\n Define Roles From Job Tasks\n Write what each job must do, area by area, before touching the software.\n 3\n Apply Least Privilege\n Give each role only the permissions those tasks need.\n 4\n Remove Shared Accounts\n Issue a unique named login to every person, including contractors.\n 5\n Integrate With a Directory\n Manage OT users centrally in a separate OT domain, not the corporate one.\n 6\n Review and Audit Regularly\n Check role membership every quarter and remove leavers at once.\n The inventory step is easier when you already maintain an OT asset inventory . Without it, forgotten engineering laptops and old HMI nodes keep their default accounts for years.\n CGI warns that default accounts built into operating systems and applications are well known to attackers. They should be disabled or have their privileges reduced as early as possible in a project.\n Advertisement \n Why Shared Accounts Are So Common and So Risky\n Shared accounts appear because shift changes are fast and nobody wants an operator locked out during an upset. The price is that the audit trail shows only OPERATOR1, so nobody can tell who bypassed an interlock at 3 am.\n Many HMI platforms solve this with fast user switching, badge readers or a shared station login combined with named action level sign in. The console stays running while each person signs individual changes with their own credentials.\n Myth: Plant networks are isolated, so access control is not needed.\n Fact: Insiders, contractors and infected laptops all reach the control network from inside.\n Myth: Unique logins slow operators during an emergency.\n Fact: Fast user switching and a running console keep the response time unchanged.\n Myth: Access roles are only a software setting.\n Fact: It needs job analysis, joiner and leaver processes and regular reviews.\n Myth: Engineers need administrator rights all the time.\n Fact: Elevated rights can be requested for a change window and then removed.\n Directory Integration and Strong Authentication\n Large plants manage users through a directory service, usually a dedicated OT domain controller placed inside the control network or the industrial DMZ . CGI notes that centralised identity and access management lets owners control, audit and revoke access proactively.\n For privileged and remote access, CGI recommends multi factor authentication or PKI certificates because passwords are open to brute force, dictionary and phishing attacks. Remote vendor sessions should pass through a monitored gateway, as described in PLC remote access security .\n 7 Foundational requirements in IEC 62443 \n 13 ICS techniques mitigated by M0800 \n 2023 NIST SP 800 82 Revision 3 issued \n 1000 Supervisor access level in the IntegraXor example \n Access Review Effort Formula\n A simple way to show management the value of roles is to compare how many grants an auditor must review. Without roles each user can hold any permission directly, while with roles the auditor checks user assignments plus the role definitions.\n Direct grants, worst case = U \u00d7 P \n Grants with roles = U \u00d7 A + R \u00d7 K \nU = users, P = permissions, A = roles per user\nR = roles, K = permissions per role\nExample:\nU = 40, P = 25, A = 1, R = 5, K = 10\nDirect = 40 \u00d7 25 = 1000\nWith roles = 40 \u00d7 1 + 5 \u00d7 10 = 90\n Reduction = (1000 minus 90) \u00f7 1000 = 91.0 percent \r\n Role Review Calculator\n Access Review Workload With and Without Roles\n Number of users \n Number of permissions \n Number of roles \n Permissions per role \n p){o.innerText='Please enter positive values with permissions per role not above total permissions';}else{var d=u*p;var w=u+r*k;var red=(d-w)/d*100;if(red Calculate \r\n Result\n Direct grants 1000, with roles 90, reduction 91.0 percent\n The calculator assumes one role per user, which is typical for operators. The real gain is larger in plants with hundreds of users and many process areas.\n Second Worked Example: Fertiliser Plant With Three Areas\n A plant has ammonia, urea and utilities areas with 10 operators each, 3 supervisors, 6 engineers and 2 vendor accounts. The team creates one operator role per area, one supervisor role, one engineer role and one vendor role, so 6 roles cover 41 people.\n When an operator moves from urea to ammonia, the administrator changes one role assignment and the new area permissions follow at once. Vendor accounts stay disabled until a work permit is raised, which supports the incident response plan if a vendor laptop is ever compromised.\n Quick Tip\n Give supervisors the alarm shelving permission but not operators, so every shelved alarm has a senior owner. This matches the shelving controls in ISA 18.2 described in our guide on alarm shelving.\n Read more about those controls in alarm shelving to ISA 18.2 , where time limits and authorisation keep shelved alarms from being forgotten.\n Audit Trails and Periodic Review\n Every login, failed login, setpoint change, bypass and download should be written to a protected audit log with user name and time. Synchronised clocks matter here, and the same events often feed sequence of events records used after a trip.\n CGI notes that without regular reviews users accumulate excessive privileges, a problem often called privilege creep. A quarterly review signed by the area manager is a practical habit for Indian plants that face audits from customers and regulators.\n Advantages of Role Based Access Control\n Each person gets only the rights the job needs.\n Joiners, movers and leavers are handled quickly.\n Audit trails show named users, not shared logins.\n Supports IEC 62443 FR1 and FR2 compliance.\n Limitations and Challenges\n Initial job analysis takes real effort.\n Too many roles become hard to manage.\n Legacy HMIs may support only a few fixed levels.\n Emergency access rules must be planned carefully.\n Role Based Access Control Implementation Checklist\n Disable or rename every default vendor and operating system account.\n Create unique named logins for operators, engineers and contractors.\n Map each role to areas, screens and engineering functions in writing.\n Separate OT directory accounts from corporate accounts.\n Enforce multi factor login for engineering and remote access.\n Enable audit logging on HMIs, servers and controllers.\n Review role membership and leavers every quarter.\n Pair this checklist with the wider SCADA security checklist and the network layering of the Purdue model . Access control works best when the network also blocks paths that no role should ever use.\n Advertisement \n NIST Guide to OT Security\n PDF\n NIST SP 800 82 Revision 3, Guide to Operational Technology Security\n National Institute of Standards and Technology, September 2023\n Access Control Explained in a Short Video\n Role Based Access Control FAQ\n What is role based access control in OT?\n It is a method where permissions are attached to job roles such as operator, supervisor or engineer. Each user receives roles instead of a long list of individual rights.\n In a plant it controls who can change setpoints, shelve alarms or download logic. Every action is then recorded against a named person in the audit trail.\n How is least privilege different from roles?\n Least privilege is the principle that every user should hold only the rights the job really needs. Roles are the practical tool used to apply that principle across many users.\n A badly designed role can still give far too many rights to a person. That is why each role should start empty and grow only from the written job tasks.\n Which IEC 62443 requirements cover access control?\n Foundational requirement 1 covers identification and authentication of every human user. Foundational requirement 2 covers use control, which includes authorization enforcement and mapping of permissions to roles.\n Higher security levels add enhancements such as supervisor override and dual approval of commands. These suit sensitive actions like bypassing a safety trip or forcing an output in the plant.\n Why are shared accounts a problem?\n A shared login hides who actually performed an action on the HMI or engineering station. After an incident, the log shows only a generic name and the investigation stalls.\n Shared passwords also spread to former employees and contractors over time. Unique logins with fast user switching remove the risk without slowing the operators down during an upset.\n Should OT users be in the corporate directory?\n NIST SP 800 82 states that OT network accounts should not use corporate network user accounts. A separate OT domain limits the damage if the office network is breached.\n The OT directory can still follow the same joiner and leaver process as the business side. Human resources changes should trigger account changes in both places on the same day.\n How often should roles be reviewed?\n A quarterly review of role membership is a practical target for most process plants. Leavers and contractors should be removed on the same day their work at the site ends.\n Reviews also catch privilege creep, where people collect extra rights over the years. The area manager should sign each review so that accountability is clear and visible to auditors.\n Can old HMIs support role based access control?\n Many older HMIs offer only a few numbered security levels instead of real roles. Those levels can still be mapped to operator, supervisor and engineer duties with care.\n Where the software is too limited, use compensating controls on the network and the operating system. Plan a proper solution during the next upgrade or migration of the control system.\n Advertise"
+}

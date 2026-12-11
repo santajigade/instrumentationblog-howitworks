@@ -1,0 +1,73 @@
+{
+ "id": 18671,
+ "slug": "thermal-vias-pcb-heat-dissipation",
+ "mode": "elementor",
+ "title": "Thermal Vias: 6 Practical Rules for Cooler PCB Layouts",
+ "focus": "thermal vias",
+ "queries": [],
+ "h2s": [
+  {
+   "text": "What Are Thermal Vias?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How Heat Flows Through the Board",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "6 Practical Thermal Vias Rules",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Via Thermal Resistance Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Via Finish Options",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Where Thermal Vias Matter",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Via Array Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "ROHM Thermal Design Guide PDF",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Thermal PCB Design Tips Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Thermal Vias FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 2,
+ "text": "PCB Design & Signal Integrity\n Thermal Vias: 6 Practical Rules for Cooler PCB Layouts\n FR4 is a poor heat conductor, but a grid of small plated holes under a hot chip can drop its temperature by tens of degrees.\n Exposed Pad \r\n Via Pitch \r\n Filled Vias \r\n Thermal Resistance \r\n Power ICs, regulators and MOSFETs push heat into the board through their exposed pads. Plated holes carry that heat down to inner planes and the bottom copper, where it can spread and escape.\n Hello everyone, today we are going to learn how thermal vias carry heat through a PCB, how to size and space them, and how to estimate the temperature they save under a hot component.\r\n Quick Answer\n How Do Thermal Vias Help PCB Heat Dissipation?\n Thermal vias are plated holes under a hot component that carry heat from the top copper to inner and bottom planes, since copper (about 385 W per m K) conducts far better than FR4 (about 0.3 W per m K).\n Use R via = L \u00f7 (k \u00d7 A) and R total = R via \u00f7 N . For a 1.6 mm board with 0.3 mm drill and 25 \u00b5m plating, one via is about 192 \u00b0C per W, and 16 vias give about 12 \u00b0C per W.\n What Are Thermal Vias?\n Thermal vias are plated through holes placed under or near a hot component to conduct heat from the top copper to inner planes and the bottom layer. They work because plated copper conducts heat about a thousand times better than FR4, a point covered in thermal conductivity .\n Sierra Circuits gives copper a thermal conductivity of about 385 W per m K. FR4 is only about 0.3 W per m K, so heat struggles to pass through the laminate alone.\n Image credit: Altium \r\n They are the same plated holes described in PCB via types , placed for heat rather than signals. Most are simple through hole vias.\n An exposed pad package such as QFN or DPAK relies on these vias for most of its cooling. Datasheets often show a recommended via pattern.\n Advertisement\n How Heat Flows Through the Board\n Die Heat generated in the silicon\n Exposed Pad Soldered to top copper\n Via Barrels Copper plating carries heat down\n Inner and Bottom Planes Heat spreads laterally\n Air or Heatsink Heat leaves the board\n Thermal vias alone do not remove heat, they move it to a larger copper area. Without enough copper on the other side, the benefit is small.\n Solid inner planes from the layer stackup spread heat well. A ground plane often doubles as the heat spreader.\n 6 Practical Thermal Vias Rules\n 1\n Drill Size\n Use 0.2 mm to 0.4 mm, about 8 to 16 mil.\n 2\n Pitch\n Space them about 1.0 mm to 1.2 mm apart.\n 3\n Right Under the Source\n Place the first vias directly below the hot spot.\n 4\n Connect Solidly\n Avoid thermal relief spokes on heat vias.\n 5\n Plenty of Copper\n Tie to large planes on inner and bottom layers.\n 6\n Manage Solder\n Tent, plug or fill vias inside exposed pads.\n Sierra Circuits recommends the 1 mm to 1.2 mm spacing to prevent solder wicking. ROHM warns that vias of 0.3 mm or larger inside an exposed pad can draw solder away during reflow.\n ROHM also shows that more vias lower thermal resistance, but even one via directly under the source makes a large difference. Returns diminish after a dense grid is reached.\n Via Thermal Resistance Formula\n R via = L \u00f7 (k \u00d7 A) \n A = \u03c0 \u00d7 (r outer\u00b2 minus r inner\u00b2) \n R total = R via \u00f7 N \nWorked example, 1.6 mm board, 0.3 mm drill, 25 \u00b5m plating:\nA = \u03c0 \u00d7 (0.150\u00b2 minus 0.125\u00b2) mm\u00b2 = 0.0216 mm\u00b2\nR via = 0.0016 m \u00f7 (385 \u00d7 0.0000000216 m\u00b2) \u2248 192 \u00b0C per W\n 16 vias in parallel \u2248 12 \u00b0C per W \r\n Filling thermal vias with copper or conductive epoxy lowers resistance further. Plain resin filled vias mainly help with soldering, not heat.\n This formula ignores spreading resistance in the copper planes, so treat it as the best case. Thermal simulation or a quick measurement with a thermocouple on the prototype gives the full picture.\n Advertisement\n Via Finish Options\n Open Vias\n Unfilled plated holes.\n Best for: cheap boards away from pads\n Lowest Cost \n Tented Vias\n Covered by solder mask.\n Best for: prevents solder loss on the back\n Common \n Plugged Vias\n Filled with resin then capped.\n Best for: inside pads with flat surface\n Reliable \n Copper Filled\n Solid copper barrel.\n Best for: highest power density\n Best Heat \n Via in pad with fill and cap, often called VIPPO, gives a flat surface under fine pitch parts. It costs more, so use it only where needed.\n Discuss options with your fabricator early, alongside the rules in essential PCB design rules .\n Where Thermal Vias Matter\n Linear Regulators\n Dropout heat under the tab.\n MOSFETs\n DPAK and D2PAK power stages.\n LED Boards\n High power LED arrays.\n Motor Drivers\n H bridge ICs with exposed pads.\n Switching Regulators\n QFN controllers and inductors.\n Processors\n BGA centre ground balls.\n A linear regulator can dissipate several watts, so via arrays are essential. Board level airflow is covered in electronic cooling fans .\n Advertisement\n Via Array Calculator\n Thermal Resistance and Temperature Rise\n Board thickness, mm \n Drill diameter, mm \n Plating thickness, \u00b5m \n Number of vias \n Power through vias, W \n =d/2||n Calculate \r\n Result\n Per via 192 \u00b0C per W, array 12.0 \u00b0C per W, rise 24.1 \u00b0C\n Doubling the via count halves the array resistance in this simple model. Real gains are smaller because spreading resistance remains.\n Benefits\n Low cost heat path.\n Works with standard fabrication.\n Uses existing planes as heat spreaders.\n Reduces component temperature.\n Watch Outs\n Solder wicking in pads.\n Less routing space on inner layers.\n Filled vias add cost.\n Little effect without copper area.\n ROHM Thermal Design Guide PDF\n PDF\n PCB Layout Thermal Design Guide\n ROHM application note with via count and placement results\n Thermal PCB Design Tips Video\n Advertisement\n Thermal Vias FAQ\n What do thermal vias do?\n They carry heat from a hot component through the board to other copper layers.\n What drill size is typical?\n About 0.2 mm to 0.4 mm.\n How far apart should they be?\n Around 1.0 mm to 1.2 mm.\n Should they use thermal relief?\n No, connect them solidly to the planes.\n Why fill or tent them?\n To stop solder being drawn away during reflow.\n How much does one via help?\n About 190 \u00b0C per W for a 0.3 mm via in a 1.6 mm board.\n Do more vias always help?\n Yes, but with diminishing returns once the pad is full.\n Related Articles\n PCB Via Types \n PCB Layer Stackup Design \n PCB Trace Width Calculator \n PCB Design Fundamentals \n What Is Thermal Conductivity \n External References\n PCB Layout Thermal Design Guide, ROHM \n How Thermal Vias Dissipate Heat, Sierra Circuits \n Thermal Via, Wikipedia \n What We Learn Today\n Plated copper barrels move heat far better than FR4.\n Size, pitch and placement under the hot spot decide performance.\n Connect thermal vias to large copper planes and manage solder in pads.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n WhatsApp\r\n Telegram\r\n Buy Me a Coffee"
+}

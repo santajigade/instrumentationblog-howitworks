@@ -1,0 +1,103 @@
+{
+ "id": 19821,
+ "slug": "ultrasonic-gap-level-switch",
+ "mode": "elementor",
+ "title": "Ultrasonic Gap Level Switch: 6 Smart Steps for Reliable Alarms",
+ "focus": "Ultrasonic Gap Level Switch",
+ "queries": [
+  "ultrasonic level transmitter",
+  "float level switch working principle",
+  "magnetic level switch working principle",
+  "how level switch works"
+ ],
+ "h2s": [
+  {
+   "text": "What Is an Ultrasonic Gap Switch?",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "How the Transmit and Receive Crystals Work",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "High and Low Level Alarm Duty",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Foam, Aeration and Difficult Liquids",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Time to Overflow Formula",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Ultrasonic Gap Switch Response Margin Calculator",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Second Worked Example: Small Day Tank",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "6 Smart Steps to Install an Ultrasonic Gap Switch",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Self Test, Diagnostics and SIL Use",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Comparing Point Level Switch Technologies",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Troubleshooting Gap Level Alarms",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Typical Applications",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Echotel 940/941 Ultrasonic Level Switch Catalog",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Ultrasonic Gap Level Switch Video",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Ultrasonic Gap Switch FAQ",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "Related Articles",
+   "unique": true,
+   "where": "html"
+  },
+  {
+   "text": "External References",
+   "unique": true,
+   "where": "html"
+  }
+ ],
+ "has_ib_img": false,
+ "images_now": 3,
+ "text": "Switches\n Ultrasonic Gap Switch: 6 Smart Steps for Reliable Alarms\n A small notch at the tip of a probe, with a crystal on each side, can tell a control system whether liquid is present in a fraction of a second. With no moving parts and built in self checking, this sensor makes a dependable point level alarm.\n Transmit and Receive Crystals \r\n Point Level \r\n High and Low Alarms \r\n Foam and Aeration \r\n Self Test \r\n Ultrasound crosses a liquid filled gap easily but hardly crosses an air filled one, and that simple contrast makes a robust point level switch. This guide covers working, alarm duty, foam and aeration, self test, mounting and sizing.\n Hello everyone, today we are going to learn how an ultrasonic gap switch works, where to use it for high and low level alarms, how foam and aeration affect it and how self test improves safety.\r\n Quick Answer\n How Does an Ultrasonic Gap Level Switch Work?\n An ultrasonic gap level switch is a point level sensor with two piezoelectric crystals facing each other across a small gap at the probe tip.\n Electronics send short pulses to the transmit crystal.\n The crystal launches ultrasound into the gap.\n Liquid in the gap carries the sound across, air does not.\n The receive crystal converts sound back to voltage.\n A strong signal means wet, a weak signal means dry, and the output changes.\n It does not depend on dielectric constant, conductivity or density.\n What Is an Ultrasonic Gap Switch?\n An ultrasonic gap switch is a point level sensor with two piezoelectric crystals facing each other across a small open gap at the probe tip, one crystal transmitting ultrasound and the other receiving it. When liquid fills the gap the signal passes strongly, and when the gap holds only air or vapour the signal is lost, so the electronics change the output state.\n It is one of several contact type point level devices compared in this level switch selection guide . It should not be confused with an ultrasonic level transmitter , which measures continuous level from the top of a tank without touching the liquid.\n Image credit: AMETEK . Image courtesy of AMETEK Magnetrol, shown here for educational reference. \r\n AMETEK Magnetrol explains that its Echotel switches use piezoelectric ceramic crystals encapsulated in epoxy at the transducer tip. The electronics continuously monitor the gap between the transmit and receive crystals and shift the relay or current output when the level changes.\n Do You Know?\n Sound travels about four times faster in water than in air, and far more of its energy crosses from a crystal into a liquid. That large contrast is why a dry gap and a wet gap give such clearly different signals.\n Advertisement \n How the Transmit and Receive Crystals Work\n Excite Electronics send short pulses to the transmit crystal\n Transmit The crystal vibrates and launches ultrasound into the gap\n Couple Liquid in the gap carries the sound across, air does not\n Receive The opposite crystal converts the sound back to voltage\n Decide Strong signal means wet, weak signal means dry, output changes\n Most modern units use pulsed electronics rather than a continuous tone. Magnetrol states that pulsed signal technology gives excellent performance in difficult process conditions and strong immunity to electromagnetic noise.\n Because the decision is based on signal strength across a fixed gap, the switch does not depend on dielectric constant, conductivity or density in the way a capacitance level switch does. This makes it a good choice for liquids whose properties change from batch to batch.\n 0.5 s Typical response, Echotel 940/941 \n 2 mm Repeatability of switch point \n 138 bar Max pressure, short NPT models \n SIL 2 Suitable loop rating with FMEDA \n The Echotel 940/941 catalog quotes a typical response of half a second and repeatability of 2 mm. It also lists a process temperature range of minus 40 to plus 85 \u00b0C and pressure up to 2000 psig, or 138 bar, for the shorter threaded transducers.\n High and Low Level Alarm Duty\n High Level Alarm\n Mounted near the top, it switches when liquid fills the gap.\n Best for: overfill protection\n Wet to alarm \n Low Level Alarm\n Mounted low, it switches when the gap runs dry.\n Best for: pump dry run protection\n Dry to alarm \n Pump Control Pair\n Two switches start and stop a pump between two levels.\n Best for: sumps and day tanks\n Differential \n For safety, the output should go to the alarm state on loss of power or a sensor fault. Most units therefore offer a selectable fail safe mode, where the relay is energised in the normal condition and drops out on alarm or failure.\n A low level ultrasonic gap switch on a pump suction protects the pump from running dry, which is especially important for the seals of the machines described in centrifugal vs positive displacement pump . A high level switch closes the inlet valve or trips the feed pump before overfill.\n Quick Tip\n Set the fail safe mode to high level fail safe for overfill duty and low level fail safe for dry run duty. Then test both power loss and wet and dry conditions at commissioning.\n Foam, Aeration and Difficult Liquids\n Light foam has a lot of air, so it usually reads as dry, which is good for a high level alarm that must ignore froth. Dense, wet foam can couple some energy and may give a false wet signal, as discussed in why foam affects level sensors .\n Aeration is a bigger problem, because many fine bubbles scatter the ultrasound and weaken the signal in a truly wet gap. Automation Forum notes that ultrasonic switches should see no aeration in liquids of about 100 cP or more, and that suspended solids should stay below 5 percent.\n Myth: An ultrasonic gap switch fails in any foam.\n Fact: Light foam normally reads dry, and Magnetrol designs its tip to shed foam in turbulent tanks.\n Myth: Thick liquids always stick in the gap.\n Fact: A well designed gap drains viscous liquids, though heavy coating still needs cleaning.\n Myth: It needs calibration like a transmitter.\n Fact: Magnetrol states that the Echotel 940/941 needs no calibration or configuration.\n Myth: Ultrasonic means non contact.\n Fact: The gap switch is a contact sensor, and only the transmitter type is non contact.\n For sticky or crystallising products, check how the probe will be cleaned, since a coating that bridges the gap will hold the switch in the wet state. Guidance on such fluids appears in level measurement in high viscosity liquids .\n Do You Know?\n A gap switch can be mounted between the walls of a double wall tank. Magnetrol lists interstitial leak detection as one use of its compact Echotel 940/941 models.\n Time to Overflow Formula\n For a high level alarm, the switch height above normal level must leave enough time for the operator or interlock to act. The available volume between the switch and the overflow follows the cylinder volume method in tank volume from level measurement .\n V = \u03c0 \u00f7 4 \u00d7 D\u00b2 \u00d7 h \n t = V \u00f7 Q \u00d7 3600 \nD = tank diameter, m\nh = height from switch to overflow, m\nQ = maximum inflow, m\u00b3/h\nExample:\nD = 2 m, h = 0.3 m, Q = 30 m\u00b3/h\nV = 0.7854 \u00d7 4 \u00d7 0.3 = 0.94 m\u00b3\n t = 0.94248 \u00f7 30 \u00d7 3600 = 113.1 s \r\n Ultrasonic Gap Switch Response Margin Calculator\n Time Between High Alarm and Overflow\n Tank diameter D, m \n Switch to overflow height h, m \n Maximum inflow Q, m\u00b3/h \n Calculate \r\n Result\n Time to overflow 113.1 s, margin volume 0.94 m\u00b3\n Compare this time with the switch response, the logic scan, the valve closing time and the operator response you assume. If the margin is too small, lower the switch or add an automatic trip instead of relying on an alarm alone.\n Advertisement \n Second Worked Example: Small Day Tank\n A diesel day tank of 1.2 m diameter is filled at 12 m\u00b3/h, and the high level ultrasonic gap switch sits 0.15 m below the overflow. The margin volume is 0.7854 \u00d7 1.44 \u00d7 0.15 = 0.17 m\u00b3.\n The time to overflow is 0.17 \u00f7 12 \u00d7 3600 = about 51 s. That is enough for an automatic pump trip but tight for a manual response, so the switch should stop the transfer pump directly.\n 6 Smart Steps to Install an Ultrasonic Gap Switch\n 1\n Choose Position\n Place the gap at the exact alarm level, away from inlet streams.\n 2\n Orient the Gap\n Mount side entry probes with the gap vertical so liquid drains.\n 3\n Avoid Obstructions\n Keep the tip clear of walls, agitators and heating coils.\n 4\n Wire and Set Mode\n Wire the relay or current output and select fail safe mode.\n 5\n Wet and Dry Test\n Raise and lower the level, or use a test bucket, to prove both states.\n 6\n Record and Hand Over\n Note switch point, mode, delay and test result in the loop file.\n For a side mounted switch, a vertical gap lets liquid drain and stops bubbles from collecting in the notch. The same mounting logic is used for the vibrating fork level switch , whose tines are also turned vertical in side entry duty.\n Quick Tip\n Keep the probe tip at least a few centimetres away from the tank wall and nozzles. Splashing from a fill line falling on the gap can cause chattering alarms.\n Self Test, Diagnostics and SIL Use\n Advanced units such as the Magnetrol Echotel 961 continuously check the sensor and electronics, according to AMETEK. Such a test can detect a broken crystal, a cracked cable or a failed circuit and drive the output to its alarm or fault state.\n Magnetrol rates its Echotel 940/941 as suitable for SIL 2 loops, with an FMEDA report available. The meaning of these ratings is covered in what is SIL safety integrity level , and proof testing still remains necessary.\n Diagnostics reduce, but do not remove, the need for a real wet and dry proof test. Plan the test interval and coverage as explained in proof test interval and coverage under IEC 61511 .\n Comparing Point Level Switch Technologies\n Technology\n Moving parts\n Foam handling\n Coating tolerance\n Ultrasonic gap\n None\n Ignores light foam\n Moderate\n Vibrating fork\n None\n Good\n Moderate\n Float switch\n Yes\n Good\n Poor with sticky liquids\n Capacitance\n None\n Can false trip\n Good with proper design\n Conductivity\n None\n Can false trip\n Poor\n Floats are simple and cheap but have hinges and magnets that can stick, as shown in float level switch working . The ultrasonic gap switch avoids moving parts and works with both conductive and non conductive liquids.\n Advantages of an Ultrasonic Gap Switch\n No moving parts and little maintenance.\n No calibration for most liquids.\n Independent of conductivity and dielectric constant.\n Fast response, typically about half a second.\n Self test models suit safety loops.\n Limitations and Trade Offs\n Liquids only, not dry bulk solids.\n Heavy aeration weakens the signal.\n Thick coatings can bridge the gap.\n Process temperature is limited on compact models.\n Advertisement \n Troubleshooting Gap Level Alarms\n Confirm the actual level with a gauge or dip before blaming the switch.\n Check the fail safe mode and the relay wiring at the panel.\n Pull the probe and inspect the gap for coating or crystals.\n Look for gas bubbles or aeration near the switch.\n Verify that inlet streams do not splash onto the tip.\n Read the fault or diagnostic status on self test models.\n Repeat a wet and dry test after any repair.\n Chattering alarms often come from waves or splashing, and a small time delay in the electronics or logic helps, following the good practice in alarm management to ISA 18.2 . Persistent faults may also come from noise, so check shields and segregation.\n Typical Applications\n Pump Dry Run Protection\n Low level duty on suction tanks and sumps.\n Overfill Protection\n High and high high alarms on storage and day tanks.\n Chemical Dosing Tanks\n Low level alarms for small chemical tanks.\n Leak Detection\n Interstitial space of double wall tanks.\n Hygienic Process\n Tri Clamp probes on food and pharma vessels.\n For a full overview of where point switches fit next to continuous transmitters, read basics of level measurement and how to select the right level sensor .\n Echotel 940/941 Ultrasonic Level Switch Catalog\n PDF\n Magnetrol Echotel Model 940/941 Ultrasonic Level Switch Catalog\n Ratings, outputs, response time and mounting options\n Ultrasonic Gap Level Switch Video\n Ultrasonic Gap Switch FAQ\n How does an ultrasonic gap switch detect liquid?\n A transmit crystal sends ultrasound across a small gap to a receive crystal. Liquid in the gap carries the signal well, while air almost blocks it.\n The electronics compare the received signal with a threshold. A strong signal means the tip is wet, and a weak signal means it is dry, so the output changes state.\n Can it be used for both high and low alarms?\n Yes, the same sensor works for both duties by choosing the mounting height and fail safe mode. A high alarm switches when the gap becomes wet.\n A low alarm switches when the gap runs dry, which suits pump dry run protection. Select the fail safe mode so that power loss also gives the alarm state.\n How does foam affect the reading?\n Light foam contains mostly air, so the gap usually reads dry and the switch ignores it. This behaviour is helpful for high level alarms in frothy process tanks.\n Very dense foam can couple some sound and may look wet. Test the actual product if foam is heavy, or choose another switch technology for that duty.\n Why is aeration a problem?\n Fine gas bubbles scatter the ultrasonic energy inside the gap. A wet gap with heavy aeration may then give a weak signal, and the ultrasonic gap switch reads it as dry.\n Automation Forum advises avoiding aeration in liquids of about 100 cP or more. Mount the switch away from inlets, agitators and gas sparging points to keep the gap clear.\n Does an ultrasonic gap switch need calibration?\n Most models need no calibration for normal liquids, because they only decide between wet and dry. Magnetrol states this clearly for its Echotel 940/941 ultrasonic gap switch range.\n You still need a functional test at commissioning and during proof tests. Raise and lower the level, or dip the probe in liquid, to confirm both states.\n What does self test check?\n Self test models continuously check the crystals, the cable and the electronics. A failure drives the output to an alarm or fault state instead of staying silent.\n Diagnostics improve safety but they do not replace a real wet and dry proof test. Plan wet and dry tests at the interval required by the safety study for the loop.\n How should the probe be mounted on a tank side?\n Mount it horizontally with the gap vertical, so liquid drains out and bubbles cannot collect. Keep the ultrasonic gap switch clear of walls, nozzles and splashing inlet streams.\n Place the gap exactly at the required alarm level. Also check the response margin so that the interlock has enough time to act before the tank overflows.\n Advertisement \n Related Articles\n Level Switch Selection Guide \n Vibrating Fork Level Switch Working \n Why Foam Affects Level Sensors \n Capacitance Level Switch Working \n Float Level Switch Working Principle \n External References\n Echotel Model 940/941 Ultrasonic Level Switch Catalog, Magnetrol \n Ultrasonic Contact Level Switches, AMETEK Magnetrol \n Level Sensor, Wikipedia \n What We Learn Today\n An ultrasonic gap switch passes ultrasound between two crystals, and a liquid filled gap carries the signal while an air filled gap blocks it.\n Light foam usually reads dry, but heavy aeration and thick coatings can weaken or bridge the gap and give false states.\n Self test models check crystals, cable and electronics continuously, and Magnetrol rates its Echotel 940/941 as suitable for SIL 2 loops.\n Advertisement \n I hope you like above blog. There is no cost associated in sharing the article in your social media. Thanks for reading!! Happy Learning!!\n Author \u00b7 instrumentationblog.in \r\n Sunayana Gadepatil \n Ms. Sunayana Gadepatil is an instrumentation professional, technical writer, and the author behind Instrumentation Blog. With a strong interest in industrial instrumentation, process measurement, and automation, she specializes in simplifying complex technical concepts into clear, practical, and"
+}
