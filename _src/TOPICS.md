@@ -95,9 +95,9 @@ Add new topics anywhere; keep slugs unique and blog slugs from _src/blog_slugs.t
 - [x] volume-booster | Volume Booster | Control Valve | pneumatic-volume-booster-control-valve
 - [x] ndir-gas-analyzer | NDIR Gas Analyzer | Analytical | ndir-gas-analyzer-working-principle-co-co2-ch4
 - [x] u-tube-manometer | U Tube Manometer | Pressure | u-tube-manometer-working-formula
-- [ ] temperature-transmitter | Temperature Transmitter | Temperature | what-is-a-temperature-transmitter
-- [ ] target-flow-meter | Target Flow Meter | Flow | target-flow-meter-working-principle
-- [ ] submersible-level-transmitter | Submersible Level Transmitter | Level | submersible-level-transmitter-working
+- [x] temperature-transmitter | Temperature Transmitter | Temperature | what-is-a-temperature-transmitter
+- [x] target-flow-meter | Target Flow Meter | Flow | target-flow-meter-working-principle
+- [x] submersible-level-transmitter | Submersible Level Transmitter | Level | submersible-level-transmitter-working
 - [ ] valve-characteristics | Control Valve Flow Characteristics | Control Valve | flow-characteristics-of-control-valves
 - [ ] dissolved-oxygen-sensor | Optical Dissolved Oxygen Sensor | Analytical | how-do-optical-dissolved-oxygen-sensors-work
 - [ ] pressure-snubber | Pressure Snubber | Pressure | pressure-snubber-working-principle-types-selection
