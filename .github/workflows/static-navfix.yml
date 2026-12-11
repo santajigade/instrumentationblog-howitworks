@@ -1,0 +1,39 @@
+name: Static sections Field Cards nav fix
+
+# One-off: mirrors the given live directories, adds the "Field Cards" link to
+# the Downloads submenu wherever the old marker is found (via
+# _tools/add_field_cards_nav.py), and uploads only the changed files back.
+on:
+  workflow_dispatch:
+    inputs:
+      dirs:
+        default: "calculators tools downloads glossary compare unit-converters"
+      dry:
+        default: "no"
+concurrency:
+  group: geo
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+      - env:
+          H: ${{ secrets.FTP_SERVER }}
+          U: ${{ secrets.FTP_USERNAME }}
+          P: ${{ secrets.FTP_PASSWORD }}
+          D: ${{ secrets.FTP_SERVER_DIR }}
+        run: |
+          S="set ftp:ssl-force true; set ftp:ssl-protect-data true; set ssl:verify-certificate no; set net:max-retries 3"
+          mkdir -p static
+          for d in ${{ inputs.dirs }}; do
+            lftp -u "$U","$P" "$H" -e "$S; mirror --parallel=4 -I '*.html' ${D%/}/$d static/$d; bye" || echo "MISSING $d"
+          done
+          echo "HTML $(find static -name '*.html' | wc -l)"
+          python3 _tools/add_field_cards_nav.py static
+          if [ "${{ inputs.dry }}" = "no" ]; then
+            : > up.lftp
+            while read f; do [ -z "$f" ] && continue; r=${f#static/}; echo "put -O ${D%/}/$(dirname "$r") $f" >> up.lftp; done < changed.txt
+            lftp -u "$U","$P" "$H" -e "$S; source up.lftp; bye" && echo "UPLOADED $(wc -l < changed.txt)"
+          fi
