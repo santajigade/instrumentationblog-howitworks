@@ -17,5 +17,5 @@ for f in glob.glob(root + '/**/*.html', recursive=True):
         open(f, 'w', encoding='utf-8', errors='surrogateescape').write(n)
         changed.append(f)
 
-open('changed.txt', 'w').write('\n'.join(changed))
+open('changed.txt', 'w').write('\n'.join(changed) + ('\n' if changed else ''))
 print('CHANGED', len(changed))
