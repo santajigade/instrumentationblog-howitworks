@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Instrument Index Generator: Tag List to Index Table and CSV</title>
+<meta name="description" content="Free instrument index generator: paste ISA 5.1 tags with service, P&amp;ID and line numbers, get a sorted instrument index with decoded types and export CSV.">
+<link rel="canonical" href="https://www.instrumentationblog.in/tools/instrument-tags/instrument-index-generator/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Instrumentation Blog">
+<meta property="og:title" content="Instrument Index Generator: Tag List to Index Table and CSV">
+<meta property="og:description" content="Free instrument index generator: paste ISA 5.1 tags with service, P&amp;ID and line numbers, get a sorted instrument index with decoded types and export CSV.">
+<meta property="og:url" content="https://www.instrumentationblog.in/tools/instrument-tags/instrument-index-generator/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="https://www.instrumentationblog.in/favicon.ico">
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var z="";try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||""}catch(e){}if(z==="Asia/Singapore"||navigator.webdriver)return;(window.__ibQ=window.__ibQ||[]).push(function(){gtag("js",new Date());gtag("config","G-R3NLR1WRYC",{traffic_type:"ib_verified"});var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-R3NLR1WRYC";document.head.appendChild(s)})})();</script><script>(function(){var z="";try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||""}catch(e){}if(z==="Asia/Singapore"||navigator.webdriver)return;(window.__ibQ=window.__ibQ||[]).push(function(){(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i+"?ref=bwt";y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","u4fdvm7fxj")})})();</script><script async src="/assets/ib-ok.js"></script>
+<style>
+html{-webkit-text-size-adjust:100%}body{margin:0;background:#f1f3f7;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#1f2733}
+.ibs-top{background:#1e73be;color:#fff;font-size:13.5px}
+.ibs-in{max-width:1100px;margin:0 auto;padding:0 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.ibs-top .ibs-in{min-height:36px}
+.ibs-top a{color:#fff;text-decoration:none}
+.ibs-head{background:#fff;border-bottom:1px solid #e3e7ee}
+.ibs-head .ibs-in{min-height:86px}
+.ibs-logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.ibs-mark{width:58px;height:58px;background:#ffef00;display:flex;align-items:center;justify-content:center;font:900 38px/1 Arial,Helvetica,sans-serif;color:#1e73be;letter-spacing:-2px}
+.ibs-name{font-weight:800;font-size:18px;color:#1a2333;line-height:1.1}.ibs-name small{display:block;font-weight:500;font-size:12px;color:#6b7383}
+.ibs-nav{display:flex;flex-wrap:wrap;gap:4px 22px}
+.ibs-nav a{color:#1f2733;text-decoration:none;font-size:16px}
+.ibs-nav a:hover,.ibs-nav a.on{color:#e4004b}
+.ibs-main{padding:22px 16px 30px}
+.ibs-pv{text-align:center;padding:6px 16px 18px;font:13px/1.4 Arial,Helvetica,sans-serif;color:#5b6573}.ibs-pv span{display:inline-block;background:#fff;border:1px solid #dde3ea;border-radius:999px;padding:5px 14px}
+.ibs-foot{background:#1a2333;color:#aab3c5;font-size:13px}.ibs-foot .ibs-in{min-height:56px}.ibs-foot a{color:#d6dcea}
+@media(max-width:700px){.ibs-top a{display:none}.ibs-head .ibs-in{padding:10px 16px}.ibs-nav{gap:4px 16px}.ibs-nav a{font-size:15px}}
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3931314195561246" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="/assets/ib-header.css"><style id="ibsx-pre">@media(min-width:1100px){main.ibs-main,.entry-content:has(>.ibe),.entry-content:has(>.ibsx){display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:30px;row-gap:0;max-width:1200px;margin-left:auto;margin-right:auto;box-sizing:border-box;align-items:start}main.ibs-main>*,.entry-content:has(>.ibe)>*{grid-column:1;min-width:0;max-width:none !important;margin-left:0 !important;margin-right:0 !important}main.ibs-main .ibuc-card{overflow-x:auto}main.ibs-main>.ibsx,.entry-content>.ibsx{grid-column:2;grid-row:1/span 40}}.ibuc-ad,.whc-ad,.ibsx-ad{max-width:100%;overflow:hidden}.ibsx-ad:has(ins[data-ad-status='unfilled']),.ibsb-ad:has(ins[data-ad-status='unfilled']),.whc-ad:has(ins[data-ad-status='unfilled']),.ibuc-ad:has(ins[data-ad-status='unfilled']){display:none !important}</style></head>
+<body>
+<div class="ibhd-top"><div class="ibhd-in"><a class="ibhd-mail" href="mailto:ceo@instrumentationblog.in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>ceo@instrumentationblog.in</a><div class="ibhd-soc"><a href="https://www.facebook.com/instrumentationblogs" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.5V11H7v4h3v9h4v-9h3l1-4h-4V8.8c0-.5.3-.8 1-.8z"/></svg></a><a href="https://www.linkedin.com/company/instrumentation-blog/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4v12H4zM6 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM10 9h4v1.7c.6-1 1.9-2 3.9-2 4 0 4.6 2.6 4.6 6V21h-4v-5.6c0-1.4 0-3.2-2-3.2s-2.4 1.5-2.4 3.1V21h-4z"/></svg></a><a href="https://www.youtube.com/@InstrumentationBlog/" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.6 3.1z"/></svg></a><a href="https://www.instagram.com/instrumentation_blogs/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM16 3H8a5 5 0 0 0-5 5v8a5 5 0 0 0 5 5h8a5 5 0 0 0 5-5V8a5 5 0 0 0-5-5zm3.2 13A3.2 3.2 0 0 1 16 19.2H8A3.2 3.2 0 0 1 4.8 16V8A3.2 3.2 0 0 1 8 4.8h8A3.2 3.2 0 0 1 19.2 8z"/></svg></a></div></div></div><header class="ibhd"><div class="ibhd-in"><a class="ibhd-logo" href="https://www.instrumentationblog.in/" aria-label="Instrumentation Blog home"><img src="https://www.instrumentationblog.in/wp-content/uploads/2023/10/IB-LOGO-small-1.png" alt="Instrumentation Blog" width="80" height="80"></a><button type="button" class="ibhd-burger" aria-label="Open menu" aria-expanded="false" aria-controls="ibhd-nav"><span></span><span></span><span></span></button><nav class="ibhd-nav" id="ibhd-nav" aria-label="Main"><ul><li><a href="https://www.instrumentationblog.in/">Home</a></li><li class="ibhd-has"><a href="https://www.instrumentationblog.in/category/process-instrumentation/">Instrumentation</a><button type="button" class="ibhd-sub" aria-label="Open Instrumentation menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><ul><li><a href="https://www.instrumentationblog.in/category/process-instrumentation/flow-measurement/">Flow</a></li><li><a href="https://www.instrumentationblog.in/category/process-instrumentation/pressure-measurement/">Pressure</a></li><li><a href="https://www.instrumentationblog.in/category/process-instrumentation/level-measurement/">Level</a></li><li><a href="https://www.instrumentationblog.in/category/process-instrumentation/temperature-measurements/">Temperature</a></li><li><a href="https://www.instrumentationblog.in/category/process-instrumentation/analytical-measurements/">Analytical</a></li><li><a href="https://www.instrumentationblog.in/category/process-instrumentation/switches/">Switches</a></li><li><a href="https://www.instrumentationblog.in/category/process-instrumentation/control-valves/">Control Valves</a></li><li><a href="https://www.instrumentationblog.in/category/process-instrumentation/calibration/">Calibration</a></li><li><a href="https://www.instrumentationblog.in/category/process-instrumentation/design/">Design</a></li></ul></li><li class="ibhd-has"><a href="https://www.instrumentationblog.in/category/electronics/">Electronics</a><button type="button" class="ibhd-sub" aria-label="Open Electronics menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><ul><li><a href="https://www.instrumentationblog.in/category/electronics/electronic-components/">Electronic Components</a></li><li><a href="https://www.instrumentationblog.in/category/electronics/digital-electronics/">Digital Electronics</a></li><li><a href="https://www.instrumentationblog.in/category/electronics/analog-electronics/">Analog Electronics</a></li><li><a href="https://www.instrumentationblog.in/category/electronics/electronic-sensors/">Electronic Sensors</a></li><li><a href="https://www.instrumentationblog.in/category/electronics/electronics-fundamentals/">Electronics Fundamentals</a></li><li><a href="https://www.instrumentationblog.in/category/electronics/pcb-design-signal-integrity/">PCB Design &amp; Signal Integrity</a></li><li><a href="https://www.instrumentationblog.in/category/electronics/power-electronics-protection/">Power Electronics &amp; Protection</a></li></ul></li><li class="ibhd-has"><a href="https://www.instrumentationblog.in/category/electrical/">Electrical</a><button type="button" class="ibhd-sub" aria-label="Open Electrical menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><ul><li><a href="https://www.instrumentationblog.in/category/electrical/electrical-design-calculations/">Electrical Design &amp; Calculations</a></li><li><a href="https://www.instrumentationblog.in/category/electrical/electrical-fundamentals/">Electrical Fundamentals</a></li><li><a href="https://www.instrumentationblog.in/category/electrical/electrical-machines/">Electrical Machines</a></li><li><a href="https://www.instrumentationblog.in/category/electrical/electrical-safety-standards/">Electrical Safety &amp; Standards</a></li><li><a href="https://www.instrumentationblog.in/category/electrical/industrial-electrical-systems/">Industrial Electrical Systems</a></li><li><a href="https://www.instrumentationblog.in/category/electrical/motors-drives/">Motors &amp; Drives</a></li><li><a href="https://www.instrumentationblog.in/category/electrical/power-quality-protection/">Power Quality &amp; Protection</a></li><li><a href="https://www.instrumentationblog.in/category/electrical/power-systems/">Power Systems</a></li></ul></li><li class="ibhd-has"><a href="https://www.instrumentationblog.in/category/automation/">Automation</a><button type="button" class="ibhd-sub" aria-label="Open Automation menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><ul><li><a href="https://www.instrumentationblog.in/category/automation/plc-programmable-logic-controller/">PLC</a></li><li><a href="https://www.instrumentationblog.in/category/automation/scada/">SCADA</a></li><li><a href="https://www.instrumentationblog.in/category/automation/distributed-control-system/">DCS</a></li><li><a href="https://www.instrumentationblog.in/category/automation/cybersecurity/">Cybersecurity</a></li><li><a href="https://www.instrumentationblog.in/category/automation/communication/">Communication</a></li><li><a href="https://www.instrumentationblog.in/category/automation/safety/">Safety Systems</a></li><li><a href="https://www.instrumentationblog.in/category/automation/industrial-ai/">Industrial AI</a></li></ul></li><li class="ibhd-has"><span class="ibhd-lbl" tabindex="0">Learn</span><button type="button" class="ibhd-sub" aria-label="Open Learn menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><ul><li><a href="https://www.instrumentationblog.in/glossary/">Glossary</a></li><li><a href="https://www.instrumentationblog.in/category/interview-questions-answers-instrumentation/">Q&amp;A</a></li><li><a href="https://www.instrumentationblog.in/compare/">Compare</a></li><li><a href="https://www.instrumentationblog.in/how-it-works/">How It Works</a></li></ul></li><li class="ibhd-has"><a href="https://www.instrumentationblog.in/calculators/">Calculators</a><button type="button" class="ibhd-sub" aria-label="Open Calculators menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><ul><li><a href="https://www.instrumentationblog.in/unit-converters/">Unit Converters</a></li><li><a href="https://www.instrumentationblog.in/calculators/flow/">Flow</a></li><li><a href="https://www.instrumentationblog.in/calculators/pressure/">Pressure</a></li><li><a href="https://www.instrumentationblog.in/calculators/level/">Level</a></li><li><a href="https://www.instrumentationblog.in/calculators/temperature/">Temperature</a></li><li><a href="https://www.instrumentationblog.in/calculators/instrumentation-signal/">Instrumentation Signal</a></li><li><a href="https://www.instrumentationblog.in/calculators/plc-signal/">PLC Digital Signal</a></li><li><a href="https://www.instrumentationblog.in/calculators/control-valve/">Control Valve</a></li><li><a href="https://www.instrumentationblog.in/calculators/calibration/">Calibration</a></li><li><a href="https://www.instrumentationblog.in/calculators/electrical/">Electrical</a></li><li><a href="https://www.instrumentationblog.in/calculators/electronics/">Electronics</a></li><li><a href="https://www.instrumentationblog.in/calculators/safety/">Safety and SIL</a></li><li><a href="https://www.instrumentationblog.in/calculators/analytical/">Analytical</a></li></ul></li><li class="ibhd-has on"><a href="https://www.instrumentationblog.in/tools/">Tools</a><button type="button" class="ibhd-sub" aria-label="Open Tools menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><ul><li><a href="https://www.instrumentationblog.in/tools/instrument-tags/">Instrument Tag Decoder</a></li><li><a href="https://www.instrumentationblog.in/tools/enclosure-ratings/">IP, NEMA and Ex Rating Decoder</a></li><li><a href="https://www.instrumentationblog.in/tools/wire-color-codes/">Wire and Cable Color Codes</a></li><li><a href="https://www.instrumentationblog.in/tools/pid-tuning/">PID Tuning Tools</a></li><li><a href="https://www.instrumentationblog.in/tools/communication-protocols/">Communication Protocols</a></li><li><a href="https://www.instrumentationblog.in/tools/troubleshooting/">Troubleshooting Guides</a></li><li><a href="https://www.instrumentationblog.in/tools/practice-tests/">Practice Tests</a></li><li><a href="https://www.instrumentationblog.in/tools/pid-symbols/">P&amp;ID Symbols</a></li><li><a href="https://www.instrumentationblog.in/tools/pipe-flange-charts/">Pipe and Flange Charts</a></li><li><a href="https://www.instrumentationblog.in/tools/thread-charts/">Thread Size Charts</a></li><li><a href="https://www.instrumentationblog.in/tools/digital-logic/">Digital Logic Tools</a></li><li><a href="https://www.instrumentationblog.in/tools/electrical-selection/">Electrical Selection Tools</a></li><li><a href="https://www.instrumentationblog.in/tools/mechanical-charts/">Mechanical Charts</a></li><li><a href="https://www.instrumentationblog.in/tools/process-tools/">Process Engineering Tools</a></li></ul></li><li class="ibhd-has"><a href="https://www.instrumentationblog.in/downloads/">Downloads</a><button type="button" class="ibhd-sub" aria-label="Open Downloads menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><ul><li><a href="https://www.instrumentationblog.in/downloads/templates/">Templates and Downloads</a></li><li><a href="https://www.instrumentationblog.in/downloads/cheat-sheets/">Cheat Sheets</a></li><li><a href="https://www.instrumentationblog.in/downloads/excel-calculators/">Excel Calculation Tools</a></li><li><a href="https://www.instrumentationblog.in/downloads/procedures/">Procedures (SOPs)</a></li><li><a href="https://www.instrumentationblog.in/downloads/fault-finding-guides/">Fault Finding Guides</a></li><li><a href="https://www.instrumentationblog.in/downloads/engineering-reference-tables/">Reference Tables</a></li><li><a href="https://www.instrumentationblog.in/downloads/field-cards/">Printable Field Cards</a></li></ul></li></ul></nav><form class="ibhd-search" role="search" action="https://www.instrumentationblog.in/" method="get"><label for="ibhd-q" class="ibhd-sr">Search</label><input id="ibhd-q" type="search" name="s" placeholder="Search"><button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 18a7 7 0 1 1 0-14 7 7 0 0 1 0 14zM20 20l-3.5-3.5"/></svg></button></form></div></header>
+<main class="ibs-main"><style>
+.ibuc{--n:#1a2333;--t:#1f2733;--m:#5b6576;--b:#dde3ee;--l:#f6f8fc;--a:#d9622b;--g:#1f9d55;color:var(--t);font-size:16px;line-height:1.6;max-width:1100px;margin:0 auto}
+.ibuc *{box-sizing:border-box}
+.ibuc a{color:#1f5fbf;text-decoration:none}.ibuc a:hover{text-decoration:underline}
+.ibuc h1,.ibuc h2,.ibuc h3{line-height:1.25;margin:0 0 12px;color:var(--n);font-weight:700;letter-spacing:0;text-transform:none}
+.ibuc h2{font-size:24px;margin-top:8px}.ibuc h3{font-size:18px}
+.ibuc p{margin:0 0 12px}
+.ibuc .ibuc-crumb{font-size:13px;color:var(--m);margin:0 0 12px}
+.ibuc .ibuc-hero{border-radius:16px;padding:28px 26px;color:#fff;margin:0 0 20px}
+.ibuc .ibuc-hero h1{color:#fff !important;font-size:34px;margin:6px 0 10px}
+.ibuc .ibuc-eye{font-size:12px;letter-spacing:.12em;text-transform:uppercase;opacity:.85;font-weight:700}
+.ibuc .ibuc-hero p{color:#e8ecf4;margin:0 0 14px;max-width:760px}
+.ibuc .ibuc-pills{display:flex;flex-wrap:wrap;gap:8px}
+.ibuc .ibuc-pill{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#fff;border-radius:999px;padding:3px 12px;font-size:13px}
+.ibuc .ibuc-card{background:#fff;border:1px solid var(--b);border-radius:14px;padding:22px;margin:0 0 22px;box-shadow:0 2px 10px rgba(26,35,51,.05)}
+.ibuc .ibuc-tool{border-top:4px solid var(--a);scroll-margin-top:90px}
+.ibuc .ibuc-grid{display:grid;grid-template-columns:1fr 1.3fr auto 1.3fr;gap:12px;align-items:end}
+.ibuc .ibuc-field label{display:block;font-size:13px;font-weight:700;color:var(--m);margin:0 0 5px}
+.ibuc .ibuc-field input,.ibuc .ibuc-field select{width:100%;height:46px;border:1.5px solid var(--b) !important;border-radius:10px !important;padding:0 12px !important;font-size:16px;background:#fff !important;color:var(--t) !important;margin:0;box-shadow:none}
+.ibuc .ibuc-field input:focus,.ibuc .ibuc-field select:focus{outline:none;border-color:var(--a) !important;box-shadow:0 0 0 3px rgba(217,98,43,.15)}
+.ibuc .ibuc-field input.ibuc-bad{border-color:#c0392b !important}
+.ibuc button.ibuc-swap{height:46px;width:46px;border-radius:50% !important;border:1.5px solid var(--b) !important;background:var(--l) !important;color:var(--n) !important;font-size:20px;cursor:pointer;padding:0 !important;line-height:1}
+.ibuc button.ibuc-swap:hover{background:var(--n) !important;color:#fff !important}
+.ibuc .ibuc-result{background:var(--l);border-radius:12px;padding:16px 18px;margin:16px 0 12px}
+.ibuc .ibuc-res-main{font-size:22px;color:var(--n);word-break:break-word}
+.ibuc .ibuc-res-main b{color:var(--a);font-size:28px}
+.ibuc .ibuc-res-sub{font-size:14px;color:var(--m);margin-top:6px;word-break:break-word}
+.ibuc .ibuc-bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:14px;color:var(--m)}
+.ibuc .ibuc-bar select{height:36px;border:1.5px solid var(--b) !important;border-radius:8px !important;padding:0 8px !important;background:#fff !important;color:var(--t) !important;width:auto}
+.ibuc button.ibuc-btn{background:var(--n) !important;color:#fff !important;border:0 !important;border-radius:8px !important;padding:8px 16px !important;font-size:14px;font-weight:600;cursor:pointer;line-height:1.2}
+.ibuc button.ibuc-btn:hover{background:var(--a) !important}
+.ibuc .ibuc-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center}
+.ibuc .ibuc-chips span{font-size:13px;font-weight:700;color:var(--m)}
+.ibuc button.ibuc-chip,.ibuc a.ibuc-chip{background:#fff !important;border:1.5px solid var(--b) !important;color:var(--n) !important;border-radius:999px !important;padding:5px 13px !important;font-size:13px;cursor:pointer;line-height:1.3;font-weight:500;text-decoration:none}
+.ibuc button.ibuc-chip:hover,.ibuc a.ibuc-chip:hover{border-color:var(--a) !important;color:var(--a) !important;text-decoration:none}
+.ibuc .ibuc-tw{overflow-x:auto;border:1px solid var(--b);border-radius:10px}
+.ibuc table.ibuc-t{width:100%;border-collapse:collapse;margin:0;font-size:15px;border:0}
+.ibuc table.ibuc-t th{background:var(--n) !important;color:#fff !important;text-align:left;padding:10px 12px;font-weight:600;border:0 !important}
+.ibuc table.ibuc-t td{padding:8px 12px;border:0 !important;border-bottom:1px solid var(--b) !important;background:#fff;vertical-align:top}
+.ibuc table.ibuc-t tr:nth-child(even) td{background:#fafbfd}
+.ibuc table.ibuc-t tr:last-child td{border-bottom:0 !important}
+.ibuc table.ibuc-t td.ibuc-num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.ibuc #ibuc-all tr{cursor:pointer}.ibuc #ibuc-all tr:hover td{background:#fff4ee}
+.ibuc #ibuc-all tr.ibuc-hl td{background:#fde9de;font-weight:700}
+.ibuc .ibuc-two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.ibuc .ibuc-fbox{background:var(--n);color:#fff;border-radius:12px;padding:16px 18px;margin:12px 0;font-family:Consolas,Menlo,monospace;font-size:15px;word-break:break-word}
+.ibuc .ibuc-key{border-left:4px solid var(--a);background:#fff6f1;border-radius:0 10px 10px 0;padding:12px 16px;margin:12px 0}
+.ibuc .ibuc-steps{margin:0 0 12px;padding-left:22px}.ibuc .ibuc-steps li{margin-bottom:6px}
+.ibuc details{border:1px solid var(--b);border-radius:10px;margin:0 0 10px;background:#fff}
+.ibuc summary{cursor:pointer;padding:12px 16px;font-weight:700;color:var(--n);list-style:none}
+.ibuc summary::-webkit-details-marker{display:none}
+.ibuc summary:before{content:"Q";display:inline-block;background:var(--a);color:#fff;border-radius:6px;width:22px;height:22px;text-align:center;line-height:22px;font-size:12px;margin-right:10px}
+.ibuc details p{padding:0 16px 14px 48px;margin:0;color:var(--t)}
+.ibuc .ibuc-links{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.ibuc .ibuc-links a{display:block;border:1px solid var(--b);border-radius:10px;padding:10px 14px;background:#fff;color:var(--n);font-weight:600;font-size:15px}
+.ibuc .ibuc-links a small{display:block;font-weight:400;color:var(--m);font-size:12.5px;margin-top:2px}
+.ibuc .ibuc-links a:hover{border-color:var(--a);text-decoration:none;box-shadow:0 3px 12px rgba(217,98,43,.12)}
+.ibuc .ibuc-ymal{border-radius:14px;padding:22px;color:#fff;margin:0 0 22px}
+.ibuc .ibuc-ymal h3{color:#fff !important;margin-bottom:6px}
+.ibuc .ibuc-ymal .ibuc-yt{font-weight:700;font-size:18px;margin:0 0 6px}
+.ibuc .ibuc-ymal p{color:#e8ecf4}
+.ibuc a.ibuc-go{display:inline-block;background:var(--g);color:#fff !important;border-radius:999px;padding:8px 20px;font-weight:700;font-size:14px}
+.ibuc a.ibuc-go:hover{text-decoration:none;filter:brightness(1.08)}
+.ibuc .ibuc-ref{background:var(--l);border:1px solid var(--b);border-radius:14px;padding:20px 22px;margin:0 0 22px}
+.ibuc .ibuc-ad{margin:6px 0 24px;text-align:center}
+.ibuc .ibuc-adl{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#98a1b0;border-top:1px dotted #c8cfdb;border-bottom:1px dotted #c8cfdb;padding:3px 0;margin-bottom:8px}
+.ibuc .ibuc-adph{border:1.5px dashed #c8cfdb;border-radius:8px;padding:30px;color:#98a1b0;font-size:13px}
+.ibuc .ibuc-status{border-radius:8px;padding:10px 14px;font-size:14px;margin:12px 0 0}
+.ibuc .ibuc-ok{background:#e7f6ee;color:#14663a}.ibuc .ibuc-warn{background:#fff4dc;color:#7a5400}.ibuc .ibuc-err{background:#fde7e7;color:#9b1c1c}
+.ibuc .ibuc-g3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.ibuc .ibuc-g4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.ibuc .ibuc-sub{font-size:13px;color:var(--m);margin:6px 0 0}
+.ibuc .ibuc-search{width:100%;height:52px;border:2px solid rgba(255,255,255,.35) !important;background:rgba(255,255,255,.96) !important;border-radius:12px !important;padding:0 16px !important;font-size:17px;color:var(--t) !important;margin-top:6px}
+.ibuc .ibuc-cat{scroll-margin-top:90px}
+.ibuc .ibuc-cath{display:flex;align-items:center;gap:12px;margin:0 0 4px}
+.ibuc .ibuc-dot{width:12px;height:12px;border-radius:50%;flex:none}
+.ibuc .ibuc-toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.ibuc .ibuc-stats{display:flex;gap:22px;flex-wrap:wrap;margin:4px 0 14px}
+.ibuc .ibuc-stats b{display:block;font-size:26px;color:#fff}.ibuc .ibuc-stats span{font-size:13px;color:#cfd6e4}
+.ibuc .ibuc-empty{display:none;color:var(--m);padding:10px 0}
+@media (max-width:760px){
+ .ibuc .ibuc-grid{grid-template-columns:1fr}
+ .ibuc button.ibuc-swap{position:relative;grid-column:1/-1;width:100%;border-radius:10px !important;height:38px}
+ .ibuc .ibuc-two,.ibuc .ibuc-g3,.ibuc .ibuc-g4{grid-template-columns:1fr}
+ .ibuc .ibuc-hero{padding:22px 18px}.ibuc .ibuc-hero h1{font-size:26px}
+ .ibuc .ibuc-card{padding:16px}
+ .ibuc .ibuc-res-main{font-size:18px}.ibuc .ibuc-res-main b{font-size:22px}
+}
+</style><style>
+.ibuc .ibuc-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.ibuc button.ibuc-tab{background:var(--l) !important;color:var(--n) !important;border:1.5px solid var(--b) !important;border-radius:999px !important;padding:8px 16px !important;font-size:14px;font-weight:700;cursor:pointer;line-height:1.2}
+.ibuc button.ibuc-tab.on{background:var(--n) !important;color:#fff !important;border-color:var(--n) !important}
+.ibuc .ibuc-out{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:16px 0 0}
+.ibuc .ibuc-o{background:var(--l);border-radius:12px;padding:12px 14px}
+.ibuc .ibuc-o span{display:block;font-size:12.5px;color:var(--m);font-weight:600}
+.ibuc .ibuc-o b{display:block;font-size:22px;color:var(--n);font-variant-numeric:tabular-nums;word-break:break-word}
+.ibuc .ibuc-o.main{background:#fff1e9}.ibuc .ibuc-o.main b{color:var(--a);font-size:26px}
+.ibuc .ibuc-steps-box{background:#fff;border:1px dashed var(--b);border-radius:10px;padding:12px 16px;margin:14px 0 0;font-size:14.5px}
+.ibuc .ibuc-steps-box ol{margin:6px 0 0;padding-left:20px}
+.ibuc table.ibuc-grid10 td,.ibuc table.ibuc-grid10 th{text-align:right;padding:6px 8px;font-size:13.5px;white-space:nowrap}
+.ibuc table.ibuc-grid10 td:first-child,.ibuc table.ibuc-grid10 th:first-child{text-align:left;font-weight:700;background:#eef2f9}
+.ibuc .ibuc-soon a,.ibuc .ibuc-soon div{opacity:1}
+.ibuc .ibuc-links div.ibuc-dis{display:block;border:1px dashed var(--b);border-radius:10px;padding:10px 14px;background:#fafbfd;color:#8a93a3;font-weight:600;font-size:15px}
+.ibuc .ibuc-links div.ibuc-dis small{display:block;font-weight:400;font-size:12.5px;margin-top:2px}
+.ibuc .ibuc-badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:middle}
+.ibuc .ibuc-badge.live{background:#e7f6ee;color:#14663a}.ibuc .ibuc-badge.soon{background:#eef1f6;color:#6b7383}
+.ibuc .ibuc-catgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.ibuc .ibuc-catcard{display:block;border-radius:14px;padding:18px;color:#fff !important;min-height:150px;position:relative}
+.ibuc a.ibuc-catcard:hover{text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 22px rgba(26,35,51,.18)}
+.ibuc .ibuc-catcard h3{color:#fff !important;margin:0 0 6px;font-size:19px}
+.ibuc .ibuc-catcard p{color:#e3e8f1;font-size:14px;margin:0 0 10px}
+.ibuc .ibuc-catcard span{font-size:12.5px;font-weight:700;background:rgba(255,255,255,.16);border-radius:999px;padding:3px 10px}
+@media print{.ibs-top,.ibs-head,.ibs-foot,.ibuc-ad,.ibuc-hero,.ibuc-noprint{display:none !important}.ibuc .ibuc-card{box-shadow:none;border:0}}
+</style>
+<div class="ibuc" id="ibuc-app">
+<nav class="ibuc-crumb" aria-label="Breadcrumb"><a href="https://www.instrumentationblog.in/">Home</a> › <a href="https://www.instrumentationblog.in/tools/">Tools</a> › <a href="https://www.instrumentationblog.in/tools/instrument-tags/">Instrument Tag Decoder</a> › Instrument Index Generator</nav>
+<header class="ibuc-hero" style="background:linear-gradient(135deg,#1e73be 0%,#0b3d6b 100%)">
+  <div class="ibuc-eye">Instrument Tag Decoder · Free Tool</div>
+  <h1>Instrument Index Generator</h1>
+  <p>Paste one instrument per line: the tag, then optional service, P&ID number and line or equipment number separated by commas. The tool decodes each ISA 5.1 tag, sorts by loop, flags duplicates and exports the instrument index as CSV.</p>
+  <div class="ibuc-pills"><span class="ibuc-pill">ISA 5.1 tag decoding</span><span class="ibuc-pill">Sorted by loop</span><span class="ibuc-pill">Duplicate check</span><span class="ibuc-pill">CSV export</span></div>
+</header>
+<style>.ibuc .tl-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 12px}
+.ibuc .tl-row input[type=text]{flex:1 1 260px;min-width:0;font-family:Consolas,Menlo,monospace;font-size:17px}
+.ibuc .tl-btn{background:#fff;border:1.5px solid var(--b);border-radius:10px;padding:8px 14px;font-weight:700;font-size:14px;cursor:pointer;color:var(--n)}
+.ibuc .tl-btn:hover{border-color:#1e63b8;color:#1e63b8}
+.ibuc .tl-ex{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px;font-size:13px;color:var(--m)}
+.ibuc .tl-ex button{background:var(--l);border:1px solid var(--b);border-radius:999px;padding:3px 10px;font:13px Consolas,Menlo,monospace;cursor:pointer;color:var(--n)}
+.ibuc .tl-res{font-family:Consolas,Menlo,monospace;font-size:17px !important;font-weight:700;color:#13275e;word-break:break-word}
+.ibuc .tl-tt td,.ibuc .tl-tt th{text-align:center;font-family:Consolas,Menlo,monospace}
+.ibuc .tl-tt tr.one td:last-child{background:#e6f4ea;font-weight:700}
+.ibuc .km{border-collapse:collapse;margin:8px auto 4px;font-family:Consolas,Menlo,monospace}
+.ibuc .km th{padding:6px 10px;color:var(--m);font-weight:700;font-size:14px}
+.ibuc .km td{width:64px;height:58px;border:2px solid #9fb2d6;text-align:center;cursor:pointer;position:relative;font-size:22px;font-weight:700;user-select:none;background:#fff}
+.ibuc .km td.v1{background:#eaf2fe;color:#13275e}.ibuc .km td.vx{background:#fff8e6;color:#a8620a}
+.ibuc .km td small{position:absolute;left:4px;top:2px;font-size:10px;color:#8a94a6;font-weight:400}
+.ibuc .km td .gb{position:absolute;left:4px;right:4px;bottom:3px;display:flex;gap:2px;height:6px}
+.ibuc .km td .gb i{flex:1;border-radius:3px}
+.ibuc .km-corner{font-size:12px;color:var(--m)}
+.ibuc .tl-terms{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.ibuc .tl-terms span{border-radius:8px;padding:4px 10px;font:700 15px Consolas,Menlo,monospace;color:#fff}
+.ibuc .tl-small{font-size:14px;color:var(--m)}
+.ibuc .ii-ta{width:100%;min-height:200px;box-sizing:border-box;font:14px/1.5 Consolas,Menlo,monospace;border:1.5px solid var(--b);border-radius:10px;padding:10px;resize:vertical}
+.ibuc .ii-t td,.ibuc .ii-t th{font-size:13px;white-space:nowrap}
+.ibuc .ii-t td.ii-tag{font:700 14px Consolas,Menlo,monospace;color:#13275e}
+.ibuc .ii-t tr.ii-bad td{background:#fde2e2}.ibuc .ii-t tr.ii-dup td{background:#fff4e0}
+.ibuc .ii-b{display:inline-block;border-radius:999px;padding:1px 8px;font-size:12px;font-weight:700}
+.ibuc .ii-b.ok{background:#e6f4ea;color:#14532d}.ibuc .ii-b.w{background:#fff4e0;color:#7c4a03}.ibuc .ii-b.x{background:#fde2e2;color:#8a1c1c}</style><section class="ibuc-card ibuc-tool" id="tl-app">
+<div class="ibuc-field"><label for="ii-in">Tag list (TAG, service, P&amp;ID number, line or equipment number)</label>
+<textarea id="ii-in" class="ii-ta" spellcheck="false">FT 101, Reactor feed flow, P&amp;ID 1001, Line P1001
+FIC 101, Reactor feed flow control, P&amp;ID 1001, Line P1001
+FV 101, Reactor feed control valve, P&amp;ID 1001, Line P1001
+PT 102, Reactor pressure, P&amp;ID 1001, R101
+PDT 103, Feed filter differential pressure, P&amp;ID 1001, F101
+LT 201, Separator level, P&amp;ID 1002, V201
+LSLL 202, Separator level low low trip, P&amp;ID 1002, V201
+TT 301, Reactor outlet temperature, P&amp;ID 1003, Line P1003
+TIC 301, Reactor outlet temperature control, P&amp;ID 1003, Line P1003
+TV 301, Cooling water valve, P&amp;ID 1003, Line CW3001
+PSV 401, Reactor relief valve, P&amp;ID 1001, R101
+10 PT 205A, Pump discharge pressure, P&amp;ID 1004, P205A</textarea></div>
+<div class="tl-row"><button type="button" class="tl-btn" id="ii-csv">Download CSV</button><button type="button" class="tl-btn" id="ii-cp">Copy as CSV</button><button type="button" class="tl-btn" id="ii-clr">Clear</button>
+<label for="ii-s" style="font-weight:700">Sort</label><select id="ii-s" style="width:auto"><option value="loop">By loop number</option><option value="tag">By tag</option><option value="in">As entered</option></select>
+<input id="ii-f" type="text" placeholder="Filter the index" aria-label="Filter the index" style="flex:1 1 160px;font-size:15px"></div>
+<div class="ibuc-out"><div class="ibuc-o main"><span>Instruments</span><b id="ii-n"></b></div><div class="ibuc-o"><span>Loops</span><b id="ii-loops"></b></div><div class="ibuc-o"><span>Duplicates</span><b id="ii-dup"></b></div><div class="ibuc-o"><span>Tags to check</span><b id="ii-bad"></b></div></div>
+<div class="ibuc-steps-box"><b>How this result was found</b><ol id="ii-steps"></ol></div>
+<div class="ibuc-tw"><table class="ibuc-t ii-t" id="ii-tab"><thead><tr><th>No.</th><th>Tag</th><th>Instrument type</th><th>Service</th><th>Area</th><th>Loop</th><th>P&amp;ID</th><th>Line or equipment</th><th>Status</th></tr></thead><tbody></tbody></table></div>
+<p class="tl-small">Nothing is uploaded: the list is processed in your browser.</p>
+</section>
+<div class="ibuc-ad"><div class="ibuc-adl">Advertisement</div><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3931314195561246" data-ad-slot="7215194230" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>
+<section class="ibuc-card">
+<h2>What an Instrument Index Is</h2>
+<p>An instrument index is the master list of every instrument on a project, arranged loop by loop from the P&amp;IDs. It is started at the beginning of detail design and kept as a living document, revised whenever a P&amp;ID changes. The I/O list, datasheets, loop drawings, hook up drawings and cable schedules are all cross referenced from it.</p>
+<p>Typical columns are the tag number, instrument type, service description, P&amp;ID number, line or equipment number, location, datasheet or specification number, I/O type, control system, range and set point, manufacturer and model, hook up drawing, layout drawing and loop drawing numbers. This generator builds the first set of columns from your tag list; export the CSV and add the rest in a spreadsheet as the design develops.</p>
+<h3>How each tag is decoded (ISA 5.1)</h3>
+<div class="ibuc-tw"><table class="ibuc-t"><thead><tr><th>Part</th><th>Example in 10 PT 205A</th><th>Meaning</th></tr></thead><tbody>
+<tr><td>Area prefix (optional)</td><td>10</td><td>Plant area or unit</td></tr>
+<tr><td>First letter</td><td>P</td><td>Measured variable: pressure</td></tr>
+<tr><td>Modifier (optional)</td><td>none</td><td>D differential, Q total, S safety and others</td></tr>
+<tr><td>Succeeding letters</td><td>T</td><td>Function: transmit</td></tr>
+<tr><td>Loop number</td><td>205</td><td>The loop the instrument belongs to</td></tr>
+<tr><td>Suffix (optional)</td><td>A</td><td>Second instrument of the same kind in one loop</td></tr>
+</tbody></table></div>
+<p>First letters follow ISA 5.1: A analysis, B burner or combustion, E voltage, F flow, H hand, I current, J power, K time, L level, P pressure, Q quantity, R radiation, S speed, T temperature, U multivariable, V vibration, W weight or force, Y event or state, Z position. Succeeding letters give the function: A alarm, C controller, E element, G glass or gauge, I indicator, K control station, L light, O orifice, P test point, R recorder, S switch, T transmitter, V valve, W well, Y relay or converter, Z driver or actuator. H, L and M after an alarm or switch letter mean high, low and middle.</p>
+<h3>Worked example</h3>
+<p>The default list has 12 tags in 8 loops: 101 (FT, FIC and FV), 102, 103, 201, 202, 301 (TT, TIC and TV), 401 and loop 205 in area 10. PDT 103 decodes as P pressure, D differential modifier, T transmitter: pressure differential transmitter. LSLL 202 decodes as level switch low low, a typical trip input to a safety system. PSV 401 is read as pressure safety valve, because S followed by V is the safety modifier.</p>
+<div class="ibuc-key"><b>Key insight:</b> the first letter is always the measured variable, not the device. A control valve in a flow loop is FV, not CV, and a level switch is LS even if it is a float or a radar.</div>
+<p>To decode or build a single tag use the <a href="https://www.instrumentationblog.in/tools/instrument-tags/instrument-tag-decoder/">instrument tag decoder</a> and the <a href="https://www.instrumentationblog.in/tools/instrument-tags/instrument-tag-builder/">instrument tag builder</a>, and look up any letter in the <a href="https://www.instrumentationblog.in/tools/instrument-tags/isa-instrument-letter-codes/">ISA instrument letter codes</a> chart.</p>
+</section>
+<div class="ibuc-ad"><div class="ibuc-adl">Advertisement</div><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3931314195561246" data-ad-slot="5046401284" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>
+<section class="ibuc-card"><h2>Frequently Asked Questions</h2><details open><summary>What is an instrument index?</summary><p>A master list of all instruments in a project, organised loop by loop from the P&IDs, giving each tag with its type, service, P&ID and line or equipment number and links to other documents.</p></details><details><summary>What columns does an instrument index have?</summary><p>Tag number, instrument type, service, P&ID number, line or equipment number, location, datasheet number, I/O type, control system, range, manufacturer and model, and hook up, layout and loop drawing numbers.</p></details><details><summary>What is the difference between an instrument index and an I/O list?</summary><p>The index covers every instrument, including local gauges and relief valves. The I/O list holds only the instruments wired to the control system, with their signal types.</p></details><details><summary>Who prepares the instrument index?</summary><p>The instrumentation and control design team, at the start of detail design. It is revised with every P&ID change and each revision is dated and approved.</p></details><details><summary>What does PDT mean in an instrument tag?</summary><p>Pressure differential transmitter: P is pressure, D is the differential modifier and T is transmit.</p></details></section>
+<div class="ibuc-ymal" style="background:linear-gradient(135deg,#1e73be 0%,#0b3d6b 100%)"><div class="ibuc-eye">You May Also Like</div><h3>Learn more on the blog</h3><p class="ibuc-yt">Instrument index document guide</p><p>A practical guide on instrumentationblog.in that explains the theory behind this tool with solved examples.</p><a class="ibuc-go" href="https://www.instrumentationblog.in/instrument-index-document-guide/">Read Full Article</a></div>
+<section class="ibuc-card"><h2>More Instrument Tag Decoder</h2><div class="ibuc-links"><a href="https://www.instrumentationblog.in/tools/instrument-tags/instrument-tag-decoder/">Instrument Tag Decoder (ISA 5.1)<small>ISA 5.1, P&amp;ID tags</small></a><a href="https://www.instrumentationblog.in/tools/instrument-tags/isa-instrument-letter-codes/">ISA 5.1 Instrument Identification Letters<small>A to Z, First letters</small></a><a href="https://www.instrumentationblog.in/tools/instrument-tags/instrument-tag-builder/">Instrument Tag Builder (ISA 5.1)<small>First letter, Modifier</small></a><a href="https://www.instrumentationblog.in/tools/instrument-tags/common-instrument-tags/">Common Instrument Tags List (ISA 5.1 Examples)<small>81 tags, Searchable</small></a><a href="https://www.instrumentationblog.in/tools/instrument-tags/kks-code-decoder/">KKS Code Decoder<small>Power plant KKS breakdown, Function keys</small></a><a href="https://www.instrumentationblog.in/tools/instrument-tags/iec-81346-letter-codes/">IEC 81346 Letter Codes<small>IEC 81346 2 class codes, BT, BP, BL, CM</small></a></div></section>
+<style>
+.ibuc .ibx-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 14px}
+.ibuc .ibx-q{flex:1 1 260px;min-width:0;padding:12px 14px 12px 40px !important;border:1px solid #cfd8e3 !important;border-radius:12px !important;font-size:15px !important;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%236b7686' stroke-width='2.4'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E") no-repeat 14px 50% !important;box-sizing:border-box}
+.ibuc .ibx-q:focus{outline:2px solid #1e73be;border-color:#1e73be !important}
+.ibuc .ibx-n{font-size:13.5px;color:#5a6575;white-space:nowrap;font-weight:600}
+.ibuc .ibx-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.ibuc .ibx-chip{border:1px solid var(--b,#cfd8e3) !important;background:var(--l,#fff) !important;color:var(--d,#1f2733) !important;border-radius:999px !important;padding:7px 15px !important;font-size:13.5px !important;font-weight:700;cursor:pointer;line-height:1.3;transition:transform .12s}
+.ibuc .ibx-chip:hover{transform:translateY(-1px)}
+.ibuc .ibx-chip.on{background:var(--d,#1a2333) !important;color:#fff !important;border-color:var(--d,#1a2333) !important}
+.ibuc .ibx-chip b{font-weight:600;opacity:.7;margin-left:5px}
+.ibuc .ibx-grp{margin:0 0 26px}
+.ibuc .ibx-gh{display:flex;align-items:center;gap:10px;margin:0 0 12px;font-size:17px;font-weight:800;color:var(--d)}
+.ibuc .ibx-gh:before{content:"";width:10px;height:22px;border-radius:4px;background:var(--d)}
+.ibuc .ibx-gh small{font-size:12.5px;font-weight:700;background:var(--l);border:1px solid var(--b);color:var(--d);border-radius:999px;padding:2px 9px}
+.ibuc .ibx-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.ibuc a.ibx-card{position:relative;display:flex;flex-direction:column;gap:6px;min-height:120px;padding:16px 16px 14px;border:1px solid var(--b);border-top:4px solid var(--d);border-radius:14px;background:var(--l);color:#1f2733 !important;text-decoration:none !important;transition:transform .15s,box-shadow .15s;box-sizing:border-box}
+.ibuc a.ibx-card:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(26,35,51,.13)}
+.ibuc .ibx-card .ibx-t{max-width:calc(100% - 34px);box-sizing:border-box;align-self:flex-start;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--d);background:#fff;border:1px solid var(--b);border-radius:999px;padding:2px 8px}
+.ibuc .ibx-card .ibx-h{font-size:15.5px;font-weight:700;line-height:1.35;padding-right:20px}
+.ibuc .ibx-card .ibx-s{font-size:13px;color:#4f5a6a;line-height:1.4;margin-top:auto}
+.ibuc .ibx-card:after{content:"→";position:absolute;right:14px;top:14px;width:24px;height:24px;line-height:24px;text-align:center;border-radius:50%;background:#fff;color:var(--d);font-weight:800;font-size:13px;transition:transform .15s}
+.ibuc .ibx-card:hover:after{transform:translateX(3px)}
+.ibuc .ibx-adslot{margin:4px 0 30px}
+.ibuc .ibx-adslot .ibuc-ad{margin:0}
+.ibuc .ibx-none{display:none;padding:18px;text-align:center;color:#5a6575;border:1px dashed #cfd8e3;border-radius:12px;margin:0 0 20px}
+@media(max-width:520px){.ibuc .ibx-grid{grid-template-columns:1fr;gap:12px}.ibuc a.ibx-card{min-height:0}}
+</style><section class="ibuc-card"><h2>More Instrumentation Tools</h2><div class="ibx-grid"><a class="ibx-card" style="--l:#eaf2fe;--d:#1e63b8;--b:#c9dcf8" href="https://www.instrumentationblog.in/tools/instrument-tags/"><span class="ibx-t">2 tools</span><span class="ibx-h">Instrument Tag Decoder</span><span class="ibx-s">Decode ISA 5.1 instrument tags and look up every identification letter.</span></a><a class="ibx-card" style="--l:#e8f7ef;--d:#1d7a46;--b:#c3e8d2" href="https://www.instrumentationblog.in/tools/enclosure-ratings/"><span class="ibx-t">4 tools</span><span class="ibx-h">IP, NEMA and Ex Rating Decoder</span><span class="ibx-s">Decode IP codes, NEMA enclosure types, ATEX and IECEx Ex markings and hazardous area zones.</span></a><a class="ibx-card" style="--l:#fff4e0;--d:#a8620a;--b:#f5ddb0" href="https://www.instrumentationblog.in/tools/wire-color-codes/"><span class="ibx-t">4 tools</span><span class="ibx-h">Wire and Cable Color Codes</span><span class="ibx-s">Wire colour codes for power, control panels, thermocouples and RTDs by standard.</span></a><a class="ibx-card" style="--l:#f3edfc;--d:#6b3fb0;--b:#ddd0f3" href="https://www.instrumentationblog.in/tools/pid-tuning/"><span class="ibx-t">9 tools</span><span class="ibx-h">PID Tuning Tools</span><span class="ibx-s">PID tuning calculators, PID form converter and an online PID loop simulator.</span></a><a class="ibx-card" style="--l:#e4f6f7;--d:#0f7b80;--b:#bfe6e8" href="https://www.instrumentationblog.in/tools/pid-symbols/"><span class="ibx-t">4 tools</span><span class="ibx-h">P&amp;ID Symbols</span><span class="ibx-s">Searchable P&amp;ID symbols for instruments, lines, valves and flow elements.</span></a><a class="ibx-card" style="--l:#fdecf1;--d:#b02a52;--b:#f5ccd8" href="https://www.instrumentationblog.in/tools/pipe-flange-charts/"><span class="ibx-t">3 tools</span><span class="ibx-h">Pipe and Flange Charts</span><span class="ibx-s">Pipe schedules, ASME B16.5 flange dimensions and pressure ratings.</span></a><a class="ibx-card" style="--l:#eceffc;--d:#3b4bb0;--b:#cfd5f4" href="https://www.instrumentationblog.in/tools/thread-charts/"><span class="ibx-t">4 tools</span><span class="ibx-h">Thread Size Charts</span><span class="ibx-s">NPT, BSP and metric thread sizes and a thread identifier for instrument fittings.</span></a><a class="ibx-card" style="--l:#f2f8e6;--d:#5a7d12;--b:#d9e9bb" href="https://www.instrumentationblog.in/tools/troubleshooting/"><span class="ibx-t">17 tools</span><span class="ibx-h">Troubleshooting Guides</span><span class="ibx-s">Interactive fault finders for transmitters, flowmeters, valves and loops.</span></a><a class="ibx-card" style="--l:#eaf2fe;--d:#1e63b8;--b:#c9dcf8" href="https://www.instrumentationblog.in/tools/practice-tests/"><span class="ibx-t">18 tools</span><span class="ibx-h">Practice Tests</span><span class="ibx-s">Instrumentation quizzes with instant scores and explained answers.</span></a><a class="ibx-card" style="--l:#eaf2fe;--d:#1e63b8;--b:#c9dcf8" href="https://www.instrumentationblog.in/tools/digital-logic/"><span class="ibx-t">6 tools</span><span class="ibx-h">Digital Logic Tools</span><span class="ibx-s">K map solver, Boolean algebra simplifier and truth table generator for digital electronics and PLC logic.</span></a><a class="ibx-card" style="--l:#fff4e0;--d:#a8620a;--b:#f5ddb0" href="https://www.instrumentationblog.in/tools/electrical-selection/"><span class="ibx-t">6 tools</span><span class="ibx-h">Electrical Selection Tools</span><span class="ibx-s">Conduit fill and wire gauge calculators to the NEC, plus an ANSI device numbers decoder for protection relays.</span></a><a class="ibx-card" style="--l:#e4f6f7;--d:#0f7b80;--b:#bfe6e8" href="https://www.instrumentationblog.in/tools/mechanical-charts/"><span class="ibx-t">4 tools</span><span class="ibx-h">Mechanical Charts</span><span class="ibx-s">Galvanic corrosion chart with a metal pair checker and a bolt torque calculator for SAE and metric bolts.</span></a><a class="ibx-card" style="--l:#f3edfc;--d:#6b3fb0;--b:#ddd0f3" href="https://www.instrumentationblog.in/tools/process-tools/"><span class="ibx-t">4 tools</span><span class="ibx-h">Process Engineering Tools</span><span class="ibx-s">Psychrometric calculator with a live chart and a flow rate calculator for pipes.</span></a><a class="ibx-card" style="--l:#e8f7ef;--d:#1d7a46;--b:#c3e8d2" href="https://www.instrumentationblog.in/calculators/"><span class="ibx-t">Calculators</span><span class="ibx-h">Calculators</span><span class="ibx-s">Free engineering calculators for flow, level, pressure, temperature, valves and more.</span></a><a class="ibx-card" style="--l:#fff4e0;--d:#a8620a;--b:#f5ddb0" href="https://www.instrumentationblog.in/unit-converters/"><span class="ibx-t">Converters</span><span class="ibx-h">Unit Converters</span><span class="ibx-s">76 converters, 700+ units.</span></a></div></section>
+</div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.instrumentationblog.in/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://www.instrumentationblog.in/tools/"}, {"@type": "ListItem", "position": 3, "name": "Instrument Tag Decoder", "item": "https://www.instrumentationblog.in/tools/instrument-tags/"}, {"@type": "ListItem", "position": 4, "name": "Instrument Index Generator", "item": "https://www.instrumentationblog.in/tools/instrument-tags/instrument-index-generator/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is an instrument index?", "acceptedAnswer": {"@type": "Answer", "text": "A master list of all instruments in a project, organised loop by loop from the P&IDs, giving each tag with its type, service, P&ID and line or equipment number and links to other documents."}}, {"@type": "Question", "name": "What columns does an instrument index have?", "acceptedAnswer": {"@type": "Answer", "text": "Tag number, instrument type, service, P&ID number, line or equipment number, location, datasheet number, I/O type, control system, range, manufacturer and model, and hook up, layout and loop drawing numbers."}}, {"@type": "Question", "name": "What is the difference between an instrument index and an I/O list?", "acceptedAnswer": {"@type": "Answer", "text": "The index covers every instrument, including local gauges and relief valves. The I/O list holds only the instruments wired to the control system, with their signal types."}}, {"@type": "Question", "name": "Who prepares the instrument index?", "acceptedAnswer": {"@type": "Answer", "text": "The instrumentation and control design team, at the start of detail design. It is revised with every P&ID change and each revision is dated and approved."}}, {"@type": "Question", "name": "What does PDT mean in an instrument tag?", "acceptedAnswer": {"@type": "Answer", "text": "Pressure differential transmitter: P is pressure, D is the differential modifier and T is transmit."}}]}, {"@type": "WebApplication", "name": "Instrument Index Generator", "url": "https://www.instrumentationblog.in/tools/instrument-tags/instrument-index-generator/", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}}]}</script>
+<script>(function(){var $=function(i){return document.getElementById(i)};
+var V={A:'Analysis',B:'Burner or combustion',C:'User defined',D:'User defined',E:'Voltage',F:'Flow',G:'User defined',H:'Hand',I:'Current',J:'Power',K:'Time',L:'Level',M:'User defined',N:'User defined',O:'User defined',P:'Pressure',Q:'Quantity',R:'Radiation',S:'Speed',T:'Temperature',U:'Multivariable',V:'Vibration',W:'Weight',X:'Unclassified',Y:'Event',Z:'Position'};
+var FN={A:'alarm',B:'user defined',C:'controller',E:'element',G:'gauge glass',I:'indicator',K:'control station',L:'light',N:'user defined',O:'orifice',P:'test point',R:'recorder',S:'switch',T:'transmitter',U:'multifunction',V:'valve',W:'well',X:'unclassified',Y:'relay or converter',Z:'driver or actuator'};
+var MODN={H:'high',L:'low',M:'middle'},rows=[];
+function cap(s){return s.charAt(0).toUpperCase()+s.slice(1)}
+function decode(tag){var t=tag.toUpperCase().replace(/\s+/g,' ').trim(),m=t.match(/^(?:(\d+)[- ])?([A-Z]{1,6})[- ]?(\d+)([A-Z]?)$/);
+ if(!m)return {ok:false,why:'Not in ISA form: letters then loop number'};
+ var L=m[2],first=L.charAt(0),i=1,mod='',parts=[],seen='';
+ var n2=L.charAt(1),n3=L.charAt(2);
+ if(n2==='D'&&L.length>2){mod='differential';i=2}
+ else if(n2==='F'&&first==='F'&&L.length>2){mod='ratio';i=2}
+ else if(n2==='Q'&&L.length>2){mod='totalizing';i=2}
+ else if(n2==='S'&&(n3==='V'||n3==='E')){mod='safety';i=2}
+ else if(n2==='J'&&L.length>2){mod='scan';i=2}
+ else if(n2==='K'&&L.length>2){mod='rate of change';i=2}
+ for(;i<L.length;i++){var c=L.charAt(i);
+  if((c==='H'||c==='M'||c==='L')&&(seen==='A'||seen==='S'||seen==='H'||seen==='L'||seen==='M')){parts.push(MODN[c]);seen=c;continue}
+  if(FN[c]){parts.push(FN[c]);seen=c;continue}
+  return {ok:false,why:'Letter '+c+' is not a succeeding letter in ISA 5.1'}}
+ if(!parts.length)return {ok:false,why:'No function letter after the first letter'};
+ if(!mod&&parts.length===1&&parts[0]==='valve')parts=['control valve'];
+ var ty=V[first]+(mod?' '+mod:'')+' '+parts.join(' ');
+ return {ok:true,area:m[1]||'',loop:m[3],suffix:m[4],type:cap(ty.toLowerCase()),norm:(m[1]?m[1]+'-':'')+L+'-'+m[3]+m[4]}}
+function parse(){var lines=$('ii-in').value.split(/\r?\n/),out=[],k=0;
+ lines.forEach(function(l){if(!l.trim())return;var f=l.split(',').map(function(x){return x.trim()}),d=decode(f[0]);
+  out.push({i:k++,tag:f[0].toUpperCase(),d:d,svc:f[1]||'',pid:f[2]||'',line:f.slice(3).join(', ')})});return out}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function run(){rows=parse();var cnt={},loops={},bad=0,dup=0;
+ rows.forEach(function(r){var key=r.d.ok?r.d.norm:r.tag;cnt[key]=(cnt[key]||0)+1;if(r.d.ok)loops[r.d.area+'|'+r.d.loop]=1;else bad++});
+ rows.forEach(function(r){r.dup=cnt[r.d.ok?r.d.norm:r.tag]>1;if(r.dup)dup++});
+ var s=$('ii-s').value,list=rows.slice();
+ if(s==='loop')list.sort(function(a,b){var x=a.d.ok?(+a.d.loop):1e12,y=b.d.ok?(+b.d.loop):1e12;return x-y||(a.d.area||'').localeCompare(b.d.area||'')||a.tag.localeCompare(b.tag)||a.i-b.i});
+ if(s==='tag')list.sort(function(a,b){return a.tag.localeCompare(b.tag)||a.i-b.i});
+ var q=$('ii-f').value.trim().toLowerCase(),h='',no=0;
+ list.forEach(function(r){var txt=(r.tag+' '+(r.d.type||'')+' '+r.svc+' '+r.pid+' '+r.line).toLowerCase();if(q&&txt.indexOf(q)<0)return;no++;
+  var st=!r.d.ok?'<span class="ii-b x">'+esc(r.d.why)+'</span>':r.dup?'<span class="ii-b w">Duplicate tag</span>':'<span class="ii-b ok">OK</span>';
+  h+='<tr class="'+(!r.d.ok?'ii-bad':r.dup?'ii-dup':'')+'"><td>'+no+'</td><td class="ii-tag">'+esc(r.tag)+'</td><td>'+esc(r.d.ok?r.d.type:'')+'</td><td>'+esc(r.svc)+'</td><td>'+esc(r.d.area||'')+'</td><td>'+esc(r.d.ok?r.d.loop+r.d.suffix:'')+'</td><td>'+esc(r.pid)+'</td><td>'+esc(r.line)+'</td><td>'+st+'</td></tr>'});
+ $('ii-tab').tBodies[0].innerHTML=h||'<tr><td colspan="9">No instruments match.</td></tr>';
+ var nl=Object.keys(loops).length;$('ii-n').textContent=rows.length;$('ii-loops').textContent=nl;$('ii-dup').textContent=dup;$('ii-bad').textContent=bad;
+ $('ii-steps').innerHTML=['Read '+rows.length+' non empty lines; text before the first comma is the tag, then service, P&amp;ID and line or equipment',
+  'Split each tag into area prefix, letters, loop number and suffix, for example 10 PT 205A gives area 10, letters PT, loop 205, suffix A',
+  'First letter gives the measured variable; D, Q, J, K (and FF, SV, SE) are read as modifiers; the remaining letters give the functions, with H, L and M after A or S read as high, low and middle',
+  'Found '+nl+' distinct loops, '+dup+' duplicate entries and '+bad+' tags that do not follow ISA 5.1',
+  'Sorted '+(s==='loop'?'by loop number':s==='tag'?'by tag':'in the order entered')+'; the CSV export uses the same order'].map(function(x){return '<li>'+x+'</li>'}).join('')}
+function csv(){var s=$('ii-s').value,list=[];Array.prototype.forEach.call($('ii-tab').tBodies[0].rows,function(tr){if(tr.cells.length>1)list.push(Array.prototype.map.call(tr.cells,function(td){return td.textContent}))});
+ var head=['No.','Tag','Instrument type','Service','Area','Loop','P&ID','Line or equipment','Status'];
+ return [head].concat(list).map(function(r){return r.map(function(c){c=String(c);return /[",\n]/.test(c)?'"'+c.replace(/"/g,'""')+'"':c}).join(',')}).join('\r\n')}
+$('ii-csv').addEventListener('click',function(){try{var b=new Blob(['﻿'+csv()],{type:'text/csv'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='instrument-index.csv';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.parentNode.removeChild(a)},500)}catch(e){}});
+$('ii-cp').addEventListener('click',function(){var t=csv(),btn=$('ii-cp');function done(){btn.textContent='Copied';setTimeout(function(){btn.textContent='Copy as CSV'},1500)}
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,function(){})}else{var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done()}catch(e){}document.body.removeChild(ta)}});
+$('ii-clr').addEventListener('click',function(){$('ii-in').value='';run()});
+['ii-in','ii-f'].forEach(function(i){$(i).addEventListener('input',run)});$('ii-s').addEventListener('change',run);run();})();</script></main>
+<footer class="ibs-foot"><div class="ibs-in"><span>© 2026 instrumentationblog.in · Free tools for instrumentation and control engineers</span><span><a href="https://www.instrumentationblog.in/">Home</a> · <a href="https://www.instrumentationblog.in/calculators/">Calculators</a> · <a href="https://www.instrumentationblog.in/unit-converters/">Unit Converters</a> · <a href="https://www.instrumentationblog.in/tools/">Tools</a> · <a href="https://www.instrumentationblog.in/downloads/">Downloads</a> · <a href="https://www.instrumentationblog.in/glossary/">Glossary</a></span></div></footer><script src="/assets/ib-footer.js" defer></script><script src="/assets/ib-sidebar-loader.js?v=1" defer></script>
+<script src="/assets/ib-header.js" defer></script></body>
+</html>
