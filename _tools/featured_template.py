@@ -102,10 +102,10 @@ HUB_OF = {
 }
 
 POSTS = [
-    ('interposing-relay-working-wiring', 'Interposing Relay', 'Wiring Diagram & Selection Table', 'Design', ['PLC output', 'relay coil', 'contactor'], 'power', None),
-    ('capacitor-bulging-causes-signs', 'Capacitor Bulging', 'Why Caps Swell & 6 Signs of Failure', 'Electronic Components', ['bulging cap', 'vent', 'ESR'], 'pcb', None),
-    ('even-and-odd-parity-generator-checker', 'Even and Odd Parity', 'Generator & Checker with Calculator', 'Digital Electronics', ['parity bit', 'XOR tree', 'UART 8E1'], 'binary', None),
-    ('blinking-light-plc-program', 'Blinking Light PLC Program', 'Two TON Ladder Diagram & Table', 'PLC Tutorials', ['TON timer', 'flasher', 'OpenPLC'], 'ladder', None),
+    ('op-amp-oscillation-causes-fix', 'Op Amp Oscillation', 'Why Your Buffer Rings & How to Stop It', 'Analog Electronics', ['Phase margin', 'Riso', 'Decoupling'], 'opamp', None),
+    ('encoder-resolution-calculation', 'Encoder Resolution', 'Formula & Calculator: PPR, CPR, x4', 'Electronic Sensors', ['PPR', 'x4 decode', 'HSC'], 'binary', None),
+    ('awg-to-mm2-conversion-chart', 'AWG to mm2', 'Conversion Chart & Exact Formula', 'Electronics Fundamentals', ['AWG', 'mm2', 'IEC 60228'], 'power', None),
+    ('star-delta-starter-plc-program', 'Star Delta Starter PLC Program', 'Ladder Diagram & Timer', 'PLC Tutorials', ['Star delta', 'TON timer', 'Interlock'], 'ladder', None),
 ]
 
 if __name__ == '__main__':
