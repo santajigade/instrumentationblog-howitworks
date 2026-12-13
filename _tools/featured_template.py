@@ -102,10 +102,10 @@ HUB_OF = {
 }
 
 POSTS = [
-    ('op-amp-oscillation-causes-fix', 'Op Amp Oscillation', 'Why Your Buffer Rings & How to Stop It', 'Analog Electronics', ['Phase margin', 'Riso', 'Decoupling'], 'opamp', None),
-    ('encoder-resolution-calculation', 'Encoder Resolution', 'Formula & Calculator: PPR, CPR, x4', 'Electronic Sensors', ['PPR', 'x4 decode', 'HSC'], 'binary', None),
-    ('awg-to-mm2-conversion-chart', 'AWG to mm2', 'Conversion Chart & Exact Formula', 'Electronics Fundamentals', ['AWG', 'mm2', 'IEC 60228'], 'power', None),
-    ('star-delta-starter-plc-program', 'Star Delta Starter PLC Program', 'Ladder Diagram & Timer', 'PLC Tutorials', ['Star delta', 'TON timer', 'Interlock'], 'ladder', None),
+    ('pcb-layout-mistakes', 'PCB Layout Mistakes', '7 Errors That Make Field Boards Fail', 'PCB Design & Signal Integrity', ['Ground slot', 'TVS clamp', 'Clearance'], 'pcb', None),
+    ('wave-trap-in-substation', 'Wave Trap in Substation', 'Working, Ratings & Formula', 'Power Electronics & Protection', ['PLCC', 'line trap', 'IEC 60353'], 'power', None),
+    ('schneider-plc-types-and-models', 'Schneider PLC Types', 'Modicon Comparison Table & Selection', 'PLC', ['Modicon', 'M580', 'M221'], 'dcs', None),
+    ('traffic-light-plc-program', 'Traffic Light PLC Program', 'Ladder Diagram & Timing Chart', 'PLC Tutorials', ['TON timers', 'OpenPLC', 'ladder'], 'ladder', None),
 ]
 
 if __name__ == '__main__':
