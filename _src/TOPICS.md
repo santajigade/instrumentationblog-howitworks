@@ -98,9 +98,9 @@ Add new topics anywhere; keep slugs unique and blog slugs from _src/blog_slugs.t
 - [x] temperature-transmitter | Temperature Transmitter | Temperature | what-is-a-temperature-transmitter
 - [x] target-flow-meter | Target Flow Meter | Flow | target-flow-meter-working-principle
 - [x] submersible-level-transmitter | Submersible Level Transmitter | Level | submersible-level-transmitter-working
-- [ ] valve-characteristics | Control Valve Flow Characteristics | Control Valve | flow-characteristics-of-control-valves
-- [ ] dissolved-oxygen-sensor | Optical Dissolved Oxygen Sensor | Analytical | how-do-optical-dissolved-oxygen-sensors-work
-- [ ] pressure-snubber | Pressure Snubber | Pressure | pressure-snubber-working-principle-types-selection
+- [x] valve-characteristics | Control Valve Flow Characteristics | Control Valve | flow-characteristics-of-control-valves
+- [x] dissolved-oxygen-sensor | Optical Dissolved Oxygen Sensor | Analytical | how-do-optical-dissolved-oxygen-sensors-work
+- [x] pressure-snubber | Pressure Snubber | Pressure | pressure-snubber-working-principle-types-selection
 - [ ] thermowell | Thermowell | Temperature | thermowell-guide
 - [ ] wedge-flow-meter | Wedge Flow Meter | Flow | wedge-flow-meter-working-principle
 - [ ] safety-relief-valve | Safety Relief Valve | Safety | safety-relief-valve-psv-sizing
