@@ -101,9 +101,9 @@ Add new topics anywhere; keep slugs unique and blog slugs from _src/blog_slugs.t
 - [x] valve-characteristics | Control Valve Flow Characteristics | Control Valve | flow-characteristics-of-control-valves
 - [x] dissolved-oxygen-sensor | Optical Dissolved Oxygen Sensor | Analytical | how-do-optical-dissolved-oxygen-sensors-work
 - [x] pressure-snubber | Pressure Snubber | Pressure | pressure-snubber-working-principle-types-selection
-- [ ] thermowell | Thermowell | Temperature | thermowell-guide
-- [ ] wedge-flow-meter | Wedge Flow Meter | Flow | wedge-flow-meter-working-principle
-- [ ] safety-relief-valve | Safety Relief Valve | Safety | safety-relief-valve-psv-sizing
+- [x] thermowell | Thermowell | Temperature | thermowell-guide
+- [x] wedge-flow-meter | Wedge Flow Meter | Flow | wedge-flow-meter-working-principle
+- [x] safety-relief-valve | Safety Relief Valve | Safety | safety-relief-valve-psv-sizing
 - [ ] rupture-disc | Rupture Disc | Safety | rupture-disc-explained
 - [ ] partial-stroke-test | Partial Stroke Testing | Safety | partial-stroke-testing-esd-valves
 - [ ] relay | Electromagnetic Relay | Electrical | electromagnetic-relay-working-coil-suppression
