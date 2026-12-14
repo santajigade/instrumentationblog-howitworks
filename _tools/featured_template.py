@@ -102,10 +102,10 @@ HUB_OF = {
 }
 
 POSTS = [
-    ('pcb-layout-mistakes', 'PCB Layout Mistakes', '7 Errors That Make Field Boards Fail', 'PCB Design & Signal Integrity', ['Ground slot', 'TVS clamp', 'Clearance'], 'pcb', None),
-    ('wave-trap-in-substation', 'Wave Trap in Substation', 'Working, Ratings & Formula', 'Power Electronics & Protection', ['PLCC', 'line trap', 'IEC 60353'], 'power', None),
-    ('schneider-plc-types-and-models', 'Schneider PLC Types', 'Modicon Comparison Table & Selection', 'PLC', ['Modicon', 'M580', 'M221'], 'dcs', None),
-    ('traffic-light-plc-program', 'Traffic Light PLC Program', 'Ladder Diagram & Timing Chart', 'PLC Tutorials', ['TON timers', 'OpenPLC', 'ladder'], 'ladder', None),
+    ('scada-upgrade-mistakes', 'SCADA Upgrade Mistakes', '7 Mistakes That Stop a Plant', 'SCADA', ['SCADA', 'Upgrade', 'Cutover'], 'scada', None),
+    ('dcs-warm-restart-vs-cold-restart', 'DCS Warm Restart vs Cold Restart', 'Comparison Table & Chart', 'DCS', ['warm restart', 'cold restart', 'hot restart'], 'dcs', None),
+    ('ot-risk-assessment-steps', 'OT Risk Assessment', 'IEC 62443 Steps, Formula & Calculator', 'Cybersecurity', ['IEC 62443', 'Risk matrix', 'SL T'], 'shield', None),
+    ('bottle-counting-plc-program', 'Bottle Counting PLC Program', 'CTU Ladder Diagram & Test', 'PLC Tutorials', ['CTU', 'Preset 12', 'OpenPLC'], 'ladder', None),
 ]
 
 if __name__ == '__main__':
