@@ -86,6 +86,7 @@ HUB_COLORS = {
     'Automation': '#a78bfa',               # violet
     'Electronics': '#f472b6',              # pink
     'Electrical': '#fbbf24',               # amber
+    'Electrical': '#fbbf24',               # amber
     'Interview Q&A': '#34d399',            # green
     'Industry News': '#fb923c',            # orange
 }
@@ -99,6 +100,9 @@ HUB_OF = {
     'Flow Measurement': 'Process Instrumentation', 'Pressure Measurement': 'Process Instrumentation', 'Level Measurement': 'Process Instrumentation',
     'PLC': 'Automation', 'PLC Tutorials': 'Automation', 'SCADA': 'Automation', 'DCS': 'Automation', 'Communication': 'Automation', 'Cybersecurity': 'Automation',
     'Safety Systems': 'Automation', 'Industrial AI': 'Automation',
+    'Electrical Design & Calculations': 'Electrical', 'Electrical Fundamentals': 'Electrical', 'Electrical Machines': 'Electrical',
+    'Electrical Safety & Standards': 'Electrical', 'Industrial Electrical Systems': 'Electrical', 'Motors & Drives': 'Electrical',
+    'Power Quality & Protection': 'Electrical', 'Power Systems': 'Electrical',
 }
 
 POSTS = [
