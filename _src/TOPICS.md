@@ -104,9 +104,9 @@ Add new topics anywhere; keep slugs unique and blog slugs from _src/blog_slugs.t
 - [x] thermowell | Thermowell | Temperature | thermowell-guide
 - [x] wedge-flow-meter | Wedge Flow Meter | Flow | wedge-flow-meter-working-principle
 - [x] safety-relief-valve | Safety Relief Valve | Safety | safety-relief-valve-psv-sizing
-- [ ] rupture-disc | Rupture Disc | Safety | rupture-disc-explained
-- [ ] partial-stroke-test | Partial Stroke Testing | Safety | partial-stroke-testing-esd-valves
-- [ ] relay | Electromagnetic Relay | Electrical | electromagnetic-relay-working-coil-suppression
+- [x] rupture-disc | Rupture Disc | Safety | rupture-disc-explained
+- [x] partial-stroke-test | Partial Stroke Testing | Safety | partial-stroke-testing-esd-valves
+- [x] relay | Electromagnetic Relay | Electrical | electromagnetic-relay-working-coil-suppression
 - [ ] star-delta-starter | Star Delta Starter | Electrical | star-vs-delta-connection
 - [ ] vfd | Variable Frequency Drive (VFD) | Electrical | vfd-working-principle-explained
 - [ ] induction-motor | AC Induction Motor | Electrical | how-ac-induction-motor-works
