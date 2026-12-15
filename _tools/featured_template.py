@@ -102,10 +102,10 @@ HUB_OF = {
 }
 
 POSTS = [
-    ('scada-upgrade-mistakes', 'SCADA Upgrade Mistakes', '7 Mistakes That Stop a Plant', 'SCADA', ['SCADA', 'Upgrade', 'Cutover'], 'scada', None),
-    ('dcs-warm-restart-vs-cold-restart', 'DCS Warm Restart vs Cold Restart', 'Comparison Table & Chart', 'DCS', ['warm restart', 'cold restart', 'hot restart'], 'dcs', None),
-    ('ot-risk-assessment-steps', 'OT Risk Assessment', 'IEC 62443 Steps, Formula & Calculator', 'Cybersecurity', ['IEC 62443', 'Risk matrix', 'SL T'], 'shield', None),
-    ('bottle-counting-plc-program', 'Bottle Counting PLC Program', 'CTU Ladder Diagram & Test', 'PLC Tutorials', ['CTU', 'Preset 12', 'OpenPLC'], 'ladder', None),
+    ('modbus-tcp-timeout-causes', 'Modbus TCP Timeout', 'Why Your Polling Fails & How to Fix It', 'Communication', ['Modbus TCP', 'Gateway', 'Timeout'], 'scada', None),
+    ('light-curtain-safety-distance-calculation', 'Light Curtain Safety Distance', 'Formula, Calculator & Table', 'Safety Systems', ['ISO 13855', 'safety', 'press guard'], 'shield', None),
+    ('industrial-ai-data-preparation', 'Industrial AI Data Preparation', 'Good vs Bad Comparison Table', 'Industrial AI', ['historian', 'data leakage', 'resampling'], 'ai', None),
+    ('parking-lot-counter-plc-program', 'Parking Lot Counter PLC Program', 'CTUD Ladder Diagram & Test', 'PLC Tutorials', ['CTUD', 'OpenPLC', 'Car Park'], 'ladder', None),
 ]
 
 if __name__ == '__main__':
