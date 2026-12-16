@@ -106,10 +106,10 @@ HUB_OF = {
 }
 
 POSTS = [
-    ('modbus-tcp-timeout-causes', 'Modbus TCP Timeout', 'Why Your Polling Fails & How to Fix It', 'Communication', ['Modbus TCP', 'Gateway', 'Timeout'], 'scada', None),
-    ('light-curtain-safety-distance-calculation', 'Light Curtain Safety Distance', 'Formula, Calculator & Table', 'Safety Systems', ['ISO 13855', 'safety', 'press guard'], 'shield', None),
-    ('industrial-ai-data-preparation', 'Industrial AI Data Preparation', 'Good vs Bad Comparison Table', 'Industrial AI', ['historian', 'data leakage', 'resampling'], 'ai', None),
-    ('parking-lot-counter-plc-program', 'Parking Lot Counter PLC Program', 'CTUD Ladder Diagram & Test', 'PLC Tutorials', ['CTUD', 'OpenPLC', 'Car Park'], 'ladder', None),
+    ('clamp-on-flow-meter-mistakes', 'Clamp On Flow Meter Mistakes', '7 Errors That Ruin Readings', 'Flow Measurement', ['couplant', 'pipe OD', 'spacing'], 'orifice', None),
+    ('pressure-gauge-overpressure-protection', 'Pressure Gauge Overpressure Protection', 'Formula & Calculator', 'Pressure Measurement', ['limiter', 'snubber', 'siphon'], 'gauge', None),
+    ('tank-strapping-table-calculation', 'Tank Strapping Table Calculation', 'Formula & Solved Example', 'Level Measurement', ['Strapping', 'Level Volume', 'Horizontal'], 'tank', None),
+    ('water-tank-level-control-plc-program', 'Water Tank Level Control PLC Program', 'Ladder Diagram & OpenPLC Test', 'PLC Tutorials', ['floats', 'pump', 'seal in'], 'ladder', None),
 ]
 
 if __name__ == '__main__':
