@@ -107,9 +107,9 @@ Add new topics anywhere; keep slugs unique and blog slugs from _src/blog_slugs.t
 - [x] rupture-disc | Rupture Disc | Safety | rupture-disc-explained
 - [x] partial-stroke-test | Partial Stroke Testing | Safety | partial-stroke-testing-esd-valves
 - [x] relay | Electromagnetic Relay | Electrical | electromagnetic-relay-working-coil-suppression
-- [ ] star-delta-starter | Star Delta Starter | Electrical | star-vs-delta-connection
-- [ ] vfd | Variable Frequency Drive (VFD) | Electrical | vfd-working-principle-explained
-- [ ] induction-motor | AC Induction Motor | Electrical | how-ac-induction-motor-works
+- [x] star-delta-starter | Star Delta Starter | Electrical | star-vs-delta-connection
+- [x] vfd | Variable Frequency Drive (VFD) | Electrical | vfd-working-principle-explained
+- [x] induction-motor | AC Induction Motor | Electrical | how-ac-induction-motor-works
 - [ ] current-transformer | Current Transformer | Electrical | current-transformer-working-principle
 - [ ] soft-starter | Soft Starter | Electrical | soft-starter-working-principle
 - [ ] thermal-overload-relay | Thermal Overload Relay | Electrical | thermal-overload-relay-explained
