@@ -110,9 +110,9 @@ Add new topics anywhere; keep slugs unique and blog slugs from _src/blog_slugs.t
 - [x] star-delta-starter | Star Delta Starter | Electrical | star-vs-delta-connection
 - [x] vfd | Variable Frequency Drive (VFD) | Electrical | vfd-working-principle-explained
 - [x] induction-motor | AC Induction Motor | Electrical | how-ac-induction-motor-works
-- [ ] current-transformer | Current Transformer | Electrical | current-transformer-working-principle
-- [ ] soft-starter | Soft Starter | Electrical | soft-starter-working-principle
-- [ ] thermal-overload-relay | Thermal Overload Relay | Electrical | thermal-overload-relay-explained
+- [x] current-transformer | Current Transformer | Electrical | current-transformer-working-principle
+- [x] soft-starter | Soft Starter | Electrical | soft-starter-working-principle
+- [x] thermal-overload-relay | Thermal Overload Relay | Electrical | thermal-overload-relay-explained
 - [ ] weigh-feeder | Weigh Feeder | Flow | weigh-feeder-working-principle
 - [ ] turbidity-meter | Turbidity Meter | Analytical | turbidity-measurement-guide
 - [ ] ldr | LDR Light Sensor | Switches | ldr-light-dependent-resistor-working-principle
