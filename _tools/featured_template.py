@@ -106,10 +106,10 @@ HUB_OF = {
 }
 
 POSTS = [
-    ('clamp-on-flow-meter-mistakes', 'Clamp On Flow Meter Mistakes', '7 Errors That Ruin Readings', 'Flow Measurement', ['couplant', 'pipe OD', 'spacing'], 'orifice', None),
-    ('pressure-gauge-overpressure-protection', 'Pressure Gauge Overpressure Protection', 'Formula & Calculator', 'Pressure Measurement', ['limiter', 'snubber', 'siphon'], 'gauge', None),
-    ('tank-strapping-table-calculation', 'Tank Strapping Table Calculation', 'Formula & Solved Example', 'Level Measurement', ['Strapping', 'Level Volume', 'Horizontal'], 'tank', None),
-    ('water-tank-level-control-plc-program', 'Water Tank Level Control PLC Program', 'Ladder Diagram & OpenPLC Test', 'PLC Tutorials', ['floats', 'pump', 'seal in'], 'ladder', None),
+    ('thermocouple-reading-errors', 'Thermocouple Reading Errors', '7 Field Causes Technicians Miss', 'Temperature Measurement', ['Polarity', 'CJC', 'Drift'], 'rtd', None),
+    ('ph-electrode-storage', 'pH Electrode Storage', 'KCl Steps, Slope Formula & Diagram', 'Analytical Measurements', ['3M KCl', 'Slope', 'Rehydration'], 'ph', None),
+    ('switch-contact-rating', 'Switch Contact Rating', 'Formula, Calculator & Data Table', 'Switches', ['AC 15', 'DC 13', 'Inrush'], 'power', None),
+    ('alternating-pump-plc-program', 'Alternating Pump PLC Program', 'Ladder Diagram & Test Table', 'PLC Tutorials', ['Duty pump', 'Toggle bit', 'OpenPLC'], 'ladder', None),
 ]
 
 if __name__ == '__main__':
