@@ -106,10 +106,10 @@ HUB_OF = {
 }
 
 POSTS = [
-    ('thermocouple-reading-errors', 'Thermocouple Reading Errors', '7 Field Causes Technicians Miss', 'Temperature Measurement', ['Polarity', 'CJC', 'Drift'], 'rtd', None),
-    ('ph-electrode-storage', 'pH Electrode Storage', 'KCl Steps, Slope Formula & Diagram', 'Analytical Measurements', ['3M KCl', 'Slope', 'Rehydration'], 'ph', None),
-    ('switch-contact-rating', 'Switch Contact Rating', 'Formula, Calculator & Data Table', 'Switches', ['AC 15', 'DC 13', 'Inrush'], 'power', None),
-    ('alternating-pump-plc-program', 'Alternating Pump PLC Program', 'Ladder Diagram & Test Table', 'PLC Tutorials', ['Duty pump', 'Toggle bit', 'OpenPLC'], 'ladder', None),
+    ('i-to-p-converter-working-principle', 'I to P Converter', 'Working Diagram, Formula & Calibration', 'Control Valves', ['4 to 20 mA', '3 to 15 psi', 'Flapper'], 'valve', None),
+    ('instrument-maintenance-types-and-checklist', 'Instrument Maintenance Types', 'Comparison Table & Checklist', 'Calibration', ['Preventive', 'Predictive', 'Checklist'], 'gauge', None),
+    ('instrument-design-review-mistakes', 'Instrument Design Review Mistakes', '7 Errors That Reach Site', 'Design', ['P&ID', 'Hook Up', 'Loop Sheet'], 'orifice', None),
+    ('conveyor-sequence-start-plc-program', 'Conveyor Sequence Start PLC Program', 'Timing Diagram & Table', 'PLC Tutorials', ['TON TOF', 'Conveyors', 'OpenPLC'], 'ladder', None),
 ]
 
 if __name__ == '__main__':
