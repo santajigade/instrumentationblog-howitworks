@@ -116,6 +116,6 @@ Add new topics anywhere; keep slugs unique and blog slugs from _src/blog_slugs.t
 - [x] weigh-feeder | Weigh Feeder | Flow | weigh-feeder-working-principle
 - [x] turbidity-meter | Turbidity Meter | Analytical | turbidity-measurement-guide
 - [x] ldr | LDR Light Sensor | Switches | ldr-light-dependent-resistor-working-principle
-- [ ] plc-redundancy | PLC Hot Standby Redundancy | PLC | plc-redundancy-hot-standby
-- [ ] dcs-io-card | DCS IO Card and Marshalling | DCS | dcs-io-card-types-explained
-- [ ] scada-alarm | SCADA Alarm Lifecycle | SCADA | scada-alarm-management
+- [x] plc-redundancy | PLC Hot Standby Redundancy | PLC | plc-redundancy-hot-standby
+- [x] dcs-io-card | DCS IO Card and Marshalling | DCS | dcs-io-card-types-explained
+- [x] scada-alarm | SCADA Alarm Lifecycle | SCADA | scada-alarm-management
