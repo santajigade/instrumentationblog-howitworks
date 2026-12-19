@@ -106,10 +106,10 @@ HUB_OF = {
 }
 
 POSTS = [
-    ('i-to-p-converter-working-principle', 'I to P Converter', 'Working Diagram, Formula & Calibration', 'Control Valves', ['4 to 20 mA', '3 to 15 psi', 'Flapper'], 'valve', None),
-    ('instrument-maintenance-types-and-checklist', 'Instrument Maintenance Types', 'Comparison Table & Checklist', 'Calibration', ['Preventive', 'Predictive', 'Checklist'], 'gauge', None),
-    ('instrument-design-review-mistakes', 'Instrument Design Review Mistakes', '7 Errors That Reach Site', 'Design', ['P&ID', 'Hook Up', 'Loop Sheet'], 'orifice', None),
-    ('conveyor-sequence-start-plc-program', 'Conveyor Sequence Start PLC Program', 'Timing Diagram & Table', 'PLC Tutorials', ['TON TOF', 'Conveyors', 'OpenPLC'], 'ladder', None),
+    ('mitsubishi-plc-timers-and-counters', 'Mitsubishi PLC Timers and Counters', 'Preset Formula & Table', 'PLC', ['T Timers', 'C Counters', 'K Preset'], 'ladder', None),
+    ('scada-deadband-settings', 'SCADA Deadband', 'How a Wrong Setting Hid a Tank Overflow', 'SCADA', ['Deadband', 'Overflow', 'Telemetry'], 'scada', None),
+    ('effect-of-adding-a-zero-to-a-system', 'Effect of Adding a Zero', 'Step Response Table & Calculator', 'DCS', ['LHP Zero', 'RHP Zero', 'PID Tuning'], 'dcs', None),
+    ('temperature-alarm-plc-program', 'Temperature Alarm PLC Program', 'Ladder Diagram & Test Table', 'PLC Tutorials', ['GT and LT', 'Deadband', 'OpenPLC'], 'ladder', None),
 ]
 
 if __name__ == '__main__':
