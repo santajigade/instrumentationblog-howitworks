@@ -119,9 +119,9 @@ Add new topics anywhere; keep slugs unique and blog slugs from _src/blog_slugs.t
 - [x] plc-redundancy | PLC Hot Standby Redundancy | PLC | plc-redundancy-hot-standby
 - [x] dcs-io-card | DCS IO Card and Marshalling | DCS | dcs-io-card-types-explained
 - [x] scada-alarm | SCADA Alarm Lifecycle | SCADA | scada-alarm-management
-- [ ] swirl-flow-meter | Swirl Flow Meter | Flow | swirl-flow-meter-working-principle
-- [ ] plc-one-shot | PLC One Shot Instruction | PLC | plc-one-shot-ons-osr-osf
-- [ ] hall-effect-sensor | Hall Effect Sensor | Switches | how-a-hall-effect-sensor-works
+- [x] swirl-flow-meter | Swirl Flow Meter | Flow | swirl-flow-meter-working-principle
+- [x] plc-one-shot | PLC One Shot Instruction | PLC | plc-one-shot-ons-osr-osf
+- [x] hall-effect-sensor | Hall Effect Sensor | Switches | how-a-hall-effect-sensor-works
 - [ ] interface-level-measurement | Interface Level Measurement | Level | interface-level-measurement
 - [ ] boiler-drum-level-control | Three Element Drum Level Control | DCS | boiler-drum-level-control
 - [ ] earth-leakage-relay | Earth Leakage Relay with CBCT | Electrical | earth-leakage-relay-elr-cbct
