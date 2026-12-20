@@ -119,3 +119,45 @@ Add new topics anywhere; keep slugs unique and blog slugs from _src/blog_slugs.t
 - [x] plc-redundancy | PLC Hot Standby Redundancy | PLC | plc-redundancy-hot-standby
 - [x] dcs-io-card | DCS IO Card and Marshalling | DCS | dcs-io-card-types-explained
 - [x] scada-alarm | SCADA Alarm Lifecycle | SCADA | scada-alarm-management
+- [ ] swirl-flow-meter | Swirl Flow Meter | Flow | swirl-flow-meter-working-principle
+- [ ] plc-one-shot | PLC One Shot Instruction | PLC | plc-one-shot-ons-osr-osf
+- [ ] hall-effect-sensor | Hall Effect Sensor | Switches | how-a-hall-effect-sensor-works
+- [ ] interface-level-measurement | Interface Level Measurement | Level | interface-level-measurement
+- [ ] boiler-drum-level-control | Three Element Drum Level Control | DCS | boiler-drum-level-control
+- [ ] earth-leakage-relay | Earth Leakage Relay with CBCT | Electrical | earth-leakage-relay-elr-cbct
+- [ ] control-valve-cavitation | Control Valve Cavitation and Flashing | Control Valve | control-valve-cavitation-flashing
+- [ ] paramagnetic-oxygen-analyzer | Paramagnetic Oxygen Analyzer | Analytical | paramagnetic-oxygen-analyzer-working
+- [ ] rtd-wire-connections | RTD 2, 3 and 4 Wire Connections | Temperature | rtd-sensor-connections
+- [ ] diaphragm-pressure-gauge | Diaphragm Pressure Gauge | Pressure | diaphragm-pressure-gauge-working
+- [ ] scada-rtu | SCADA RTU Architecture | SCADA | scada-rtu-remote-terminal-unit-architecture-communication
+- [ ] hipps | HIPPS High Integrity Pressure Protection | Safety | hipps-system-in-oil-and-gas
+- [ ] square-root-extraction | Square Root Extraction in DP Flow | Signals | square-root-extraction-dp-flow
+- [ ] plc-high-speed-counter | PLC High Speed Counter with Encoder | PLC | plc-high-speed-counter-encoder
+- [ ] laser-level-transmitter | Laser Level Transmitter | Level | laser-level-transmitter-working-principle
+- [ ] lvdt | LVDT Displacement Sensor | Switches | lvdt-linear-variable-differential-transformer
+- [ ] automatic-transfer-switch | Automatic Transfer Switch | Electrical | automatic-transfer-switch-ats-explained
+- [ ] lock-up-valve | Pneumatic Lock Up Valve | Control Valve | lock-up-valve-pneumatic-actuator
+- [ ] gas-chromatograph | Process Gas Chromatograph | Analytical | gas-chromatograph-basics-process-analytics
+- [ ] compressor-anti-surge | Compressor Anti Surge Control | DCS | compressor-anti-surge-controller
+- [ ] differential-pressure-switch | Differential Pressure Switch | Pressure | differential-pressure-switch-working
+- [ ] gas-filled-thermometer | Gas Filled Thermometer | Temperature | how-does-a-gas-filled-thermometer-work
+- [ ] mqtt-publish-subscribe | MQTT Publish Subscribe | SCADA | mqtt-protocol-for-industrial-iot
+- [ ] flame-arrester | Flame Arrester | Safety | flame-arrester-explained
+- [ ] flow-totalizer | Flow Totalizer | Flow | flow-totalizer-working-principle
+- [ ] plc-sequencer | PLC Sequencer Instruction | PLC | plc-sequencer-instruction-sqo-sqi
+- [ ] adc-converter | Analog to Digital Converter | Signals | adc-working-principle-explained
+- [ ] ultrasonic-gap-level-switch | Ultrasonic Gap Level Switch | Level | ultrasonic-gap-level-switch
+- [ ] idmt-relay | IDMT Overcurrent Relay | Electrical | idmt-relay-characteristics-tms-psm
+- [ ] fail-safe-valve-position | Fail Safe Valve Position | Control Valve | fail-safe-valve-position-fail-open-fail-closed-fail-locked
+- [ ] orp-sensor | ORP Sensor | Analytical | orp-measurement-explained
+- [ ] dcs-control-modes | DCS Control Modes Manual Auto Cascade | DCS | dcs-control-modes-manual-auto-cascade
+- [ ] absolute-pressure-transmitter | Absolute Pressure Transmitter | Pressure | absolute-pressure-transmitter-working-principle
+- [ ] fiber-optic-temperature-sensor | Fiber Optic Temperature Sensor | Temperature | fiber-optic-temperature-sensors
+- [ ] opc-ua | OPC UA Client Server | SCADA | opc-ua-explained
+- [ ] safety-relay | Safety Relay | Safety | what-is-a-safety-relay
+- [ ] mass-flow-controller | Mass Flow Controller | Flow | mass-flow-controller-working-principle
+- [ ] first-out-alarm | First Out Alarm Logic | PLC | first-out-alarm-plc-logic
+- [ ] optocoupler | Optocoupler | Signals | optocoupler-working-principle
+- [ ] zero-speed-switch | Zero Speed Switch | Switches | zero-speed-switch-working
+- [ ] conductive-level-switch | Conductive Level Switch | Level | conductive-level-switch-probe
+- [ ] motor-thermistor-protection | Motor PTC Thermistor Protection | Electrical | motor-thermistor-protection-ptc-relay
