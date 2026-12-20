@@ -106,10 +106,10 @@ HUB_OF = {
 }
 
 POSTS = [
-    ('mitsubishi-plc-timers-and-counters', 'Mitsubishi PLC Timers and Counters', 'Preset Formula & Table', 'PLC', ['T Timers', 'C Counters', 'K Preset'], 'ladder', None),
-    ('scada-deadband-settings', 'SCADA Deadband', 'How a Wrong Setting Hid a Tank Overflow', 'SCADA', ['Deadband', 'Overflow', 'Telemetry'], 'scada', None),
-    ('effect-of-adding-a-zero-to-a-system', 'Effect of Adding a Zero', 'Step Response Table & Calculator', 'DCS', ['LHP Zero', 'RHP Zero', 'PID Tuning'], 'dcs', None),
-    ('temperature-alarm-plc-program', 'Temperature Alarm PLC Program', 'Ladder Diagram & Test Table', 'PLC Tutorials', ['GT and LT', 'Deadband', 'OpenPLC'], 'ladder', None),
+    ('ot-default-passwords', 'OT Default Passwords', 'Why PLCs Still Ship With admin/admin', 'Cybersecurity', ['PLC', 'HMI', 'IEC 62443'], 'binary', None),
+    ('profinet-troubleshooting', 'Profinet Troubleshooting', 'Fault Table & Field Method', 'Communication', ['Device Name', 'Watchdog', 'Switch Port'], 'scada', None),
+    ('diagnostic-coverage-calculation', 'Diagnostic Coverage Calculation', 'Formula & Solved Example', 'Safety Systems', ['DC Formula', 'SFF', 'PFDavg'], 'shield', None),
+    ('alarm-acknowledge-ladder-logic', 'Alarm Acknowledge Ladder Logic', 'Rungs, Timing Chart & Table', 'PLC Tutorials', ['Alarm ACK', 'Flasher', 'OpenPLC'], 'ladder', None),
 ]
 
 if __name__ == '__main__':
