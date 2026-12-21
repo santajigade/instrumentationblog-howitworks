@@ -122,9 +122,9 @@ Add new topics anywhere; keep slugs unique and blog slugs from _src/blog_slugs.t
 - [x] swirl-flow-meter | Swirl Flow Meter | Flow | swirl-flow-meter-working-principle
 - [x] plc-one-shot | PLC One Shot Instruction | PLC | plc-one-shot-ons-osr-osf
 - [x] hall-effect-sensor | Hall Effect Sensor | Switches | how-a-hall-effect-sensor-works
-- [ ] interface-level-measurement | Interface Level Measurement | Level | interface-level-measurement
-- [ ] boiler-drum-level-control | Three Element Drum Level Control | DCS | boiler-drum-level-control
-- [ ] earth-leakage-relay | Earth Leakage Relay with CBCT | Electrical | earth-leakage-relay-elr-cbct
+- [x] interface-level-measurement | Interface Level Measurement | Level | interface-level-measurement
+- [x] boiler-drum-level-control | Three Element Drum Level Control | DCS | boiler-drum-level-control
+- [x] earth-leakage-relay | Earth Leakage Relay with CBCT | Electrical | earth-leakage-relay-elr-cbct
 - [ ] control-valve-cavitation | Control Valve Cavitation and Flashing | Control Valve | control-valve-cavitation-flashing
 - [ ] paramagnetic-oxygen-analyzer | Paramagnetic Oxygen Analyzer | Analytical | paramagnetic-oxygen-analyzer-working
 - [ ] rtd-wire-connections | RTD 2, 3 and 4 Wire Connections | Temperature | rtd-sensor-connections
