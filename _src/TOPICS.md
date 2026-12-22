@@ -125,9 +125,9 @@ Add new topics anywhere; keep slugs unique and blog slugs from _src/blog_slugs.t
 - [x] interface-level-measurement | Interface Level Measurement | Level | interface-level-measurement
 - [x] boiler-drum-level-control | Three Element Drum Level Control | DCS | boiler-drum-level-control
 - [x] earth-leakage-relay | Earth Leakage Relay with CBCT | Electrical | earth-leakage-relay-elr-cbct
-- [ ] control-valve-cavitation | Control Valve Cavitation and Flashing | Control Valve | control-valve-cavitation-flashing
-- [ ] paramagnetic-oxygen-analyzer | Paramagnetic Oxygen Analyzer | Analytical | paramagnetic-oxygen-analyzer-working
-- [ ] rtd-wire-connections | RTD 2, 3 and 4 Wire Connections | Temperature | rtd-sensor-connections
+- [x] control-valve-cavitation | Control Valve Cavitation and Flashing | Control Valve | control-valve-cavitation-flashing
+- [x] paramagnetic-oxygen-analyzer | Paramagnetic Oxygen Analyzer | Analytical | paramagnetic-oxygen-analyzer-working
+- [x] rtd-wire-connections | RTD 2, 3 and 4 Wire Connections | Temperature | rtd-sensor-connections
 - [ ] diaphragm-pressure-gauge | Diaphragm Pressure Gauge | Pressure | diaphragm-pressure-gauge-working
 - [ ] scada-rtu | SCADA RTU Architecture | SCADA | scada-rtu-remote-terminal-unit-architecture-communication
 - [ ] hipps | HIPPS High Integrity Pressure Protection | Safety | hipps-system-in-oil-and-gas

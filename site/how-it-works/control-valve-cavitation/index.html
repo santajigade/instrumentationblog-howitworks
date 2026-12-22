@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How Control Valve Cavitation Works: Flashing, Formula, Example</title>
+<meta name="description" content="How control valve cavitation works, animated: pressure dips below vapour pressure at the vena contracta, bubbles form and collapse, or the liquid flashes.">
+<link rel="canonical" href="https://www.instrumentationblog.in/how-it-works/control-valve-cavitation/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Instrumentation Blog">
+<meta property="og:title" content="How Control Valve Cavitation Works: Flashing, Formula, Example">
+<meta property="og:description" content="How control valve cavitation works, animated: pressure dips below vapour pressure at the vena contracta, bubbles form and collapse, or the liquid flashes.">
+<meta property="og:url" content="https://www.instrumentationblog.in/how-it-works/control-valve-cavitation/">
+<meta property="og:image" content="https://www.instrumentationblog.in/how-it-works/control-valve-cavitation/control-valve-cavitation-working-diagram.webp">
+<meta property="og:image:width" content="1560">
+<meta property="og:image:height" content="988">
+<meta property="og:image:alt" content="Labelled diagram showing how control valve cavitation works">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.instrumentationblog.in/how-it-works/control-valve-cavitation/control-valve-cavitation-working-diagram.webp">
+<link rel="icon" href="https://www.instrumentationblog.in/favicon.ico">
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}(function(){var z="";try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||""}catch(e){}if(z==="Asia/Singapore"||navigator.webdriver)return;(window.__ibQ=window.__ibQ||[]).push(function(){gtag("js",new Date());gtag("config","G-R3NLR1WRYC",{traffic_type:"ib_verified"});var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-R3NLR1WRYC";document.head.appendChild(s)})})();</script><script>(function(){var z="";try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||""}catch(e){}if(z==="Asia/Singapore"||navigator.webdriver)return;(window.__ibQ=window.__ibQ||[]).push(function(){(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i+"?ref=bwt";y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","u4fdvm7fxj")})})();</script><script async src="/assets/ib-ok.js"></script>
+<style>
+html{-webkit-text-size-adjust:100%}body{margin:0;background:#f1f3f7;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#1f2733}
+.ibs-top{background:#1e73be;color:#fff;font-size:13.5px}
+.ibs-in{max-width:1100px;margin:0 auto;padding:0 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.ibs-top .ibs-in{min-height:36px}
+.ibs-top a{color:#fff;text-decoration:none}
+.ibs-head{background:#fff;border-bottom:1px solid #e3e7ee}
+.ibs-head .ibs-in{min-height:86px}
+.ibs-logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.ibs-mark{width:58px;height:58px;background:#ffef00;display:flex;align-items:center;justify-content:center;font:900 38px/1 Arial,Helvetica,sans-serif;color:#1e73be;letter-spacing:-2px}
+.ibs-name{font-weight:800;font-size:18px;color:#1a2333;line-height:1.1}.ibs-name small{display:block;font-weight:500;font-size:12px;color:#6b7383}
+.ibs-nav{display:flex;flex-wrap:wrap;gap:4px 22px}
+.ibs-nav a{color:#1f2733;text-decoration:none;font-size:16px}
+.ibs-nav a:hover,.ibs-nav a.on{color:#e4004b}
+.ibs-main{padding:22px 16px 30px}
+.ibs-pv{text-align:center;padding:6px 16px 18px;font:13px/1.4 Arial,Helvetica,sans-serif;color:#5b6573}.ibs-pv span{display:inline-block;background:#fff;border:1px solid #dde3ea;border-radius:999px;padding:5px 14px}
+.ibs-foot{background:#1a2333;color:#aab3c5;font-size:13px}.ibs-foot .ibs-in{min-height:56px}.ibs-foot a{color:#d6dcea}
+@media(max-width:700px){.ibs-top a{display:none}.ibs-head .ibs-in{padding:10px 16px}.ibs-nav{gap:4px 16px}.ibs-nav a{font-size:15px}}
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3931314195561246" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="/assets/ib-header.css"><style id="ibsx-pre">@media(min-width:1100px){main.ibs-main,.entry-content:has(>.ibe),.entry-content:has(>.ibsx){display:grid;grid-template-columns:minmax(0,1fr) 300px;column-gap:30px;row-gap:0;max-width:1200px;margin-left:auto;margin-right:auto;box-sizing:border-box;align-items:start}main.ibs-main>*,.entry-content:has(>.ibe)>*{grid-column:1;min-width:0;max-width:none !important;margin-left:0 !important;margin-right:0 !important}main.ibs-main .ibuc-card{overflow-x:auto}main.ibs-main>.ibsx,.entry-content>.ibsx{grid-column:2;grid-row:1/span 40}}.ibuc-ad,.whc-ad,.ibsx-ad{max-width:100%;overflow:hidden}.ibsx-ad:has(ins[data-ad-status='unfilled']),.ibsb-ad:has(ins[data-ad-status='unfilled']),.whc-ad:has(ins[data-ad-status='unfilled']),.ibuc-ad:has(ins[data-ad-status='unfilled']){display:none !important}</style></head>
+<body>
+<div class="ibhd-top"><div class="ibhd-in"><a class="ibhd-mail" href="mailto:ceo@instrumentationblog.in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>ceo@instrumentationblog.in</a><div class="ibhd-soc"><a href="https://www.facebook.com/instrumentationblogs" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.5V11H7v4h3v9h4v-9h3l1-4h-4V8.8c0-.5.3-.8 1-.8z"/></svg></a><a href="https://www.linkedin.com/company/instrumentation-blog/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4v12H4zM6 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM10 9h4v1.7c.6-1 1.9-2 3.9-2 4 0 4.6 2.6 4.6 6V21h-4v-5.6c0-1.4 0-3.2-2-3.2s-2.4 1.5-2.4 3.1V21h-4z"/></svg></a><a href="https://www.youtube.com/@InstrumentationBlog/" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.6 3.1z"/></svg></a><a href="https://www.instagram.com/instrumentation_blogs/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM16 3H8a5 5 0 0 0-5 5v8a5 5 0 0 0 5 5h8a5 5 0 0 0 5-5V8a5 5 0 0 0-5-5zm3.2 13A3.2 3.2 0 0 1 16 19.2H8A3.2 3.2 0 0 1 4.8 16V8A3.2 3.2 0 0 1 8 4.8h8A3.2 3.2 0 0 1 19.2 8z"/></svg></a></div></div></div><header class="ibhd"><div class="ibhd-in"><a class="ibhd-logo" href="https://www.instrumentationblog.in/" aria-label="Instrumentation Blog home"><img src="https://www.instrumentationblog.in/wp-content/uploads/2023/10/IB-LOGO-small-1.png" alt="Instrumentation Blog" width="80" height="80"></a><button type="button" class="ibhd-burger" aria-label="Open menu" aria-expanded="false" aria-controls="ibhd-nav"><span></span><span></span><span></span></button><nav class="ibhd-nav" id="ibhd-nav" aria-label="Main"><ul><li><a href="https://www.instrumentationblog.in/">Home</a></li><li class="ibhd-has"><a href="https://www.instrumentationblog.in/category/process-instrumentation/">Instrumentation</a><button type="button" class="ibhd-sub" aria-label="Open Instrumentation menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><ul><li><a href="https://www.instrumentationblog.in/category/process-instrumentation/flow-measurement/">Flow</a></li><li><a href="https://www.instrumentationblog.in/category/process-instrumentation/pressure-measurement/">Pressure</a></li><li><a href="https://www.instrumentationblog.in/category/process-instrumentation/level-measurement/">Level</a></li><li><a href="https://www.instrumentationblog.in/category/process-instrumentation/temperature-measurements/">Temperature</a></li><li><a href="https://www.instrumentationblog.in/category/process-instrumentation/analytical-measurements/">Analytical</a></li><li><a href="https://www.instrumentationblog.in/category/process-instrumentation/switches/">Switches</a></li><li><a href="https://www.instrumentationblog.in/category/process-instrumentation/control-valves/">Control Valves</a></li><li><a href="https://www.instrumentationblog.in/category/process-instrumentation/calibration/">Calibration</a></li><li><a href="https://www.instrumentationblog.in/category/process-instrumentation/design/">Design</a></li></ul></li><li class="ibhd-has"><a href="https://www.instrumentationblog.in/category/electronics/">Electronics</a><button type="button" class="ibhd-sub" aria-label="Open Electronics menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><ul><li><a href="https://www.instrumentationblog.in/category/electronics/electronic-components/">Electronic Components</a></li><li><a href="https://www.instrumentationblog.in/category/electronics/digital-electronics/">Digital Electronics</a></li><li><a href="https://www.instrumentationblog.in/category/electronics/analog-electronics/">Analog Electronics</a></li><li><a href="https://www.instrumentationblog.in/category/electronics/electronic-sensors/">Electronic Sensors</a></li><li><a href="https://www.instrumentationblog.in/category/electronics/electronics-fundamentals/">Electronics Fundamentals</a></li><li><a href="https://www.instrumentationblog.in/category/electronics/pcb-design-signal-integrity/">PCB Design &amp; Signal Integrity</a></li><li><a href="https://www.instrumentationblog.in/category/electronics/power-electronics-protection/">Power Electronics &amp; Protection</a></li></ul></li><li class="ibhd-has"><a href="https://www.instrumentationblog.in/category/electrical/">Electrical</a><button type="button" class="ibhd-sub" aria-label="Open Electrical menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><ul><li><a href="https://www.instrumentationblog.in/category/electrical/electrical-design-calculations/">Electrical Design &amp; Calculations</a></li><li><a href="https://www.instrumentationblog.in/category/electrical/electrical-fundamentals/">Electrical Fundamentals</a></li><li><a href="https://www.instrumentationblog.in/category/electrical/electrical-machines/">Electrical Machines</a></li><li><a href="https://www.instrumentationblog.in/category/electrical/electrical-safety-standards/">Electrical Safety &amp; Standards</a></li><li><a href="https://www.instrumentationblog.in/category/electrical/industrial-electrical-systems/">Industrial Electrical Systems</a></li><li><a href="https://www.instrumentationblog.in/category/electrical/motors-drives/">Motors &amp; Drives</a></li><li><a href="https://www.instrumentationblog.in/category/electrical/power-quality-protection/">Power Quality &amp; Protection</a></li><li><a href="https://www.instrumentationblog.in/category/electrical/power-systems/">Power Systems</a></li></ul></li><li class="ibhd-has"><a href="https://www.instrumentationblog.in/category/automation/">Automation</a><button type="button" class="ibhd-sub" aria-label="Open Automation menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><ul><li><a href="https://www.instrumentationblog.in/category/automation/plc-programmable-logic-controller/">PLC</a></li><li><a href="https://www.instrumentationblog.in/category/automation/scada/">SCADA</a></li><li><a href="https://www.instrumentationblog.in/category/automation/distributed-control-system/">DCS</a></li><li><a href="https://www.instrumentationblog.in/category/automation/cybersecurity/">Cybersecurity</a></li><li><a href="https://www.instrumentationblog.in/category/automation/communication/">Communication</a></li><li><a href="https://www.instrumentationblog.in/category/automation/safety/">Safety Systems</a></li><li><a href="https://www.instrumentationblog.in/category/automation/industrial-ai/">Industrial AI</a></li></ul></li><li class="ibhd-has on"><span class="ibhd-lbl" tabindex="0">Learn</span><button type="button" class="ibhd-sub" aria-label="Open Learn menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><ul><li><a href="https://www.instrumentationblog.in/glossary/">Glossary</a></li><li><a href="https://www.instrumentationblog.in/category/interview-questions-answers-instrumentation/">Q&amp;A</a></li><li><a href="https://www.instrumentationblog.in/compare/">Compare</a></li><li><a href="https://www.instrumentationblog.in/how-it-works/">How It Works</a></li></ul></li><li class="ibhd-has"><a href="https://www.instrumentationblog.in/calculators/">Calculators</a><button type="button" class="ibhd-sub" aria-label="Open Calculators menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><ul><li><a href="https://www.instrumentationblog.in/unit-converters/">Unit Converters</a></li><li><a href="https://www.instrumentationblog.in/calculators/flow/">Flow</a></li><li><a href="https://www.instrumentationblog.in/calculators/pressure/">Pressure</a></li><li><a href="https://www.instrumentationblog.in/calculators/level/">Level</a></li><li><a href="https://www.instrumentationblog.in/calculators/temperature/">Temperature</a></li><li><a href="https://www.instrumentationblog.in/calculators/instrumentation-signal/">Instrumentation Signal</a></li><li><a href="https://www.instrumentationblog.in/calculators/plc-signal/">PLC Digital Signal</a></li><li><a href="https://www.instrumentationblog.in/calculators/control-valve/">Control Valve</a></li><li><a href="https://www.instrumentationblog.in/calculators/calibration/">Calibration</a></li><li><a href="https://www.instrumentationblog.in/calculators/electrical/">Electrical</a></li><li><a href="https://www.instrumentationblog.in/calculators/electronics/">Electronics</a></li><li><a href="https://www.instrumentationblog.in/calculators/safety/">Safety and SIL</a></li><li><a href="https://www.instrumentationblog.in/calculators/analytical/">Analytical</a></li></ul></li><li class="ibhd-has"><a href="https://www.instrumentationblog.in/tools/">Tools</a><button type="button" class="ibhd-sub" aria-label="Open Tools menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><ul><li><a href="https://www.instrumentationblog.in/tools/instrument-tags/">Instrument Tag Decoder</a></li><li><a href="https://www.instrumentationblog.in/tools/enclosure-ratings/">IP, NEMA and Ex Rating Decoder</a></li><li><a href="https://www.instrumentationblog.in/tools/wire-color-codes/">Wire and Cable Color Codes</a></li><li><a href="https://www.instrumentationblog.in/tools/pid-tuning/">PID Tuning Tools</a></li><li><a href="https://www.instrumentationblog.in/tools/communication-protocols/">Communication Protocols</a></li><li><a href="https://www.instrumentationblog.in/tools/troubleshooting/">Troubleshooting Guides</a></li><li><a href="https://www.instrumentationblog.in/tools/practice-tests/">Practice Tests</a></li><li><a href="https://www.instrumentationblog.in/tools/pid-symbols/">P&amp;ID Symbols</a></li><li><a href="https://www.instrumentationblog.in/tools/pipe-flange-charts/">Pipe and Flange Charts</a></li><li><a href="https://www.instrumentationblog.in/tools/thread-charts/">Thread Size Charts</a></li></ul></li><li class="ibhd-has"><a href="https://www.instrumentationblog.in/downloads/">Downloads</a><button type="button" class="ibhd-sub" aria-label="Open Downloads menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><ul><li><a href="https://www.instrumentationblog.in/downloads/templates/">Templates and Downloads</a></li><li><a href="https://www.instrumentationblog.in/downloads/cheat-sheets/">Cheat Sheets</a></li><li><a href="https://www.instrumentationblog.in/downloads/excel-calculators/">Excel Calculation Tools</a></li><li><a href="https://www.instrumentationblog.in/downloads/procedures/">Procedures (SOPs)</a></li><li><a href="https://www.instrumentationblog.in/downloads/fault-finding-guides/">Fault Finding Guides</a></li><li><a href="https://www.instrumentationblog.in/downloads/engineering-reference-tables/">Reference Tables</a></li><li><a href="https://www.instrumentationblog.in/downloads/field-cards/">Printable Field Cards</a></li></ul></li></ul></nav><form class="ibhd-search" role="search" action="https://www.instrumentationblog.in/" method="get"><label for="ibhd-q" class="ibhd-sr">Search</label><input id="ibhd-q" type="search" name="s" placeholder="Search"><button type="submit" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 18a7 7 0 1 1 0-14 7 7 0 0 1 0 14zM20 20l-3.5-3.5"/></svg></button></form></div></header>
+<main class="ibs-main"><style>
+.ibuc .hw-stage{max-width:780px;margin:0 auto;background:#fff;border:1px solid var(--b);border-radius:14px;overflow:hidden}
+.ibuc .hw-stage canvas{display:block;width:100%}
+.ibuc .hw-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:12px auto 0;max-width:780px}
+.ibuc button.hw-pp{background:var(--n) !important;color:#fff !important;border:0 !important;border-radius:999px !important;padding:8px 16px !important;font-size:14px;font-weight:700;cursor:pointer;line-height:1.2}
+.ibuc .hw-note{font-size:13px;color:var(--m)}
+.ibuc .hw-ctl{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px 22px;margin:18px 0 0}
+.ibuc .hw-s label{display:flex;justify-content:space-between;font-size:14px;font-weight:700;color:var(--n);margin:0 0 6px}
+.ibuc .hw-s label b{color:var(--gc);font-variant-numeric:tabular-nums}
+.ibuc .hw-s input[type=range]{width:100%;accent-color:var(--gc);height:28px;margin:0}
+.ibuc .hw-leg{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px 18px}
+.ibuc .hw-leg li{display:flex;gap:10px;align-items:flex-start;font-size:14.5px}
+.ibuc .hw-leg i{flex:0 0 24px;height:24px;border-radius:50%;background:#d9622b;color:#fff;font-style:normal;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center}
+.ibuc ol.hw-steps{list-style:none;counter-reset:s;padding:0;margin:0}
+.ibuc ol.hw-steps li{counter-increment:s;position:relative;padding:0 0 14px 46px;margin:0}
+.ibuc ol.hw-steps li:before{content:counter(s);position:absolute;left:0;top:-2px;width:32px;height:32px;border-radius:50%;background:var(--gc);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+.ibuc .hw-fig{margin:0;text-align:center}
+.ibuc .hw-fig img{width:100%;max-width:780px;height:auto;border:1px solid var(--b);border-radius:12px}
+.ibuc .hw-fig figcaption{font-size:14px;color:var(--m);margin:10px auto 0;max-width:780px;text-align:left}
+.ibuc button.hw-dl{background:#fff !important;color:var(--n) !important;border:1.5px solid var(--n) !important}
+.ibuc .hw-uses{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.ibuc .hw-use{background:var(--l);border:1px solid var(--b);border-left:4px solid var(--gc);border-radius:10px;padding:12px 14px}
+.ibuc .hw-use b{display:block;color:var(--n);margin:0 0 4px}
+.ibuc .hw-use span{font-size:14.5px;color:#334155}
+.ibuc ul.hw-tips{list-style:none;padding:0;margin:0}
+.ibuc ul.hw-tips li{position:relative;padding:0 0 10px 30px}
+.ibuc ul.hw-tips li:before{content:"✓";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:var(--gc);color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.ibuc .hw-f{background:#1a2333;color:#e6edf7;border-radius:12px;padding:16px 18px;font-family:'Courier New',monospace;font-size:15.5px;line-height:1.75;overflow-x:auto}
+.ibuc .hw-f b{color:#fbbf24;font-weight:700}
+</style><style>
+.ibuc{--n:#1a2333;--t:#1f2733;--m:#5b6576;--b:#dde3ee;--l:#f6f8fc;--a:#d9622b;--g:#1f9d55;color:var(--t);font-size:16px;line-height:1.6;max-width:1100px;margin:0 auto}
+.ibuc *{box-sizing:border-box}
+.ibuc a{color:#1f5fbf;text-decoration:none}.ibuc a:hover{text-decoration:underline}
+.ibuc h1,.ibuc h2,.ibuc h3{line-height:1.25;margin:0 0 12px;color:var(--n);font-weight:700;letter-spacing:0;text-transform:none}
+.ibuc h2{font-size:24px;margin-top:8px}.ibuc h3{font-size:18px}
+.ibuc p{margin:0 0 12px}
+.ibuc .ibuc-crumb{font-size:13px;color:var(--m);margin:0 0 12px}
+.ibuc .ibuc-hero{border-radius:16px;padding:28px 26px;color:#fff;margin:0 0 20px}
+.ibuc .ibuc-hero h1{color:#fff !important;font-size:34px;margin:6px 0 10px}
+.ibuc .ibuc-eye{font-size:12px;letter-spacing:.12em;text-transform:uppercase;opacity:.85;font-weight:700}
+.ibuc .ibuc-hero p{color:#e8ecf4;margin:0 0 14px;max-width:760px}
+.ibuc .ibuc-pills{display:flex;flex-wrap:wrap;gap:8px}
+.ibuc .ibuc-pill{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#fff;border-radius:999px;padding:3px 12px;font-size:13px}
+.ibuc .ibuc-card{background:#fff;border:1px solid var(--b);border-radius:14px;padding:22px;margin:0 0 22px;box-shadow:0 2px 10px rgba(26,35,51,.05)}
+.ibuc .ibuc-tool{border-top:4px solid var(--a);scroll-margin-top:90px}
+.ibuc .ibuc-grid{display:grid;grid-template-columns:1fr 1.3fr auto 1.3fr;gap:12px;align-items:end}
+.ibuc .ibuc-field label{display:block;font-size:13px;font-weight:700;color:var(--m);margin:0 0 5px}
+.ibuc .ibuc-field input,.ibuc .ibuc-field select{width:100%;height:46px;border:1.5px solid var(--b) !important;border-radius:10px !important;padding:0 12px !important;font-size:16px;background:#fff !important;color:var(--t) !important;margin:0;box-shadow:none}
+.ibuc .ibuc-field input:focus,.ibuc .ibuc-field select:focus{outline:none;border-color:var(--a) !important;box-shadow:0 0 0 3px rgba(217,98,43,.15)}
+.ibuc .ibuc-field input.ibuc-bad{border-color:#c0392b !important}
+.ibuc button.ibuc-swap{height:46px;width:46px;border-radius:50% !important;border:1.5px solid var(--b) !important;background:var(--l) !important;color:var(--n) !important;font-size:20px;cursor:pointer;padding:0 !important;line-height:1}
+.ibuc button.ibuc-swap:hover{background:var(--n) !important;color:#fff !important}
+.ibuc .ibuc-result{background:var(--l);border-radius:12px;padding:16px 18px;margin:16px 0 12px}
+.ibuc .ibuc-res-main{font-size:22px;color:var(--n);word-break:break-word}
+.ibuc .ibuc-res-main b{color:var(--a);font-size:28px}
+.ibuc .ibuc-res-sub{font-size:14px;color:var(--m);margin-top:6px;word-break:break-word}
+.ibuc .ibuc-bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:14px;color:var(--m)}
+.ibuc .ibuc-bar select{height:36px;border:1.5px solid var(--b) !important;border-radius:8px !important;padding:0 8px !important;background:#fff !important;color:var(--t) !important;width:auto}
+.ibuc button.ibuc-btn{background:var(--n) !important;color:#fff !important;border:0 !important;border-radius:8px !important;padding:8px 16px !important;font-size:14px;font-weight:600;cursor:pointer;line-height:1.2}
+.ibuc button.ibuc-btn:hover{background:var(--a) !important}
+.ibuc .ibuc-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center}
+.ibuc .ibuc-chips span{font-size:13px;font-weight:700;color:var(--m)}
+.ibuc button.ibuc-chip,.ibuc a.ibuc-chip{background:#fff !important;border:1.5px solid var(--b) !important;color:var(--n) !important;border-radius:999px !important;padding:5px 13px !important;font-size:13px;cursor:pointer;line-height:1.3;font-weight:500;text-decoration:none}
+.ibuc button.ibuc-chip:hover,.ibuc a.ibuc-chip:hover{border-color:var(--a) !important;color:var(--a) !important;text-decoration:none}
+.ibuc .ibuc-tw{overflow-x:auto;border:1px solid var(--b);border-radius:10px}
+.ibuc table.ibuc-t{width:100%;border-collapse:collapse;margin:0;font-size:15px;border:0}
+.ibuc table.ibuc-t th{background:var(--n) !important;color:#fff !important;text-align:left;padding:10px 12px;font-weight:600;border:0 !important}
+.ibuc table.ibuc-t td{padding:8px 12px;border:0 !important;border-bottom:1px solid var(--b) !important;background:#fff;vertical-align:top}
+.ibuc table.ibuc-t tr:nth-child(even) td{background:#fafbfd}
+.ibuc table.ibuc-t tr:last-child td{border-bottom:0 !important}
+.ibuc table.ibuc-t td.ibuc-num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.ibuc #ibuc-all tr{cursor:pointer}.ibuc #ibuc-all tr:hover td{background:#fff4ee}
+.ibuc #ibuc-all tr.ibuc-hl td{background:#fde9de;font-weight:700}
+.ibuc .ibuc-two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.ibuc .ibuc-fbox{background:var(--n);color:#fff;border-radius:12px;padding:16px 18px;margin:12px 0;font-family:Consolas,Menlo,monospace;font-size:15px;word-break:break-word}
+.ibuc .ibuc-key{border-left:4px solid var(--a);background:#fff6f1;border-radius:0 10px 10px 0;padding:12px 16px;margin:12px 0}
+.ibuc .ibuc-steps{margin:0 0 12px;padding-left:22px}.ibuc .ibuc-steps li{margin-bottom:6px}
+.ibuc details{border:1px solid var(--b);border-radius:10px;margin:0 0 10px;background:#fff}
+.ibuc summary{cursor:pointer;padding:12px 16px;font-weight:700;color:var(--n);list-style:none}
+.ibuc summary::-webkit-details-marker{display:none}
+.ibuc summary:before{content:"Q";display:inline-block;background:var(--a);color:#fff;border-radius:6px;width:22px;height:22px;text-align:center;line-height:22px;font-size:12px;margin-right:10px}
+.ibuc details p{padding:0 16px 14px 48px;margin:0;color:var(--t)}
+.ibuc .ibuc-links{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.ibuc .ibuc-links a{display:block;border:1px solid var(--b);border-radius:10px;padding:10px 14px;background:#fff;color:var(--n);font-weight:600;font-size:15px}
+.ibuc .ibuc-links a small{display:block;font-weight:400;color:var(--m);font-size:12.5px;margin-top:2px}
+.ibuc .ibuc-links a:hover{border-color:var(--a);text-decoration:none;box-shadow:0 3px 12px rgba(217,98,43,.12)}
+.ibuc .ibuc-ymal{border-radius:14px;padding:22px;color:#fff;margin:0 0 22px}
+.ibuc .ibuc-ymal h3{color:#fff !important;margin-bottom:6px}
+.ibuc .ibuc-ymal .ibuc-yt{font-weight:700;font-size:18px;margin:0 0 6px}
+.ibuc .ibuc-ymal p{color:#e8ecf4}
+.ibuc a.ibuc-go{display:inline-block;background:var(--g);color:#fff !important;border-radius:999px;padding:8px 20px;font-weight:700;font-size:14px}
+.ibuc a.ibuc-go:hover{text-decoration:none;filter:brightness(1.08)}
+.ibuc .ibuc-ref{background:var(--l);border:1px solid var(--b);border-radius:14px;padding:20px 22px;margin:0 0 22px}
+.ibuc .ibuc-ad{margin:6px 0 24px;text-align:center}
+.ibuc .ibuc-adl{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#98a1b0;border-top:1px dotted #c8cfdb;border-bottom:1px dotted #c8cfdb;padding:3px 0;margin-bottom:8px}
+.ibuc .ibuc-adph{border:1.5px dashed #c8cfdb;border-radius:8px;padding:30px;color:#98a1b0;font-size:13px}
+.ibuc .ibuc-status{border-radius:8px;padding:10px 14px;font-size:14px;margin:12px 0 0}
+.ibuc .ibuc-ok{background:#e7f6ee;color:#14663a}.ibuc .ibuc-warn{background:#fff4dc;color:#7a5400}.ibuc .ibuc-err{background:#fde7e7;color:#9b1c1c}
+.ibuc .ibuc-g3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.ibuc .ibuc-g4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.ibuc .ibuc-sub{font-size:13px;color:var(--m);margin:6px 0 0}
+.ibuc .ibuc-search{width:100%;height:52px;border:2px solid rgba(255,255,255,.35) !important;background:rgba(255,255,255,.96) !important;border-radius:12px !important;padding:0 16px !important;font-size:17px;color:var(--t) !important;margin-top:6px}
+.ibuc .ibuc-cat{scroll-margin-top:90px}
+.ibuc .ibuc-cath{display:flex;align-items:center;gap:12px;margin:0 0 4px}
+.ibuc .ibuc-dot{width:12px;height:12px;border-radius:50%;flex:none}
+.ibuc .ibuc-toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.ibuc .ibuc-stats{display:flex;gap:22px;flex-wrap:wrap;margin:4px 0 14px}
+.ibuc .ibuc-stats b{display:block;font-size:26px;color:#fff}.ibuc .ibuc-stats span{font-size:13px;color:#cfd6e4}
+.ibuc .ibuc-empty{display:none;color:var(--m);padding:10px 0}
+@media (max-width:760px){
+ .ibuc .ibuc-grid{grid-template-columns:1fr}
+ .ibuc button.ibuc-swap{position:relative;grid-column:1/-1;width:100%;border-radius:10px !important;height:38px}
+ .ibuc .ibuc-two,.ibuc .ibuc-g3,.ibuc .ibuc-g4{grid-template-columns:1fr}
+ .ibuc .ibuc-hero{padding:22px 18px}.ibuc .ibuc-hero h1{font-size:26px}
+ .ibuc .ibuc-card{padding:16px}
+ .ibuc .ibuc-res-main{font-size:18px}.ibuc .ibuc-res-main b{font-size:22px}
+}
+</style><style>
+.ibuc .ibuc-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.ibuc button.ibuc-tab{background:var(--l) !important;color:var(--n) !important;border:1.5px solid var(--b) !important;border-radius:999px !important;padding:8px 16px !important;font-size:14px;font-weight:700;cursor:pointer;line-height:1.2}
+.ibuc button.ibuc-tab.on{background:var(--n) !important;color:#fff !important;border-color:var(--n) !important}
+.ibuc .ibuc-out{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:16px 0 0}
+.ibuc .ibuc-o{background:var(--l);border-radius:12px;padding:12px 14px}
+.ibuc .ibuc-o span{display:block;font-size:12.5px;color:var(--m);font-weight:600}
+.ibuc .ibuc-o b{display:block;font-size:22px;color:var(--n);font-variant-numeric:tabular-nums;word-break:break-word}
+.ibuc .ibuc-o.main{background:#fff1e9}.ibuc .ibuc-o.main b{color:var(--a);font-size:26px}
+.ibuc .ibuc-steps-box{background:#fff;border:1px dashed var(--b);border-radius:10px;padding:12px 16px;margin:14px 0 0;font-size:14.5px}
+.ibuc .ibuc-steps-box ol{margin:6px 0 0;padding-left:20px}
+.ibuc table.ibuc-grid10 td,.ibuc table.ibuc-grid10 th{text-align:right;padding:6px 8px;font-size:13.5px;white-space:nowrap}
+.ibuc table.ibuc-grid10 td:first-child,.ibuc table.ibuc-grid10 th:first-child{text-align:left;font-weight:700;background:#eef2f9}
+.ibuc .ibuc-soon a,.ibuc .ibuc-soon div{opacity:1}
+.ibuc .ibuc-links div.ibuc-dis{display:block;border:1px dashed var(--b);border-radius:10px;padding:10px 14px;background:#fafbfd;color:#8a93a3;font-weight:600;font-size:15px}
+.ibuc .ibuc-links div.ibuc-dis small{display:block;font-weight:400;font-size:12.5px;margin-top:2px}
+.ibuc .ibuc-badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:middle}
+.ibuc .ibuc-badge.live{background:#e7f6ee;color:#14663a}.ibuc .ibuc-badge.soon{background:#eef1f6;color:#6b7383}
+.ibuc .ibuc-catgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.ibuc .ibuc-catcard{display:block;border-radius:14px;padding:18px;color:#fff !important;min-height:150px;position:relative}
+.ibuc a.ibuc-catcard:hover{text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 22px rgba(26,35,51,.18)}
+.ibuc .ibuc-catcard h3{color:#fff !important;margin:0 0 6px;font-size:19px}
+.ibuc .ibuc-catcard p{color:#e3e8f1;font-size:14px;margin:0 0 10px}
+.ibuc .ibuc-catcard span{font-size:12.5px;font-weight:700;background:rgba(255,255,255,.16);border-radius:999px;padding:3px 10px}
+@media print{.ibs-top,.ibs-head,.ibs-foot,.ibuc-ad,.ibuc-hero,.ibuc-noprint{display:none !important}.ibuc .ibuc-card{box-shadow:none;border:0}}
+</style><style>
+.ibuc .ibx-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 14px}
+.ibuc .ibx-q{flex:1 1 260px;min-width:0;padding:12px 14px 12px 40px !important;border:1px solid #cfd8e3 !important;border-radius:12px !important;font-size:15px !important;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%236b7686' stroke-width='2.4'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E") no-repeat 14px 50% !important;box-sizing:border-box}
+.ibuc .ibx-q:focus{outline:2px solid #1e73be;border-color:#1e73be !important}
+.ibuc .ibx-n{font-size:13.5px;color:#5a6575;white-space:nowrap;font-weight:600}
+.ibuc .ibx-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.ibuc .ibx-chip{border:1px solid var(--b,#cfd8e3) !important;background:var(--l,#fff) !important;color:var(--d,#1f2733) !important;border-radius:999px !important;padding:7px 15px !important;font-size:13.5px !important;font-weight:700;cursor:pointer;line-height:1.3;transition:transform .12s}
+.ibuc .ibx-chip:hover{transform:translateY(-1px)}
+.ibuc .ibx-chip.on{background:var(--d,#1a2333) !important;color:#fff !important;border-color:var(--d,#1a2333) !important}
+.ibuc .ibx-chip b{font-weight:600;opacity:.7;margin-left:5px}
+.ibuc .ibx-grp{margin:0 0 26px}
+.ibuc .ibx-gh{display:flex;align-items:center;gap:10px;margin:0 0 12px;font-size:17px;font-weight:800;color:var(--d)}
+.ibuc .ibx-gh:before{content:"";width:10px;height:22px;border-radius:4px;background:var(--d)}
+.ibuc .ibx-gh small{font-size:12.5px;font-weight:700;background:var(--l);border:1px solid var(--b);color:var(--d);border-radius:999px;padding:2px 9px}
+.ibuc .ibx-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.ibuc a.ibx-card{position:relative;display:flex;flex-direction:column;gap:6px;min-height:120px;padding:16px 16px 14px;border:1px solid var(--b);border-top:4px solid var(--d);border-radius:14px;background:var(--l);color:#1f2733 !important;text-decoration:none !important;transition:transform .15s,box-shadow .15s;box-sizing:border-box}
+.ibuc a.ibx-card:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(26,35,51,.13)}
+.ibuc .ibx-card .ibx-t{max-width:calc(100% - 34px);box-sizing:border-box;align-self:flex-start;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--d);background:#fff;border:1px solid var(--b);border-radius:999px;padding:2px 8px}
+.ibuc .ibx-card .ibx-h{font-size:15.5px;font-weight:700;line-height:1.35;padding-right:20px}
+.ibuc .ibx-card .ibx-s{font-size:13px;color:#4f5a6a;line-height:1.4;margin-top:auto}
+.ibuc .ibx-card:after{content:"→";position:absolute;right:14px;top:14px;width:24px;height:24px;line-height:24px;text-align:center;border-radius:50%;background:#fff;color:var(--d);font-weight:800;font-size:13px;transition:transform .15s}
+.ibuc .ibx-card:hover:after{transform:translateX(3px)}
+.ibuc .ibx-adslot{margin:4px 0 30px}
+.ibuc .ibx-adslot .ibuc-ad{margin:0}
+.ibuc .ibx-none{display:none;padding:18px;text-align:center;color:#5a6575;border:1px dashed #cfd8e3;border-radius:12px;margin:0 0 20px}
+@media(max-width:520px){.ibuc .ibx-grid{grid-template-columns:1fr;gap:12px}.ibuc a.ibx-card{min-height:0}}
+</style><style>
+.ibuc .cmp-verdict{font-size:17.5px;line-height:1.55;background:#fff;border-left:5px solid var(--gc);border-radius:12px;padding:16px 18px;margin:0 0 22px;box-shadow:0 1px 3px rgba(26,35,51,.08)}
+.ibuc .cmp-verdict b{color:var(--gc)}
+.ibuc .cmp-wrap{overflow-x:auto;margin:0 -4px;padding:0 4px}
+.ibuc table.cmp-t{width:100%;border-collapse:separate;border-spacing:0;font-size:15px;min-width:520px}
+.ibuc table.cmp-t th{background:var(--gc);color:#fff;text-align:left;padding:11px 12px;font-size:14.5px}
+.ibuc table.cmp-t th:first-child{border-radius:10px 0 0 0;background:#1a2333}.ibuc table.cmp-t th:last-child{border-radius:0 10px 0 0;background:#3b4bb0}
+.ibuc table.cmp-t td{padding:10px 12px;border-bottom:1px solid #e3e7ee;vertical-align:top}
+.ibuc table.cmp-t tr:nth-child(even) td{background:#f6f8fb}
+.ibuc table.cmp-t td:first-child{font-weight:700;color:#13283f;width:24%}
+.ibuc .cmp-two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0 0 22px}
+.ibuc .cmp-box{border-radius:14px;padding:18px 20px;border:1px solid var(--b);background:var(--l);border-top:4px solid var(--d)}
+.ibuc .cmp-box h3{margin:0 0 10px;color:var(--d);font-size:18px}
+.ibuc .cmp-box ul{margin:0;padding-left:20px}.ibuc .cmp-box li{margin:0 0 6px}
+@media(max-width:640px){.ibuc .cmp-two{grid-template-columns:1fr}
+.ibuc table.cmp-t{min-width:0}.ibuc table.cmp-t thead{display:none}
+.ibuc table.cmp-t tr{display:block;border:1px solid #e3e7ee;border-radius:12px;margin:0 0 12px;overflow:hidden}
+.ibuc table.cmp-t td{display:block;width:auto !important;border-bottom:1px solid #eef1f5}
+.ibuc table.cmp-t td:first-child{background:#1a2333 !important;color:#fff}
+.ibuc table.cmp-t td[data-l]:before{content:attr(data-l);display:block;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--gc);margin-bottom:2px}
+.ibuc table.cmp-t td:last-child[data-l]:before{color:#3b4bb0}
+.ibuc table.cmp-t tr:nth-child(even) td{background:#fff}}
+</style>
+<div class="ibuc" id="ibuc-app" style="--gc:#6b3fb0">
+<nav class="ibuc-crumb" aria-label="Breadcrumb"><a href="https://www.instrumentationblog.in/">Home</a> › <a href="https://www.instrumentationblog.in/how-it-works/">How It Works</a> › Control Valve Cavitation and Flashing</nav>
+<header class="ibuc-hero" style="background:linear-gradient(135deg,#6b3fb0 0%,#2a1450 100%)">
+  <div class="ibuc-eye">Control Valve · How It Works</div>
+  <h1>How Control Valve Cavitation Works</h1>
+  <p>Change the inlet pressure, the outlet pressure and the pressure recovery factor FL. Watch the pressure dip at the vena contracta and see when bubbles form, collapse as cavitation or stay as flashing vapour.</p>
+  <div class="ibuc-pills"><span class="ibuc-pill">Live animation</span><span class="ibuc-pill">Adjustable sliders</span><span class="ibuc-pill">Formula and example</span></div>
+</header>
+<p class="cmp-verdict"><b>Quick answer:</b> Liquid speeds up through the valve trim and its pressure falls to a minimum at the vena contracta. If that minimum drops below the vapour pressure, bubbles form; when the pressure recovers above vapour pressure they collapse violently, which is cavitation, and if the outlet pressure stays below vapour pressure the bubbles remain, which is flashing.</p>
+<section class="ibuc-card"><h2>What Is a Control Valve Cavitation and Flashing?</h2><p>Cavitation and flashing are the two most damaging things that can happen to a liquid control valve. Both start the same way, with the local pressure inside the valve falling below the vapour pressure of the liquid.</p><p>The difference lies downstream. In cavitation the pressure recovers above vapour pressure and the bubbles implode against the trim and body, while in flashing the outlet pressure stays below vapour pressure and the outlet carries a mix of liquid and vapour.</p><p>Sizing standards such as IEC 60534 and ISA 75 use the pressure recovery factor FL, the vapour pressure and the pressure drop to predict both effects. Knowing these few numbers lets you choose the right trim, valve style or system pressure before the damage starts.</p></section>
+<div class="ibuc-ad"><div class="ibuc-adl">Advertisement</div><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3931314195561246" data-ad-slot="7215194230" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>
+<section class="ibuc-card"><h2>How Control Valve Cavitation Works: Interactive Animation</h2>
+<div class="hw-stage"><canvas id="hw-cv" role="img" aria-label="Animated diagram showing how control valve cavitation works"></canvas></div>
+<div class="hw-bar"><span><button type="button" class="hw-pp" id="hw-pp">Pause animation</button> <button type="button" class="hw-pp hw-dl" id="hw-dl" data-name="control-valve-cavitation-working-diagram.png" data-title="How Control Valve Cavitation Works">Download diagram</button></span><span class="hw-note">Numbered markers match the parts list below.</span></div>
+<div class="hw-ctl" id="hw-ctl"><div class="hw-s"><label for="hw-p1">Inlet pressure P1 <b id="hw-p1-v"></b></label><input type="range" id="hw-p1" data-k="p1" min="2" max="20" step="0.1" value="6" data-d="1" data-u="bar a"></div><div class="hw-s"><label for="hw-p2">Outlet pressure P2 <b id="hw-p2-v"></b></label><input type="range" id="hw-p2" data-k="p2" min="0.3" max="15" step="0.1" value="2.5" data-d="1" data-u="bar a"></div><div class="hw-s"><label for="hw-fl">Pressure recovery factor FL <b id="hw-fl-v"></b></label><input type="range" id="hw-fl" data-k="fl" min="0.5" max="0.95" step="0.01" value="0.8" data-d="2" data-u=""></div></div>
+<div class="ibuc-out"><div class="ibuc-o"><span>Pressure at the vena contracta P vc</span><b id="hw-o-vc">…</b></div><div class="ibuc-o main"><span>Choked pressure drop ΔP choked</span><b id="hw-o-ch">…</b></div><div class="ibuc-o"><span>Cavitation index σ</span><b id="hw-o-sg">…</b></div><div class="ibuc-o"><span>Valve condition</span><b id="hw-o-st">…</b></div></div>
+<ol class="hw-leg"><li><i>1</i><span>Upstream liquid at inlet pressure P1</span></li><li><i>2</i><span>Valve plug and seat (the throttling point)</span></li><li><i>3</i><span>Vena contracta: smallest jet area, lowest pressure</span></li><li><i>4</i><span>Vapour bubbles</span></li><li><i>5</i><span>Pressure recovery zone where bubbles collapse</span></li><li><i>6</i><span>Pressure profile along the valve</span></li><li><i>7</i><span>Vapour pressure of the liquid, Pv</span></li></ol>
+</section>
+<section class="ibuc-card"><h2>Control Valve Cavitation and Flashing Working Principle Step by Step</h2><ol class="hw-steps"><li>Liquid enters at P1 and accelerates through the narrow gap between plug and seat.</li><li>Just downstream of the gap the jet is narrowest, the velocity is highest and the pressure falls to its minimum, the vena contracta pressure.</li><li>If the vena contracta pressure is below the vapour pressure Pv, the liquid boils locally and vapour bubbles form.</li><li>As the jet slows and spreads in the outlet, part of the pressure recovers; a high FL valve recovers little, a low FL valve recovers a lot.</li><li>If the recovered outlet pressure P2 is above Pv the bubbles implode, which is cavitation; if P2 stays at or below Pv the bubbles remain and the valve is flashing.</li></ol></section>
+<section class="ibuc-card"><h2>Control Valve Cavitation and Flashing Labelled Diagram</h2><figure class="hw-fig"><img src="https://www.instrumentationblog.in/how-it-works/control-valve-cavitation/control-valve-cavitation-working-diagram.webp" alt="Labelled diagram showing how control valve cavitation works" title="How Control Valve Cavitation Works" width="1560" height="988" loading="lazy" decoding="async"><figcaption>Numbered parts: 1 upstream liquid at inlet pressure p1; 2 valve plug and seat (the throttling point); 3 vena contracta: smallest jet area, lowest pressure; 4 vapour bubbles; 5 pressure recovery zone where bubbles collapse; 6 pressure profile along the valve; 7 vapour pressure of the liquid, pv.</figcaption></figure></section>
+<div class="ibuc-ad"><div class="ibuc-adl">Advertisement</div><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3931314195561246" data-ad-slot="6552849252" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>
+<section class="ibuc-card"><h2>Control Valve Cavitation and Flashing Formula</h2><div class="hw-f"><b>Pressure recovery factor: FL² = (P1 − P2) ÷ (P1 − P vc), so P vc = P1 − (P1 − P2) ÷ FL²</b><br>Choked pressure drop (IEC 60534): ΔP choked = FL² × (P1 − FF × Pv), with FF = 0.96 − 0.28 × √(Pv ÷ Pc)<br>Cavitation index: σ = (P1 − Pv) ÷ (P1 − P2); a lower σ means a higher risk of cavitation<br>Cavitation when P vc &lt; Pv and P2 &gt; Pv; flashing when P2 ≤ Pv<br>Example: water at 90 °C (Pv = 0.70 bar a, Pc = 221.2 bar a), P1 = 6 bar a, P2 = 2.5 bar a, FL = 0.8: P vc = 6 − 3.5 ÷ 0.64 = 0.53 bar a, below Pv, so the valve cavitates; FF = 0.944, ΔP choked = 0.64 × (6 − 0.944 × 0.70) = 3.42 bar and σ = 5.3 ÷ 3.5 = 1.51</div></section>
+<section class="ibuc-card"><h2>Main Parts of a Control Valve Cavitation and Flashing</h2><div class="cmp-wrap"><table class="cmp-t"><thead><tr><th>Part</th><th>What it does</th></tr></thead><tbody><tr><td>Valve plug and seat</td><td data-l="What it does">Form the throttling gap where the velocity rises and the pressure falls</td></tr><tr><td>Vena contracta</td><td data-l="What it does">Point just downstream of the gap where the jet is smallest and the pressure is lowest</td></tr><tr><td>Anti cavitation trim</td><td data-l="What it does">Multi stage or drilled cage trim that takes the pressure drop in several small steps</td></tr><tr><td>Valve body and outlet</td><td data-l="What it does">Region where pressure recovers and where collapsing bubbles cause pitting</td></tr><tr><td>Hardened trim materials</td><td data-l="What it does">Stellite overlay or hardened stainless steel that resists flashing erosion</td></tr></tbody></table></div></section>
+<section class="ibuc-card"><h2>Where a Control Valve Cavitation and Flashing Is Used</h2><div class="hw-uses"><div class="hw-use"><b>Valve sizing</b><span>Checking ΔP against ΔP choked so the required flow is really achievable.</span></div><div class="hw-use"><b>Trim selection</b><span>Deciding when a standard trim must be replaced by a multi stage anti cavitation trim.</span></div><div class="hw-use"><b>Boiler feedwater and recirculation</b><span>High pressure drop water services where cavitation damage is common.</span></div><div class="hw-use"><b>Flashing services</b><span>Hot condensate and separator level valves where the outlet is below vapour pressure.</span></div></div></section>
+<div class="cmp-two"><div class="cmp-box" style="--l:#e8f7ef;--d:#1d7a46;--b:#c3e8d2"><h3>Advantages</h3><ul><li>Simple pressure based checks predict the risk before the valve is bought</li><li>Staged trims can keep the vena contracta pressure above vapour pressure</li><li>Locating the valve where P2 is higher, or splitting the drop across two valves, removes much of the problem</li></ul></div><div class="cmp-box" style="--l:#fdecf1;--d:#b02a52;--b:#f5ccd8"><h3>Limitations</h3><ul><li>Cavitation causes noise, vibration and pitting of the plug, seat and body</li><li>Flashing erodes the trim and outlet with high velocity liquid and vapour mix</li><li>Once the flow is choked, more pressure drop gives no more flow</li></ul></div></div>
+<section class="ibuc-card"><h2>Control Valve Cavitation and Flashing Field Tips and Common Problems</h2><ul class="hw-tips"><li>A sound like gravel passing through the valve is the classic sign of cavitation; record when it happens against valve opening and ΔP.</li><li>Check the valve at its worst case, usually low flow with the highest pressure drop, not only at normal flow.</li><li>For flashing service use an angle body that discharges into a larger outlet pipe and hard trim, since flashing cannot be stopped by the valve itself.</li><li>Raise P2 with a downstream orifice or a second valve if the process allows; every bar of back pressure moves the vena contracta pressure up.</li></ul></section>
+<div class="ibuc-ad"><div class="ibuc-adl">Advertisement</div><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3931314195561246" data-ad-slot="7839764783" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>
+<section class="ibuc-card"><h2>Related Calculators and Tools</h2><div class="ibx-grid"><a class="ibx-card" style="--l:#e8f7ef;--d:#1d7a46;--b:#c3e8d2" href="https://www.instrumentationblog.in/calculators/control-valve/cavitation-index-calculator/"><span class="ibx-t">Calculator</span><span class="ibx-h">Cavitation Index Calculator</span><span class="ibx-s">Free online calculator with formula and worked example.</span></a><a class="ibx-card" style="--l:#e8f7ef;--d:#1d7a46;--b:#c3e8d2" href="https://www.instrumentationblog.in/calculators/control-valve/valve-pressure-drop-calculator/"><span class="ibx-t">Calculator</span><span class="ibx-h">Valve Pressure Drop Calculator</span><span class="ibx-s">Free online calculator with formula and worked example.</span></a><a class="ibx-card" style="--l:#e8f7ef;--d:#1d7a46;--b:#c3e8d2" href="https://www.instrumentationblog.in/calculators/control-valve/cv-calculator-liquid/"><span class="ibx-t">Calculator</span><span class="ibx-h">Liquid Cv Calculator</span><span class="ibx-s">Free online calculator with formula and worked example.</span></a><a class="ibx-card" style="--l:#e4f6f7;--d:#0f7b80;--b:#bfe6e8" href="https://www.instrumentationblog.in/tools/practice-tests/control-valve-and-pid-quiz/"><span class="ibx-t">Tool</span><span class="ibx-h">Control Valve and PID Quiz</span><span class="ibx-s">Step by step interactive troubleshooting.</span></a><a class="ibx-card" style="--l:#fff4e0;--d:#a8620a;--b:#f5ddb0" href="https://www.instrumentationblog.in/glossary/cavitation/"><span class="ibx-t">Glossary</span><span class="ibx-h">Cavitation</span><span class="ibx-s">Definition, formula and example.</span></a><a class="ibx-card" style="--l:#fff4e0;--d:#a8620a;--b:#f5ddb0" href="https://www.instrumentationblog.in/glossary/flashing/"><span class="ibx-t">Glossary</span><span class="ibx-h">Flashing</span><span class="ibx-s">Definition, formula and example.</span></a><a class="ibx-card" style="--l:#fff4e0;--d:#a8620a;--b:#f5ddb0" href="https://www.instrumentationblog.in/glossary/vena-contracta/"><span class="ibx-t">Glossary</span><span class="ibx-h">Vena Contracta</span><span class="ibx-s">Definition, formula and example.</span></a><a class="ibx-card" style="--l:#fff4e0;--d:#a8620a;--b:#f5ddb0" href="https://www.instrumentationblog.in/glossary/choked-flow/"><span class="ibx-t">Glossary</span><span class="ibx-h">Choked Flow</span><span class="ibx-s">Definition, formula and example.</span></a><a class="ibx-card" style="--l:#fff4e0;--d:#a8620a;--b:#f5ddb0" href="https://www.instrumentationblog.in/glossary/pressure-recovery-factor/"><span class="ibx-t">Glossary</span><span class="ibx-h">Pressure Recovery Factor</span><span class="ibx-s">Definition, formula and example.</span></a><a class="ibx-card" style="--l:#f3edfc;--d:#6b3fb0;--b:#ddd0f3" href="https://www.instrumentationblog.in/compare/cavitation-vs-flashing/"><span class="ibx-t">Compare</span><span class="ibx-h">Cavitation vs Flashing</span><span class="ibx-s">Side by side comparison table.</span></a></div></section>
+<section class="ibuc-card"><h2>Frequently Asked Questions</h2><details open><summary>What is the difference between cavitation and flashing?</summary><p>In both, the pressure inside the valve drops below vapour pressure and bubbles form. In cavitation the pressure recovers and the bubbles collapse, while in flashing the outlet stays below vapour pressure and the bubbles remain.</p></details><details><summary>What does FL mean in a control valve?</summary><p>FL is the liquid pressure recovery factor. A value close to 1, typical of globe valves, means little pressure recovery and less tendency to cavitate; rotary valves usually have lower FL values.</p></details><details><summary>What is choked flow in a liquid valve?</summary><p>When enough vapour forms at the vena contracta, the flow stops rising with more pressure drop. The ΔP at which this happens is ΔP choked = FL² × (P1 − FF × Pv).</p></details><details><summary>Can cavitation be stopped completely?</summary><p>Yes, if the pressure at every stage stays above vapour pressure, for example with a multi stage trim or a higher outlet pressure. Flashing, however, is set by the system pressures and can only be managed with materials and body design.</p></details></section>
+<div class="ibuc-ymal" style="background:linear-gradient(135deg,#6b3fb0 0%,#2a1450 100%)"><div class="ibuc-eye">You May Also Like</div><h3>Learn more on the blog</h3><p class="ibuc-yt">Control valve cavitation and flashing</p><p>A practical guide on instrumentationblog.in that goes deeper into this topic with field examples.</p><a class="ibuc-go" href="https://www.instrumentationblog.in/control-valve-cavitation-flashing/">Read Full Article</a></div>
+<section class="ibuc-card"><h2>More How It Works</h2><div class="ibx-grid"><a class="ibx-card" style="--l:#e4f6f7;--d:#0f7b80;--b:#bfe6e8" href="https://www.instrumentationblog.in/how-it-works/valve-positioner/"><span class="ibx-t">Control Valve</span><span class="ibx-h">How a Valve Positioner Works</span><span class="ibx-s">A valve positioner compares the control signal (4 to 20 mA) with the actual stem position from a…</span></a><a class="ibx-card" style="--l:#e4f6f7;--d:#0f7b80;--b:#bfe6e8" href="https://www.instrumentationblog.in/how-it-works/butterfly-valve/"><span class="ibx-t">Control Valve</span><span class="ibx-h">How a Butterfly Control Valve Works</span><span class="ibx-s">A butterfly control valve throttles flow with a round disc that turns a quarter turn on a shaft …</span></a><a class="ibx-card" style="--l:#e4f6f7;--d:#0f7b80;--b:#bfe6e8" href="https://www.instrumentationblog.in/how-it-works/diaphragm-actuator/"><span class="ibx-t">Control Valve</span><span class="ibx-h">How a Diaphragm Actuator Works</span><span class="ibx-s">A spring and diaphragm actuator turns air pressure into stem movement…</span></a><a class="ibx-card" style="--l:#e4f6f7;--d:#0f7b80;--b:#bfe6e8" href="https://www.instrumentationblog.in/how-it-works/globe-control-valve/"><span class="ibx-t">Control Valve</span><span class="ibx-h">How a Globe Control Valve Works</span><span class="ibx-s">A globe control valve throttles flow with a plug that moves up and down in line with a seat ring…</span></a><a class="ibx-card" style="--l:#e4f6f7;--d:#0f7b80;--b:#bfe6e8" href="https://www.instrumentationblog.in/how-it-works/ip-converter/"><span class="ibx-t">Control Valve</span><span class="ibx-h">How an I to P Converter Works</span><span class="ibx-s">An I to P converter turns a 4 to 20 mA control signal into a proportional air pressure, usually …</span></a><a class="ibx-card" style="--l:#e4f6f7;--d:#0f7b80;--b:#bfe6e8" href="https://www.instrumentationblog.in/how-it-works/solenoid-valve/"><span class="ibx-t">Control Valve</span><span class="ibx-h">How a Solenoid Valve Works</span><span class="ibx-s">A solenoid valve is an on off valve moved by an electromagnet…</span></a><a class="ibx-card" style="--l:#e4f6f7;--d:#0f7b80;--b:#bfe6e8" href="https://www.instrumentationblog.in/how-it-works/valve-characteristics/"><span class="ibx-t">Control Valve</span><span class="ibx-h">How Control Valve Flow Characteristics Work</span><span class="ibx-s">A flow characteristic is the relation between valve travel and flow…</span></a><a class="ibx-card" style="--l:#e4f6f7;--d:#0f7b80;--b:#bfe6e8" href="https://www.instrumentationblog.in/how-it-works/volume-booster/"><span class="ibx-t">Control Valve</span><span class="ibx-h">How a Volume Booster Works</span><span class="ibx-s">A volume booster is a 1 to 1 pneumatic relay fitted between the positioner and the actuator…</span></a></div></section>
+<p style="text-align:center;margin:0 0 22px"><a href="https://www.instrumentationblog.in/how-it-works/"><b>All How It Works animations</b></a> · <a href="https://www.instrumentationblog.in/glossary/"><b>Instrumentation glossary</b></a> · <a href="https://www.instrumentationblog.in/compare/"><b>Comparisons</b></a></p>
+<div class="ibuc-ad"><div class="ibuc-adl">Advertisement</div><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3931314195561246" data-ad-slot="5046401284" data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle = window.adsbygoogle || []).push({});</script></div>
+</div>
+<script>
+(function(){
+var cv=document.getElementById('hw-cv');if(!cv)return;
+var C=cv.getContext('2d'),W=640,H=360,run=true,vis=true,last=0,T=0,P={},dirty=true;
+function fit(){var w=cv.parentNode.clientWidth,d=window.devicePixelRatio||1,s=w/W;cv.width=Math.round(w*d);cv.height=Math.round(H*s*d);cv.style.height=Math.round(H*s)+'px';C.setTransform(s*d,0,0,s*d,0,0);dirty=true;}
+function m(x,d){var s=Math.abs(x).toFixed(d);return(x<0&&Number(s)!==0?'−':'')+s;}
+function o(id,v){var e=document.getElementById('hw-o-'+id);if(e&&e.textContent!==v)e.textContent=v;}
+function L(t,x,y,sz,c,a,b){C.font=(b?'700 ':'')+(sz||13)+'px "Segoe UI",Arial,sans-serif';C.fillStyle=c||'#1f2733';C.textAlign=a||'center';C.textBaseline='middle';C.fillText(t,x,y);}
+function ln(x1,y1,x2,y2,c,w,d){C.strokeStyle=c;C.lineWidth=w||1.5;C.setLineDash(d||[]);C.beginPath();C.moveTo(x1,y1);C.lineTo(x2,y2);C.stroke();C.setLineDash([]);}
+function rc(x,y,w,h,f,s,r){C.beginPath();if(r&&C.roundRect)C.roundRect(x,y,w,h,r);else C.rect(x,y,w,h);if(f){C.fillStyle=f;C.fill();}if(s){C.strokeStyle=s;C.lineWidth=1.5;C.stroke();}}
+function ci(x,y,r,f,s,w){C.beginPath();C.arc(x,y,r,0,Math.PI*2);if(f){C.fillStyle=f;C.fill();}if(s){C.strokeStyle=s;C.lineWidth=w||1.5;C.stroke();}}
+function mk(n,x,y){ci(x,y,11,'#d9622b','#fff',2);L(String(n),x,y+1,13,'#fff','center',1);}
+function ar(x1,y1,x2,y2,c,w){ln(x1,y1,x2,y2,c,w);var a=Math.atan2(y2-y1,x2-x1),h=8;C.fillStyle=c;C.beginPath();C.moveTo(x2,y2);C.lineTo(x2-h*Math.cos(a-.45),y2-h*Math.sin(a-.45));C.lineTo(x2-h*Math.cos(a+.45),y2-h*Math.sin(a+.45));C.closePath();C.fill();}
+function sm(u){u=u<0?0:u>1?1:u;return u*u*(3-2*u);}
+function clamp(x,a,b){return x<a?a:x>b?b:x;}
+function rd(){[].forEach.call(document.querySelectorAll('#hw-ctl input'),function(i){P[i.dataset.k]=parseFloat(i.value);var e=document.getElementById(i.id+'-v');if(e)e.textContent=m(P[i.dataset.k],+i.dataset.d)+(i.dataset.u?' '+i.dataset.u:'');});upd();dirty=true;}
+function wave(x1,x2,y,yb,col,ph){C.fillStyle=col;C.beginPath();C.moveTo(x1,yb);for(var x=x1;x<=x2;x+=4)C.lineTo(x,y+2.2*Math.sin(x/17+T*3+(ph||0))+1.2*Math.sin(x/7-T*5));C.lineTo(x2,yb);C.closePath();C.fill();C.strokeStyle='#1e3a8a';C.lineWidth=2;C.beginPath();for(var x=x1;x<=x2;x+=4){var yy=y+2.2*Math.sin(x/17+T*3+(ph||0))+1.2*Math.sin(x/7-T*5);if(x==x1)C.moveTo(x,yy);else C.lineTo(x,yy);}C.stroke();}
+function stream(x,y1,y2){C.setLineDash([6,8]);C.lineDashOffset=-T*60;C.strokeStyle='#3b82f6';C.lineWidth=4;C.beginPath();C.moveTo(x,y1);C.lineTo(x,y2);C.stroke();C.setLineDash([]);C.lineDashOffset=0;}
+function exp(){var o=document.createElement('canvas'),w=1560,h=878,bh=110,dl=document.getElementById('hw-dl');o.width=w;o.height=h+bh;var x=o.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,w,h+bh);x.drawImage(cv,0,0,w,h);x.fillStyle='#f6f8fc';x.fillRect(0,h,w,bh);x.fillStyle='#dde3ee';x.fillRect(0,h,w,2);
+x.fillStyle='#ffe500';x.beginPath();if(x.roundRect)x.roundRect(40,h+20,70,70,10);else x.rect(40,h+20,70,70);x.fill();x.fillStyle='#1e63b8';x.font='800 44px "Segoe UI",Arial,sans-serif';x.textAlign='center';x.textBaseline='middle';x.fillText('ib',75,h+56);
+x.textAlign='left';x.fillStyle='#1a2333';x.font='700 30px "Segoe UI",Arial,sans-serif';x.fillText('Instrumentation Blog',128,h+42);x.fillStyle='#5b6576';x.font='22px "Segoe UI",Arial,sans-serif';x.fillText('instrumentationblog.in/how-it-works',128,h+76);
+x.textAlign='right';x.fillStyle='#1a2333';x.font='700 28px "Segoe UI",Arial,sans-serif';x.fillText(dl?dl.dataset.title:'',w-40,h+56);return o;}
+window.__hwExport=function(){return exp().toDataURL('image/png');};
+function pipe(x1,x2,cy,R,fl){rc(x1,cy-R-12,x2-x1,12,'#9aa5b8');rc(x1,cy+R,x2-x1,12,'#9aa5b8');rc(x1,cy-R,x2-x1,2*R,fl||'#e6f0fd');}
+
+var PV=0.70,PCR=221.2,FF=0.96-0.28*Math.sqrt(PV/PCR),R=24,CY=120,pts=[],bub=[],brs=[],acc=0;
+for(var i=0;i<80;i++)pts.push({x:20+Math.random()*600,o:Math.random()*2-1});
+function dp(){return Math.max(0,P.p1-P.p2);}
+function pvc(){return P.p1-dp()/(P.fl*P.fl);}
+function dpc(){return P.fl*P.fl*(P.p1-FF*PV);}
+function st(){if(P.p2>=P.p1)return 0;if(P.p2<=PV)return 2;if(pvc()<PV)return 1;return 3;}
+function hw(x){if(x<236||x>384)return R;if(x<262)return R-(x-236)/26*(R-7);if(x<300)return 7;if(x<312)return 7-(x-300)/12*2;return 5+(x-312)/72*(R-5);}
+function vel(x){var vb=dp()>0?18+22*Math.sqrt(dp()):0;return Math.min(vb*R/hw(x),420);}
+function upd(){var s=st(),v=pvc();
+o('vc',dp()<=0?'no flow':(v<0?'below 0 bar a in theory, held near Pv':m(v,2)+' bar a'+(v<PV?', below Pv':', above Pv')));
+o('ch',m(dpc(),2)+' bar'+(dp()<=0?'':dp()>=dpc()?', flow is choked':', not choked'));
+o('sg',dp()>0?m((P.p1-PV)/dp(),2):'no flow');
+o('st',['No flow: P2 is not below P1','Cavitation','Flashing','No cavitation'][s]);}
+function step(dt){var s=st();pts.forEach(function(p){p.x+=vel(p.x)*dt;if(p.x>620){p.x=20;p.o=Math.random()*2-1;}});
+if(s==1||s==2){var sev=s==2?1:clamp((PV-pvc())/3,0.15,1);acc+=dt*(14+46*sev);while(acc>1){acc-=1;bub.push({x:304+Math.random()*10,o:Math.random()*1.6-0.8,r:1,mx:2.5+3*sev,fl:s==2});}}
+bub.forEach(function(b){b.x+=vel(b.x)*dt*0.9;if(b.fl){b.r=Math.min(b.mx+2,b.r+dt*8);}else if(b.x<338){b.r=Math.min(b.mx,b.r+dt*14);}else{b.r-=dt*(10+(b.x-338)*0.25);}
+if(!b.fl&&b.r<0.6){brs.push({x:b.x,y:CY+b.o*hw(b.x),t:0});b.dead=1;}if(b.x>620)b.dead=1;});
+bub=bub.filter(function(b){return !b.dead;});brs.forEach(function(b){b.t+=dt;});brs=brs.filter(function(b){return b.t<0.3;});}
+function draw(){var s=st(),v=pvc(),g=0.5+0.5*Math.sin(T*6);
+L('Bubble size and collapse drawn for illustration',20,22,11,'#5b6576','left');
+pipe(20,620,CY,R);
+C.fillStyle='#64748b';C.beginPath();C.moveTo(236,CY-R);C.lineTo(262,CY-7);C.lineTo(262,CY-R);C.closePath();C.fill();
+C.beginPath();C.moveTo(236,CY+R);C.lineTo(262,CY+7);C.lineTo(262,CY+R);C.closePath();C.fill();
+rc(262,CY+7,38,R-7,'#64748b');
+ln(281,58,281,CY-R,'#334155',5);rc(262,CY-R,38,R-7,'#475569');
+C.fillStyle='#1a2333';C.beginPath();C.ellipse(281,44,30,12,0,0,Math.PI*2);C.fill();L('Actuator',281,44,11,'#fff','center',1);
+C.fillStyle='#1e63b8';pts.forEach(function(p){if(dp()<=0)return;var y=CY+p.o*hw(p.x)*0.85;C.fillRect(p.x-1.5,y-1.5,3,3);});
+bub.forEach(function(b){ci(b.x,CY+b.o*hw(b.x),Math.max(0.6,b.r),'rgba(255,255,255,0.85)','#1e63b8',1);});
+brs.forEach(function(b){var k=b.t/0.3,r1=2+8*k,r2=4+12*k;for(var j=0;j<6;j++){var a=j*Math.PI/3+0.4;ln(b.x+r1*Math.cos(a),b.y+r1*Math.sin(a),b.x+r2*Math.cos(a),b.y+r2*Math.sin(a),'#d9622b',1.6);}});
+if(dp()>0)ar(30,CY,70,CY,'#1a2333',2);
+L('Inlet P1 '+m(P.p1,1)+' bar a',20,172,11,'#334155','left',1);L('Outlet P2 '+m(P.p2,1)+' bar a',620,172,11,'#334155','right',1);
+var sc=['#64748b','#b91c1c','#a8620a','#1d7a46'][s],tx=[['NO FLOW','P2 must be below P1'],['CAVITATION','Bubbles collapse as pressure recovers'],['FLASHING','Outlet at or below Pv, vapour remains'],['NO CAVITATION','Lowest pressure stays above Pv']][s];
+rc(404,34,216,40,'#fff','#cbd5e1',8);L(tx[0],512,47,14,sc,'center',1);L(tx[1],512,64,11,'#5b6576','center');
+var gx0=20,gx1=620,gy0=222,gy1=330,pm=Math.max(P.p1,2)*1.1,Y=function(p){return gy1-clamp(p,0,pm)/pm*(gy1-gy0);};
+L('Pressure along the valve, bar a',20,210,11,'#5b6576','left',1);rc(gx0,gy0,gx1-gx0,gy1-gy0,'#f8fafc','#e2e8f0');
+var pmin=dp()>0?v:P.p1,p2=dp()>0?P.p2:P.p1;function pp(x){if(x<240)return P.p1;if(x<312){var u=(x-240)/72;return P.p1+(pmin-P.p1)*u*u*(3-2*u);}if(x<420){var u=(x-312)/108;return pmin+(p2-pmin)*u*u*(3-2*u);}return p2;}
+ln(gx0,Y(PV),gx1,Y(PV),'#dc2626',1.5,[5,4]);L('Vapour pressure Pv '+m(PV,2),430,Y(PV)-9,11,'#dc2626','left',1);
+C.strokeStyle='#1e63b8';C.lineWidth=2.5;C.beginPath();for(var x=gx0;x<=gx1;x+=4){var yy=Y(pp(x));if(x==gx0)C.moveTo(x,yy);else C.lineTo(x,yy);}C.stroke();
+var dx=gx0+((T*120)%(gx1-gx0));ci(dx,Y(pp(dx)),4+g,'#1e63b8','#fff',2);
+L('P1 '+m(P.p1,2),24,Y(P.p1)+12,11,'#1e63b8','left',1);L('P2 '+m(p2,2),616,Y(p2)-10,11,'#1e63b8','right',1);
+if(dp()>0)L('P vc '+m(v,2),318,Math.min(Y(v)+12,gy1+14),11,v<PV?'#b91c1c':'#1e63b8','left',1);
+mk(1,60,70);mk(2,240,72);mk(3,312,184);mk(4,340,70);mk(5,402,184);mk(6,180,265);mk(7,410,Y(PV));}
+
+function fr(t){var dt=Math.min(.05,((t-last)/1000)||0);last=t;if(run&&vis&&!document.hidden){T+=dt;step(dt);dirty=true;}if(dirty&&vis){C.clearRect(0,0,W,H);draw();dirty=false;}requestAnimationFrame(fr);}
+[].forEach.call(document.querySelectorAll('#hw-ctl input'),function(i){i.addEventListener('input',rd);});
+var dl=document.getElementById('hw-dl');if(dl&&cv.toBlob)dl.addEventListener('click',function(){exp().toBlob(function(b){var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=dl.dataset.name;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);},'image/png');});
+var pp=document.getElementById('hw-pp');if(pp)pp.addEventListener('click',function(){run=!run;pp.textContent=run?'Pause animation':'Play animation';});
+if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){run=false;if(pp)pp.textContent='Play animation';}
+if('IntersectionObserver' in window)new IntersectionObserver(function(e){vis=e[0].isIntersecting;dirty=true;}).observe(cv);
+window.addEventListener('resize',function(){fit();C.clearRect(0,0,W,H);draw();});fit();rd();step(0.016);draw();requestAnimationFrame(fr);
+})();
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.instrumentationblog.in/"},{"@type":"ListItem","position":2,"name":"How It Works","item":"https://www.instrumentationblog.in/how-it-works/"},{"@type":"ListItem","position":3,"name":"How Control Valve Cavitation Works","item":"https://www.instrumentationblog.in/how-it-works/control-valve-cavitation/"}]},{"@type":"ImageObject","contentUrl":"https://www.instrumentationblog.in/how-it-works/control-valve-cavitation/control-valve-cavitation-working-diagram.webp","name":"How Control Valve Cavitation Works","caption":"Labelled diagram showing how control valve cavitation works","width":1560,"height":988},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between cavitation and flashing?","acceptedAnswer":{"@type":"Answer","text":"In both, the pressure inside the valve drops below vapour pressure and bubbles form. In cavitation the pressure recovers and the bubbles collapse, while in flashing the outlet stays below vapour pressure and the bubbles remain."}},{"@type":"Question","name":"What does FL mean in a control valve?","acceptedAnswer":{"@type":"Answer","text":"FL is the liquid pressure recovery factor. A value close to 1, typical of globe valves, means little pressure recovery and less tendency to cavitate; rotary valves usually have lower FL values."}},{"@type":"Question","name":"What is choked flow in a liquid valve?","acceptedAnswer":{"@type":"Answer","text":"When enough vapour forms at the vena contracta, the flow stops rising with more pressure drop. The ΔP at which this happens is ΔP choked = FL² × (P1 − FF × Pv)."}},{"@type":"Question","name":"Can cavitation be stopped completely?","acceptedAnswer":{"@type":"Answer","text":"Yes, if the pressure at every stage stays above vapour pressure, for example with a multi stage trim or a higher outlet pressure. Flashing, however, is set by the system pressures and can only be managed with materials and body design."}}]}]}</script></main>
+<footer class="ibs-foot"><div class="ibs-in"><span>© 2026 instrumentationblog.in · Free tools for instrumentation and control engineers</span><span><a href="https://www.instrumentationblog.in/">Home</a> · <a href="https://www.instrumentationblog.in/calculators/">Calculators</a> · <a href="https://www.instrumentationblog.in/unit-converters/">Unit Converters</a> · <a href="https://www.instrumentationblog.in/tools/">Tools</a> · <a href="https://www.instrumentationblog.in/downloads/">Downloads</a> · <a href="https://www.instrumentationblog.in/glossary/">Glossary</a></span></div></footer><script src="/assets/ib-footer.js" defer></script><script src="/assets/ib-sidebar-loader.js?v=1" defer></script>
+<script src="/assets/ib-header.js" defer></script></body>
+</html>
