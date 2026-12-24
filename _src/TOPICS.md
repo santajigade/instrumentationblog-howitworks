@@ -131,9 +131,9 @@ Add new topics anywhere; keep slugs unique and blog slugs from _src/blog_slugs.t
 - [x] diaphragm-pressure-gauge | Diaphragm Pressure Gauge | Pressure | diaphragm-pressure-gauge-working
 - [x] scada-rtu | SCADA RTU Architecture | SCADA | scada-rtu-remote-terminal-unit-architecture-communication
 - [x] hipps | HIPPS High Integrity Pressure Protection | Safety | hipps-system-in-oil-and-gas
-- [ ] square-root-extraction | Square Root Extraction in DP Flow | Signals | square-root-extraction-dp-flow
-- [ ] plc-high-speed-counter | PLC High Speed Counter with Encoder | PLC | plc-high-speed-counter-encoder
-- [ ] laser-level-transmitter | Laser Level Transmitter | Level | laser-level-transmitter-working-principle
+- [x] square-root-extraction | Square Root Extraction in DP Flow | Signals | square-root-extraction-dp-flow
+- [x] plc-high-speed-counter | PLC High Speed Counter with Encoder | PLC | plc-high-speed-counter-encoder
+- [x] laser-level-transmitter | Laser Level Transmitter | Level | laser-level-transmitter-working-principle
 - [ ] lvdt | LVDT Displacement Sensor | Switches | lvdt-linear-variable-differential-transformer
 - [ ] automatic-transfer-switch | Automatic Transfer Switch | Electrical | automatic-transfer-switch-ats-explained
 - [ ] lock-up-valve | Pneumatic Lock Up Valve | Control Valve | lock-up-valve-pneumatic-actuator
