@@ -134,9 +134,9 @@ Add new topics anywhere; keep slugs unique and blog slugs from _src/blog_slugs.t
 - [x] square-root-extraction | Square Root Extraction in DP Flow | Signals | square-root-extraction-dp-flow
 - [x] plc-high-speed-counter | PLC High Speed Counter with Encoder | PLC | plc-high-speed-counter-encoder
 - [x] laser-level-transmitter | Laser Level Transmitter | Level | laser-level-transmitter-working-principle
-- [ ] lvdt | LVDT Displacement Sensor | Switches | lvdt-linear-variable-differential-transformer
-- [ ] automatic-transfer-switch | Automatic Transfer Switch | Electrical | automatic-transfer-switch-ats-explained
-- [ ] lock-up-valve | Pneumatic Lock Up Valve | Control Valve | lock-up-valve-pneumatic-actuator
+- [x] lvdt | LVDT Displacement Sensor | Switches | lvdt-linear-variable-differential-transformer
+- [x] automatic-transfer-switch | Automatic Transfer Switch | Electrical | automatic-transfer-switch-ats-explained
+- [x] lock-up-valve | Pneumatic Lock Up Valve | Control Valve | lock-up-valve-pneumatic-actuator
 - [ ] gas-chromatograph | Process Gas Chromatograph | Analytical | gas-chromatograph-basics-process-analytics
 - [ ] compressor-anti-surge | Compressor Anti Surge Control | DCS | compressor-anti-surge-controller
 - [ ] differential-pressure-switch | Differential Pressure Switch | Pressure | differential-pressure-switch-working
