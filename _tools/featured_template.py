@@ -106,10 +106,26 @@ HUB_OF = {
 }
 
 POSTS = [
-    ('ot-default-passwords', 'OT Default Passwords', 'Why PLCs Still Ship With admin/admin', 'Cybersecurity', ['PLC', 'HMI', 'IEC 62443'], 'binary', None),
-    ('profinet-troubleshooting', 'Profinet Troubleshooting', 'Fault Table & Field Method', 'Communication', ['Device Name', 'Watchdog', 'Switch Port'], 'scada', None),
-    ('diagnostic-coverage-calculation', 'Diagnostic Coverage Calculation', 'Formula & Solved Example', 'Safety Systems', ['DC Formula', 'SFF', 'PFDavg'], 'shield', None),
-    ('alarm-acknowledge-ladder-logic', 'Alarm Acknowledge Ladder Logic', 'Rungs, Timing Chart & Table', 'PLC Tutorials', ['Alarm ACK', 'Flasher', 'OpenPLC'], 'ladder', None),
+    ('industrial-ai-data-quality', 'Industrial AI Data Quality', '7 Mistakes That Sink Plant AI', 'Industrial AI', ['Historian', 'Compression', 'Timestamps'], 'ai', None),
+    ('film-capacitor-types', 'Film Capacitor Types', 'PET, PP, PPS & PEN Comparison Table', 'Electronic Components', ['PP film', 'PET film', 'X2 class'], 'pcb', None),
+    ('open-drain-vs-push-pull', 'Open Drain vs Push Pull', 'Pull Up Formula & Calculator', 'Digital Electronics', ['Open Drain', 'Push Pull', 'I2C'], 'binary', None),
+    ('pressure-transmitter-scaling-plc-program', 'Pressure Transmitter Scaling PLC Program', 'Formula & Diagram', 'PLC Tutorials', ['4 to 20 mA', 'Raw Count', 'OpenPLC'], 'ladder', None),
+    ('op-amp-offset-voltage', 'Op Amp Offset Voltage', 'Why Your Zero Reading Is Never Zero', 'Analog Electronics', ['Offset', 'Drift', 'Auto zero'], 'opamp', None),
+    ('load-cell-troubleshooting', 'Load Cell Troubleshooting', 'Fault Table & Zero Formula', 'Electronic Sensors', ['Zero drift', 'Megger', 'Bridge'], 'gauge', None),
+    ('wire-resistance-calculation', 'Wire Resistance Calculation', 'Formula, Calculator & Table', 'Electronics Fundamentals', ['R = ρL/A', 'Loop ohms', 'RTD error'], 'rtd', None),
+    ('pump-running-hours-plc-program', 'Pump Running Hours PLC Program', 'Diagram & Solved Example', 'PLC Tutorials', ['Run Hours', 'CTU Counter', 'OpenPLC'], 'ladder', None),
+    ('pcb-esd-protection', 'PCB ESD Protection', '7 Layout Mistakes That Let Zaps Through', 'PCB Design & Signal Integrity', ['TVS diode', 'ESD layout', 'Ground path'], 'pcb', None),
+    ('types-of-electric-drives', 'Types of Electric Drives', 'Classification & Comparison Table', 'Power Electronics & Protection', ['AC drive', 'DC drive', '4 quadrant'], 'power', None),
+    ('electrical-load-schedule', 'Electrical Load Schedule', 'Calculator & Solved Example', 'Electrical Design & Calculations', ['Load list', 'kVA Sizing', 'Duty factor'], 'power', None),
+    ('batch-mixing-tank-plc-program', 'Batch Mixing Tank PLC Program', 'Ladder Diagram & I/O Table', 'PLC Tutorials', ['Step Bits', 'TON timer', 'OpenPLC'], 'ladder', None),
+    ('floating-neutral', 'Floating Neutral', 'Why Appliances Burn When Neutral Breaks', 'Electrical Fundamentals', ['Neutral', '3 phase', 'DB fault'], 'power', None),
+    ('motor-single-phasing', 'Motor Single Phasing', 'Causes, Current Formula & Protection', 'Electrical Machines', ['Phase loss', 'Overload', 'Delta motor'], 'power', None),
+    ('hipot-test-procedure', 'Hipot Test Procedure', 'Test Voltage Table & Setup Diagram', 'Electrical Safety & Standards', ['IEC 60204', 'AC vs DC', 'Leakage mA'], 'shield', None),
+    ('conveyor-reject-system-plc-program', 'Conveyor Reject System PLC Program', 'Ladder Diagram & Example', 'PLC Tutorials', ['Bit Shift', 'Reject Gate', 'OpenPLC'], 'ladder', None),
+    ('cable-lug-crimping-mistakes', 'Cable Lug Crimping Mistakes', 'Mistakes That Burn Panel Terminals', 'Industrial Electrical Systems', ['Lug', 'Crimp Die', 'Torque'], 'power', None),
+    ('motor-torque-calculation', 'Motor Torque Calculation', 'Formula, Calculator & Examples', 'Motors & Drives', ['9550 formula', 'Gearbox', 'VFD'], 'power', None),
+    ('k-factor-transformer-rating', 'K Factor Transformer', 'Rating Table, Formula & Calculator', 'Power Quality & Protection', ['Harmonics', 'K rating', 'Derating'], 'power', None),
+    ('three-floor-elevator-plc-program', 'Three Floor Elevator PLC Program', 'Ladder Diagram & Test', 'PLC Tutorials', ['Elevator', 'Ladder', 'OpenPLC'], 'ladder', None),
 ]
 
 if __name__ == '__main__':
