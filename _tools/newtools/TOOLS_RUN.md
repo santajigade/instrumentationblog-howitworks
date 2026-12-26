@@ -1,6 +1,6 @@
-# Daily tools run: 3 new free tools a day on instrumentationblog.in/tools/
+# Daily tools run: 2 new free tools a day on instrumentationblog.in/tools/
 
-Set up by Santaji on 2026-12-03. Runs every day, fully unattended. Never ask questions, never wait
+Set up by Santaji on 2026-12-03. Changed to 2 tools a day on 2026-12-26. Runs every day, fully unattended. Never ask questions, never wait
 for approval: build, check and publish. Quality over count: a wrong engineering value is worse than
 one tool fewer. Work from `_tools/newtools/` unless a step says otherwise.
 
@@ -41,7 +41,7 @@ one tool fewer. Work from `_tools/newtools/` unless a step says otherwise.
    (`env -u GH_TOKEN gh api -X POST repos/santajigade/instrumentationblog-howitworks/actions/workflows/slugs-dump.yml/dispatches -f ref=main`),
    wait about 60 s until `gh run list -w slugs-dump.yml -L 1` shows completed, then pull again.
    If it fails, use the existing `blog_slugs.tsv`.
-2. Open `queue.csv`. Today's tools are the first 3 rows with status `todo` (the queue is already
+2. Open `queue.csv`. Today's tools are the first 2 rows with status `todo` (the queue is already
    in section rotation order). Read each row's notes. Check the slug does not already exist under
    `site/tools/` or in `site/tools/index.html`.
 3. For each tool: research with WebSearch and WebFetch, then write `daily/<slug>.py` defining `T`
@@ -53,22 +53,22 @@ one tool fewer. Work from `_tools/newtools/` unless a step says otherwise.
    independently in Python (typical, small, large) and compare with published values; make the
    worked example one of them and assert it in `test`. Fix until they agree.
 5. Build and check:
-   `python3 daily_build.py daily/<a>.py daily/<b>.py daily/<c>.py` then
-   `python3 check_pages.py daily/<a>.py daily/<b>.py daily/<c>.py`. Every line must be OK.
+   `python3 daily_build.py daily/<a>.py daily/<b>.py` then
+   `python3 check_pages.py daily/<a>.py daily/<b>.py`. Every line must be OK.
    Open every screenshot in `/tmp/toolcheck/` with the Read tool (desktop and 390 px): nothing
    clipped, overlapping or cut off, tables scroll inside `ibuc-tw`. Fix and rebuild.
    (Dropdowns look unstyled in the screenshots because the site CSS is blocked offline; that is
    expected.)
 6. If a tool cannot pass after real effort: do not publish it. Set its row to
-   `skip YYYY-MM-DD <short reason>` and build the next `todo` row instead, so 3 tools still go
+   `skip YYYY-MM-DD <short reason>` and build the next `todo` row instead, so 2 tools still go
    live when possible.
 7. In `queue.csv` set the published rows to status `published` and date today (India time).
-   `git add site/tools _tools/newtools` and commit "Tools <date>: <slug>, <slug>, <slug>" with the
+   `git add site/tools _tools/newtools` and commit "Tools <date>: <slug>, <slug>" with the
    session attribution lines, `git pull --rebase`, push to main. The push runs `deploy.yml`
    (FTP upload of `site/`). Wait for it and confirm conclusion success
    (`env -u GH_TOKEN gh run list -w deploy.yml -L 1`); if it failed, re run it once
    (`gh run rerun <id> --failed`).
-8. One short SendUserMessage to Santaji, no dashes: the 3 tool names with their live URLs
+8. One short SendUserMessage to Santaji, no dashes: the 2 tool names with their live URLs
    (`https://www.instrumentationblog.in/tools/<sec>/<slug>/`), any skipped tool and why, and how
    many `todo` rows remain. When fewer than 9 remain, add one line proposing 9 new tool ideas
    (checked against every slug in `site/tools/index.html`) and ask him to reply "add" to queue
