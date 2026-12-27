@@ -106,10 +106,10 @@ HUB_OF = {
 }
 
 POSTS = [
-    ('generator-droop', 'Generator Droop', 'Why Parallel Sets Fight Over Load', 'Power Systems', ['Droop', 'Load Sharing', 'Governor'], 'power', None),
-    ('slurry-flow-meter-selection', 'Slurry Flow Meter Selection', 'Comparison Table & Liner Guide', 'Flow Measurement', ['Magmeter', 'Liner', 'Density'], 'orifice', None),
-    ('pressure-transmitter-wiring', 'Pressure Transmitter Wiring', 'Loop Diagram & Calculator', 'Pressure Measurement', ['2 Wire Loop', 'HART', 'Shielding'], 'gauge', None),
-    ('openplc-structured-text-example', 'OpenPLC Structured Text Example', 'Tank Pump Code & Diagram', 'PLC Tutorials', ['ST Code', 'TON Timer', 'Monitoring'], 'ladder', None),
+    ('level-transmitter-installation-mistakes', 'Level Transmitter Installation Mistakes', '7 That Fake Your Level', 'Level Measurement', ['Radar', 'DP Leg', 'Displacer'], 'tank', None),
+    ('thermocouple-tolerance-class', 'Thermocouple Tolerance Class', 'Calculator & Comparison Table', 'Temperature Measurement', ['Class 1 2 3', 'Type K J T', 'ASTM E230'], 'rtd', None),
+    ('free-chlorine-vs-total-chlorine', 'Free Chlorine vs Total Chlorine', 'Comparison Table & Diagram', 'Analytical Measurements', ['Chloramines', 'Breakpoint', 'DPD Test'], 'ph', None),
+    ('function-block-diagram-example-openplc', 'Function Block Diagram Example OpenPLC', 'Diagram & Chart', 'PLC Tutorials', ['FBD', 'SR Latch', 'TON Timer'], 'ladder', None),
 ]
 
 if __name__ == '__main__':
