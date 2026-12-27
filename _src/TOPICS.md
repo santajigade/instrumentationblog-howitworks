@@ -140,8 +140,8 @@ Add new topics anywhere; keep slugs unique and blog slugs from _src/blog_slugs.t
 - [x] gas-chromatograph | Process Gas Chromatograph | Analytical | gas-chromatograph-basics-process-analytics
 - [x] compressor-anti-surge | Compressor Anti Surge Control | DCS | compressor-anti-surge-controller
 - [x] differential-pressure-switch | Differential Pressure Switch | Pressure | differential-pressure-switch-working
-- [ ] gas-filled-thermometer | Gas Filled Thermometer | Temperature | how-does-a-gas-filled-thermometer-work
-- [ ] mqtt-publish-subscribe | MQTT Publish Subscribe | SCADA | mqtt-protocol-for-industrial-iot
+- [x] gas-filled-thermometer | Gas Filled Thermometer | Temperature | how-does-a-gas-filled-thermometer-work
+- [x] mqtt-publish-subscribe | MQTT Publish Subscribe | SCADA | mqtt-protocol-for-industrial-iot
 - [ ] flame-arrester | Flame Arrester | Safety | flame-arrester-explained
 - [ ] flow-totalizer | Flow Totalizer | Flow | flow-totalizer-working-principle
 - [ ] plc-sequencer | PLC Sequencer Instruction | PLC | plc-sequencer-instruction-sqo-sqi
