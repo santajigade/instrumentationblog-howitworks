@@ -106,10 +106,10 @@ HUB_OF = {
 }
 
 POSTS = [
-    ('level-transmitter-installation-mistakes', 'Level Transmitter Installation Mistakes', '7 That Fake Your Level', 'Level Measurement', ['Radar', 'DP Leg', 'Displacer'], 'tank', None),
-    ('thermocouple-tolerance-class', 'Thermocouple Tolerance Class', 'Calculator & Comparison Table', 'Temperature Measurement', ['Class 1 2 3', 'Type K J T', 'ASTM E230'], 'rtd', None),
-    ('free-chlorine-vs-total-chlorine', 'Free Chlorine vs Total Chlorine', 'Comparison Table & Diagram', 'Analytical Measurements', ['Chloramines', 'Breakpoint', 'DPD Test'], 'ph', None),
-    ('function-block-diagram-example-openplc', 'Function Block Diagram Example OpenPLC', 'Diagram & Chart', 'PLC Tutorials', ['FBD', 'SR Latch', 'TON Timer'], 'ladder', None),
+    ('float-switch-failure', 'Float Switch Failure', '7 Reasons Your Pump Ran Dry', 'Switches', ['Float Switch', 'Sump Pump', 'Reed Contact'], 'tank', None),
+    ('directional-control-valve-types', 'Directional Control Valve Types', 'Comparison Table & Symbols', 'Control Valves', ['DCV', 'ISO 1219', '5/2 Valve'], 'valve', None),
+    ('calibration-mcq', 'Calibration MCQ', '30 Answered Questions & Error Formula', 'Calibration', ['Aim of Cal', 'TUR 4:1', 'Span Error'], 'gauge', None),
+    ('custom-function-block-openplc', 'Custom Function Block OpenPLC', '2 Instances Solved Example', 'PLC Tutorials', ['OpenPLC', 'FB', 'Instances'], 'ladder', None),
 ]
 
 if __name__ == '__main__':
