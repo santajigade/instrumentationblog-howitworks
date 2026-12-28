@@ -142,8 +142,8 @@ Add new topics anywhere; keep slugs unique and blog slugs from _src/blog_slugs.t
 - [x] differential-pressure-switch | Differential Pressure Switch | Pressure | differential-pressure-switch-working
 - [x] gas-filled-thermometer | Gas Filled Thermometer | Temperature | how-does-a-gas-filled-thermometer-work
 - [x] mqtt-publish-subscribe | MQTT Publish Subscribe | SCADA | mqtt-protocol-for-industrial-iot
-- [ ] flame-arrester | Flame Arrester | Safety | flame-arrester-explained
-- [ ] flow-totalizer | Flow Totalizer | Flow | flow-totalizer-working-principle
+- [x] flame-arrester | Flame Arrester | Safety | flame-arrester-explained
+- [x] flow-totalizer | Flow Totalizer | Flow | flow-totalizer-working-principle
 - [ ] plc-sequencer | PLC Sequencer Instruction | PLC | plc-sequencer-instruction-sqo-sqi
 - [ ] adc-converter | Analog to Digital Converter | Signals | adc-working-principle-explained
 - [ ] ultrasonic-gap-level-switch | Ultrasonic Gap Level Switch | Level | ultrasonic-gap-level-switch
