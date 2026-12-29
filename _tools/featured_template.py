@@ -106,10 +106,10 @@ HUB_OF = {
 }
 
 POSTS = [
-    ('float-switch-failure', 'Float Switch Failure', '7 Reasons Your Pump Ran Dry', 'Switches', ['Float Switch', 'Sump Pump', 'Reed Contact'], 'tank', None),
-    ('directional-control-valve-types', 'Directional Control Valve Types', 'Comparison Table & Symbols', 'Control Valves', ['DCV', 'ISO 1219', '5/2 Valve'], 'valve', None),
-    ('calibration-mcq', 'Calibration MCQ', '30 Answered Questions & Error Formula', 'Calibration', ['Aim of Cal', 'TUR 4:1', 'Span Error'], 'gauge', None),
-    ('custom-function-block-openplc', 'Custom Function Block OpenPLC', '2 Instances Solved Example', 'PLC Tutorials', ['OpenPLC', 'FB', 'Instances'], 'ladder', None),
+    ('bus-coupler-electrical-panel', 'Bus Coupler in Electrical Panel', 'Interlock, Sizing Formula & Diagram', 'Design', ['Interlock', 'Sizing', 'Changeover'], 'power', None),
+    ('types-of-interlocks-in-plc', 'Types of Interlocks in PLC', 'Ladder Diagram & Decision Table', 'PLC', ['Permissive', 'Trip', 'Bypass'], 'ladder', None),
+    ('solar-scada-system', 'Solar SCADA System', '7 Signals That Decide Your Daily Yield', 'SCADA', ['Solar PV', 'Inverters', 'Grid PPC'], 'scada', None),
+    ('openplc-pid-control-example', 'OpenPLC PID Control Example', 'Tank Loop Diagram & Chart', 'PLC Tutorials', ['PID Block', 'PSM Tank', 'FBD'], 'ladder', None),
 ]
 
 if __name__ == '__main__':
