@@ -25,6 +25,23 @@ if os.path.exists(f'{bdir}/textfix.json'):
         print('TEXTFIX', tf['id'], 'raw', n, 'el', sum(1 for x in el if x.get('applied')))
         try: print('PURGE', req('/ib/v1/purge', {'ids': [tf['id']]}))
         except Exception as e: print('PURGE_FAIL', e)
+if os.path.exists(f'{bdir}/credfix.json'):
+    import re as _re
+    for cf in json.load(open(f'{bdir}/credfix.json')):
+        ws = req(f"/ib/v1/widgets/{cf['id']}").get('widgets', [])
+        found = None
+        for w in ws:
+            for m in _re.finditer(r'<(div|span|p|small)\b[^>]*class="[^"]*credit[^"]*"[^>]*>(?:(?!</?\1\b).)*?</\1>', w['content'] or '', _re.S):
+                txt = _re.sub(r'\s+', ' ', _re.sub('<[^>]+>', '', m.group(0)))
+                if cf['key'] in txt: found = m.group(0); break
+            if found: break
+        if not found: print('CREDFIX_NOTFOUND', cf['id'], cf['key']); continue
+        tag = _re.match(r'(<(\w+)\b[^>]*>)', found)
+        rep = tag.group(1) + H.escape(cf['cap'], quote=False) + f'</{tag.group(2)}>'
+        el = req('/ib/v1/patch', {'id': cf['id'], 'ops': [{'find': found, 'mode': 'replace', 'html': rep}]}).get('report', [])
+        print('CREDFIX', cf['id'], cf['key'][:40], 'applied', [x.get('applied') for x in el])
+        try: req('/ib/v1/purge', {'ids': [cf['id']]})
+        except Exception as e: print('PURGE_FAIL', e)
 items = json.load(open(f'{bdir}/manifest.json')) if os.path.exists(f'{bdir}/manifest.json') else []
 done = set(json.load(open(f'{bdir}/done.json'))) if os.path.exists(f'{bdir}/done.json') else set()
 log = []; ids = set()
