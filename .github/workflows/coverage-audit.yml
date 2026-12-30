@@ -1,0 +1,15 @@
+name: Coverage audit (read only)
+on: workflow_dispatch
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          U: ${{ secrets.WP_USER }}
+          P: ${{ secrets.WP_APP_PASSWORD }}
+          FS: ${{ secrets.FTP_SERVER }}
+          FU: ${{ secrets.FTP_USERNAME }}
+          FP: ${{ secrets.FTP_PASSWORD }}
+          FD: ${{ secrets.FTP_SERVER_DIR }}
+        run: python3 _audit/coverage_audit.py
