@@ -1,0 +1,16 @@
+name: Image credit check (read only)
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          U: ${{ secrets.WP_USER }}
+          P: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          python3 _imgfix/credcheck.py
+          git config user.name "ib-bot"; git config user.email "ib-bot@users.noreply.github.com"
+          git add _imgfix/credcheck.json && git commit -qm "Credit check" && git pull --rebase -q && git push -q || true
