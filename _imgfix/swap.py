@@ -1,0 +1,48 @@
+# Replace hotlinked images with our own uploads. Input: _imgfix/batch/<name>/manifest.json
+# items: {id, slug, src, file, alt, title, cap, old_alt, old_title, old_cap}
+import json, os, sys, base64, urllib.request, urllib.error, html as H
+B = 'https://www.instrumentationblog.in/wp-json'
+AUTH = 'Basic ' + base64.b64encode(f"{os.environ['U']}:{os.environ['P']}".encode()).decode()
+UA = {'Authorization': AUTH, 'User-Agent': 'ib-patch/1.0'}
+def req(path, data=None, ctype='application/json', extra=None, method=None):
+    h = dict(UA); h['Content-Type'] = ctype; h.update(extra or {})
+    body = data if isinstance(data, (bytes, type(None))) else json.dumps(data).encode()
+    rq = urllib.request.Request(B + path, data=body, method=method or ('POST' if data is not None else 'GET'), headers=h)
+    for a in range(3):
+        try:
+            with urllib.request.urlopen(rq, timeout=180) as r: return json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            if e.code in (403, 429, 502, 503) and a < 2:
+                import time; time.sleep(15); continue
+            print('HTTPERR', e.code, path, e.read()[:300]); raise
+bdir = sys.argv[1]
+items = json.load(open(f'{bdir}/manifest.json'))
+done = set(json.load(open(f'{bdir}/done.json'))) if os.path.exists(f'{bdir}/done.json') else set()
+log = []; ids = set()
+for it in items:
+    key = f"{it['id']}|{it['src']}"
+    if key in done: continue
+    post = req(f"/wp/v2/posts/{it['id']}?context=edit&_fields=id,content")
+    raw = post['content']['raw']
+    fn = os.path.basename(it['file'])
+    med = req('/wp/v2/media', open(f"{bdir}/{fn}", 'rb').read(), 'image/webp', {'Content-Disposition': f'attachment; filename="{fn}"'})
+    req(f"/wp/v2/media/{med['id']}", {'alt_text': it['alt'], 'title': it['title'], 'caption': it['cap']})
+    new = med['source_url']
+    pairs = [(it['src'], new)]
+    def attr(v): return H.escape(v, quote=True).replace('&#x27;', "'")
+    if it.get('old_alt') is not None: pairs.append((f'alt="{it["old_alt_raw"]}"', f'alt="{attr(it["alt"])}"'))
+    if it.get('old_title_raw'): pairs.append((f'title="{it["old_title_raw"]}"', f'title="{attr(it["title"])}"'))
+    if it.get('old_cap'): pairs.append((it['old_cap'], H.escape(it['cap'], quote=False)))
+    r2 = raw; applied_raw = []
+    for o, n in pairs:
+        applied_raw.append(o in r2); r2 = r2.replace(o, n, 1)
+    if r2 != raw: req(f"/wp/v2/posts/{it['id']}", {'content': r2})
+    ops = [{'find': o, 'mode': 'replace', 'html': n} for o, n in pairs]
+    try: el = req('/ib/v1/patch', {'id': it['id'], 'ops': ops}).get('report', [])
+    except Exception as e: el = str(e)
+    rec = {'slug': it['slug'], 'id': it['id'], 'new': new, 'raw': applied_raw, 'el': el}
+    print('SWAP', json.dumps(rec)); log.append(rec); ids.add(it['id'])
+    done.add(key); json.dump(sorted(done), open(f'{bdir}/done.json', 'w'))
+json.dump(log, open(f'{bdir}/log.json', 'w'), indent=1)
+try: print('PURGE', req('/ib/v1/purge', {'ids': sorted(ids)}))
+except Exception as e: print('PURGE_FAIL', e)
