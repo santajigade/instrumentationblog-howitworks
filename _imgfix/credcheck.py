@@ -11,7 +11,9 @@ def get(u):
             raise
 new={}
 for f in glob.glob('_imgfix/batch/*/log.json'):
-    bd=os.path.dirname(f); man={os.path.basename(m['file']):m for m in json.load(open(bd+'/manifest.json'))}
+    bd=os.path.dirname(f)
+    if not os.path.exists(bd+'/manifest.json'): continue
+    man={os.path.basename(m['file']):m for m in json.load(open(bd+'/manifest.json'))}
     for r in json.load(open(f)):
         fn=r['new'].rsplit('/',1)[-1]; new[fn]=man.get(fn,{}).get('cap','')
 ids=sorted({m['id'] for f in glob.glob('_imgfix/batch/*/manifest.json') for m in json.load(open(f))})
