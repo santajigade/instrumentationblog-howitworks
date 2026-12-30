@@ -8,12 +8,12 @@ def req(path, data=None, ctype='application/json', extra=None, method=None):
     h = dict(UA); h['Content-Type'] = ctype; h.update(extra or {})
     body = data if isinstance(data, (bytes, type(None))) else json.dumps(data).encode()
     rq = urllib.request.Request(B + path, data=body, method=method or ('POST' if data is not None else 'GET'), headers=h)
-    for a in range(3):
+    for a in range(6):
         try:
             with urllib.request.urlopen(rq, timeout=180) as r: return json.loads(r.read())
         except urllib.error.HTTPError as e:
-            if e.code in (403, 429, 502, 503) and a < 2:
-                import time; time.sleep(15); continue
+            if e.code in (403, 429, 502, 503) and a < 5:
+                import time; time.sleep(20 * (a + 1)); continue
             print('HTTPERR', e.code, path, e.read()[:300]); raise
 bdir = sys.argv[1]
 if os.path.exists(f'{bdir}/textfix.json'):
