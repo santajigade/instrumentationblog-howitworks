@@ -47,7 +47,7 @@ for tid,(kw,anchor,req) in TARGETS.items():
     done=0
     for sid in cands:
         if done>=3: break
-        if sid in used: continue
+        if sid in used or (sid,tid) in {(10702,13538),(24854,24700)}: continue
         try: w=call(f'/ib/v1/widgets/{sid}')['widgets']; mode='el'; html=''.join(str(x['content']) for x in w)
         except urllib.error.HTTPError as e:
             if e.code!=404: continue
