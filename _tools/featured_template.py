@@ -106,10 +106,10 @@ HUB_OF = {
 }
 
 POSTS = [
-    ('bus-coupler-electrical-panel', 'Bus Coupler in Electrical Panel', 'Interlock, Sizing Formula & Diagram', 'Design', ['Interlock', 'Sizing', 'Changeover'], 'power', None),
-    ('types-of-interlocks-in-plc', 'Types of Interlocks in PLC', 'Ladder Diagram & Decision Table', 'PLC', ['Permissive', 'Trip', 'Bypass'], 'ladder', None),
-    ('solar-scada-system', 'Solar SCADA System', '7 Signals That Decide Your Daily Yield', 'SCADA', ['Solar PV', 'Inverters', 'Grid PPC'], 'scada', None),
-    ('openplc-pid-control-example', 'OpenPLC PID Control Example', 'Tank Loop Diagram & Chart', 'PLC Tutorials', ['PID Block', 'PSM Tank', 'FBD'], 'ladder', None),
+    ('dcs-alarm-flood-causes', 'DCS Alarm Flood', '7 Causes That Hide the One Alarm', 'DCS', ['ISA 18.2', 'Chattering', 'Suppression'], 'dcs', None),
+    ('plc-firmware-update-security', 'PLC Firmware Update', 'Security Steps & Decision Table', 'Cybersecurity', ['Signed File', 'Rollback', 'IEC 62443'], 'shield', None),
+    ('hart-multidrop-mode', 'HART Multidrop Mode', 'Calculator & Solved Example', 'Communication', ['HART', 'Multidrop', 'Loop Budget'], 'gauge', None),
+    ('read-openplc-data-with-modbus-tcp', 'Read OpenPLC Data With Modbus TCP', 'Address Table & Diagram', 'PLC Tutorials', ['Modbus TCP', 'pymodbus', 'OpenPLC'], 'ladder', None),
 ]
 
 if __name__ == '__main__':
