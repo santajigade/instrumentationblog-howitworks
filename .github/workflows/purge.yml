@@ -18,4 +18,8 @@ jobs:
           ids=[int(x) for x in os.environ['IDS'].split(',') if x.strip()]
           rq=urllib.request.Request('https://www.instrumentationblog.in/wp-json/ib/v1/purge',data=json.dumps({'ids':ids}).encode(),method='POST',headers={'Authorization':a,'Content-Type':'application/json','User-Agent':'ib-import/1.0'})
           print(urllib.request.urlopen(rq,timeout=60).read().decode())
+          if not ids:
+            rq=urllib.request.Request('https://www.instrumentationblog.in/wp-json/ib/v1/sitemap-flush',data=b'{}',method='POST',headers={'Authorization':a,'Content-Type':'application/json','User-Agent':'ib-import/1.0'})
+            try: print(urllib.request.urlopen(rq,timeout=60).read().decode())
+            except Exception as e: print('sitemap-flush', e)
           PY
