@@ -11,3 +11,5 @@ Done: 126 more (day 2, 30 Dec: day2-c1, day2-c2, day2-c3). Total redrawn and swa
 Kept unchanged by decision: 245 outside images in 224 posts (product photos, plain photos, free stock). Rescan 30 Dec confirms 0 redraw items still hotlinked.
 Work complete.
 Also check for credit text outside figcaption (e.g. span.sym-credit) after each batch.
+
+Credit check 30 Dec (credcheck.py, 224 posts): 8 credit boxes under our new images in 5 posts replaced with our captions (batch fix-cred). Recheck: 0 left. Credits under the 245 kept outside images stay.
