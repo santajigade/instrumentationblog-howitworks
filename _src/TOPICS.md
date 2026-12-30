@@ -146,8 +146,8 @@ Add new topics anywhere; keep slugs unique and blog slugs from _src/blog_slugs.t
 - [x] flow-totalizer | Flow Totalizer | Flow | flow-totalizer-working-principle
 - [x] plc-sequencer | PLC Sequencer Instruction | PLC | plc-sequencer-instruction-sqo-sqi
 - [x] adc-converter | Analog to Digital Converter | Signals | adc-working-principle-explained
-- [ ] ultrasonic-gap-level-switch | Ultrasonic Gap Level Switch | Level | ultrasonic-gap-level-switch
-- [ ] idmt-relay | IDMT Overcurrent Relay | Electrical | idmt-relay-characteristics-tms-psm
+- [x] ultrasonic-gap-level-switch | Ultrasonic Gap Level Switch | Level | ultrasonic-gap-level-switch
+- [x] idmt-relay | IDMT Overcurrent Relay | Electrical | idmt-relay-characteristics-tms-psm
 - [ ] fail-safe-valve-position | Fail Safe Valve Position | Control Valve | fail-safe-valve-position-fail-open-fail-closed-fail-locked
 - [ ] orp-sensor | ORP Sensor | Analytical | orp-measurement-explained
 - [ ] dcs-control-modes | DCS Control Modes Manual Auto Cascade | DCS | dcs-control-modes-manual-auto-cascade
