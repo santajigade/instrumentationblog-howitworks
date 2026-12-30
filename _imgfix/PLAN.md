@@ -13,3 +13,8 @@ Work complete.
 Also check for credit text outside figcaption (e.g. span.sym-credit) after each batch.
 
 Credit check 30 Dec (credcheck.py, 224 posts): 8 credit boxes under our new images in 5 posts replaced with our captions (batch fix-cred). Recheck: 0 left. Credits under the 245 kept outside images stay.
+
+Coverage fixes 30 Dec 2026 (Search Console exports):
+- downloads/.htaccess: PDFs now indexable; xlsx/xls/docx/doc keep X-Robots-Tag noindex (backup .htaccess.bak-20261230).
+- Root .htaccess: "IB 404 redirects" block, 21 RedirectMatch 301 for old 404 slugs (backup .htaccess.bak-20261230). Verified live.
+- _fix/ilink.py: 20 internal links to 9 "crawled, not indexed" posts (log _fix/ilink-log.csv).
