@@ -16,7 +16,16 @@ def req(path, data=None, ctype='application/json', extra=None, method=None):
                 import time; time.sleep(15); continue
             print('HTTPERR', e.code, path, e.read()[:300]); raise
 bdir = sys.argv[1]
-items = json.load(open(f'{bdir}/manifest.json'))
+if os.path.exists(f'{bdir}/textfix.json'):
+    for tf in json.load(open(f'{bdir}/textfix.json')):
+        post = req(f"/wp/v2/posts/{tf['id']}?context=edit&_fields=id,content"); raw = post['content']['raw']
+        n = raw.count(tf['find']); r2 = raw.replace(tf['find'], tf['replace'])
+        if r2 != raw: req(f"/wp/v2/posts/{tf['id']}", {'content': r2})
+        el = req('/ib/v1/patch', {'id': tf['id'], 'ops': [{'find': tf['find'], 'mode': 'replace', 'html': tf['replace']}] * tf.get('times', n or 1)}).get('report', [])
+        print('TEXTFIX', tf['id'], 'raw', n, 'el', sum(1 for x in el if x.get('applied')))
+        try: print('PURGE', req('/ib/v1/purge', {'ids': [tf['id']]}))
+        except Exception as e: print('PURGE_FAIL', e)
+items = json.load(open(f'{bdir}/manifest.json')) if os.path.exists(f'{bdir}/manifest.json') else []
 done = set(json.load(open(f'{bdir}/done.json'))) if os.path.exists(f'{bdir}/done.json') else set()
 log = []; ids = set()
 for it in items:
