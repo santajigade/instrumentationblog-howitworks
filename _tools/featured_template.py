@@ -106,10 +106,10 @@ HUB_OF = {
 }
 
 POSTS = [
-    ('dcs-alarm-flood-causes', 'DCS Alarm Flood', '7 Causes That Hide the One Alarm', 'DCS', ['ISA 18.2', 'Chattering', 'Suppression'], 'dcs', None),
-    ('plc-firmware-update-security', 'PLC Firmware Update', 'Security Steps & Decision Table', 'Cybersecurity', ['Signed File', 'Rollback', 'IEC 62443'], 'shield', None),
-    ('hart-multidrop-mode', 'HART Multidrop Mode', 'Calculator & Solved Example', 'Communication', ['HART', 'Multidrop', 'Loop Budget'], 'gauge', None),
-    ('read-openplc-data-with-modbus-tcp', 'Read OpenPLC Data With Modbus TCP', 'Address Table & Diagram', 'PLC Tutorials', ['Modbus TCP', 'pymodbus', 'OpenPLC'], 'ladder', None),
+    ('gas-detector-placement-mistakes', 'Gas Detector Placement', '7 Mistakes That Leave Leaks Unseen', 'Safety Systems', ['Gas Density', 'Wind', 'Height'], 'shield', None),
+    ('industrial-ai-copilot', 'Industrial AI Copilot', 'Selection Table & Guardrail Diagram', 'Industrial AI', ['Copilot', 'RAG', 'Guardrails'], 'ai', None),
+    ('how-to-test-a-mosfet', 'How to Test a MOSFET', 'Multimeter Steps, Table & Calculator', 'Electronic Components', ['Diode Test', 'RDS(on)', 'Gate Charge'], 'transistor', None),
+    ('openplc-modbus-rtu-slave-device', 'OpenPLC Modbus RTU Slave Device', 'Setup Diagram & Table', 'PLC Tutorials', ['Modbus RTU', 'OpenPLC', 'RS485'], 'ladder', None),
 ]
 
 if __name__ == '__main__':
