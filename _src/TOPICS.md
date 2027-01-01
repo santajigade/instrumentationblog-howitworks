@@ -150,8 +150,8 @@ Add new topics anywhere; keep slugs unique and blog slugs from _src/blog_slugs.t
 - [x] idmt-relay | IDMT Overcurrent Relay | Electrical | idmt-relay-characteristics-tms-psm
 - [x] fail-safe-valve-position | Fail Safe Valve Position | Control Valve | fail-safe-valve-position-fail-open-fail-closed-fail-locked
 - [x] orp-sensor | ORP Sensor | Analytical | orp-measurement-explained
-- [ ] dcs-control-modes | DCS Control Modes Manual Auto Cascade | DCS | dcs-control-modes-manual-auto-cascade
-- [ ] absolute-pressure-transmitter | Absolute Pressure Transmitter | Pressure | absolute-pressure-transmitter-working-principle
+- [x] dcs-control-modes | DCS Control Modes Manual Auto Cascade | DCS | dcs-control-modes-manual-auto-cascade
+- [x] absolute-pressure-transmitter | Absolute Pressure Transmitter | Pressure | absolute-pressure-transmitter-working-principle
 - [ ] fiber-optic-temperature-sensor | Fiber Optic Temperature Sensor | Temperature | fiber-optic-temperature-sensors
 - [ ] opc-ua | OPC UA Client Server | SCADA | opc-ua-explained
 - [ ] safety-relay | Safety Relay | Safety | what-is-a-safety-relay
