@@ -152,8 +152,8 @@ Add new topics anywhere; keep slugs unique and blog slugs from _src/blog_slugs.t
 - [x] orp-sensor | ORP Sensor | Analytical | orp-measurement-explained
 - [x] dcs-control-modes | DCS Control Modes Manual Auto Cascade | DCS | dcs-control-modes-manual-auto-cascade
 - [x] absolute-pressure-transmitter | Absolute Pressure Transmitter | Pressure | absolute-pressure-transmitter-working-principle
-- [ ] fiber-optic-temperature-sensor | Fiber Optic Temperature Sensor | Temperature | fiber-optic-temperature-sensors
-- [ ] opc-ua | OPC UA Client Server | SCADA | opc-ua-explained
+- [x] fiber-optic-temperature-sensor | Fiber Optic Temperature Sensor | Temperature | fiber-optic-temperature-sensors
+- [x] opc-ua | OPC UA Client Server | SCADA | opc-ua-explained
 - [ ] safety-relay | Safety Relay | Safety | what-is-a-safety-relay
 - [ ] mass-flow-controller | Mass Flow Controller | Flow | mass-flow-controller-working-principle
 - [ ] first-out-alarm | First Out Alarm Logic | PLC | first-out-alarm-plc-logic
